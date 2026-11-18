@@ -170,7 +170,30 @@ def _providers() -> list[dict]:
         out.append({"name": "github-models", "url": "https://models.github.ai/inference/chat/completions",
                     "key": os.environ["GITHUB_TOKEN"], "model": os.environ.get("GITHUB_MODEL", "openai/gpt-4o-mini"),
                     "headers": {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}})
-    return out
+    return [p for p in out if _alive(p)]
+
+
+_ALIVE: dict[str, bool] = {}
+
+
+def _alive(p: dict) -> bool:
+    """One tiny test call per provider per run: a provider whose daily free allowance is used up ("exceeded your
+    current quota") is skipped for the whole run, instead of being retried with long waits for every notice."""
+    if p["name"] not in _ALIVE:
+        ok = True
+        try:
+            headers = {"Authorization": f"Bearer {p['key']}", "Content-Type": "application/json", **p.get("headers", {})}
+            r = requests.post(p["url"], timeout=30, headers=headers, json={"model": p["model"], "max_tokens": 1,
+                              "messages": [{"role": "user", "content": "ok"}]})
+            if r.status_code == 429 and "quota" in r.text.lower():
+                ok = False
+            elif r.status_code in (401, 403, 404):
+                ok = False
+        except Exception:  # noqa: BLE001  (a network blip is not proof the provider is down)
+            ok = True
+        _ALIVE[p["name"]] = ok
+        print(f"AI provider {p['name']}: {'ok' if ok else 'skipped this run (quota used up or no access)'}")
+    return _ALIVE[p["name"]]
 
 
 _last_call = [0.0]
