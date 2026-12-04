@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Office Assistant (OA)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "National Testing Agency (NTA) has invited applications for 15 Office Assistant posts on a contractual basis. Eligible candidates should apply via email.",
+    "summary_hi": "राष्ट्रीय परीक्षण एजेंसी ने अनुबंध के आधार पर 15 ऑफिस असिस्टेंट पदों के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार ईमेल के माध्यम से आवेदन करें।",
+    "title_en": "NTA Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+    "title_hi": "एनटीए ऑफिस असिस्टेंट भर्ती 2026 – 15 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 15
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 50,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -45,16 +71,295 @@
   },
   "first_seen": "2026-12-04T20:53:53+00:00",
   "id": "380186ba25df",
+  "issue": 2507,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-05",
   "org": "NTA",
+  "page": {
+    "after_en": [
+      "Scrutiny of applications by NTA",
+      "Shortlisted candidates called for personal interaction or interview",
+      "Final selection and contractual engagement"
+    ],
+    "after_hi": [
+      "एनटीए द्वारा आवेदनों की छँटनी",
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को व्यक्तिगत बातचीत या साक्षात्कार के लिए बुलाया जाना",
+      "अंतिम चयन और अनुबंध आधारित नियुक्ति"
+    ],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "Below 50 years",
+        "value_hi": "50 वर्ष से कम"
+      }
+    ],
+    "apply_start": null,
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility criteria including age and educational qualification",
+      "Fill out the application form in Annexure-I completely",
+      "Keep scanned copies of your CV, degrees, experience, and ID proof ready",
+      "Send the email before the last date"
+    ],
+    "checklist_hi": [
+      "आयु और शैक्षणिक योग्यता सहित पात्रता मानदंडों की जाँच करें",
+      "परिशिष्ट-I में आवेदन पत्र पूरी तरह से भरें",
+      "अपने सीवी, डिग्री, अनुभव और आईडी प्रमाण की स्कैन की गई प्रतियां तैयार रखें",
+      "अंतिम तिथि से पहले ईमेल भेजें"
+    ],
+    "conducted_by_en": "National Testing Agency (NTA)",
+    "conducted_by_hi": "राष्ट्रीय परीक्षण एजेंसी (एनटीए)",
+    "dates": [
+      {
+        "label_en": "Last date for receipt of applications",
+        "label_hi": "आवेदन प्राप्त होने की अंतिम तिथि",
+        "value_en": "2 weeks post advertisement date",
+        "value_hi": "विज्ञापन तिथि के 2 सप्ताह बाद"
+      }
+    ],
+    "documents_en": [
+      "Detailed Curriculum Vitae (CV / Resume)",
+      "Self-attested copies of educational qualification certificates",
+      "Self-attested copies of experience certificates (if applicable)",
+      "Government-issued photo identity proof"
+    ],
+    "documents_hi": [
+      "विस्तृत सीवी / बायोडाटा",
+      "शैक्षणिक योग्यता प्रमाण पत्र की स्व-प्रमाणित प्रतियां",
+      "अनुभव प्रमाण पत्र की स्व-प्रमाणित प्रतियां (यदि लागू हो)",
+      "सरकार द्वारा जारी फोटो पहचान प्रमाण"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Graduate degree in any discipline from a recognized University/Institution.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय/संस्थान से किसी भी विषय में स्नातक डिग्री।"
+      },
+      {
+        "label_en": "Computer Skills",
+        "label_hi": "कंप्यूटर कौशल",
+        "value_en": "Working knowledge of computers, including MS Word, MS Excel, PowerPoint, e-mail and internet-based applications.",
+        "value_hi": "एमएस वर्ड, एमएस एक्सेल, पावरपॉइंट, ई-मेल और इंटरनेट-आधारित अनुप्रयोगों सहित कंप्यूटर का कार्यसाधक ज्ञान।"
+      },
+      {
+        "label_en": "Communication",
+        "label_hi": "संचार",
+        "value_en": "Good written and verbal communication skills in English and Hindi.",
+        "value_hi": "अंग्रेजी और हिंदी में अच्छे लिखित और मौखिक संचार कौशल।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a recruitment process by the National Testing Agency to hire Office Assistants on a contractual basis for a period of 5 years at its head office in New Delhi.",
+        "a_hi": "यह नई दिल्ली में अपने प्रधान कार्यालय में 5 वर्ष की अवधि के लिए अनुबंध के आधार पर ऑफिस असिस्टेंट की नियुक्ति के लिए राष्ट्रीय परीक्षण एजेंसी द्वारा एक भर्ती प्रक्रिया है।",
+        "q_en": "What is NTA Office Assistant Recruitment?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Remuneration",
+        "label_hi": "पारिश्रमिक",
+        "value_en": "Equivalent to Pay Level 4 of 7th CPC",
+        "value_hi": "7वें सीपीसी के पे लेवल 4 के समतुल्य"
+      },
+      {
+        "label_en": "Nature of engagement",
+        "label_hi": "नियुक्ति की प्रकृति",
+        "value_en": "Contractual for 5 years",
+        "value_hi": "5 वर्ष के लिए अनुबंध आधार"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 15 vacancies for the Office Assistant post.",
+        "a_hi": "ऑफिस असिस्टेंट पद के लिए कुल 15 रिक्तियां हैं।",
+        "q_en": "What is the total number of vacancies for NTA Office Assistant?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट के लिए कुल रिक्तियां कितनी हैं?"
+      },
+      {
+        "a_en": "Candidates must hold a graduate degree in any discipline from a recognized University/Institution.",
+        "a_hi": "उम्मीदवार के पास किसी मान्यता प्राप्त विश्वविद्यालय/संस्थान से किसी भी विषय में स्नातक डिग्री होनी चाहिए।",
+        "q_en": "What is the educational qualification required for NTA Office Assistant?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट के लिए आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Candidates should be below 50 years of age.",
+        "a_hi": "उम्मीदवार की आयु 50 वर्ष से कम होनी चाहिए।",
+        "q_en": "What is the age limit to apply for NTA Office Assistant?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट के लिए आवेदन करने की आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Interested candidates must submit their application in the prescribed format along with a CV and documents via email to recruitment@nta.ac.in.",
+        "a_hi": "इच्छुक उम्मीदवारों को निर्धारित प्रारूप में सीवी और दस्तावेजों के साथ ईमेल के माध्यम से recruitment@nta.ac.in पर अपना आवेदन भेजना होगा।",
+        "q_en": "How can I apply for NTA Office Assistant Recruitment 2026?",
+        "q_hi": "मैं एनटीए ऑफिस असिस्टेंट भर्ती 2026 के लिए कैसे आवेदन कर सकता हूं?"
+      },
+      {
+        "a_en": "The last date for receipt of applications is 2 weeks post the advertisement date.",
+        "a_hi": "आवेदन प्राप्त होने की अंतिम तिथि विज्ञापन तिथि के 2 सप्ताह बाद है।",
+        "q_en": "What is the last date to apply for NTA Office Assistant?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The place of posting is ordinarily at NTA's Head Office in New Delhi.",
+        "a_hi": "तैनाती का स्थान आमतौर पर नई दिल्ली में एनटीए का प्रधान कार्यालय है।",
+        "q_en": "What is the job location for NTA Office Assistant?",
+        "q_hi": "एनटीए ऑफिस असिस्टेंट के लिए नौकरी का स्थान क्या है?"
+      },
+      {
+        "a_en": "The engagement is purely on a contractual basis for a period of five (5) years, extendable based on performance.",
+        "a_hi": "नियुक्ति विशुद्ध रूप से पांच (5) वर्ष की अवधि के लिए अनुबंध के आधार पर है, जिसे प्रदर्शन के आधार पर बढ़ाया जा सकता है।",
+        "q_en": "What is the nature of engagement for this post?",
+        "q_hi": "इस पद के लिए नियुक्ति की प्रकृति क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "NTA Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+    "h1_hi": "एनटीए ऑफिस असिस्टेंट भर्ती 2026 – 15 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Fill out the prescribed application format at Annexure-I.",
+      "Attach a detailed CV/resume and self-attested copies of educational qualifications, experience, and identity proof.",
+      "Send the application through email to recruitment@nta.ac.in with the subject line 'Application for the post of Office Assistant (OA), NTA'."
+    ],
+    "how_hi": [
+      "परिशिष्ट-I में निर्धारित आवेदन पत्र भरें।",
+      "एक विस्तृत सीवी/बायोडेटा और शैक्षणिक योग्यताओं, अनुभव तथा पहचान प्रमाण की स्व-प्रमाणित प्रतियां संलग्न करें।",
+      "ईमेल के माध्यम से recruitment@nta.ac.in पर 'Application for the post of Office Assistant (OA), NTA' विषय के साथ आवेदन भेजें।"
+    ],
+    "intro_en": "The National Testing Agency (NTA) has released a recruitment notification for the engagement of Office Assistant (OA) on a contractual basis for a period of 5 years. There are a total of 15 vacancies available for eligible candidates who hold a graduate degree in any discipline. Interested candidates should submit their applications via email along with the required documents within 2 weeks of the advertisement. Read on to check eligibility, qualifications, application process, and other details.",
+    "intro_hi": "राष्ट्रीय परीक्षण एजेंसी (एनटीए) ने 5 साल की अवधि के लिए अनुबंध के आधार पर ऑफिस असिस्टेंट (OA) के पदों पर भर्ती के लिए एक अधिसूचना जारी की है। किसी भी विषय में स्नातक की डिग्री रखने वाले योग्य उम्मीदवारों के लिए कुल 15 रिक्तियां उपलब्ध हैं। इच्छुक उम्मीदवार विज्ञापन के 2 सप्ताह के भीतर आवश्यक दस्तावेजों के साथ ईमेल के माध्यम से अपने आवेदन जमा कर सकते हैं। पात्रता, योग्यता, आवेदन प्रक्रिया और अन्य विवरण देखने के लिए आगे पढ़ें।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to mention the correct subject line in the email",
+      "Submitting incomplete applications or missing self-attested documents"
+    ],
+    "mistakes_hi": [
+      "ईमेल में सही विषय पंक्ति का उल्लेख करने में विफल होना",
+      "अधूरे आवेदन या स्व-प्रमाणित दस्तावेजों के बिना आवेदन भेजना"
+    ],
+    "not_en": [
+      "Candidates who apply after the closing date",
+      "Candidates with incomplete applications or missing required documents"
+    ],
+    "not_hi": [
+      "जो उम्मीदवार अंतिम तिथि के बाद आवेदन करते हैं",
+      "अधूरे आवेदन या आवश्यक दस्तावेजों के बिना आवेदन करने वाले उम्मीदवार"
+    ],
+    "notice_date": null,
+    "official_site": "https://nta.ac.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "15",
+        "value_hi": "15"
+      },
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Office Assistant (OA)",
+        "value_hi": "ऑफिस असिस्टेंट (OA)"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "2 weeks from advertisement date",
+        "value_hi": "विज्ञापन तिथि से 2 सप्ताह"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Graduate degree in any discipline",
+        "value_hi": "किसी भी विषय में स्नातक डिग्री"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Below 50 years",
+        "value_hi": "50 वर्ष से कम"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Scrutiny and personal interaction/interview",
+        "value_hi": "छँटनी और व्यक्तिगत बातचीत/साक्षात्कार"
+      },
+      {
+        "label_en": "Job location",
+        "label_hi": "नौकरी का स्थान",
+        "value_en": "New Delhi",
+        "value_hi": "नई दिल्ली"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay level",
+        "label_hi": "वेतन स्तर",
+        "value_en": "Equivalent to Pay Level 4 of 7th CPC",
+        "value_hi": "7वें सीपीसी के पे लेवल 4 के समतुल्य"
+      }
+    ],
+    "selection_en": [
+      "Scrutiny of applications",
+      "Personal interaction / interview"
+    ],
+    "selection_hi": [
+      "आवेदन पत्रों की छँटनी",
+      "व्यक्तिगत बातचीत / साक्षात्कार"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Office Assistant",
+      "line_hi": "ऑफिस असिस्टेंट",
+      "posts": 15
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "National Testing Agency (NTA) has invited applications for 15 Office Assistant posts on a contractual basis. Eligible candidates should apply via email.",
+    "summary_hi": "राष्ट्रीय परीक्षण एजेंसी ने अनुबंध के आधार पर 15 ऑफिस असिस्टेंट पदों के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार ईमेल के माध्यम से आवेदन करें।",
+    "vacancies": [
+      {
+        "detail_en": "Contractual engagement for a period of 5 years",
+        "detail_hi": "5 वर्ष की अवधि के लिए अनुबंध आधारित नियुक्ति",
+        "post_en": "Office Assistant (OA)",
+        "post_hi": "ऑफिस असिस्टेंट (OA)",
+        "total": "15"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Graduates with computer knowledge who want a contractual job at NTA"
+    ],
+    "who_hi": [
+      "कंप्यूटर ज्ञान रखने वाले स्नातक जो एनटीए में अनुबंध की नौकरी चाहते हैं"
+    ]
+  },
   "pdf": {
     "bytes": 638486,
     "pages": 8,
     "sha256": "4ae1ee3a614300d3a64f98da7f826366726dd525d8d1d47696ec588f1ca520c5",
     "text_kind": "text"
   },
+  "published_at": "2026-12-04T21:01:15Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "nta-office-assistant-recruitment-2026-apply-online-for-15-posts",
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Engagement of Office Assistant (OA) at NTA on contractual basis Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf"
 }
