@@ -1,0 +1,65 @@
+{
+  "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "03 / 25",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "03 / 25"
+    },
+    "apply_last": {
+      "evidence": "31.10.2026 तक ऑनलाइन आवेदन",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-10-31"
+    },
+    "apply_or_official_url": {
+      "evidence": "को निदेश दिया जाता है कि अद्यतन सूचना हेतु आयोग के वेबसाईट https://bssc.bihargov.in का सतत्‌ अवलोकन करते रहें | 12) बिहार कर्मचारी चयन आयोग, पटना।",
+      "source": "rule",
+      "value": "https://bssc.bihargov.in"
+    },
+    "apply_start": {
+      "evidence": "दिनांक-22.10.2026 से",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-10-22"
+    },
+    "apply_url": {
+      "evidence": "https://bssc.bihargov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://bssc.bihargov.in"
+    },
+    "exam_date": {
+      "evidence": "दिनांक-14.12.2026 (सोमवार)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-14"
+    },
+    "post_names": {
+      "evidence": "विज्ञापन संख्या-03 / 25, पद-क्षेत्र सहायक की मुख्य परीक्षा",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "क्षेत्र सहायक"
+      ]
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "ef6bcde499f9",
+  "kind": "notification",
+  "org": "BSSC",
+  "pdf": {
+    "bytes": 372609,
+    "pages": 1,
+    "sha256": "72b715f9f21ec5016f73c32b0e7a044dc339b1c442dd8b23f1b290387a6ff4fd",
+    "text_kind": "ocr"
+  },
+  "source_id": "bssc-home",
+  "status": "pending_review",
+  "title": "01-12-2026 03/25 Important Notice regarding Exam date for Adv. No.- 03/25, Post- Field Assistant (Mains Exam)",
+  "url": "https://bssc.bihar.gov.in/Advertisement/5348_03_25_exam_notice.pdf"
+}

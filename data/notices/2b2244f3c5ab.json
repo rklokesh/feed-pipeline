@@ -1,0 +1,67 @@
+{
+  "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "07 / 25"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "विज्ञापन सं0-07 / 25"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "दो पालियों में"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "लिखित परीक्षा दो पालियों में निर्धारित है।"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "आशुलिपिक",
+        "आशुटंकक-॥"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "विज्ञापन सं0-07 / 25, पद-आशुलिपिक ,// आशुटंकक-॥ की लिखित परीक्षा"
+      }
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "2b2244f3c5ab",
+  "kind": "notification",
+  "org": "BSSC",
+  "pdf": {
+    "bytes": 281322,
+    "pages": 1,
+    "sha256": "60402fd953fceff82953af7a9a99630b671a0e976f83075a0eb764a7db7da320",
+    "text_kind": "ocr"
+  },
+  "source_id": "bssc-home",
+  "status": "pending_review",
+  "title": "30-11-2026 07/25 Important Notice for Adv. No.-07/25, Post-Stenographer/Steno Typist Grade-III",
+  "url": "https://bssc.bihar.gov.in/Advertisement/5324_07_25_notice.pdf"
+}

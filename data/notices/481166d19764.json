@@ -1,0 +1,39 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "stered candidates are advised to visit the official website https://jeemain.nta.nic.in/ and verify the particulars in their respective Online Application Forms. Correc",
+      "source": "rule",
+      "value": "https://jeemain.nta.nic.in/"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://jeemain.nta.nic.in/"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-20 to 2027-01-24 and 2027-01-28"
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "481166d19764",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 883064,
+    "pages": 2,
+    "sha256": "3fc9006e2fa22fd436c68914474f6fed570ba32c854334f0625de490a8aff9f3",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - 2027 (Session 1)- Reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf"
+}

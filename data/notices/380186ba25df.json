@@ -1,0 +1,60 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": {
+        "max": "Below 50 years (Relaxation may be considered for exceptional candidates as per NTA norms)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 50,
+        "min": null
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Name of Post Office Assistant (OA)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Office Assistant (OA)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Graduate degree in any discipline from a recognized University/Institution."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduate degree in any discipline from a recognized University/Institution."
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "Number of Positions 15 (Fifteen)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 15
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "380186ba25df",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 638486,
+    "pages": 8,
+    "sha256": "4ae1ee3a614300d3a64f98da7f826366726dd525d8d1d47696ec588f1ca520c5",
+    "text_kind": "text"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Engagement of Office Assistant (OA) at NTA on contractual basis Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf"
+}

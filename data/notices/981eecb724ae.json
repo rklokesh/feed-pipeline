@@ -1,0 +1,51 @@
+{
+  "board_url": "https://ssc.gov.in/home/notice-board",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": {
+        "max": "Post-MTS (NT), Age-18-27 yrs",
+        "min": "Post-MTS (NT), Age-18-25 yrs"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 27,
+        "min": 18
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Final Vacancy for Multi-Tasking (Non-Technical)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Multi-Tasking (Non-Technical)",
+        "Havaldar"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "1 13 1 0 0 0 1 TOTAL (B) 72 107 446 287 66 978 96 12 14 13 9 Vacancies in the post of Havaldar Participating Zone/ Commissionerates/ S.No Directorates",
+      "source": "rule",
+      "value": 9
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "981eecb724ae",
+  "kind": "notification",
+  "org": "SSC",
+  "pdf": {
+    "bytes": 453700,
+    "pages": 3,
+    "sha256": "1bb449ffaff0ab5e0c57e5e2a1b9bcc50c430c38112f8558f143bd3b8c6a5575",
+    "text_kind": "text"
+  },
+  "source_id": "ssc-notice-board",
+  "status": "pending_review",
+  "title": "Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 2025",
+  "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf"
+}

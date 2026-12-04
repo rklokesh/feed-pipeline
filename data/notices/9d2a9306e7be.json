@@ -1,0 +1,45 @@
+{
+  "board_url": "https://sbi.bank.in/web/careers/current-openings",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "sociates (Customer Support & Sales) in State Bank of India (Advertisement No. CRPD/CR/2025-26/06) (Main Examination held on 21st November 2025) RELEASE OF SECOND WAITLIST AGAINST NON JOINING & RESIGN",
+      "source": "rule",
+      "value": "CRPD/CR/2025-26/06) (Main Examination hel"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "Main Examination held on 21st November 2025"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-11-21"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Recruitment of Junior Associates (Customer Support & Sales) in State Bank of India"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Junior Associates (Customer Support & Sales)"
+      ]
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "9d2a9306e7be",
+  "kind": "notification",
+  "org": "SBI",
+  "pdf": {
+    "bytes": 147888,
+    "pages": 1,
+    "sha256": "d08ee6af488d6f6ed83d11203f23a35213027bc424e17a5081f51e2e96789c75",
+    "text_kind": "text"
+  },
+  "source_id": "sbi-careers",
+  "status": "pending_review",
+  "title": "CANDIDATES PROVISIONALLY SELECTED IN SECOND WAIT LIST (NEW)",
+  "url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-WL-2-2025-RESULT-15_FORMAT.pdf"
+}

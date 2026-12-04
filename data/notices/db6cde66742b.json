@@ -1,0 +1,88 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-03-31"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "16 October 2026 to 31 March 2027"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "ac.in YEARSOF THEmanAtMA वेबसाइट/ Website www.nta.ac.in , https://exams.nta.nic.in/niflee/ o राष्ट्रीय परीक्षा एजेंसी . ee Vi A nia . 2102. गष्ट्रीय फैशन प्रौद्योगिकी सं",
+      "source": "rule",
+      "value": "https://exams.nta.nic.in/niflee/"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-10-16"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "16 October 2026 to 29 November"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://exams.nta.nic.in/niftee/"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https:/ /exams.nta.nic.in/niftee/"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "UG/PG Programmes - Regular and NLEA",
+        "Bachelor of Design (B. Des.) - Artisan Category",
+        "UG/PG Programmes - NRI/Foreign National/OCI/SAARC",
+        "Ph.D. Programme"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "UG/PG Programmes - Regular and NLEA"
+      }
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "db6cde66742b",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 1542647,
+    "pages": 4,
+    "sha256": "724ee86aad9d88c3d7c19a242701b23212db9a1d0df888a654cbde82327c0ecb",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF"
+}

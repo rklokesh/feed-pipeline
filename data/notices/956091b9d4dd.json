@@ -1,0 +1,32 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "India) PUBLIC NOTICE 01 December 2026 Subject: Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg. In continuation to Public Notice dated",
+      "source": "rule",
+      "value": "2026-11-20"
+    },
+    "apply_or_official_url": {
+      "evidence": "20 November 2026, Admit Cards is made live on the website https://exams.nta.nic.in/swayany/. 2. Candidates can download their respective Admit Cards from the said website",
+      "source": "rule",
+      "value": "https://exams.nta.nic.in/swayany/"
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "956091b9d4dd",
+  "kind": "admit_card",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 395823,
+    "pages": 1,
+    "sha256": "b00cd72dfd4845ededd2c0ab0de117139b80745ab85ac45ac9a27af8486dba45",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf"
+}

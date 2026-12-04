@@ -1,9 +1,52 @@
-# Review queue — 3 pending
+# Review queue — 46 pending
 
-_Updated 2026-11-24T20:35:06+00:00_
+_Updated 2026-12-04T20:53:53+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-24 | BSSC | notification | 24-11-2026 07/25 Important Notice regarding Adv. No.-07/25, Post-Stenographer/Steno Typist | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5208_07_25_notice.pdf) |
-| 2026-11-24 | BSSC | notification | 24-11-2026 07/25 Important Notice regarding Debarment of Candidates for Adv. No.-07/25, Po | 2025-11-24 (AI) | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5194_dabarred.pdf) |
-| 2026-11-24 | BSSC | admit_card | 24-11-2026 07/25 Important Notice regarding Adv. No.-07/25, Post-Stenographer/Steno Typist | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/07_25_instruction.pdf) |
+| 2026-12-04 | BPSC | result | Final Results : District Statistical Officer/Assistant Director Competitive Examination. ( | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf) |
+| 2026-12-04 | UPPSC | notification | 06 Dec 2026 NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SER | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rs6zm6dVAmDC) |
+| 2026-12-04 | NTA | other | Advance Intimation of Examination City for UGC-NET December 2026 – reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261125231704.pdf) |
+| 2026-12-04 | BSSC | notification | 30-11-2026 07/25 Important Notice for Adv. No.-07/25, Post-Stenographer/Steno Typist Grade | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5324_07_25_notice.pdf) |
+| 2026-12-04 | NTA | update | Extension of Last Date for Submission of Online Application Form for Common Entrance Exami | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf) |
+| 2026-12-04 | UPPSC | result | 3. RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+) |
+| 2026-12-04 | NTA | other | Opportunity for candidates allotted an Examination City outside their four preferences to  | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF) |
+| 2026-12-04 | NTA | notification | Engagement of Office Assistant (OA) at NTA on contractual basis Read More | — | 15 (AI) | None–50 (AI) | — | [open](https://nta.ac.in/Download/Notice/Notice_20261125203042.pdf) |
+| 2026-12-04 | UPPSC | notification | 1. NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVI.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4) |
+| 2026-12-04 | UPPSC | result | 26 Dec 2026 RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DI | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RtDGhuRgiyAL) |
+| 2026-12-04 | NTA | notification | Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) - | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261127125048.pdf) |
+| 2026-12-04 | NTA | update | Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AIS | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf) |
+| 2026-12-04 | BSSC | notification | 01-12-2026 08/25 Important Notice regarding Exam date for Adv. No.- 08/25, Post- Sports Tr | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5346_08_25_exam_notice.pdf) |
+| 2026-12-04 | SSC | update | Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Exam | 2026-12-08 | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf) |
+| 2026-12-04 | BSSC | other | 28-11-2026 07/25 Important Notice Regarding Physically Disable (DQ) Candidates for Adv. No | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5312_DQ_Notice.pdf) |
+| 2026-12-04 | UPPSC | result | 26 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RiaMqghqkqTy) |
+| 2026-12-04 | NTA | notification | Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027 Read  | 2026-11-30 (AI) | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf) |
+| 2026-12-04 | UPPSC | result | 5. RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rls+BbDBzicW) |
+| 2026-12-04 | SSC | other | Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026 | — | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf) |
+| 2026-12-04 | UPPSC | result | 26 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rl+QyhCPiGTx) |
+| 2026-12-04 | SSC | result | Important Notice - Change in PET/PST Centre of candidates in Constable (GD) in Central Arm | — | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important notice GD Constable 2026_25112026.pdf) |
+| 2026-12-04 | UPPSC | admit_card | 06 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:A-1/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU) |
+| 2026-12-04 | NTA | other | Advance Intimation of Examination City allotted to the Applicants of the Joint CSIR-UGC NE | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261127225543.pdf) |
+| 2026-12-04 | NTA | admit_card | Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM)  | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf) |
+| 2026-12-04 | BPSC | result | Results : Research Officer (Preliminary) Competitive Examination. (Advt. No. 08/2026) | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf) |
+| 2026-12-04 | SSC | notification | Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 202 | — | 9 | 18–27 (AI) | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/vacancy_27112026.pdf) |
+| 2026-12-04 | SBI | notification | CANDIDATES PROVISIONALLY SELECTED IN SECOND WAIT LIST (NEW) | — | — | — | — | [open](https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-WL-2-2025-RESULT-15_FORMAT.pdf) |
+| 2026-12-04 | UPPSC | admit_card | 7. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:A-1/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RrVxqIL4loBM) |
+| 2026-12-04 | UPPSC | result | 4. RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rj8AIVJYBxN7) |
+| 2026-12-04 | NTA | info | Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf) |
+| 2026-12-04 | NTA | info | Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261130173253.pdf) |
+| 2026-12-04 | UPPSC | result | 27 Dec 2026 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rq4bXywJdNOO) |
+| 2026-12-04 | BPSC | result | Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026) | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf) |
+| 2026-12-04 | NTA | other | Important Advisory to Candidates Regarding Examination Schedule, Reporting Time, Lunch Bre | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261125175249.pdf) |
+| 2026-12-04 | NTA | other | Opportunity for candidates allotted an Examination City outside their four preferences to  | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261126205025.pdf) |
+| 2026-12-04 | UPPSC | result | 6. RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RunOQcqYfW9K) |
+| 2026-12-04 | NTA | notification | Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg. Read Mor | 2027-03-31 (AI) | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF) |
+| 2026-12-04 | SSC | other | Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi | 2026-12-31 | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf) |
+| 2026-12-04 | SSC | answer_key | Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentativ | — | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf) |
+| 2026-12-04 | SBI | result | ADVERTISEMENT (Hindi (592 KB) / English) (714 KB) (NEW) PRELIMINARY EXAM RESULT (NEW) MAIN | — | — | — | — | [open](https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf) |
+| 2026-12-04 | SSC | update | Important Notice-Re-Exam of SI in DP and CAPFs Examination, 2026 (Paper-1) | — | — | — | — | [open](https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf) |
+| 2026-12-04 | NTA | admit_card | Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf) |
+| 2026-12-04 | BSSC | notification | 01-12-2026 03/25 Important Notice regarding Exam date for Adv. No.- 03/25, Post- Field Ass | 2026-10-31 (AI) | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5348_03_25_exam_notice.pdf) |
+| 2026-12-04 | UPPSC | result | 2. RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) .. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl) |
+| 2026-12-04 | BPSC | other | Document Verification Program : Integrated 71st Combined Competitive Examination | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/DV-Program-Integrated-71st-CCE_BPSC-20261118-vwk9rz.pdf) |
+| 2026-12-04 | NTA | other | Advance Intimation of Examination City allotted to the applicants of the Rashtriya Militar | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf) |

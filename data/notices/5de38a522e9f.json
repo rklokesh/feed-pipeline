@@ -1,0 +1,53 @@
+{
+  "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "08 / 25",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "08 / 25"
+    },
+    "apply_or_official_url": {
+      "evidence": "को निदेश दिया जाता है कि अद्यतन सूचना हेतु आयोग के वेबसाईट https://bssc.bihar.gov.in का Wad अवलोकन करते Ve | van \\\\a बिहार कर्मचारी चयन आयोग, पटना।",
+      "source": "rule",
+      "value": "https://bssc.bihar.gov.in"
+    },
+    "apply_url": {
+      "evidence": "https://bssc.bihar.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://bssc.bihar.gov.in"
+    },
+    "exam_date": {
+      "evidence": "दिनांक-15.12.2026 को एक पाली में",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-15"
+    },
+    "post_names": {
+      "evidence": "विज्ञापन संख्या-08 / 25, पद-क्रीड़ा प्रशिक्षक",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "क्रीड़ा प्रशिक्षक"
+      ]
+    }
+  },
+  "first_seen": "2026-12-04T20:53:53+00:00",
+  "id": "5de38a522e9f",
+  "kind": "notification",
+  "org": "BSSC",
+  "pdf": {
+    "bytes": 173711,
+    "pages": 1,
+    "sha256": "a71fcf9eb62b9c2a62fc185640a7266b3062be3858dd43b267739c46e69d6e2e",
+    "text_kind": "ocr"
+  },
+  "source_id": "bssc-home",
+  "status": "pending_review",
+  "title": "01-12-2026 08/25 Important Notice regarding Exam date for Adv. No.- 08/25, Post- Sports Trainer",
+  "url": "https://bssc.bihar.gov.in/Advertisement/5346_08_25_exam_notice.pdf"
+}
