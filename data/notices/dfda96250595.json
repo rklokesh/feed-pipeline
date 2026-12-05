@@ -1,5 +1,20 @@
 {
   "board_url": "https://ssc.gov.in/home/notice-board",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2026-12-31",
+    "list": false,
+    "posts": "Typing Test and Stenographer Skill Test",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal departmental examination notice for existing government employees only, not for general public recruitment.",
+    "summary_en": "Departmental candidates belonging to SSC Northern Region may apply for the annual typing and stenographer skill test through proper channel by December 31, 2026.",
+    "summary_hi": "कर्मचारी चयन आयोग के उत्तरी क्षेत्र के विभागीय उम्मीदवार 31 दिसंबर 2026 तक उचित माध्यम से वार्षिक टंकण और आशुलिपिक कौशल परीक्षा के लिए आवेदन कर सकते हैं।",
+    "title_en": "SSC Departmental Typing and Stenographer Skill Test 2026",
+    "title_hi": "कर्मचारी चयन आयोग विभागीय टंकण और आशुलिपिक कौशल परीक्षा 2026",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "ocr"
   },
   "source_id": "ssc-notice-board",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi) (80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg",
   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_02122026.pdf"
 }
