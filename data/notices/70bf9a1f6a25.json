@@ -1,5 +1,20 @@
 {
   "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Stenographer / Steno Typist Grade-III",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "scribe guidelines / instructions for persons with disabilities, not a job listing or exam notice",
+    "summary_en": "BSSC issued an important notice regarding guidelines for physically disabled candidates for Adv. No.-07/25.",
+    "summary_hi": "बीपीएससी ने विज्ञापन संख्या-07/25 के लिए दिव्यांग अभ्यर्थियों से संबंधित आवश्यक निर्देश जारी किए हैं।",
+    "title_en": "BSSC Stenographer Grade-III Notice Regarding Disabled Candidates",
+    "title_hi": "बिहार एसएससी स्टेनोग्राफर दिव्यांग अभ्यर्थियों के संबंध में आवश्यक सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "bssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "28-11-2026 07/25 Important Notice Regarding Physically Disable (DQ) Candidates for Adv. No.-07/25, Post-Stenographer/Steno Typist Grade-III",
   "url": "https://bssc.bihar.gov.in/Advertisement/5312_DQ_Notice.pdf"
 }
