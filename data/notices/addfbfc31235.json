@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-12-14",
+    "last_date": null,
+    "list": false,
+    "posts": "Scribe Details Submission",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "scribe guidelines and portal opening notice",
+    "summary_en": "Eligible PwD/PwBD candidates can submit their scribe details through the portal from 1 to 3 December 2026.",
+    "summary_hi": "पात्र दिव्यांग उम्मीदवार 1 से 3 दिसंबर 2026 तक पोर्टल के माध्यम से अपने लेखक का विवरण जमा कर सकते हैं।",
+    "title_en": "UGC-NET December 2026 Scribe Details Submission",
+    "title_hi": "विश्वविद्यालय अनुदान आयोग नेट दिसंबर 2026 लेखक विवरण जमा करना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "ocr"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Opening of Portal for Submission of Scribe details by Eligible PwD/PwBD candidates for UGC-NET December 2026-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261201132332.pdf"
 }
