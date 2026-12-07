@@ -1,9 +1,20 @@
-# Review queue — 124 pending
+# Review queue — 127 pending
 
-_Updated 2026-12-07T13:08:57+00:00_
+_Updated 2026-12-07T14:10:46+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (301 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203979874631.pdf) |
+| 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/C094E6FB8A1A42ECB28094FEE43B3E49.pdf) |
+| 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 07-12-2026 06-01-2027 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/1281004985.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (492 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120332585193.pdf) |
+| 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/02482A71F96D47178DEFF40928257D23.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (480 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204964131684.pdf) |
+| 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/470F481EAB9241E8BA8D47F3A139A71F.pdf) |
+| 2026-12-07 | Supreme Court of India | answer_key | Change in Answer Key of the Junior Court Assistant Examination held on 20.11.2026 (Friday) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120763.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (377 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf) |
+| 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F41D3C2ADD08477CB9917B6A29C97BA5.pdf) |
+| 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | other | Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Comb | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
@@ -11,14 +22,7 @@ _Updated 2026-12-07T13:08:57+00:00_
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Terms_and_Conditions_for_Recruitment_1796617968.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261130943692816.pdf) |
-| 2026-12-07 | ESIC | result | 2 ESIC Hospital, Udyogamandal, Ernakulam, Kerala Result of Walk in Interview conducted for | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_Interview_conducted_for_the_recruitment_of_Allopathy_Doctors_on_02_12_2026_1796617155.pdf) |
-| 2026-12-07 | HPSC | result | Result-III dated 04.12.2026 (In continuation of result dated 10.02.2025 & 05.11.2025) for  | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_III_PGT_Comm_04_12_2026.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3024A3564E344A8CB378BA6477F97F95.pdf) |
-| 2026-12-07 | RRC Western Railway | result | Junior Engineer (TMC) – Provisional Merit List of Employees Qualified for Document Verific | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/1c738696-5ef5-4f01-98d2-c258c0dc9912.pdf) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-09-परीक्षा/2026, विधान भवन रक्षक एवं विधान भवन आग्निक / अग्निरक्... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p3RcuztWKjE7BF4GBloOsHX9XZfaDcLwUw=) |
-| 2026-12-07 | RRC Western Railway | admit_card | Clcik here to view/downlaod Notice regarding downloading of Call Letters for CBT scheduled | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/6a23ae7f-3a2c-4a41-9646-b22827cba5ef.pdf) |
 | 2026-12-07 | HPSC | result | Roll No. wise marks dated 30.11.2026 of interviewed candidates - Lecturer in Business Mana | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/marks_business.pdf) |
 | 2026-12-07 | MHA | other | Filling up of four (04) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesB_25112026.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtqVDzZuyoY09fiOxnQBJoZ1/xE/EKuG1vI=) |
@@ -126,5 +130,4 @@ _Updated 2026-12-07T13:08:57+00:00_
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/9291EDFF77A841C3B83EF4B2168E5434.pdf) |
 | 2026-11-16 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261109327718160.pdf) |
 | 2026-11-16 | KVS | other | केंद्रीय विद्यालय संगठन में सहायक अनुभाग अधिकारी के वेतन स्तर-6 के 57 पदों के प्रत्यर्पण क | — | 45 | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf) |
-| 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-05-परीक्षा/2026, सहायक सांख्यिकीय अधिकारी / सहायक शोध अधिकारी (स... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDtwe7rXQmj509ApOnD6vpwheKciC0G8jNk=) |
 | 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-06-परीक्षा/2026, प्राविधिक सहायक ग्रुप-सी मुख्य परीक्षा (प्रा०अ०... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDsPHIxdRkEhea5E0gYFF6thFXnhz5TBpzQ=) |
