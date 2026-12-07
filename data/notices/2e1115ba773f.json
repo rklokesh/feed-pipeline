@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "low",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "मोहर्रिर",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Incomplete notice text and missing recruitment details",
+    "summary_en": "The notice regarding the UPSSSC Moharrir Main Exam is currently not available for processing.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग मोहर्रिर मुख्य परीक्षा से संबंधित सूचना उपलब्ध नहीं है।",
+    "title_en": "UPSSSC Moharrir Main Exam Notice",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग मोहर्रिर मुख्य परीक्षा सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-07-परीक्षा/2022, मोहर्रिर मुख्य परीक्षा-(प्रा०अ०प0-2021)/07 की द...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCSvRbOtkcs3rTQtWELkclgSuLm+sWSbYhs="
 }

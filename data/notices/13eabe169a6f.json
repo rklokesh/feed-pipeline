@@ -11,7 +11,7 @@
     "skip_reason": "",
     "summary_en": "Madhya Pradesh Public Service Commission has released the exam plan and syllabus for the State Forest Service Main Examination 2027.",
     "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य वन सेवा मुख्य परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम जारी कर दिया है।",
-    "title_en": "MPPSC State Forest Service Main Exam Syllabus 2027",
+    "title_en": "MPPSC State Forest Service Main Exam Plan & Syllabus 2027",
     "title_hi": "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा पाठ्यक्रम 2027",
     "type": "Update",
     "vacancies": null
@@ -35,10 +35,14 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Check the syllabus and prepare according to the exam plan."
+      "Declaration of written exam results based on combined marks of both sections.",
+      "Submission and rigorous verification of documents for provisionally shortlisted candidates.",
+      "Interview stage for candidates found eligible after document verification."
     ],
     "after_hi": [
-      "पाठ्यक्रम की जाँच करें और परीक्षा योजना के अनुसार तैयारी करें।"
+      "दोनों खंडों के संयुक्त अंकों के आधार पर लिखित परीक्षा के परिणामों की घोषणा।",
+      "प्रावधिक रूप से शॉर्टलिस्ट किए गए उम्मीदवारों के लिए दस्तावेजों की प्रस्तुति और सूक्ष्म जाँच।",
+      "दस्तावेज़ सत्यापन के बाद योग्य पाए गए उम्मीदवारों के लिए साक्षात्कार चरण।"
     ],
     "age": [],
     "apply_start": null,
@@ -46,12 +50,14 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Download the official syllabus PDF",
-      "Check all sections and unit details"
+      "Verify fulfillment of eligibility conditions before applying or appearing.",
+      "Understand the negative marking scheme (3 marks given, 1 mark deducted).",
+      "Keep track of official notifications and updates on the MPPSC website."
     ],
     "checklist_hi": [
-      "आधिकारिक पाठ्यक्रम पीडीएफ डाउनलोड करें",
-      "सभी खंडों और इकाई विवरण की जाँच करें"
+      "आवेदन करने या शामिल होने से पहले पात्रता शर्तों की पूर्ति सुनिश्चित करें।",
+      "नकारात्मक मूल्यांकन योजना को समझें (3 अंक दिए जाते हैं, 1 अंक काटा जाता है)।",
+      "एमपीपीएससी वेबसाइट पर आधिकारिक अधिसूचनाओं और अपडेट पर नज़र रखें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
@@ -60,58 +66,130 @@
         "label_en": "Notice Date",
         "label_hi": "नोटिस दिनांक",
         "value_en": "26 Nov 2026",
-        "value_hi": "26 नव 2026"
+        "value_hi": "26 नवंबर 2026"
       }
     ],
-    "documents_en": [],
-    "documents_hi": [],
-    "eligibility": [],
+    "documents_en": [
+      "Educational qualification certificates",
+      "Category and caste certificates (if applicable)",
+      "All relevant documents for eligibility verification before interview"
+    ],
+    "documents_hi": [
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "श्रेणी और जाति प्रमाण पत्र (यदि लागू हो)",
+      "साक्षात्कार से पहले पात्रता सत्यापन के लिए सभी प्रासंगिक दस्तावेज"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Essential Qualification",
+        "label_hi": "अनिवार्य अर्हता",
+        "value_en": "Candidates must ensure they hold the mandatory educational qualifications for the respective subject before applying.",
+        "value_hi": "अभ्यर्थी भलीभांति तय कर लें कि वे संबंधित विषय की अनिवार्य अर्हता धारित करते हैं, तभी आवेदन करें।"
+      }
+    ],
     "exam_date": null,
-    "exam_pattern": [],
+    "exam_pattern": [
+      {
+        "marks": "150",
+        "part_en": "Section A: General Studies",
+        "part_hi": "खंड 'अ': सामान्य अध्ययन",
+        "questions": "50",
+        "time": "3 Hours (Combined)"
+      },
+      {
+        "marks": "300",
+        "part_en": "Section B: Forestry & General Science",
+        "part_hi": "खंड 'ब': वानिकी एवं सामान्य विज्ञान",
+        "questions": "100",
+        "time": "3 Hours (Combined)"
+      },
+      {
+        "marks": "1 mark deducted for every wrong answer",
+        "part_en": "Negative marking",
+        "part_hi": "ऋणात्मक मूल्यांकन",
+        "questions": "",
+        "time": ""
+      }
+    ],
     "explain": [
       {
-        "a_en": "It is the main examination conducted by the Madhya Pradesh Public Service Commission for recruitment to services in the forest department after clearing the preliminary exam.",
-        "a_hi": "यह प्रारंभिक परीक्षा पास करने के बाद वन विभाग में सेवाओं के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित मुख्य परीक्षा है।",
-        "q_en": "What is MPPSC State Forest Service Main Exam?",
+        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission for recruitment and selection to state forest services, comprising a written test in two sections and an interview.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य वन सेवा में भर्ती और चयन के लिए आयोजित की जाने वाली एक प्रतियोगी परीक्षा है, जिसमें दो खंडों में लिखित परीक्षा और साक्षात्कार शामिल हैं।",
+        "q_en": "What is the MPPSC State Forest Service Main Examination?",
         "q_hi": "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा क्या है?"
       }
     ],
-    "extra": [],
-    "faq": [
+    "extra": [
       {
-        "a_en": "The syllabus and exam plan were released on 26 November 2026.",
-        "a_hi": "पाठ्यक्रम और परीक्षा योजना 26 नवंबर 2026 को जारी की गई थी।",
-        "q_en": "When was the MPPSC State Forest Service Main Exam 2027 syllabus released?",
-        "q_hi": "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा 2027 का पाठ्यक्रम कब जारी किया गया?"
+        "label_en": "Negative Marking",
+        "label_hi": "नकारात्मक मूल्यांकन",
+        "value_en": "+3 marks for correct answer, -1 mark for wrong answer (3R - W formula)",
+        "value_hi": "प्रत्येक सही उत्तर के लिए +3 अंक, प्रत्येक गलत उत्तर के लिए -1 अंक (3R - W सूत्र)"
       },
       {
-        "a_en": "You can download it from the official website mppsc.mp.gov.in.",
-        "a_hi": "आप इसे आधिकारिक वेबसाइट mppsc.mp.gov.in से डाउनलोड कर सकते हैं।",
-        "q_en": "Where can I download the MPPSC State Forest Service 2027 syllabus?",
-        "q_hi": "मैं एमपीपीएससी राज्य वन सेवा 2027 का पाठ्यक्रम कहाँ से डाउनलोड कर सकता हूँ?"
+        "label_en": "Qualifying Marks",
+        "label_hi": "उत्त्तीर्ण अंक",
+        "value_en": "40% in each section separately for General category; 30% for SC, ST, OBC, EWS, and PH of MP",
+        "value_hi": "सामान्य वर्ग के लिए प्रत्येक खंड में पृथक-पृथक 40%; म.प्र. के एससी, एसटी, ओबीसी, ईडब्ल्यूएस और दिव्यांगजन के लिए 30%"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 150 objective-type questions in the exam.",
+        "a_hi": "परीक्षा में कुल 150 वस्तुनिष्ठ प्रकार के प्रश्न हैं।",
+        "q_en": "How many total questions are there in the MPPSC State Forest Service Main Exam?",
+        "q_hi": "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा में कुल कितने प्रश्न हैं?"
+      },
+      {
+        "a_en": "The written examination carries a total of 450 marks.",
+        "a_hi": "लिखित परीक्षा के कुल 450 अंक हैं।",
+        "q_en": "What is the total marks for the written examination?",
+        "q_hi": "लिखित परीक्षा के लिए कुल अंक कितने हैं?"
+      },
+      {
+        "a_en": "Each correct answer carries 3 marks, and 1 mark is deducted for every wrong answer.",
+        "a_hi": "प्रत्येक सही उत्तर के लिए 3 अंक मिलते हैं, और प्रत्येक गलत उत्तर के लिए 1 अंक काटा जाता है।",
+        "q_en": "What is the negative marking scheme?",
+        "q_hi": "नकारात्मक मूल्यांकन योजना क्या है?"
+      },
+      {
+        "a_en": "General category candidates must secure 40% marks in each section separately. For SC, ST, OBC, EWS, and PH candidates of Madhya Pradesh, the qualifying marks are 30% in each section.",
+        "a_hi": "सामान्य वर्ग के उम्मीदवारों को प्रत्येक खंड में अलग से 40% अंक प्राप्त करने होंगे। मध्य प्रदेश के एससी, एसटी, ओबीसी, ईडब्ल्यूएस और दिव्यांग उम्मीदवारों के लिए प्रत्येक खंड में 30% अंक अनिवार्य हैं।",
+        "q_en": "What are the qualifying marks for the exam?",
+        "q_hi": "परीक्षा के लिए उत्तीर्ण अंक क्या हैं?"
+      },
+      {
+        "a_en": "The interview carries a maximum of 50 marks.",
+        "a_hi": "साक्षात्कार अधिकतम 50 अंकों का होता है।",
+        "q_en": "What is the weightage of the interview?",
+        "q_hi": "साक्षात्कार का वेटेज कितना है?"
       }
     ],
     "fees": [],
-    "h1_en": "MPPSC State Forest Service Main Exam Syllabus 2027",
+    "h1_en": "MPPSC State Forest Service Main Exam Plan & Syllabus 2027",
     "h1_hi": "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा पाठ्यक्रम 2027",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website at mppsc.mp.gov.in.",
-      "Go to the 'Examinations' or 'Syllabus' section.",
-      "Click on the link for State Forest Service (Main) Examination 2027 Exam Plan and Syllabus.",
-      "Download and save the PDF for preparation."
+      "Check the official MPPSC website for syllabus and updates.",
+      "Prepare according to Section A and Section B topics outlined in the exam plan.",
+      "Appear for the offline OMR-based examination."
     ],
     "how_hi": [
-      "एमपीपीएससी की आधिकारिक वेबसाइट mppsc.mp.gov.in पर जाएं।",
-      "सब्जेक्ट या सिलेबस सेक्शन में जाएं।",
-      "राज्य वन सेवा मुख्य परीक्षा 2027 परीक्षा योजना और पाठ्यक्रम लिंक पर क्लिक करें।",
-      "तैयारी के लिए पीडीएफ डाउनलोड करें और सेव करें।"
+      "सिलेबस और अपडेट के लिए आधिकारिक एमपीपीएससी वेबसाइट देखें।",
+      "परीक्षा योजना में उल्लिखित खंड 'अ' और खंड 'ब' के विषयों के अनुसार तैयारी करें।",
+      "ऑफ़लाइन ओएमआर-आधारित परीक्षा में शामिल हों।"
     ],
-    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has released the official exam plan and syllabus for the State Forest Service (Main) Examination 2027. The notice dated 26 November 2026 outlines the scheme of the examination, marks distribution, and detailed syllabus for Section A (General Studies) and other subjects. Candidates can download the syllabus PDF from the official website of MPPSC.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य वन सेवा (मुख्य) परीक्षा 2027 के लिए आधिकारिक परीक्षा योजना और पाठ्यक्रम जारी कर दिया है। 26 नवंबर 2026 के इस नोटिस में परीक्षा की योजना, अंकों का वितरण और खंड-अ (सामान्य अध्ययन) तथा अन्य विषयों का विस्तृत पाठ्यक्रम दिया गया है। उम्मीदवार एमपीपीएससी की आधिकारिक वेबसाइट से पाठ्यक्रम पीडीएफ डाउनलोड कर सकते हैं।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has published the official exam plan, structure, and syllabus for the State Forest Service (Main) Examination 2027. The written exam consists of 150 objective-type questions divided into Section A (General Studies) and Section B (Forestry and General Science) carrying a total of 450 marks, followed by a 50-mark interview. Candidates can check the detailed exam pattern, marking scheme, qualifying criteria, and syllabus on this page.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य वन सेवा (मुख्य) परीक्षा 2027 के लिए आधिकारिक परीक्षा योजना, संरचना और पाठ्यक्रम जारी कर दिया है। लिखित परीक्षा में खंड 'अ' (सामान्य अध्ययन) और खंड 'ब' (वानिकी एवं सामान्य विज्ञान) में विभाजित 150 वस्तुनिष्ठ प्रकार के प्रश्न होते हैं, जिनके कुल 450 अंक होते हैं, इसके बाद 50 अंकों का साक्षात्कार होता है। उम्मीदवार इस पृष्ठ पर विस्तृत परीक्षा पैटर्न, अंकन योजना, अर्हता मानदंड और पाठ्यक्रम की जाँच कर सकते हैं।",
     "last_date": null,
-    "mistakes_en": [],
-    "mistakes_hi": [],
+    "mistakes_en": [
+      "Selecting more than one option in the OMR sheet will lead to cancellation of the answer (treated as unattempted).",
+      "Failing to secure the separate minimum qualifying percentage in each section."
+    ],
+    "mistakes_hi": [
+      "ओएमआर शीट में एक से अधिक विकल्प का चयन करने पर उत्तर निरस्त कर दिया जाएगा (अनुत्तरित माना जाएगा)।",
+      "प्रत्येक खंड में अलग से न्यूनतम अर्हक प्रतिशत प्राप्त करने में विफल रहना।"
+    ],
     "not_en": [],
     "not_hi": [],
     "notice_date": "2026-11-26",
@@ -122,44 +200,66 @@
       {
         "label_en": "Exam Name",
         "label_hi": "परीक्षा का नाम",
-        "value_en": "State Forest Service (Main) Examination 2027",
-        "value_hi": "राज्य वन सेवा (मुख्य) परीक्षा 2027"
+        "value_en": "State Forest Service Main Examination 2027",
+        "value_hi": "राज्य वन सेवा मुख्य परीक्षा 2027"
       },
       {
-        "label_en": "Notice Date",
-        "label_hi": "नोटिस दिनांक",
-        "value_en": "26 Nov 2026",
-        "value_hi": "26 नव 2026"
+        "label_en": "Total Questions",
+        "label_hi": "कुल प्रश्न",
+        "value_en": "150 MCQs",
+        "value_hi": "150 वस्तुनिष्ठ प्रश्न"
+      },
+      {
+        "label_en": "Total Marks",
+        "label_hi": "कुल अंक",
+        "value_en": "450 Marks (Written) + 50 Marks (Interview) = 500 Total",
+        "value_hi": "450 अंक (लिखित) + 50 अंक (साक्षात्कार) = 500 कुल"
+      },
+      {
+        "label_en": "Exam Duration",
+        "label_hi": "परीक्षा की अवधि",
+        "value_en": "3 Hours",
+        "value_hi": "3 घंटे"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Main Examination",
-      "Interview"
+      "Offline OMR-based written examination consisting of two sections (General Studies and Forestry & General Science).",
+      "Document verification and submission of certificates for provisionally successful candidates.",
+      "Interview carrying 50 marks."
     ],
     "selection_hi": [
-      "मुख्य परीक्षा",
-      "साक्षात्कार"
+      "दो खंडों (सामान्य अध्ययन और वानिकी एवं सामान्य विज्ञान) से युक्त ओएमआर आधारित ऑफलाइन लिखित परीक्षा।",
+      "प्रावधिक रूप से सफल अभ्यर्थियों के लिए अभिलेखों की जाँच और दस्तावेजों का सत्यापन।",
+      "50 अंकों का साक्षात्कार।"
     ],
     "share_card": {
-      "headline_en": "Exam Syllabus Released",
-      "headline_hi": "परीक्षा पाठ्यक्रम जारी",
+      "headline_en": "Exam Syllabus 2027",
+      "headline_hi": "परीक्षा पाठ्यक्रम 2027",
       "kind": "job",
-      "line_en": "State Forest Service Main 2027",
-      "line_hi": "राज्य वन सेवा मुख्य 2027",
+      "line_en": "State Forest Service Main",
+      "line_hi": "राज्य वन सेवा मुख्य परीक्षा",
       "posts": null
     },
-    "status_en": "Exam plan and syllabus released",
-    "status_hi": "परीक्षा योजना और पाठ्यक्रम जारी",
-    "summary_en": "Madhya Pradesh Public Service Commission has released the exam plan and syllabus for the State Forest Service Main Examination 2027. Candidates preparing for the exam can check the detailed syllabus and scheme on the official website.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य वन सेवा मुख्य परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम जारी कर दिया है। परीक्षा की तैयारी कर रहे उम्मीदवार आधिकारिक वेबसाइट पर विस्तृत पाठ्यक्रम देख सकते हैं।",
-    "vacancies": [],
+    "status_en": "Syllabus and exam plan released",
+    "status_hi": "सिलेबस और परीक्षा योजना जारी",
+    "summary_en": "Madhya Pradesh Public Service Commission has released the exam plan and syllabus for the State Forest Service Main Examination 2027. Read here for exam pattern, marking scheme, sections, and selection process.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य वन सेवा मुख्य परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम जारी कर दिया है। परीक्षा पैटर्न, मार्किंग स्कीम और चयन प्रक्रिया यहाँ देखें।",
+    "vacancies": [
+      {
+        "detail_en": "Vacancies to be filled as per notification",
+        "detail_hi": "विज्ञापनों के अनुसार रिक्तियां",
+        "post_en": "State Forest Service Main Exam",
+        "post_hi": "राज्य वन सेवा मुख्य परीक्षा",
+        "total": "As per notification"
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates qualified for the MPPSC State Forest Service Main Examination 2027"
+      "Candidates preparing for the MPPSC State Forest Service Main Examination 2027."
     ],
     "who_hi": [
-      "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा 2027 के लिए योग्य उम्मीदवार"
+      "एमपीपीएससी राज्य वन सेवा मुख्य परीक्षा 2027 की तैयारी कर रहे उम्मीदवार।"
     ]
   },
   "pdf": {
@@ -169,10 +269,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T08:18:37Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-state-forest-service-main-exam-syllabus-2027",
   "source_id": "mppsc-home",
   "status": "approved",

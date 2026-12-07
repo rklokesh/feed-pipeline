@@ -31,10 +31,10 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Check the rejection list to confirm your candidature status."
+      "Shortlisted candidates will be called for the interview stage."
     ],
     "after_hi": [
-      "अपनी उम्मीदवारी की स्थिति की पुष्टि के लिए निरस्तीकरण सूची की जांच करें।"
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को साक्षात्कार चरण के लिए बुलाया जाएगा।"
     ],
     "age": [],
     "apply_start": null,
@@ -42,10 +42,10 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Keep your application number and roll number handy."
+      "Check your roll number in the official notice list."
     ],
     "checklist_hi": [
-      "अपना आवेदन नंबर और रोल नंबर तैयार रखें।"
+      "आधिकारिक सूचना सूची में अपना रोल नंबर जांचें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे)",
@@ -57,32 +57,60 @@
         "value_hi": "14 Nov 2026"
       }
     ],
-    "documents_en": [],
-    "documents_hi": [],
-    "eligibility": [],
+    "documents_en": [
+      "Postgraduate marksheets",
+      "Category certificate",
+      "ID proof"
+    ],
+    "documents_hi": [
+      "स्नातकोत्तर अंकसूची",
+      "श्रेणी प्रमाण पत्र",
+      "पहचान पत्र"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Postgraduate degree in Statistics, Mathematics, or Economics with at least second class from a recognized university.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से सांख्यिकी अथवा गणित अथवा अर्थशास्त्र में कम से कम द्वितीय श्रेणी के साथ स्नातकोत्तर उपाधि।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an official notification issued by MPPSC listing the candidates whose applications or candidatures for the Internal Accounts Examiner Officer Examination 2026 have been rejected.",
-        "a_hi": "यह मप्रलोसे द्वारा जारी एक आधिकारिक सूचना है जिसमें आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए जिन उम्मीदवारों के आवेदन या उम्मीदवारी निरस्त किए गए हैं, उनकी सूची दी गई है।",
-        "q_en": "What is the MPPSC Internal Accounts Officer Candidature Rejection Notice?",
-        "q_hi": "मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी उम्मीदवारी निरस्तीकरण सूचना क्या है?"
+        "a_en": "It is a recruitment examination conducted by MPPSC for selecting qualified candidates for the post of Internal Accounts Officer in Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश में आंतरिक लेखा परीक्षण अधिकारी के पद के लिए योग्य उम्मीदवारों का चयन करने हेतु मप्रलोसे द्वारा आयोजित एक भर्ती परीक्षा है।",
+        "q_en": "What is the MPPSC Internal Accounts Officer Exam?",
+        "q_hi": "मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी परीक्षा क्या है?"
       }
     ],
-    "extra": [],
-    "faq": [
+    "extra": [
       {
-        "a_en": "The notice was released on 14 November 2026.",
-        "a_hi": "यह सूचना 14 नवंबर 2026 को जारी की गई थी।",
-        "q_en": "When was the MPPSC Internal Accounts Officer rejection notice released?",
-        "q_hi": "मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी निरस्तीकरण सूचना कब जारी की गई थी?"
+        "label_en": "UR Cutoff Marks",
+        "label_hi": "अनारक्षित कटऑफ अंक",
+        "value_en": "87.00%",
+        "value_hi": "87.00%"
       },
       {
-        "a_en": "You can check the list on the official MPPSC website.",
-        "a_hi": "आप मप्रलोसे की आधिकारिक वेबसाइट पर सूची देख सकते हैं।",
-        "q_en": "Where can I check the rejected candidates list?",
-        "q_hi": "मैं निरस्त उम्मीदवारों की सूची कहां देख सकता हूं?"
+        "label_en": "SC Cutoff Marks",
+        "label_hi": "अनुसूचित जाति कटऑफ अंक",
+        "value_en": "70.48",
+        "value_hi": "70.48"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The UR category cutoff is set at 87.00%.",
+        "a_hi": "अनारक्षित श्रेणी का कटऑफ 87.00% निर्धारित किया गया है।",
+        "q_en": "What is the cutoff for UR category in MPPSC Internal Accounts Officer Exam 2026?",
+        "q_hi": "मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 में अनारक्षित श्रेणी का कटऑफ क्या है?"
+      },
+      {
+        "a_en": "Candidatures were rejected because the candidates secured marks below the interview shortlisting cutoff.",
+        "a_hi": "उम्मीदवारों द्वारा साक्षात्कार शॉर्टलिस्टिंग कटऑफ से कम अंक प्राप्त करने के कारण उम्मीदवारी निरस्त की गई।",
+        "q_en": "Why was the candidature rejected?",
+        "q_hi": "उम्मीदवारी क्यों निरस्त की गई?"
       }
     ],
     "fees": [],
@@ -91,28 +119,44 @@
     "hindi_notice_url": null,
     "how_en": [
       "Visit the official MPPSC website.",
-      "Go to the 'What's New' or 'Notifications' section.",
-      "Click on the link for the Internal Accounts Examiner Officer 2026 Candidature Rejection Notice.",
-      "Download and check the PDF for details and roll numbers."
+      "Go to the notices or advertisements section.",
+      "Download the candidature rejection notice for Internal Accounts Officer 2026.",
+      "Check your roll number and name in the rejected list."
     ],
     "how_hi": [
       "मप्रलोसे की आधिकारिक वेबसाइट पर जाएं।",
-      "नया क्या है या विज्ञापन अनुभाग पर जाएं।",
-      "आंतरिक लेखा परीक्षण अधिकारी 2026 उम्मीदवारी निरस्तीकरण सूचना लिंक पर क्लिक करें।",
-      "विवरण और रोल नंबर देखने के लिए पीडीएफ डाउनलोड करें।"
+      "सूचना या विज्ञापन अनुभाग पर जाएं।",
+      "आंतरिक लेखा परीक्षण अधिकारी 2026 उम्मीदवारी निरस्तीकरण सूचना डाउनलोड करें।",
+      "निरस्त सूची में अपना रोल नंबर और नाम जांचें।"
     ],
-    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has issued a notice regarding the rejection of candidature for the Internal Accounts Examiner Officer Examination 2026. Candidates can check the official notice and the list of candidates whose candidatures have been rejected on the official MPPSC website.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए उम्मीदवारी निरस्तीकरण के संबंध में सूचना जारी की है। उम्मीदवार मप्रलोसे की आधिकारिक वेबसाइट पर जाकर नोटिस और निरस्त किए गए उम्मीदवारों की सूची देख सकते हैं।",
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has published a notification regarding the rejection of candidatures for the Internal Accounts Officer Examination 2026. The recruitment is for 2 vacancies advertised under Advt. No. 10/2026. Based on the shortlisting of candidates through the qualifying examination, the cutoff marks for the Unreserved (UR) category have been set at 87.00 percent. Candidates scoring below the cutoff marks have had their candidatures officially rejected. Applicants can check the detailed list of candidates whose candidatures are rejected in the official notice.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए उम्मीदवारी निरस्त किए जाने के संबंध में एक सूचना जारी की है। यह भर्ती विज्ञापन क्र. 10/2026 के अंतर्गत 2 रिक्त पदों के लिए है। अर्हताकारी परीक्षा के आधार पर शॉर्टलिस्टिंग के बाद अनारक्षित श्रेणी के लिए कटऑफ अंक 87.00 प्रतिशत निर्धारित किए गए हैं। कटऑफ से कम अंक प्राप्त करने वाले अभ्यर्थियों की उम्मीदवारी आधिकारिक रूप से निरस्त कर दी गई है।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates whose post-graduation marks fall below the prescribed cutoff for the interview stage."
+    ],
+    "not_hi": [
+      "वे अभ्यर्थी जिनके स्नातकोत्तर अंक साक्षात्कार चरण के लिए निर्धारित कटऑफ से कम हैं।"
+    ],
     "notice_date": "2026-11-14",
     "official_site": "https://mppsc.mp.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
+      {
+        "label_en": "Post Name",
+        "label_hi": "पद का नाम",
+        "value_en": "Internal Accounts Officer",
+        "value_hi": "आंतरिक लेखा परीक्षण अधिकारी"
+      },
+      {
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल पद",
+        "value_en": "2",
+        "value_hi": "2"
+      },
       {
         "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन क्रमांक",
@@ -124,36 +168,42 @@
         "label_hi": "सूचना दिनांक",
         "value_en": "14 Nov 2026",
         "value_hi": "14 Nov 2026"
-      },
-      {
-        "label_en": "Post Name",
-        "label_hi": "पद का नाम",
-        "value_en": "Internal Accounts Examiner Officer",
-        "value_hi": "आंतरिक लेखा परीक्षण अधिकारी"
       }
     ],
     "salary": [],
-    "selection_en": [],
-    "selection_hi": [],
+    "selection_en": [
+      "Interview based selection after shortlisting through qualifying examination marks."
+    ],
+    "selection_hi": [
+      "अर्हताकारी परीक्षा के अंकों के आधार पर शॉर्टलिस्टिंग के पश्चात साक्षात्कार के आधार पर चयन।"
+    ],
     "share_card": {
-      "headline_en": "Rejection Notice 2026",
-      "headline_hi": "निरस्तीकरण सूचना 2026",
-      "kind": "job",
+      "headline_en": "Candidature Rejection",
+      "headline_hi": "उम्मीदवारी निरस्तीकरण",
+      "kind": "result",
       "line_en": "Internal Accounts Officer",
       "line_hi": "आंतरिक लेखा परीक्षण अधिकारी",
-      "posts": null
+      "posts": 2
     },
-    "status_en": "Candidature rejection notice and list released",
-    "status_hi": "उम्मीदवारी निरस्तीकरण सूचना और सूची जारी",
-    "summary_en": "MPPSC has released a notice regarding the rejection of candidature for the Internal Accounts Examiner Officer Examination 2026, along with the list of candidates whose candidatures have been rejected.",
-    "summary_hi": "मप्रलोसे ने आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए उम्मीदवारी निरस्त किए जाने संबंधी सूचना और निरस्त उम्मीदवारों की सूची जारी कर दी है।",
-    "vacancies": [],
+    "status_en": "Candidature rejection list released",
+    "status_hi": "उम्मीदवारी निरस्तीकरण सूची जारी",
+    "summary_en": "MPPSC has released a notice regarding the rejection of candidature for the Internal Accounts Examiner Officer Examination 2026 due to marks falling below the cutoff.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए कटऑफ से कम अंक होने के कारण उम्मीदवारी निरस्त किए जाने की सूचना जारी की है।",
+    "vacancies": [
+      {
+        "detail_en": "UR 1, SC 1",
+        "detail_hi": "अनारक्षित 1, अनुसूचित जाति 1",
+        "post_en": "Internal Accounts Officer",
+        "post_hi": "आंतरिक लेखा परीक्षण अधिकारी",
+        "total": "2"
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates who applied for the MPPSC Internal Accounts Examiner Officer Examination 2026"
+      "Candidates who applied for MPPSC Internal Accounts Officer Exam 2026."
     ],
     "who_hi": [
-      "वे उम्मीदवार जिन्होंने मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए आवेदन किया था"
+      "वे अभ्यर्थी जिन्होंने मप्रलोसे आंतरिक लेखा परीक्षण अधिकारी परीक्षा 2026 के लिए आवेदन किया था।"
     ]
   },
   "pdf": {
@@ -163,10 +213,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-11-18T20:43:16Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-internal-accounts-officer-candidature-rejection-notice-202",
   "source_id": "mppsc-home",
   "status": "approved",

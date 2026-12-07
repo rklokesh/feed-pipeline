@@ -4,7 +4,7 @@
   "card": {
     "confidence": "medium",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-11-16",
     "list": true,
     "posts": "Assistant Custodian of Enemy Property",
     "provider": "gemini/gemini-flash-lite-latest",
@@ -18,7 +18,7 @@
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
+    "age_max": 56,
     "age_min": null,
     "age_on": null,
     "domicile": null,
@@ -39,87 +39,143 @@
   "issue": 2559,
   "issue_tidy": true,
   "kind": "other",
-  "notice_date": "2026-12-07",
+  "notice_date": "2026-10-27",
   "org": "MHA",
   "page": {
     "after_en": [
-      "Verification of service records and appointment on deputation basis."
+      "Final selection and appointment on deputation basis upon verification through proper channel."
     ],
     "after_hi": [
-      "सेवा रिकॉर्ड का सत्यापन और प्रतिनियुक्ति के आधार पर नियुक्ति।"
+      "उचित माध्यम से सत्यापन के बाद प्रतिनियुक्ति के आधार पर अंतिम चयन और नियुक्ति।"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "56 years as on closing date",
+        "value_hi": "अंतिम तिथि पर 56 वर्ष"
+      }
+    ],
     "apply_start": null,
     "apply_url": null,
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify eligibility criteria",
-      "Complete application form",
-      "Obtain necessary departmental approvals and forward through proper channel"
+      "Verify eligibility criteria including current Central Government service and required experience.",
+      "Ensure all mandatory documents and APARs are attested by an officer not below Under Secretary rank.",
+      "Submit both scanned copy via email and physical copy through proper channel before the last date."
     ],
     "checklist_hi": [
-      "पात्रता मापदंड सत्यापित करें",
-      "आवेदन पत्र पूरा करें",
-      "आवश्यक विभागीय अनुमोदन प्राप्त करें और उचित माध्यम से अग्रेषित करें"
+      "वर्तमान केंद्र सरकार की सेवा और आवश्यक अनुभव सहित पात्रता मानदंडों की जाँच करें।",
+      "सुनिश्चित करें कि सभी आवश्यक दस्तावेज और एपीएआर अवर सचिव रैंक से नीचे के अधिकारी द्वारा सत्यापित हैं।",
+      "अंतिम तिथि से पहले ईमेल के माध्यम से स्कैन की गई प्रति और उचित माध्यम से भौतिक प्रति दोनों जमा करें।"
     ],
-    "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय",
-    "dates": [],
+    "conducted_by_en": "Ministry of Home Affairs (MHA) / Office of the Custodian of Enemy Property for India (O/o CEPI)",
+    "conducted_by_hi": "गृह मंत्रालय / भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "27 Oct 2026",
+        "value_hi": "27 अक्तूबर 2026"
+      },
+      {
+        "label_en": "Last date of submission",
+        "label_hi": "जमा करने की अंतिम तिथि",
+        "value_en": "16 Nov 2026",
+        "value_hi": "16 नव 2026"
+      }
+    ],
     "documents_en": [
-      "Bio-data / Curriculum Vitae",
-      "Educational certificates",
-      "Service particulars and ACRs/APARs through proper channel"
+      "Detailed bio-data in prescribed proforma",
+      "Attested copies of ACRs/APARs for the last 5 years",
+      "Vigilance Clearance Certificate",
+      "Integrity Certificate",
+      "Statement of major/minor penalties imposed in last 10 years",
+      "No Objection Certificate (NOC)"
     ],
     "documents_hi": [
-      "बायो-डेटा / बायोडाटा",
-      "शैक्षणिक प्रमाण पत्र",
-      "उचित माध्यम से सेवा विवरण और एसीआर/एपीएआर"
+      "निर्धारित प्रपत्र में विस्तृत बायो-डेटा",
+      "पिछले 5 वर्षों के एसीआर/एपीएआर की सत्यापित प्रतियां",
+      "सतर्कता निकासी प्रमाण पत्र",
+      "अखंडता प्रमाण पत्र",
+      "पिछले 10 वर्षों में लगाए गए बड़े/छोटे दंड का विवरण",
+      "अनापत्ति प्रमाण पत्र"
     ],
     "eligibility": [
       {
-        "label_en": "Service type",
-        "label_hi": "सेवा का प्रकार",
-        "value_en": "Officers under Central Government or State Governments or Union Territories",
-        "value_hi": "केंद्र सरकार या राज्य सरकारों या केंद्र शासित प्रदेशों के अंतर्गत अधिकारी"
+        "label_en": "Nationality / Service",
+        "label_hi": "राष्ट्रीयता / सेवा",
+        "value_en": "Open exclusively for officers currently working under the Central Government.",
+        "value_hi": "विशेष रूप से केंद्र सरकार के अधीन कार्यरत अधिकारियों के लिए खुला है।"
+      },
+      {
+        "label_en": "Service criteria",
+        "label_hi": "सेवा मानदंड",
+        "value_en": "Holding analogous posts on regular basis OR 5 years regular service in Level-06.",
+        "value_hi": "नियमित आधार पर समतुल्य पद धारण करना या लेवल-06 में 5 वर्ष की नियमित सेवा।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "At least 2 years of working experience in handling Administration, Establishment, and Accounts matters.",
+        "value_hi": "प्रशासन, स्थापना और लेखा मामलों को संभालने में कम से कम 2 वर्ष का कार्य अनुभव।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a deputation post in the Office of the Custodian of Enemy Property for India under the Ministry of Home Affairs located at the Kolkata Branch Office.",
-        "a_hi": "यह कोलकाता शाखा कार्यालय में स्थित गृह मंत्रालय के तहत भारत के शत्रु संपत्ति अभिरक्षक के कार्यालय में एक प्रतिनियुक्ति पद है।",
+        "a_en": "It is a deputation post under the Office of the Custodian of Enemy Property for India, Ministry of Home Affairs, located at the Kolkata Branch Office.",
+        "a_hi": "यह गृह मंत्रालय के भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय के अंतर्गत कोलकाता शाखा कार्यालय में स्थित एक प्रतिनियुक्ति पद है।",
         "q_en": "What is the Assistant Custodian of Enemy Property post?",
-        "q_hi": "सहायक अभिरक्षक शत्रु संपत्ति का पद क्या है?"
+        "q_hi": "सहायक अभिरक्षक शत्रु संपत्ति पद क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Office",
-        "label_hi": "कार्यालय",
-        "value_en": "Office of the Custodian of Enemy Property for India (O/o CEPI)",
-        "value_hi": "भारत के शत्रु संपत्ति अभिरक्षक का कार्यालय"
+        "label_en": "Period of Deputation",
+        "label_hi": "प्रतिनियुक्ति की अवधि",
+        "value_en": "Ordinarily not exceeding 3 years",
+        "value_hi": "मतौर पर 3 वर्ष से अधिक नहीं"
+      },
+      {
+        "label_en": "Posting Location",
+        "label_hi": "तैनाती का स्थान",
+        "value_en": "Kolkata Branch Office",
+        "value_hi": "कोलकाता शाखा कार्यालय"
       }
     ],
     "faq": [
       {
-        "a_en": "There is a total of 1 vacancy available.",
-        "a_hi": "कुल 1 वैकेंसी उपलब्ध है।",
-        "q_en": "How many vacancies are available for MHA Assistant Custodian Recruitment?",
-        "q_hi": "गृह मंत्रालय सहायक अभिरक्षक भर्ती के लिए कितनी वैकेंसी उपलब्ध हैं?"
+        "a_en": "A total of 1 vacancy is announced for the Kolkata Branch Office.",
+        "a_hi": "कोलकाता शाखा कार्यालय के लिए कुल 1 वैकेंसी घोषित की गई है।",
+        "q_en": "How many vacancies are announced for Assistant Custodian of Enemy Property?",
+        "q_hi": "सहायक अभिरक्षक शत्रु संपत्ति के लिए कुल कितनी वैकेंसी घोषित की गई हैं?"
       },
       {
-        "a_en": "The posting location is at the Kolkata Branch Office.",
-        "a_hi": "पोस्टिंग का स्थान कोलकाता शाखा कार्यालय है।",
-        "q_en": "Where is the posting location for this post?",
-        "q_hi": "इस पद के लिए पोस्टिंग का स्थान कहाँ है?"
+        "a_en": "The last date to submit applications is 16 Nov 2026 by 5:00 PM.",
+        "a_hi": "आवेदन जमा करने की अंतिम तिथि 16 नव 2026 शाम 5:00 बजे तक है।",
+        "q_en": "What is the last date to apply?",
+        "q_hi": "आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The appointment is made on a deputation basis.",
-        "a_hi": "नियुक्ति प्रतिनियुक्ति के आधार पर की जाती है।",
-        "q_en": "What is the mode of appointment?",
-        "q_hi": "नियुक्ति का माध्यम क्या है?"
+        "a_en": "Only regular Central Government officers holding analogous posts or with 5 years service in Level-06 and 2 years experience in administration/accounts are eligible.",
+        "a_hi": "केवल नियमित केंद्र सरकार के अधिकारी जो समतुल्य पद धारण करते हैं या लेवल-06 में 5 वर्ष की सेवा और प्रशासन/लेखा में 2 वर्ष का अनुभव रखते हैं, पात्र हैं।",
+        "q_en": "Who is eligible to apply for this post?",
+        "q_hi": "इस पद के लिए आवेदन करने के लिए कौन पात्र है?"
+      },
+      {
+        "a_en": "The maximum age limit is 56 years as on the closing date of receipt of applications.",
+        "a_hi": "आवेदन प्राप्त होने की अंतिम तिथि के अनुसार अधिकतम आयु सीमा 56 वर्ष है।",
+        "q_en": "What is the maximum age limit?",
+        "q_hi": "अधिकतम आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The post carries the pay scale of Level 07 of the 7th CPC Pay Matrix.",
+        "a_hi": "इस पद के लिए सातवें वेतन आयोग के लेवल 07 का वेतनमान है।",
+        "q_en": "What is the pay scale for this position?",
+        "q_hi": "इस पद के लिए वेतनमान क्या है?"
       }
     ],
     "fees": [],
@@ -127,29 +183,35 @@
     "h1_hi": "गृह मंत्रालय सहायक अभिरक्षक भर्ती 2026 – 1 पद के लिए आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Read the official notification carefully on the MHA website.",
-      "Check eligibility requirements for the deputation post.",
-      "Fill out the application form and attach necessary documents.",
-      "Forward the application through proper channel to the specified address."
+      "Fill out the application proforma provided in the official notification.",
+      "Attach required documents including attested APARs, vigilance clearance, and integrity certificate through your parent department.",
+      "Send a scanned copy of the complete application via email to dclakra.edu@gov.in and bikram.munda@gov.in.",
+      "Send the physical copy through proper channel to The Deputy Secretary (Admin), O/o CEPI, 1st Floor, East Wing, Shivaji Stadium, Connaught Place, New Delhi - 110001."
     ],
     "how_hi": [
-      "गृह मंत्रालय की वेबसाइट पर आधिकारिक अधिसूचना को ध्यान से पढ़ें।",
-      "प्रतिनियुक्ति पद के लिए पात्रता आवश्यकताओं की जांच करें।",
-      "आवेदन पत्र भरें और आवश्यक दस्तावेज संलग्न करें।",
-      "निर्दिष्ट पते पर उचित माध्यम से आवेदन अग्रेषित करें।"
+      "आधिकारिक अधिसूचना में दिए गए आवेदन प्रपत्र को भरें।",
+      "अपने मूल विभाग के माध्यम से सत्यापित एपीएआर, सतर्कता निकासी और अखंडता प्रमाण पत्र सहित आवश्यक दस्तावेज संलग्न करें।",
+      "पूर्ण आवेदन की स्कैन की गई प्रति ईमेल द्वारा dclakra.edu@gov.in और bikram.munda@gov.in पर भेजें।",
+      "भौतिक प्रति को उचित माध्यम से उप सचिव (प्रशासन), ओ/ओ सीईपीआई, पहली मंजिल, पूर्वी विंग, शिवाजी स्टेडियम, क नॉट प्लेस, नई दिल्ली - 110001 पर भेजें।"
     ],
-    "intro_en": "The Ministry of Home Affairs (MHA) has released a recruitment notification for filling up 1 post of Assistant Custodian of Enemy Property (ACEP) on a deputation basis in the Office of the Custodian of Enemy Property for India (O/o CEPI) at the Kolkata Branch Office. Interested candidates serving in central or state government departments who meet the eligibility criteria should submit their applications through proper channel. This is a deputation opportunity for eligible government employees.",
-    "intro_hi": "गृह मंत्रालय ने भारत के शत्रु संपत्ति अभिरक्षक कार्यालय (ओ/ओ सीईपीआई) के कोलकाता शाखा कार्यालय में प्रतिनियुक्ति के आधार पर सहायक अभिरक्षक शत्रु संपत्ति के 1 पद को भरने के लिए एक भर्ती अधिसूचना जारी की है। केंद्र या राज्य सरकार के विभागों में सेवारत योग्य और इच्छुक उम्मीदवार जो पात्रता मापदंड को पूरा करते हैं, वे उचित माध्यम से अपना आवेदन प्रस्तुत कर सकते हैं। यह योग्य सरकारी कर्मचारियों के लिए प्रतिनियुक्ति का अवसर है।",
-    "last_date": null,
+    "intro_en": "The Ministry of Home Affairs has released a recruitment notice to fill one post of Assistant Custodian of Enemy Property on a deputation basis at the Kolkata Branch Office under the Office of the Custodian of Enemy Property for India. The position is open exclusively to eligible officers currently working under the Central Government. The maximum age limit for applicants is 56 years as on the closing date of receipt of applications. The last date to submit applications through proper channel is 16 Nov 2026 by 5:00 PM.",
+    "intro_hi": "गृह मंत्रालय ने भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय के कोलकाता शाखा कार्यालय में प्रतिनियुक्ति के आधार पर सहायक अभिरक्षक शत्रु संपत्ति के एक पद को भरने के लिए भर्ती नोटिस जारी किया है। यह पद विशेष रूप से वर्तमान में केंद्र सरकार के अधीन कार्यरत योग्य अधिकारियों के लिए खुला है। आवेदन प्राप्त होने की अंतिम तिथि के अनुसार आवेदकों की अधिकतम आयु सीमा 56 वर्ष है। उचित माध्यम से आवेदन जमा करने की अंतिम तिथि 16 नव 2026 शाम 5:00 बजे तक है।",
+    "last_date": "2026-11-16",
     "mistakes_en": [
-      "Do not send the application directly without proper channel routing if required."
+      "Do not send advance copies only; applications must be routed through proper channel.",
+      "Avoid incomplete applications, missing APARs, or missing vigilance clearances which lead to summary rejection."
     ],
     "mistakes_hi": [
-      "यदि आवश्यक हो तो उचित माध्यम से रूट किए बिना सीधे आवेदन न भेजें।"
+      "केवल अग्रिम प्रतियां न भेजें; आवेदन उचित माध्यम से भेजे जाने चाहिए।",
+      "अपूर्ण आवेदन, गायब एपीएआर या गायब सतर्कता निकासी से बचें जिससे आवेदन खारिज हो सकता है।"
     ],
-    "not_en": [],
-    "not_hi": [],
-    "notice_date": null,
+    "not_en": [
+      "State Government employees, PSU employees, Autonomous Body employees, and private candidates are not eligible."
+    ],
+    "not_hi": [
+      "राज्य सरकार के कर्मचारी, सार्वजनिक क्षेत्र के उपक्रमों के कर्मचारी, स्वायत्त निकाय के कर्मचारी और निजी उम्मीदवार पात्र नहीं हैं।"
+    ],
+    "notice_date": "2026-10-27",
     "official_site": "https://www.mha.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
@@ -167,32 +229,43 @@
         "value_hi": "1"
       },
       {
-        "label_en": "Mode of application",
-        "label_hi": "आवेदन का माध्यम",
-        "value_en": "Offline (Through Proper Channel)",
-        "value_hi": "ऑफ़लाइन (उचित माध्यम से)"
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "16 Nov 2026 by 5:00 PM",
+        "value_hi": "16 नव 2026 शाम 5:00 बजे तक"
       },
       {
-        "label_en": "Work location",
-        "label_hi": "कार्य स्थान",
-        "value_en": "Kolkata Branch Office",
-        "value_hi": "कोलकाता शाखा कार्यालय"
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Not exceeding 56 years as on closing date",
+        "value_hi": "अंतिम तिथि पर 56 वर्ष से अधिक नहीं"
       },
       {
-        "label_en": "Basis of selection",
-        "label_hi": "चयन का आधार",
-        "value_en": "Deputation Basis",
-        "value_hi": "प्रतिनियुक्ति के आधार पर"
+        "label_en": "Pay scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level 07 of 7th CPC Pay Matrix",
+        "value_hi": "सातवें वेतन आयोग का लेवल 07"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "F. No. CEPI/DELHI/02/09/2021",
+        "value_hi": "F. No. CEPI/DELHI/02/09/2021"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level 07 of 7th CPC Pay Matrix",
+        "value_hi": "सातवें वेतन आयोग का लेवल 07"
+      }
+    ],
     "selection_en": [
-      "Scrutiny of applications received through proper channel",
-      "Deputation selection as per recruitment rules"
+      "Deputation selection based on service records, APARs, and vigilance clearance through proper channel."
     ],
     "selection_hi": [
-      "उचित माध्यम से प्राप्त आवेदनों की संवीक्षा",
-      "भर्ती नियमों के अनुसार प्रतिनियुक्ति चयन"
+      "उचित माध्यम से सेवा रिकॉर्ड, एसीपीआर और सतर्कता निकासी के आधार पर प्रतिनियुक्ति चयन।"
     ],
     "share_card": {
       "headline_en": "Recruitment 2026",
@@ -204,8 +277,8 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Ministry of Home Affairs invites applications for filling up one post of Assistant Custodian of Enemy Property on deputation basis at the Kolkata Branch Office. Eligible and willing officers can apply through the proper channel within the stipulated time.",
-    "summary_hi": "गृह मंत्रालय ने कोलकाता शाखा कार्यालय में प्रतिनियुक्ति के आधार पर सहायक अभिरक्षक शत्रु संपत्ति के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य और इच्छुक अधिकारी उचित माध्यम से निर्धारित समय के भीतर आवेदन कर सकते हैं।",
+    "summary_en": "Ministry of Home Affairs invites applications for filling up one post of Assistant Custodian of Enemy Property on deputation basis at the Kolkata Branch Office. Eligible Central Government officers should check the official notification for details and apply.",
+    "summary_hi": "गृह मंत्रालय ने कोलकाता शाखा कार्यालय में प्रतिनियुक्ति के आधार पर सहायक अभिरक्षक शत्रु संपत्ति के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य केंद्रीय सरकारी अधिकारी विवरण के लिए आधिकारिक अधिसूचना देखें और आवेदन करें।",
     "vacancies": [
       {
         "detail_en": "Kolkata Branch Office",
@@ -217,10 +290,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Eligible government officers seeking deputation opportunities at MHA Kolkata Branch Office"
+      "Central Government officers holding analogous posts or with 5 years regular service in Level-06 and 2 years administrative/accounts experience."
     ],
     "who_hi": [
-      "गृह मंत्रालय कोलकाता शाखा कार्यालय में प्रतिनियुक्ति के अवसर चाहने वाले योग्य सरकारी अधिकारी"
+      "समतुल्य पद धारण करने वाले या लेवल-06 में 5 वर्ष की नियमित सेवा और 2 वर्ष के प्रशासनिक/लेखा अनुभव वाले केंद्र सरकार के अधिकारी।"
     ]
   },
   "pdf": {
@@ -230,10 +303,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T08:18:30Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mha-assistant-custodian-recruitment-2026-apply-for-1-post",
   "source_id": "mha-vacancies",
   "status": "approved",

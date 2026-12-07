@@ -1,22 +1,386 @@
 {
+  "auto_published": true,
   "board_url": "https://sssc.uk.gov.in/recruitment-notification/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-04-18",
+    "last_date": "2026-12-31",
+    "list": true,
+    "posts": "Sub Inspector, Platoon Commander, Fire Station Second Officer, Sub Excise Inspector",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "UKSSSC has released notification for 200 Sub Inspector, Platoon Commander and other posts. Eligible candidates can apply online by December 31, 2026.",
+    "summary_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग ने 200 उप निरीक्षक, प्लाटून कमांडर और अन्य पदों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 31 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "UKSSSC Sub Inspector Recruitment 2026 – Apply Online for 200 Posts",
+    "title_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग उप निरीक्षक भर्ती 2026 – 200 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 200
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 35,
+    "age_min": 21,
+    "age_on": null,
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-07T08:12:29+00:00",
   "id": "125f334e7acb",
+  "issue": 2576,
+  "issue_tidy": true,
   "kind": "other",
+  "notice_date": "2026-11-25",
   "org": "UKSSSC",
+  "page": {
+    "after_en": [
+      "Appearance in Physical Standard and Efficiency Test",
+      "Written examination for qualified candidates",
+      "Document verification and final merit list publication"
+    ],
+    "after_hi": [
+      "शारीरिक मानक एवं दक्षता परीक्षा में उपस्थिति",
+      "योग्य उम्मीदवारों के लिए लिखित परीक्षा",
+      "दस्तावेज सत्यापन और अंतिम मेरिट सूची प्रकाशन"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "21 years",
+        "value_hi": "21 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "35 years",
+        "value_hi": "35 वर्ष"
+      }
+    ],
+    "apply_start": "2026-12-01",
+    "apply_url": "https://sssc.uk.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify age limits and educational qualifications before applying",
+      "Keep scanned copies of high school marksheet, Aadhaar card, and category certificates ready",
+      "Submit the online form well before December 31, 2026"
+    ],
+    "checklist_hi": [
+      "आवेदन करने से पहले आयु सीमा और शैक्षणिक योग्यता सत्यापित करें",
+      "हाईस्कूल मार्कशीट, आधार कार्ड और श्रेणी प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें",
+      "31 दिसंबर 2026 से पहले ऑनलाइन फॉर्म जमा करें"
+    ],
+    "conducted_by_en": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+    "conducted_by_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग (UKSSSC)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "25 Nov 2026",
+        "value_hi": "25 नवं 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "01 Dec 2026",
+        "value_hi": "01 दिसं 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "31 Dec 2026",
+        "value_hi": "31 दिसं 2026"
+      },
+      {
+        "label_en": "Correction window",
+        "label_hi": "संशोधन अवधि",
+        "value_en": "04 Jan 2027 to 06 Jan 2027",
+        "value_hi": "04 जन 2027 से 06 जन 2027"
+      },
+      {
+        "label_en": "Written exam date",
+        "label_hi": "लिखित परीक्षा तिथि",
+        "value_en": "18 Apr 2027",
+        "value_hi": "18 अप्रेल 2027"
+      }
+    ],
+    "documents_en": [
+      "High school certificate for name and date of birth verification",
+      "Aadhaar card (both sides)",
+      "Vertical and horizontal reservation category / sub-category certificates",
+      "Hill area certificate"
+    ],
+    "documents_hi": [
+      "नाम और जन्म तिथि सत्यापन के लिए हाईस्कूल प्रमाण पत्र",
+      "आधार कार्ड (दोनों तरफ)",
+      "ऊर्ध्वाधर और क्षैतिज आरक्षण श्रेणी / उपश्रेणी प्रमाण पत्र",
+      "पर्वतीय क्षेत्र का प्रमाण पत्र"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Sub Inspector / Platoon Commander Education",
+        "label_hi": "उप निरीक्षक / प्लाटून कमांडर शिक्षा",
+        "value_en": "Bachelor's degree from a recognized university. Intermediate for ex-servicemen.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक उपाधि। भूतपूर्व सैनिकों के लिए इंटरमीडिएट।"
+      },
+      {
+        "label_en": "Fire Station Second Officer Education",
+        "label_hi": "अग्निशमन द्वितीय अधिकारी शिक्षा",
+        "value_en": "Bachelor's degree in Science from a recognized university. Intermediate for ex-servicemen.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से विज्ञान में स्नातक उपाधि। भूतपूर्व सैनिकों के लिए इंटरमीडिएट।"
+      }
+    ],
+    "exam_date": "2027-04-18",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "UKSSSC Sub Inspector Recruitment is a state-level selection process conducted by the Uttarakhand Subordinate Service Selection Commission to fill vacancies in police, PAC, fire services, and excise departments.",
+        "a_hi": "UKSSSC उप निरीक्षक भर्ती उत्तराखंड अधीनस्थ सेवा चयन आयोग द्वारा पुलिस, पीएसी, अग्निशमन सेवा और आबकारी विभागों में रिक्तियों को भरने के लिए आयोजित एक राज्य स्तरीय चयन प्रक्रिया है।",
+        "q_en": "What is UKSSSC SI Recruitment?",
+        "q_hi": "UKSSSC SI भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Post nature",
+        "label_hi": "पद का स्वरूप",
+        "value_en": "Non-gazetted / Permanent / Contributory Pensionable",
+        "value_hi": "अराजपत्रित / स्थाई / अंशदायी पेंशनयुक्त"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to apply online is December 31, 2026.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 31 दिसंबर 2026 है।",
+        "q_en": "What is the last date to apply for UKSSSC SI Recruitment 2026?",
+        "q_hi": "UKSSSC SI भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "A total of 200 vacancies have been advertised.",
+        "a_hi": "कुल 200 वैकेंसी विज्ञापित की गई हैं।",
+        "q_en": "How many total vacancies are advertised?",
+        "q_hi": "कुल कितनी वैकेंसी विज्ञापित की गई हैं?"
+      },
+      {
+        "a_en": "The age limit is 21 to 35 years.",
+        "a_hi": "आयु सीमा 21 से 35 वर्ष है।",
+        "q_en": "What is the age limit for UKSSSC Sub Inspector posts?",
+        "q_hi": "UKSSSC उप निरीक्षक पदों के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The written exam is provisionally scheduled for April 18, 2027.",
+        "a_hi": "लिखित परीक्षा अनंतिम रूप से 18 अप्रैल 2027 को निर्धारित है।",
+        "q_en": "When is the written exam scheduled?",
+        "q_hi": "लिखित परीक्षा कब निर्धारित है?"
+      },
+      {
+        "a_en": "Candidates can apply through the official website www.sssc.uk.gov.in.",
+        "a_hi": "उम्मीदवार आधिकारिक वेबसाइट www.sssc.uk.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "UKSSSC Sub Inspector Recruitment 2026 – Apply Online for 200 Posts",
+    "h1_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग उप निरीक्षक भर्ती 2026 – 200 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website at www.sssc.uk.gov.in",
+      "Go to the recruitment notification section and click on the apply online link for the advertised posts.",
+      "Fill in all required personal and educational details accurately.",
+      "Upload high school certificate, Aadhaar card (both sides), reservation category certificates, and hill area certificate as applicable.",
+      "Submit the application form and take a printout for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट www.sssc.uk.gov.in पर जाएं।",
+      "भर्ती अधिसूचना अनुभाग पर जाएं और विज्ञापित पदों के लिए ऑनलाइन आवेदन लिंक पर क्लिक करें।",
+      "सभी आवश्यक व्यक्तिगत और शैक्षणिक विवरण सही-सही भरें।",
+      "हाईस्कूल प्रमाण पत्र, आधार कार्ड (दोनों तरफ), आरक्षण श्रेणी प्रमाण पत्र और पर्वतीय क्षेत्र प्रमाण पत्र अपलोड करें।",
+      "आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें।"
+    ],
+    "intro_en": "The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has issued advertisement number 85/2026 for direct recruitment to 200 uniformed Sub Inspector, Platoon Commander, Fire Station Second Officer, and Sub Excise Inspector posts under various departments of Uttarakhand. Interested and eligible candidates can submit their online applications from December 1, 2026, to December 31, 2026. The selection involves a physical standard and efficiency test followed by an offline objective-type written examination. Candidates must review all eligibility criteria and upload the necessary documents including high school certificates and Aadhaar card copies.",
+    "intro_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग (UKSSSC) ने उत्तराखंड के विभिन्न विभागों के अंतर्गत 200 वर्दीधारी उप निरीक्षक, प्लाटून कमांडर, अग्निशमन द्वितीय अधिकारी और उप आबकारी निरीक्षक पदों पर सीधी भर्ती के लिए विज्ञापन संख्या 85/2026 जारी किया है। इच्छुक और योग्य उम्मीदवार 1 दिसंबर 2026 से 31 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं। चयन प्रक्रिया में शारीरिक मानक एवं दक्षता परीक्षा के बाद ऑफलाइन वस्तुनिष्ठ प्रकार की लिखित परीक्षा शामिल है। उम्मीदवारों को सलाह दी जाती है कि वे आवेदन करने से पहले सभी पात्रता मानदंडों की जांच करें और हाईस्कूल प्रमाण पत्र और आधार कार्ड की प्रतियां जैसे आवश्यक दस्तावेज अपलोड करें।",
+    "last_date": "2026-12-31",
+    "mistakes_en": [
+      "Failing to upload both sides of the Aadhaar card",
+      "Missing the application deadline of December 31, 2026"
+    ],
+    "mistakes_hi": [
+      "आधार कार्ड के दोनों तरफ की छायाप्रति अपलोड करने से चूकना",
+      "31 दिसंबर 2026 की आवेदन समय सीमा से चूकना"
+    ],
+    "not_en": [
+      "Candidates below 21 or above 35 years of age",
+      "Candidates without required educational qualifications"
+    ],
+    "not_hi": [
+      "21 वर्ष से कम या 35 वर्ष से अधिक आयु के उम्मीदवार",
+      "आवश्यक शैक्षणिक योग्यता के बिना उम्मीदवार"
+    ],
+    "notice_date": "2026-11-25",
+    "official_site": "https://sssc.uk.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Sub Inspector, Platoon Commander, Fire Station Second Officer, Sub Excise Inspector",
+        "value_hi": "उप निरीक्षक, प्लाटून कमांडर, अग्निशमन द्वितीय अधिकारी, उप आबकारी निरीक्षक"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "200",
+        "value_hi": "200"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "01 Dec 2026 to 31 Dec 2026",
+        "value_hi": "01 दिसं 2026 से 31 दिसं 2026"
+      },
+      {
+        "label_en": "Correction window",
+        "label_hi": "संशोधन तिथि",
+        "value_en": "04 Jan 2027 to 06 Jan 2027",
+        "value_hi": "04 जन 2027 से 06 जन 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "18 Apr 2027",
+        "value_hi": "18 अप्रेल 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Graduate (varies for posts)",
+        "value_hi": "स्नातक (पदों के अनुसार भिन्न)"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "21 to 35 years",
+        "value_hi": "21 से 35 वर्ष"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Physical Standard & Efficiency Test, Written Test",
+        "value_hi": "शारीरिक मानक एवं दक्षता परीक्षा, लिखित परीक्षा"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "85/उ0अ0से0च0आ0/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay Scale (Sub Inspector / Platoon Commander / Fire Officer)",
+        "label_hi": "वेतनमान (उप निरीक्षक / प्लाटून कमांडर / अग्निशमन अधिकारी)",
+        "value_en": "Level 7 (₹44,900 – ₹1,42,400)",
+        "value_hi": "लेवल 7 (₹44,900 – ₹1,42,400)"
+      },
+      {
+        "label_en": "Pay Scale (Sub Excise Inspector)",
+        "label_hi": "वेतनमान (उप आबकारी निरीक्षक)",
+        "value_en": "Level 5 (₹29,200 – ₹92,300)",
+        "value_hi": "लेवल 5 (₹29,200 – ₹92,300)"
+      }
+    ],
+    "selection_en": [
+      "Physical Standard Test (PST) and Physical Efficiency Test (PET)",
+      "Offline Objective Type Written Examination (200 Marks)"
+    ],
+    "selection_hi": [
+      "शारीरिक मानक परीक्षा एवं शारीरिक दक्षता परीक्षा",
+      "ऑफ़लाइन वस्तुनिष्ठ प्रकार की लिखित परीक्षा (200 अंक)"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Sub Inspector & Platoon Commander",
+      "line_hi": "उप निरीक्षक और प्लाटून कमांडर",
+      "posts": "200"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "UKSSSC has released notification for 200 Sub Inspector, Platoon Commander and other posts. Eligible candidates can apply online by December 31, 2026.",
+    "summary_hi": "उत्तराखंड अधीनस्थ सेवा चयन आयोग ने 200 उप निरीक्षक, प्लाटून कमांडर और अन्य पदों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 31 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "UR 52, SC 11, ST 08, OBC 13, EWS 09",
+        "detail_hi": "अनारक्षित 52, अजा 11, अजजा 08, अपिव 13, आर्थिक कमजोर वर्ग 09",
+        "post_en": "Sub Inspector (Civil Police) - Male / Female",
+        "post_hi": "उप निरीक्षक (नागरिक पुलिस) - पुरुष / महिला",
+        "total": "93"
+      },
+      {
+        "detail_en": "UR 15, SC 00, ST 00, OBC 04, EWS 00",
+        "detail_hi": "अनारक्षित 15, अजा 00, अजजा 00, अपिव 04, आर्थिक कमजोर वर्ग 00",
+        "post_en": "Sub Inspector (Intelligence) - Male / Female",
+        "post_hi": "उप निरीक्षक (अभिसूचना) - पुरुष / महिला",
+        "total": "19"
+      },
+      {
+        "detail_en": "UR 44, SC 14, ST 03, OBC 12, EWS 08",
+        "detail_hi": "अनारक्षित 44, अजा 14, अजजा 03, अपिव 12, आर्थिक कमजोर वर्ग 08",
+        "post_en": "Platoon Commander (Male) PAC / IRBR",
+        "post_hi": "प्लाटून कमांडर (पुरुष) पीएसी / आईआरबी",
+        "total": "81"
+      },
+      {
+        "detail_en": "UR 03, SC 02, ST 00, OBC 00, EWS 00",
+        "detail_hi": "अनारक्षित 03, अजा 02, अजजा 00, अपिव 00, आर्थिक कमजोर वर्ग 00",
+        "post_en": "Fire Station Second Officer",
+        "post_hi": "अग्निशमन द्वितीय अधिकारी",
+        "total": "05"
+      },
+      {
+        "detail_en": "UR 02, SC 00, ST 00, OBC 00, EWS 00",
+        "detail_hi": "अनारक्षित 02, अजा 00, अजजा 00, अपिव 00, आर्थिक कमजोर वर्ग 00",
+        "post_en": "Sub Excise Inspector",
+        "post_hi": "उप आबकारी निरीक्षक",
+        "total": "02"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Graduates aged 21-35 seeking police and uniform services jobs in Uttarakhand"
+    ],
+    "who_hi": [
+      "उत्तराखंड में पुलिस और वर्दीधारी सेवाओं की नौकरी चाहने वाले 21-35 वर्ष की आयु के स्नातक"
+    ]
+  },
   "pdf": {
     "bytes": 4670323,
     "pages": 22,
     "sha256": "908fc3525846124f698febc54653a0ce92f3a9102b189d1bd76148d1a6a327b2",
     "text_kind": "ocr-legacy-font"
   },
+  "published_at": "2026-12-07T09:00:56Z",
+  "qual": [
+    "graduate"
+  ],
+  "rewrite": true,
+  "slug": "uksssc-sub-inspector-recruitment-2026-apply-online-for-200-posts",
   "source_id": "uksssc-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Accessible Version : View (4 MB)",
-  "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf"
+  "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+  "verify": {
+    "at": "2026-12-07",
+    "missing": [
+      "Exam date: 2027-04-18"
+    ],
+    "tries": 1
+  }
 }
