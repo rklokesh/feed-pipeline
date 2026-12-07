@@ -1,20 +1,6 @@
 {
   "board_url": "https://sssc.uk.gov.in/recruitment-notification/",
-  "card": {
-    "confidence": "low",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": null,
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "Incomplete or inaccessible notice text related to an accessible version PDF.",
-    "summary_en": "This notice is not available for listing.",
-    "summary_hi": "यह सूचना सूची के लिए उपलब्ध नहीं है।",
-    "title_en": "UKSSSC Notice",
-    "title_hi": "UKSSSC सूचना",
-    "type": "Update",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 4670323,
     "pages": 22,
     "sha256": "908fc3525846124f698febc54653a0ce92f3a9102b189d1bd76148d1a6a327b2",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "uksssc-recruitment",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "Accessible Version : View (4 MB)",
   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf"
 }
