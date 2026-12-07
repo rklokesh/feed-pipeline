@@ -14,7 +14,9 @@ EN = {"title": "Report a mistake · SarkariChart", "h1": "Report a mistake",
       "fShot": "Screenshot (optional)", "fShotBtn": "Choose image", "fShotNone": "No image chosen", "send": "Send report",
       "sending": "Sending…", "ok": "Thank you. Your report has reached us and we will check it soon.",
       "err": "Sorry, it did not send. Please try again in a minute.", "tooBig": "That image is too large. Please choose one under 8 MB.",
-      "need": "Please write what is wrong.", "statusV": ""}
+      "need": "Please write what is wrong.", "statusV": "",
+      "gH1": "Write to us", "gLead": "Questions, suggestions, a missing notice or anything else. Add your email if you would like a reply; we usually reply within two days.",
+      "gMsg": "Your message", "gMsgPh": "Write your message here.", "gSend": "Send message", "gOk": "Thank you. Your message has reached us.", "gNeed": "Please write your message."}
 HI = {"title": "गलती बताएँ · सरकारी चार्ट", "h1": "गलती बताएँ",
       "lead": "बताइए क्या गलत है, हम उसे आधिकारिक सूचना से मिलाकर जाँचेंगे। मदद के लिए धन्यवाद।",
       "fPage": "पेज", "fPageNone": "सामान्य (किसी एक पेज के बारे में नहीं)", "fName": "आपका नाम", "fEmail": "ईमेल (वैकल्पिक, जवाब चाहिए तो)",
@@ -22,7 +24,9 @@ HI = {"title": "गलती बताएँ · सरकारी चार्�
       "fShot": "स्क्रीनशॉट (वैकल्पिक)", "fShotBtn": "तस्वीर चुनें", "fShotNone": "कोई तस्वीर नहीं चुनी", "send": "रिपोर्ट भेजें",
       "sending": "भेजा जा रहा है…", "ok": "धन्यवाद। आपकी रिपोर्ट हमें मिल गई है, हम जल्द जाँचेंगे।",
       "err": "माफ़ कीजिए, रिपोर्ट नहीं गई। एक मिनट बाद फिर कोशिश करें।", "tooBig": "यह तस्वीर बहुत बड़ी है। 8 MB से छोटी तस्वीर चुनें।",
-      "need": "कृपया लिखें कि क्या गलत है।", "statusV": ""}
+      "need": "कृपया लिखें कि क्या गलत है।", "statusV": "",
+      "gH1": "हमें लिखें", "gLead": "सवाल, सुझाव, छूटी हुई सूचना या कुछ और। जवाब चाहिए तो अपना ईमेल जोड़ दें; हम आम तौर पर दो दिन में जवाब देते हैं।",
+      "gMsg": "आपका संदेश", "gMsgPh": "अपना संदेश यहाँ लिखें।", "gSend": "संदेश भेजें", "gOk": "धन्यवाद। आपका संदेश हमें मिल गया है।", "gNeed": "कृपया अपना संदेश लिखें।"}
 
 MAIN = r'''    <style>
       .rp { display: grid; gap: 28px; max-width: 40rem; }
@@ -51,18 +55,18 @@ MAIN = r'''    <style>
     </style>
     <div class="rp">
       <div>
-        <h1 data-t="h1">Report a mistake</h1>
-        <p class="lead" data-t="lead"></p>
+        <h1 id="h1x">Report a mistake</h1>
+        <p class="lead" id="leadx"></p>
       </div>
       <form id="rf" novalidate>
         <div class="fl"><span data-t="fPage">Page</span><a class="pg" id="pg" href="/"></a></div>
-        <label><span data-t="fMsg">What is wrong?</span><textarea id="msg" maxlength="3000" required data-t-ph="fMsgPh"></textarea></label>
+        <label><span id="msgx">What is wrong?</span><textarea id="msg" maxlength="3000" required></textarea></label>
         <label><span data-t="fName">Your name</span><input type="text" id="name" maxlength="80" autocomplete="name"></label>
         <label><span data-t="fEmail">Email</span><input type="email" id="email" maxlength="120" autocomplete="email"></label>
         <div class="fl"><span data-t="fShot">Screenshot (optional)</span>
           <span class="file"><label class="pick" for="shot"><span data-t="fShotBtn">Choose image</span></label><input type="file" id="shot" accept="image/*"><span class="fname" id="fname" data-t="fShotNone"></span><img class="thumb" id="thumb" alt="" hidden></span></div>
         <input class="hp" type="text" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit" id="send" data-t="send">Send report</button>
+        <button type="submit" id="send">Send report</button>
         <p class="msg" id="out" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -72,12 +76,17 @@ MAIN = r'''    <style>
       const $ = id => document.getElementById(id);
       const L = () => (document.documentElement.lang === "hi" ? "hi" : "en");
       const S = { en: %EN%, hi: %HI% };
-      const tx = k => S[L()][k];
+      const page0 = new URLSearchParams(location.search).get("page") || "";
+      const gen = !/^\/notice\/[a-z0-9-]+\/$/.test(page0);   // opened from Contact / footer, not from a notice: a general message
+      const G = { h1: "gH1", lead: "gLead", fMsg: "gMsg", fMsgPh: "gMsgPh", send: "gSend", ok: "gOk", need: "gNeed" };
+      const tx = k => (gen && G[k] && S[L()][G[k]]) || S[L()][k];
       const page = new URLSearchParams(location.search).get("page") || "";
       const safe = /^\/notice\/[a-z0-9-]+\/$/.test(page) ? page : "";
       function paint() {
         $("pg").textContent = safe ? location.origin + safe : tx("fPageNone"); $("pg").href = safe || "/";
         $("msg").placeholder = tx("fMsgPh");
+        $("h1x").textContent = tx("h1"); $("leadx").textContent = tx("lead"); $("msgx").textContent = tx("fMsg"); $("send").textContent = tx("send");
+        if (gen) document.title = tx("h1") + (L() === "hi" ? " · सरकारी चार्ट" : " · SarkariChart");
         if (!img) $("fname").textContent = tx("fShotNone");
       }
       new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
