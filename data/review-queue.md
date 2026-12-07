@@ -1,21 +1,12 @@
-# Review queue — 166 pending
+# Review queue — 157 pending
 
-_Updated 2026-12-07T08:59:40+00:00_
+_Updated 2026-12-07T09:29:06+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (4 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf) |
+| 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (566 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203115518962.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=) |
-| 2026-12-07 | RSSB Rajasthan | other | 07-12-2026 - Pre - Primary Education Teacher (NTT) 2018 : Final Recommendation Of 01 Candi | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796626373.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261202143204_SS_JSWS.pdf&param2=advertisement) |
-| 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | 8 | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_ON_16TH_DECEMBER_2026_FOR_THE_POST_OF_FULL_TIME_PART_TIME_CONTRACTUAL_SPECIALISTSAT_AND_CONTRACTUAL_SENIOR_RESIDENT_3_YEARS_1_YEAR_TENURE_ESIC_HOSPITAL_MAHARASHTRA_416003_1796617968.pdf) |
-| 2026-12-07 | CRPF | notification | 2 WALK-IN-INTERVIEW IN CRPF FOR APPOINTMENT OF SPECIALIST MEDICAL OFFICERS 23-Nov-2026 (14 | — | 2 (AI) | None–70 (AI) | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/WALK-IN-INTERVIEW_IN_CRPF_FOR_APPOINTMENT_OF_SPECIALIST_MEDICAL_OFFICERS_338112026-371.pdf) |
-| 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/23608553.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-07-परीक्षा/2022, मोहर्रिर मुख्य परीक्षा-(प्रा०अ०प0-2021)/07 की द... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCSvRbOtkcs3rTQtWELkclgSuLm+sWSbYhs=) |
 | 2026-12-07 | HPSC | info | Announcement dated 27.11.2026 regarding Inspection of Answer Booklet of the Subject Knowle | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Inspection_SKT_ADA_27_11_2026.pdf) |
 | 2026-12-07 | ESIC | result | 10 ESIC Medical College & Hospital Naroda-Bapunagar, Ahmedabad RESULT OF INTERVIEW FOR THE | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_INTERVIEW_FOR_THE_POSTS_OF_FACULTY_AND_SENIOR_RESIDENT_SR_HELD_ON_26_amp_27_NOVEMBER_2026_1796296621.pdf) |
 | 2026-12-07 | MPPSC | syllabus | Exam Plan and Syllabus - State Service Examination 2027, Dated 26/11/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Exam_Plan_and_Syllabus_State_Service_Examination_2027_Dated_26_11_2026.pdf) |
