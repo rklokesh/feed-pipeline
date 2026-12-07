@@ -1,6 +1,6 @@
-# Review queue — 85 pending
+# Review queue — 82 pending
 
-_Updated 2026-12-07T16:40:33+00:00_
+_Updated 2026-12-07T17:11:54+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,12 +13,10 @@ _Updated 2026-12-07T16:40:33+00:00_
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Advertisement Notice For Recruitment To The Posts Of Assistant Sub-Inspector (Stenograph | 2027-01-07 | 4 | 18–25 | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf) |
 | 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1672171771.pdf) |
-| 2026-12-07 | Central Warehousing Corporation | notification | Engagement of Young Professionals-2026-02 Click here to know more | — | — | — | — | [open](https://cwceportal.com/YPcareers/Guidelines/18/18_Notice%20for%20Engagement%20of%20Young%20Professionals%202026-02_43a88eb8-4f6b-468b-b6ce-a986a906044d.pdf) |
 | 2026-12-07 | HPSC | result | Result-II dated 04.12.2026 (In continuation of result dated 01.04.2022) for the posts of D | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_II_DDOA_04_12_2026.pdf) |
 | 2026-12-07 | KVS | other | के. वि. सं.(मुख्यालय), ROs एवं ZIETS में सहायक आयुक्त (शैक्षिक), प्रशासनिक अधिकारियों, अनु | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120186.pdf) |
 | 2026-12-07 | RPSC | answer_key | 06/12/2026 Press Note regarding Online Objection on Model Answer Key for Raj. State And Su | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/4F7EE014-1085-40E6-A224-035286E6E341.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BD1C34AE98B04028A1E928DB3C0DBF8C.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/AFC1F02162394142A1526E44442A20DD.pdf) |
 | 2026-12-07 | ESIC | update | 9 ESIC Hospital, Kakinada, Andhra Pradesh Addendum to Notice dated 01.12.2026 / Advertisem | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Addendum_to_Notice_dated_01_12_2026_Advertisement_No_05_of_2026_walk_in_interview_to_be_held_on_08_12_2026_Eligibility_criteria_for_the_post_of_Specialist_Dental_Department_1796297744.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtoTG4wr9/BqZoOzuGTbs9BMBNpqrzR56A0=) |
 | 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261202112725_SS_WBAAS2023.pdf&param2=advertisement) |
@@ -88,4 +86,3 @@ _Updated 2026-12-07T16:40:33+00:00_
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/9291EDFF77A841C3B83EF4B2168E5434.pdf) |
 | 2026-11-16 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261109327718160.pdf) |
 | 2026-11-16 | KVS | other | केंद्रीय विद्यालय संगठन में सहायक अनुभाग अधिकारी के वेतन स्तर-6 के 57 पदों के प्रत्यर्पण क | — | 45 | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf) |
-| 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-06-परीक्षा/2026, प्राविधिक सहायक ग्रुप-सी मुख्य परीक्षा (प्रा०अ०... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDsPHIxdRkEhea5E0gYFF6thFXnhz5TBpzQ=) |
