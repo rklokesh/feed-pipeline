@@ -1,6 +1,6 @@
-# Review queue — 117 pending
+# Review queue — 107 pending
 
-_Updated 2026-12-07T14:40:00+00:00_
+_Updated 2026-12-07T15:12:41+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13,16 +13,6 @@ _Updated 2026-12-07T14:40:00+00:00_
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | HPSC | result | Roll No. wise marks dated 30.11.2026 of interviewed candidates - Lecturer in Business Mana | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/marks_business.pdf) |
-| 2026-12-07 | MHA | other | Filling up of four (04) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesB_25112026.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtqVDzZuyoY09fiOxnQBJoZ1/xE/EKuG1vI=) |
-| 2026-12-07 | MPPSC | other | ग्रंथपाल परीक्षा - 2024 के पद हेतु साक्षात्‍कार आयोजन संबंधी सूचना, दिनांक 02/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Librarian_Exam_2024_Dated_02_12_2026.pdf) |
-| 2026-12-07 | HPSC | notification | Announcement dated 04.12.2026 regarding schedule of Interview for the posts of Assistant D | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Int_Sch_AD_SSO_04_12_2026.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?AgwXOOKNwGh7O9F8cEA/REsttaNtr43pPDJr7Doq0/0=) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (569 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf) |
-| 2026-12-07 | India Post | other | Application Security Audit Report (PDF, opens in a new tab) | — | — | — | — | [open](https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 03-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388477.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B87476D857AB44BFAB78FCE605F9C15F.pdf) |
 | 2026-12-07 | DSSSB | result | Result Notice No. 1675 Post Name:- PGT Agriculture Male under Post Code 10/25 in DOE. Date | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1675_0001.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120414.pdf) |
 | 2026-12-07 | JKSSB | notification | 12 of 2026 -- (02/12/2026) | 2027-02-17 | — | — | 500, 600 | [open](https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf) |
