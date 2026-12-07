@@ -1,9 +1,10 @@
-# Review queue — 82 pending
+# Review queue — 83 pending
 
-_Updated 2026-12-07T18:11:46+00:00_
+_Updated 2026-12-07T18:40:43+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | CISF | syllabus | Announcement of tentative date to conduct Written Examination through Computer Based Exami | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=EVeRpdnpS3e2uH6c6wrgbIIfG3Jt2GpJZjaXoufDp4i1d_pP2N-3iQO0WTfinhBmPYiuRBcSbBs7PogNYhBM_Q) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (377 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf) |
 | 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F41D3C2ADD08477CB9917B6A29C97BA5.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
