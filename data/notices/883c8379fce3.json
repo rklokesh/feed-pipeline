@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "medium",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Health Worker (Female)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "incomplete notice text",
+    "summary_en": "Notification for UPSSSC Health Worker Female Main Examination 2024.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग स्वास्थ्य कार्यकर्ता महिला मुख्य परीक्षा 2024 हेतु विज्ञापन।",
+    "title_en": "UPSSSC Health Worker Female Main Exam 2024",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग स्वास्थ्य कार्यकर्ता महिला मुख्य परीक्षा 2024",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-11-परीक्षा / 2024, स्वास्थ्य कार्यकर्ता (महिला) मुख्य परीक्षा (प...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCRFqJkrftU+5wynnNv24dkbIDwh3zkJsj4="
 }
