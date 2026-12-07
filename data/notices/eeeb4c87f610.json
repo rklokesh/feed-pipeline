@@ -1,6 +1,20 @@
 {
   "board_url": "https://www.esic.gov.in/recruitments",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Teaching Faculty and Senior Residents",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "duplicate link or supporting document format",
+    "summary_en": "This is the OBC certificate format document for the ESIC Medical College and Hospital Naroda-Bapunagar recruitment.",
+    "summary_hi": "यह ईएसआईएफ मेडिकल कॉलेज और अस्पताल नारोदा-बापुनगर भर्ती के लिए ओबीसी प्रमाण पत्र प्रारूप दस्तावेज है।",
+    "title_en": "ESIC Medical College Ahmedabad Teaching Faculty and Senior Residents OBC Certificate Format",
+    "title_hi": "ईएसआईएफ मेडिकल कॉलेज अहमदाबाद शिक्षण संकाय और सीनियर रेजिडेंट ओबीसी प्रमाण पत्र प्रारूप",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1 ESIC Medical College & Hospital Naroda-Bapunagar, Ahmedabad Walk in Interview for Recruitment of Teaching Faculty and Senior Residents on contract basis at ESIC Medical College & Hospital, Naroda-Bapunagar, Ahmedabad (Gujarat)- PDF size:(318.10 KB) . OBC Certificate Format- PDF size:(283.16 KB) . ",
   "url": "https://esic.gov.in/attachments/recruitmentfile/OBC_Certificate_Format_1794979623.pdf"
 }

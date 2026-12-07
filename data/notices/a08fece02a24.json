@@ -4,15 +4,15 @@
   "card": {
     "confidence": "high",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-11-23",
     "list": true,
     "posts": "Senior Teacher",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
     "summary_en": "Rajasthan Public Service Commission released the press note regarding the online detailed application form for Senior Teacher competitive exam 2025.",
     "summary_hi": "राजस्थान लोक सेवा आयोग ने वरिष्ठ अध्यापक प्रतियोगी परीक्षा 2025 के लिए ऑनलाइन विस्तृत आवेदन पत्र के संबंध में प्रेस नोट जारी किया है।",
-    "title_en": "RPSC Senior Teacher Detailed Application Form 2025 – Notice",
-    "title_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र 2025 – सूचना",
+    "title_en": "RPSC Senior Teacher Detailed Application Form 2025 – Second Chance Notice",
+    "title_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र 2025 – दूसरा मौका सूचना",
     "type": "Update",
     "vacancies": null
   },
@@ -35,157 +35,236 @@
   "org": "RPSC",
   "page": {
     "after_en": [
-      "Submission of detailed application form",
-      "Document verification and further examination stages"
+      "Document verification of submitted detailed application forms",
+      "Declaration of final results and merit list"
     ],
     "after_hi": [
-      "विस्तृत आवेदन पत्र जमा करना",
-      "दस्तावेज़ सत्यापन और आगे की परीक्षा चरण"
+      "प्रस्तुत विस्तृत आवेदन पत्र की पात्रता जाँच व दस्तावेज सत्यापन",
+      " अंतिम परिणाम और मेरिट सूची की घोषणा"
     ],
     "age": [],
-    "apply_start": null,
+    "apply_start": "2026-11-19",
     "apply_url": "https://rpsc.rajasthan.gov.in/",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Keep your SSO ID and password ready.",
-      "Have scanned copies of necessary certificates ready.",
-      "Read the official press note before filling the form."
+      "Verify your name and roll number in the consideration list",
+      "Keep your documents ready for uploading",
+      "Complete online submission before 23 November 2026"
     ],
     "checklist_hi": [
-      "अपनी एसएसओ आईडी और पासवर्ड तैयार रखें।",
-      "आवश्यक प्रमाण पत्रों की स्कैन की गई प्रतियां तैयार रखें।",
-      "फॉर्म भरने से पहले आधिकारिक प्रेस नोट पढ़ें।"
+      "विचारित सूची में अपना नाम और रोल नंबर जांचें",
+      "अपलोड करने के लिए अपने दस्तावेज तैयार रखें",
+      "23 नवंबर 2026 से पहले ऑनलाइन सबमिशन पूरा करें"
     ],
     "conducted_by_en": "Rajasthan Public Service Commission (RPSC)",
-    "conducted_by_hi": "राजस्थान लोक सेवा आयोग (RPSC)",
+    "conducted_by_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी)",
     "dates": [
       {
         "label_en": "Press Note Date",
-        "label_hi": "प्रेस नोट तिथि",
+        "label_hi": "प्रेस नोट दिनांक",
         "value_en": "18 Nov 2026",
-        "value_hi": "18 नवम् 2026"
+        "value_hi": "18 नवंबर 2026"
+      },
+      {
+        "label_en": "Second Chance Apply Start Date",
+        "label_hi": "दूसरा मौका आवेदन शुरू होने की तिथि",
+        "value_en": "19 Nov 2026",
+        "value_hi": "19 नवंबर 2026"
+      },
+      {
+        "label_en": "Second Chance Apply Last Date",
+        "label_hi": "दूसरा मौका आवेदन की अंतिम तिथि",
+        "value_en": "23 Nov 2026 (11:59 PM)",
+        "value_hi": "23 नवंबर 2026 (रात्रि 11:59 बजे तक)"
       }
     ],
     "documents_en": [
-      "Educational Certificates",
-      "Identity Proof",
-      "Category Certificates (if applicable)"
+      "Educational qualification certificates",
+      "Identity proof",
+      "Category and caste certificates",
+      "Other required eligibility documents as per RPSC guidelines"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
       "पहचान प्रमाण",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)"
+      "श्रेणी और जाति प्रमाण पत्र",
+      "आरपीएससी के दिशा-निर्देशों के अनुसार अन्य आवश्यक पात्रता दस्तावेज"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Applicable Candidates",
+        "label_hi": "लागू अभ्यर्थी",
+        "value_en": "Candidates shortlisted in the provisional/consideration lists for Science, Sanskrit, Urdu, English, and Mathematics subjects who have not yet submitted their detailed application forms.",
+        "value_hi": "विज्ञान, संस्कृत, उर्दू, अंग्रेजी और गणित विषयों की विचारित सूचियों में सम्मिलित अभ्यर्थी जिन्होंने अभी तक अपना विस्तृत आवेदन पत्र प्रस्तुत नहीं किया है।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an official press note issued by the Rajasthan Public Service Commission instructing registered candidates of the Senior Teacher Comp. Exam 2025 (5 Subjects) to fill out their online detailed application forms.",
-        "a_hi": "यह राजस्थान लोक सेवा आयोग द्वारा जारी एक आधिकारिक प्रेस नोट है जो वरिष्ठ अध्यापक प्रतियोगी परीक्षा 2025 (5 विषय) के पंजीकृत उम्मीदवारों को अपने ऑनलाइन विस्तृत आवेदन पत्र भरने का निर्देश देता है।",
-        "q_en": "What is the RPSC Senior Teacher Detailed Application Notice?",
-        "q_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन सूचना क्या है?"
+        "a_en": "This notice provides a second and final opportunity for provisionally shortlisted candidates of the Senior Teacher Exam 2025 in 5 subjects to submit their online detailed application forms for document verification.",
+        "a_hi": "यह सूचना वरिष्ठ अध्यापक परीक्षा 2025 के 5 विषयों के अनंतिम रूप से शॉर्टलिस्ट किए गए अभ्यर्थियों को दस्तावेज सत्यापन के लिए अपने ऑनलाइन विस्तृत आवेदन पत्र जमा करने का दूसरा और अंतिम अवसर प्रदान करती है।",
+        "q_en": "What is the RPSC Senior Teacher Detailed Application Form notice about?",
+        "q_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र सूचना क्या है?"
       }
     ],
     "extra": [],
     "faq": [
       {
-        "a_en": "The Rajasthan Public Service Commission (RPSC) has released the notice.",
-        "a_hi": "राजस्थान लोक सेवा आयोग (RPSC) ने सूचना जारी की है।",
-        "q_en": "Who has released the detailed application notice for the Senior Teacher Exam 2025?",
-        "q_hi": "वरिष्ठ अध्यापक परीक्षा 2025 के लिए विस्तृत आवेदन सूचना किसने जारी की है?"
+        "a_en": "The last date to submit the online detailed application form is 23 November 2026 up to 11:59 PM.",
+        "a_hi": "ऑनलाइन विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि 23 नवंबर 2026 रात्रि 11:59 बजे तक है।",
+        "q_en": "What is the second chance last date to submit the RPSC Senior Teacher detailed application form?",
+        "q_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र जमा करने की दूसरे मौके की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "This is for the Senior Teacher (Secondary Education) Competitive Examination 2025 (5 Subjects).",
-        "a_hi": "यह वरिष्ठ अध्यापक (माध्यमिक शिक्षा) प्रतियोगी परीक्षा 2025 (5 विषय) के लिए है।",
-        "q_en": "Which exam is this detailed application form for?",
-        "q_hi": "यह विस्तृत आवेदन पत्र किस परीक्षा के लिए है?"
+        "a_en": "This notice covers Science, Sanskrit, Urdu, English, and Mathematics subjects of the Senior Teacher Exam 2025.",
+        "a_hi": "इस नोटिस में वरिष्ठ अध्यापक परीक्षा 2025 के विज्ञान, संस्कृत, उर्दू, अंग्रेजी और गणित विषय शामिल हैं।",
+        "q_en": "Which subjects are covered under this RPSC press note?",
+        "q_hi": "इस आरपीएससी प्रेस नोट के अंतर्गत कौन से विषय शामिल हैं?"
+      },
+      {
+        "a_en": "Yes, this notice is specifically issued to give a second opportunity to candidates who failed to submit their forms during the earlier dates.",
+        "a_hi": "हाँ, यह नोटिस विशेष रूप से उन अभ्यर्थियों को दूसरा अवसर देने के लिए जारी किया गया है जो पिछली तारीखों के दौरान अपने फॉर्म जमा करने में विफल रहे थे।",
+        "q_en": "Can I apply if I missed the first deadline?",
+        "q_hi": "क्या मैं आवेदन कर सकता हूँ यदि मैं पहली समय सीमा से चूक गया था?"
       }
     ],
     "fees": [],
-    "h1_en": "RPSC Senior Teacher Detailed Application Form 2025 – Notice",
-    "h1_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र 2025 – सूचना",
-    "hindi_notice_url": null,
+    "h1_en": "RPSC Senior Teacher Detailed Application Form 2025 – Second Chance Notice",
+    "h1_hi": "आरपीएससी वरिष्ठ अध्यापक विस्तृत आवेदन पत्र 2025 – दूसरा मौका सूचना",
+    "hindi_notice_url": "https://rpsc.rajasthan.gov.in/Static/PressNotes/ED9EEFC1-B974-42D1-B48A-43B54E6A6E40.pdf",
     "how_en": [
       "Visit the official RPSC website or SSO portal.",
       "Log in using your credentials.",
-      "Navigate to the recruitment section for Senior Teacher Exam 2025.",
-      "Fill out the detailed application form and submit it."
+      "Fill out the online detailed application form for the respective subject within the given timeframe.",
+      "Submit the form and take a printout for future reference."
     ],
     "how_hi": [
       "आधिकारिक आरपीएससी वेबसाइट या एसएसओ पोर्टल पर जाएं।",
-      "अपने क्रेडेंशियल्स का उपयोग करके लॉगिन करें।",
-      "वरिष्ठ अध्यापक परीक्षा 2025 के लिए भर्ती अनुभाग पर जाएं।",
-      "विस्तृत आवेदन पत्र भरें और इसे जमा करें।"
+      "अपने लॉगिन विवरण का उपयोग करके लॉगिन करें।",
+      "निर्धारित समय सीमा के भीतर संबंधित विषय के लिए ऑनलाइन विस्तृत आवेदन पत्र भरें।",
+      "फॉर्म जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें।"
     ],
-    "intro_en": "The Rajasthan Public Service Commission (RPSC) has issued a press note regarding the online detailed application form for the Senior Teacher (Sec. Edu.) Competitive Examination 2025 for 5 subjects. Candidates who applied for the exam should read the official notice carefully and submit their detailed forms through the online portal. All necessary updates, instructions, and procedures are detailed in the official RPSC announcement.",
-    "intro_hi": "राजस्थान लोक सेवा आयोग (RPSC) ने 5 विषयों के लिए वरिष्ठ अध्यापक (माध्यमिक शिक्षा) प्रतियोगी परीक्षा 2025 के लिए ऑनलाइन विस्तृत आवेदन पत्र के संबंध में एक प्रेस नोट जारी किया है। जिन उम्मीदवारों ने परीक्षा के लिए आवेदन किया है, उन्हें आधिकारिक सूचना को ध्यान से पढ़ना चाहिए और ऑनलाइन पोर्टल के माध्यम से अपने विस्तृत आवेदन पत्र जमा करने चाहिए। सभी आवश्यक अपडेट, निर्देश और प्रक्रियाएं आधिकारिक आरपीएससी घोषणा में विस्तृत हैं।",
-    "last_date": null,
+    "intro_en": "The Rajasthan Public Service Commission (RPSC), Ajmer has issued an important press note regarding the online detailed application form for the Senior Teacher (Secondary Education Department) Competitive Exam 2025 for 5 subjects (Science, Sanskrit, Urdu, English, and Mathematics). Candidates who were included in the provisional lists but failed to submit their detailed application forms during the initial dates have been given a second and final opportunity. Such candidates can now fill and submit their online detailed application form from 19 November 2026 to 23 November 2026 up to 11:59 PM. Failing to do so will result in cancellation of candidature with no further opportunities provided.",
+    "intro_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी), अजमेर ने माध्यमिक शिक्षा विभाग हेतु वरिष्ठ अध्यापक प्रतियोगी परीक्षा 2025 के 5 विषयों (विज्ञान, संस्कृत, उर्दू, अंग्रेजी और गणित) के ऑनलाइन विस्तृत आवेदन पत्र के संबंध में एक महत्वपूर्ण प्रेस नोट जारी किया है। जिन अभ्यर्थियों के नाम विचारित सूची में शामिल थे लेकिन वे निर्धारित तिथियों के दौरान विस्तृत आवेदन पत्र नहीं भर सके थे, उन्हें आयोग द्वारा दूसरा और अंतिम अवसर प्रदान किया गया है। ऐसे अभ्यर्थी अब 19 नवंबर 2026 से 23 नवंबर 2026 को रात्रि 11:59 बजे तक अपना ऑनलाइन विस्तृत आवेदन पत्र भरकर प्रस्तुत कर सकते हैं। ऐसा न करने पर उनकी अभ्यर्थिता रद्द कर दी जाएगी और कोई अन्य अवसर नहीं दिया जाएगा।",
+    "last_date": "2026-11-23",
     "mistakes_en": [
-      "Do not miss the deadline for submitting the detailed application form.",
-      "Ensure all filled details match your original documents."
+      "Do not wait for the last date; submit the detailed application form well before 23 November 2026.",
+      "Ensure all details entered match your original documents."
     ],
     "mistakes_hi": [
-      "विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि न चूकें।",
-      "सुनिश्चित करें कि सभी भरे गए विवरण आपके मूल दस्तावेजों से मेल खाते हैं।"
+      "अंतिम तिथि का इंतजार न करें; 23 नवंबर 2026 से पहले अपना विस्तृत आवेदन पत्र जमा करें।",
+      "सुनिश्चित करें कि दर्ज किए गए सभी विवरण आपके मूल दस्तावेजों से मेल खाते हों।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who fail to submit the detailed application form by 23 November 2026 will not be considered for selection and will not get any further opportunities."
+    ],
+    "not_hi": [
+      "जो अभ्यर्थी 23 नवंबर 2026 तक विस्तृत आवेदन पत्र जमा करने में विफल रहते हैं, उन्हें चयन प्रक्रिया में शामिल नहीं किया जाएगा और कोई अन्य अवसर प्रदान नहीं किया जाएगा।"
+    ],
     "notice_date": "2026-11-18",
     "official_site": "https://rpsc.rajasthan.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Exam Name",
-        "label_hi": "परीक्षा का नाम",
-        "value_en": "Senior Teacher (Sec. Edu.) Comp. Exam - 2025",
-        "value_hi": "वरिष्ठ अध्यापक (माध्यमिक शिक्षा) प्रतियोगी परीक्षा - 2025"
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Senior Teacher (Secondary Education Department)",
+        "value_hi": "वरिष्ठ अध्यापक (माध्यमिक शिक्षा विभाग)"
+      },
+      {
+        "label_en": "Exam Year",
+        "label_hi": "परीक्षा वर्ष",
+        "value_en": "2025",
+        "value_hi": "2025"
       },
       {
         "label_en": "Subjects",
         "label_hi": "विषय",
-        "value_en": "5 Subjects",
-        "value_hi": "5 विषय"
+        "value_en": "Science, Sanskrit, Urdu, English, Mathematics",
+        "value_hi": "विज्ञान, संस्कृत, उर्दू, अंग्रेजी, गणित"
       },
       {
-        "label_en": "Notice Type",
-        "label_hi": "सूचना का प्रकार",
-        "value_en": "Detailed Application Form Press Note",
-        "value_hi": "विस्तृत आवेदन पत्र प्रेस नोट"
+        "label_en": "Second Chance Dates",
+        "label_hi": "दूसरा मौका तिथियां",
+        "value_en": "19 Nov 2026 to 23 Nov 2026 (11:59 PM)",
+        "value_hi": "19 नव 2026 से 23 नव 2026 (रात्रि 11:59 बजे तक)"
+      },
+      {
+        "label_en": "Notice Date",
+        "label_hi": "सूचना दिनांक",
+        "value_en": "18 Nov 2026",
+        "value_hi": "18 नवंबर 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Competitive Examination",
-      "Detailed Application Form Submission",
-      "Document Verification"
+      "Written Competitive Examination",
+      "Provisional List / Consideration List Generation",
+      "Document Verification through Online Detailed Application Form"
     ],
     "selection_hi": [
-      "प्रतियोगी परीक्षा",
-      "विस्तृत आवेदन पत्र जमा करना",
-      "दस्तावेज़ सत्यापन"
+      " लिखित प्रतियोगी परीक्षा",
+      " विचारित सूची जारी करना",
+      " ऑनलाइन विस्तृत आवेदन पत्र के माध्यम से पात्रता जाँच"
     ],
     "share_card": {
-      "headline_en": "Detailed Form Notice",
-      "headline_hi": "विस्तृत फॉर्म सूचना",
-      "kind": "update",
-      "line_en": "Senior Teacher Exam 2025",
-      "line_hi": "वरिष्ठ अध्यापक परीक्षा 2025",
-      "posts": null
+      "headline_en": "Second Chance Notice",
+      "headline_hi": "दूसरा मौका सूचना",
+      "kind": "job",
+      "line_en": "Sr Teacher Detailed Form",
+      "line_hi": "वरिष्ठ अध्यापक विस्तृत फॉर्म",
+      "posts": 181
     },
-    "status_en": "Detailed application form notice released",
-    "status_hi": "विस्तृत आवेदन पत्र सूचना जारी",
-    "summary_en": "Rajasthan Public Service Commission has released a press note regarding the online detailed application form for the Senior Teacher (Secondary Education) Competitive Examination 2025 for 5 subjects. Registered candidates are required to fill out their detailed application forms as per the instructions. Check important dates, application process details, and official links on this page.",
-    "summary_hi": "राजस्थान लोक सेवा आयोग ने 5 विषयों के लिए वरिष्ठ अध्यापक (माध्यमिक शिक्षा) प्रतियोगी परीक्षा 2025 के ऑनलाइन विस्तृत आवेदन पत्र के संबंध में प्रेस नोट जारी किया है। पंजीकृत उम्मीदवारों को निर्देशों के अनुसार अपने विस्तृत आवेदन पत्र भरने आवश्यक हैं। इस पृष्ठ पर महत्वपूर्ण तिथियां, आवेदन प्रक्रिया विवरण और आधिकारिक लिंक देखें।",
-    "vacancies": [],
+    "status_en": "Second chance to fill detailed application form open from 19 Nov to 23 Nov 2026",
+    "status_hi": "विस्तृत आवेदन पत्र भरने का दूसरा मौका 19 नवंबर से 23 नवंबर 2026 तक खुला है",
+    "summary_en": "Rajasthan Public Service Commission has provided a second and final chance for candidates of the Senior Teacher Competitive Exam 2025 (5 subjects) who failed to submit their detailed application forms earlier. Eligible candidates can submit their forms online from 19 November 2026 to 23 November 2026.",
+    "summary_hi": "राजस्थान लोक सेवा आयोग ने वरिष्ठ अध्यापक प्रतियोगी परीक्षा 2025 (5 विषय) के उन अभ्यर्थियों के लिए विस्तृत आवेदन पत्र भरने का दूसरा और अंतिम मौका दिया है जिन्होंने पहले आवेदन नहीं भरा था। योग्य अभ्यर्थी 19 नवंबर 2026 से 23 नवंबर 2026 तक ऑनलाइन आवेदन जमा कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Candidates who missed previous submission",
+        "detail_hi": "वे अभ्यर्थी जिन्होंने पिछला आवेदन नहीं भरा",
+        "post_en": "Senior Teacher - Science",
+        "post_hi": "वरिष्ठ अध्यापक - विज्ञान",
+        "total": "6"
+      },
+      {
+        "detail_en": "Candidates who missed previous submission",
+        "detail_hi": "वे अभ्यर्थी जिन्होंने पिछला आवेदन नहीं भरा",
+        "post_en": "Senior Teacher - Sanskrit",
+        "post_hi": "वरिष्ठ अध्यापक - संस्कृत",
+        "total": "23"
+      },
+      {
+        "detail_en": "Candidates who missed previous submission",
+        "detail_hi": "वे अभ्यर्थी जिन्होंने पिछला आवेदन नहीं भरा",
+        "post_en": "Senior Teacher - Mathematics",
+        "post_hi": "वरिष्ठ अध्यापक - गणित",
+        "total": "22"
+      },
+      {
+        "detail_en": "Candidates who missed previous submission",
+        "detail_hi": "वे अभ्यर्थी जिन्होंने पिछला आवेदन नहीं भरा",
+        "post_en": "Senior Teacher - Urdu",
+        "post_hi": "वरिष्ठ अध्यापक - उर्दू",
+        "total": "6"
+      },
+      {
+        "detail_en": "Candidates who missed previous submission",
+        "detail_hi": "वे अभ्यर्थी जिन्होंने पिछला आवेदन नहीं भरा",
+        "post_en": "Senior Teacher - English",
+        "post_hi": "वरिष्ठ अध्यापक - अंग्रेजी",
+        "total": "124"
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates registered for RPSC Senior Teacher Exam 2025 (5 Subjects)"
+      "Shortlisted candidates of RPSC Senior Teacher Exam 2025 for Science, Sanskrit, Urdu, English, and Mathematics who missed filling the detailed form earlier."
     ],
     "who_hi": [
-      "आरपीएससी वरिष्ठ अध्यापक परीक्षा 2025 (5 विषय) के लिए पंजीकृत उम्मीदवार"
+      "विज्ञान, संस्कृत, उर्दू, अंग्रेजी और गणित विषयों के आरपीएससी वरिष्ठ अध्यापक परीक्षा 2025 के वे शॉर्टलिस्ट किए गए अभ्यर्थी जो पहले विस्तृत फॉर्म नहीं भर पाए थे।"
     ]
   },
   "pdf": {
@@ -195,10 +274,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-11-18T11:33:59Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "rpsc-senior-teacher-detailed-application-form-2025-notice-a08f",
   "source_id": "rpsc-home",
   "status": "approved",
