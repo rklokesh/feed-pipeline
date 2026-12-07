@@ -1,19 +1,12 @@
-# Review queue — 184 pending
+# Review queue — 177 pending
 
-_Updated 2026-12-07T07:54:11+00:00_
+_Updated 2026-12-07T08:16:47+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-07 | HSSC | notification | PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE VA | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-167701160013/publicNotice) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B6F7B6B1D1C34678ABFC8910FE31921A.pdf) |
-| 2026-12-07 | HPSC | result | Result-II dated 04.12.2026 (In continuation of result dated 22.06.2026) for the posts of A | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_II_AP_Music_Vocal_04_12_2026.pdf) |
-| 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120491.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/8AD9792378A645C3AABAFF9306A7AC8D.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (566 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203115518962.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=) |
-| 2026-12-07 | HPSC | result | Final Result dated 30.11.2026 - Lecturer in Fashion Technology (Advt. No. 85/2024) in High | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/f_fashion_30_11_26.pdf) |
-| 2026-12-07 | HSSC | admit_card | Regarding exemption in Physical Screening Test (PST) on medical ground 13/2024, 02/2026 &  | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a1-f8f2b862000b/publicNotice) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (313 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261120461876224.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (4 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0BF48BEB423D46CFAA927330B86B4DFE.pdf) |
 | 2026-12-07 | RSSB Rajasthan | other | 07-12-2026 - Pre - Primary Education Teacher (NTT) 2018 : Final Recommendation Of 01 Candi | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796626373.pdf) |
 | 2026-12-07 | UP Police | notification | LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf) |
