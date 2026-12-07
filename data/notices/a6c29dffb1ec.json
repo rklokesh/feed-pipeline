@@ -1,0 +1,127 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-10"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "05\" December 2026 to 107 December 2026 (Upto 11.50 PM)"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "must be submitted online only through the official website: https://exams.nta.nic.in/shreshta/ within the above prescribed dates. 5. For any clarifications related to SHRESH",
+      "source": "rule",
+      "value": "https://exams.nta.nic.in/shreshta/"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-05"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "05\" December 2026 to 107 December 2026"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://exams.nta.nic.in/shreshta/"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://exams.nta.nic.in/shreshta/"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-10"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "examination on 107 January 2027(Sunday)"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "SHRESHTA (NETS) 2027 Admission in Class 9 and Class 11"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "About 2400 (2160 SCs + 240 DNTs) students would be selected for admission in Class 9 and Class 11 under the scheme"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Students in High Schools (Class 9 and Class 11)"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Scheme for Residential Education for Students in High Schools in Targeted Areas"
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 2400
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "About 2400 (2160 SCs + 240 DNTs) students would be selected"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T04:58:00+00:00",
+  "id": "a6c29dffb1ec",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 582175,
+    "pages": 1,
+    "sha256": "552593c0976915aa4e49dd97e139ddd6ddaad4e3ea0121ea294326ff394aa7a8",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Re-opening of the Online Application Portal for SHRESHTA (NETS)-2027.reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261205124428.pdf"
+}
