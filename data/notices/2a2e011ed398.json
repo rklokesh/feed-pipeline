@@ -9,10 +9,10 @@
     "posts": "Surgeon, Obs & Gynea",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
-    "summary_en": "CRPF invites eligible candidates for walk-in-interview for Specialist Medical Officers on a contractual basis. Check the details and attend the interview on 15-12-2026 with required documents.",
-    "summary_hi": "केंद्रीय रिजर्व पुलिस बल ने संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी पदों के लिए वॉक-इन-इंटरव्यू आमंत्रित किए हैं। विवरण देखें और आवश्यक दस्तावेजों के साथ 15-12-2026 को साक्षात्कार में उपस्थित हों।",
-    "title_en": "CRPF Specialist Medical Officer Walk in Interview 2026 – 2 Posts",
-    "title_hi": "केन्द्रीय रिजर्व पुलिस बल विशेषज्ञ चिकित्सा अधिकारी वॉक इन इंटरव्यू 2026 – 2 पद",
+    "summary_en": "CRPF invites eligible candidates for walk-in-interview for Specialist Medical Officers on a contractual basis. Check the interview date and attend with required documents.",
+    "summary_hi": "केन्द्रीय रिजर्व पुलिस बल ने संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी पदों के लिए वॉक-इन-इंटरव्यू आमंत्रित किया है। साक्षात्कार तिथि देखें और आवश्यक दस्तावेजों के साथ उपस्थित हों।",
+    "title_en": "CRPF Specialist Medical Officer Walk-in-Interview 2026",
+    "title_hi": "केन्द्रीय रिजर्व पुलिस बल विशेषज्ञ चिकित्सा अधिकारी वॉक-इन-इंटरव्यू 2026",
     "type": "Job",
     "vacancies": 2
   },
@@ -22,9 +22,10 @@
     "age_min": null,
     "age_on": null,
     "domicile": null,
-    "qual": "graduate",
+    "qual": "postgraduate",
     "relax": {}
   },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -80,26 +81,26 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "2a2e011ed398",
-  "issue": 2580,
+  "issue": 2587,
   "issue_tidy": true,
   "kind": "notification",
-  "notice_date": "2026-11-23",
+  "notice_date": "2026-12-07",
   "org": "CRPF",
   "page": {
     "after_en": [
-      "Medical examination following the interview.",
-      "Contractual engagement upon successful selection and medical clearance."
+      "Candidates qualifying the walk-in-interview will undergo a medical examination.",
+      "Selected candidates will be engaged on a contractual basis at the CRPF Hospital."
     ],
     "after_hi": [
-      "साक्षात्कार के बाद चिकित्सा परीक्षण।",
-      "सफल चयन और चिकित्सा मंजूरी के बाद संविदात्मक जुड़ाव।"
+      "वॉक-इन-इंटरव्यू पास करने वाले उम्मीदवारों का चिकित्सा परीक्षण किया जाएगा।",
+      "चयनित उम्मीदवारों को सीआरपीएफ अस्पताल में संविदा के आधार पर नियुक्त किया जाएगा।"
     ],
     "age": [
       {
         "label_en": "Maximum age",
         "label_hi": "अधिकतम आयु",
         "value_en": "Below 70 years as on date of walk-in-interview",
-        "value_hi": "वॉक-इन-इंटरव्यू की तिथि के अनुसार 70 वर्ष से कम"
+        "value_hi": "वॉक-इन-इंटरव्यू की तिथि पर 70 वर्ष से कम"
       }
     ],
     "apply_start": null,
@@ -107,64 +108,66 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify your age is below 70 years.",
-      "Ensure you possess the required PG degree/diploma and experience.",
-      "Keep original documents, photocopies, and photographs ready."
+      "Verify eligibility including age and required experience.",
+      "Prepare the plain paper application with required details.",
+      "Collect all original certificates and photocopies.",
+      "Report to the venue on time on 15 Dec 2026."
     ],
     "checklist_hi": [
-      "सत्यापित करें कि आपकी आयु 70 वर्ष से कम है।",
-      "सुनिश्चित करें कि आपके पास आवश्यक पीजी डिग्री/डिप्लोमा और अनुभव है।",
-      "मूल दस्तावेज, फोटोकॉपी और फोटोग्राफ तैयार रखें।"
+      "आयु और आवश्यक अनुभव सहित पात्रता की जाँच करें।",
+      "आवश्यक विवरण के साथ सादे कागज का आवेदन तैयार करें।",
+      "सभी मूल प्रमाण पत्र और फोटोकॉपी एकत्र करें।",
+      "15 दिसंबर 2026 को समय पर स्थल पर रिपोर्ट करें।"
     ],
     "conducted_by_en": "Central Reserve Police Force (CRPF)",
-    "conducted_by_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ)",
+    "conducted_by_hi": "केन्द्रीय रिजर्व पुलिस बल (सीआरपीएफ)",
     "dates": [
       {
         "label_en": "Walk-in-interview date",
         "label_hi": "वॉक-इन-इंटरव्यू तिथि",
-        "value_en": "15 Dec 2026 at 0900 hrs",
-        "value_hi": "15 दिसंबर 2026 सुबह 09:00 बजे"
+        "value_en": "15 Dec 2026",
+        "value_hi": "15 दिसंबर 2026"
       }
     ],
     "documents_en": [
-      "Application on plain paper",
-      "Original and photocopies of Degree certificate",
+      "Application on plain paper with post name superscripted",
+      "Original & photocopies of educational degrees and marksheets",
       "Age proof certificate",
-      "Experience certificate",
+      "Experience certificates",
       "Three recent passport size photographs"
     ],
     "documents_hi": [
-      "सादे कागज पर आवेदन",
-      "डिग्री प्रमाण पत्र की मूल और फोटोकॉपी",
+      "सादे कागज पर पद के नाम के साथ आवेदन",
+      "शैक्षणिक डिग्री और अंकपत्रों की मूल और फोटोकॉपी",
       "आयु प्रमाण पत्र",
       "अनुभव प्रमाण पत्र",
-      "हाल के तीन पासपोर्ट साइज फोटोग्राफ"
+      "तीन हालिया पासपोर्ट आकार के फोटो"
     ],
     "eligibility": [
       {
         "label_en": "Education",
         "label_hi": "शिक्षा",
-        "value_en": "Recognized medical qualification under IMC Act 1956, completion of compulsory rotating internship, and Post Graduate Degree/Diploma in the concerned specialty with required experience.",
-        "value_hi": "भारतीय आयुर्विज्ञान परिषद अधिनियम 1956 के तहत मान्यता प्राप्त चिकित्सा योग्यता, अनिवार्य रोटेटिंग इंटर्नशिप पूरी करना, और संबंधित विशेषता में स्नातकोत्तर डिग्री/डिप्लोमा और आवश्यक अनुभव।"
+        "value_en": "Recognized medical qualification in allopathic system of medicines included in Indian Medical Council Act 1956, completion of internship, and Post Graduate Degree/Diploma in the concerned specialty with relevant experience.",
+        "value_hi": "भारतीय आयुर्विज्ञान परिषद अधिनियम 1956 के तहत एलोपैथिक चिकित्सा पद्धति में मान्यता प्राप्त चिकित्सा योग्यता, इंटर्नशिप पूर्ण, और संबंधित विशेषता में स्नातकोत्तर डिग्री/डिप्लोमा तथा अनुभव।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "1.5 years experience after PG Degree or 2.5 years experience after PG Diploma in the concerned specialty.",
+        "value_hi": "संबंधित विशेषता में पीजी डिग्री के बाद 1.5 वर्ष का अनुभव या पीजी डिप्लोमा के बाद 2.5 वर्ष का अनुभव।"
       }
     ],
     "exam_date": "2026-12-15",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a direct recruitment process through an interview for appointing medical specialists on a contractual basis in CRPF hospitals without a written exam.",
-        "a_hi": "यह बिना लिखित परीक्षा के सीआरपीएफ अस्पतालों में संविदा के आधार पर चिकित्सा विशेषज्ञों की नियुक्ति के लिए साक्षात्कार के माध्यम से एक सीधी भर्ती प्रक्रिया है।",
-        "q_en": "What is CRPF Specialist Medical Officer Walk-in-Interview?",
+        "a_en": "It is a direct recruitment process conducted by CRPF to hire qualified Specialist Medical Officers on a contractual basis for their hospitals without a written exam.",
+        "a_hi": "यह सीआरपीएफ द्वारा अपने अस्पतालों में संविदा के आधार पर योग्य विशेषज्ञ चिकित्सा अधिकारियों को बिना लिखित परीक्षा के सीधे नियुक्त करने की एक प्रक्रिया है।",
+        "q_en": "What is the CRPF Specialist Medical Officer Walk-in-Interview?",
         "q_hi": "सीआरपीएफ विशेषज्ञ चिकित्सा अधिकारी वॉक-इन-इंटरव्यू क्या है?"
       }
     ],
     "extra": [
-      {
-        "label_en": "Interview Venue",
-        "label_hi": "साक्षात्कार स्थल",
-        "value_en": "Composite Hospital, CRPF, Silchar",
-        "value_hi": "कंपोजिट अस्पताल, सीआरपीएफ, सिलचर"
-      },
       {
         "label_en": "Help Line No.",
         "label_hi": "हेल्पलाइन नंबर",
@@ -183,69 +186,71 @@
         "a_en": "The interview will be held at Composite Hospital, CRPF, Silchar.",
         "a_hi": "साक्षात्कार कंपोजिट अस्पताल, सीआरपीएफ, सिलचर में आयोजित किया जाएगा।",
         "q_en": "What is the venue for the interview?",
-        "q_hi": "साक्षात्कार का स्थल क्या है?"
-      },
-      {
-        "a_en": "There are a total of 2 vacancies for Surgeon and Obs & Gynea posts.",
-        "a_hi": "सर्जन और प्रसूति एवं स्त्री रोग पदों के लिए कुल 2 रिक्तियां हैं।",
-        "q_en": "What is the total number of vacancies?",
-        "q_hi": "कुल रिक्तियों की संख्या क्या है?"
+        "q_hi": "साक्षात्कार के लिए स्थान क्या है?"
       },
       {
         "a_en": "Candidates must be below 70 years of age as on the date of the walk-in-interview.",
-        "a_hi": "वॉक-इन-इंटरव्यू की तिथि के अनुसार उम्मीदवारों की आयु 70 वर्ष से कम होनी चाहिए।",
-        "q_en": "What is the age limit for this recruitment?",
-        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+        "a_hi": "वॉक-इन-इंटरव्यू की तिथि पर उम्मीदवारों की आयु 70 वर्ष से कम होनी चाहिए।",
+        "q_en": "What is the age limit for CRPF Specialist Medical Officers?",
+        "q_hi": "सीआरपीएफ विशेषज्ञ चिकित्सा अधिकारियों के लिए आयु सीमा क्या है?"
       },
       {
         "a_en": "Selected candidates will receive a remuneration of ₹85,000 per month.",
-        "a_hi": "चयनित उम्मीदवारों को ₹85,000 प्रति माह का वेतन मिलेगा।",
-        "q_en": "What is the salary for CRPF Specialist Medical Officers?",
-        "q_hi": "सीआरपीएफ विशेषज्ञ चिकित्सा अधिकारियों का वेतन क्या है?"
+        "a_hi": "चयनित उम्मीदवारों को ₹85,000 प्रति माह पारिश्रमिक मिलेगा।",
+        "q_en": "What is the monthly salary offered?",
+        "q_hi": "मासिक वेतन कितना दिया जाएगा?"
       },
       {
-        "a_en": "Candidates must bring an application on plain paper, degree certificates, age proof, experience certificates, and three passport-size photographs in original and photocopies.",
-        "a_hi": "उम्मीदवारों को सादे कागज पर आवेदन, डिग्री प्रमाण पत्र, आयु प्रमाण, अनुभव प्रमाण पत्र और तीन पासपोर्ट साइज फोटो मूल और फोटोकॉपी में लाने होंगे।",
-        "q_en": "What documents are required to be brought to the interview?",
-        "q_hi": "साक्षात्कार में कौन से दस्तावेज लाने आवश्यक हैं?"
+        "a_en": "There are a total of 2 vacancies (1 for Surgeon and 1 for Obs & Gynea).",
+        "a_hi": "कुल 2 रिक्तियां उपलब्ध हैं (1 सर्जन के लिए और 1 प्रसूति एवं स्त्री रोग के लिए)।",
+        "q_en": "How many vacancies are available?",
+        "q_hi": "कितनी रिक्तियां उपलब्ध हैं?"
+      },
+      {
+        "a_en": "Candidates must bring original and photocopies of educational degrees, age proof, experience certificates, an application on plain paper, and 3 passport size photographs.",
+        "a_hi": "उम्मीदवारों को शैक्षणिक डिग्री, आयु प्रमाण, अनुभव प्रमाण पत्र, सादे कागज पर आवेदन और 3 पासपोर्ट साइज फोटो की मूल और फोटोकॉपी लानी होगी।",
+        "q_en": "What documents are required to be brought for the interview?",
+        "q_hi": "साक्षात्कार के लिए कौन से दस्तावेज लाने आवश्यक हैं?"
       }
     ],
     "fees": [],
-    "h1_en": "CRPF Specialist Medical Officer Walk in Interview 2026 – 2 Posts",
-    "h1_hi": "केन्द्रीय रिजर्व पुलिस बल विशेषज्ञ चिकित्सा अधिकारी वॉक इन इंटरव्यू 2026 – 2 पद",
+    "h1_en": "CRPF Specialist Medical Officer Walk-in-Interview 2026",
+    "h1_hi": "केन्द्रीय रिजर्व पुलिस बल विशेषज्ञ चिकित्सा अधिकारी वॉक-इन-इंटरव्यू 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Check the official website for full details.",
-      "Prepare an application on plain paper superscripting the name of the post applied for.",
-      "Bring original and photocopies of all relevant documents including degree, age proof, and experience certificate.",
-      "Bring three recent passport size photographs and attend the interview venue on the scheduled date."
+      "Check the official notification details on the CRPF website.",
+      "Prepare an application on plain paper superscribing the name of the post applied for.",
+      "Gather original and photocopies of all relevant documents including degrees, age proof, and experience certificates.",
+      "Bring three recent passport size photographs.",
+      "Attend the walk-in-interview along with the documents at the designated venue on 15 Dec 2026 at 09:00 hrs."
     ],
     "how_hi": [
-      "पूर्ण विवरण के लिए आधिकारिक वेबसाइट देखें।",
+      "सीआरपीएफ वेबसाइट पर आधिकारिक अधिसूचना विवरण देखें।",
       "सादे कागज पर आवेदन तैयार करें जिस पर पद का नाम स्पष्ट रूप से लिखा हो।",
-      "डिग्री, आयु प्रमाण और अनुभव प्रमाण पत्र सहित सभी प्रासंगिक दस्तावेजों की मूल प्रतियां और फोटोकॉपी लाएं।",
-      "हाल के तीन पासपोर्ट साइज फोटोग्राफ लाएं और निर्धारित तिथि पर साक्षात्कार स्थल पर उपस्थित हों।"
+      "डिग्री, आयु प्रमाण और अनुभव प्रमाण पत्र सहित सभी प्रासंगिक दस्तावेजों की मूल और फोटोकॉपी एकत्र करें।",
+      "तीन हालिया पासपोर्ट साइज फोटो साथ रखें।",
+      "15 दिसंबर 2026 को सुबह 09:00 बजे निर्धारित स्थान पर दस्तावेजों के साथ वॉक-इन-इंटरव्यू में उपस्थित हों।"
     ],
-    "intro_en": "The Central Reserve Police Force (CRPF) has released a notification for the appointment of Specialist Medical Officers on a contractual basis through a walk-in-interview. There are a total of 2 vacancies for Surgeon and Obs & Gynea posts at CRPF Hospital, Silchar. Eligible and willing candidates can appear for the interview on 15 Dec 2026 at 09:00 hrs along with original and photocopies of required documents. Candidates must ensure they meet the educational qualifications and age limit below 70 years before attending.",
-    "intro_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ) ने वॉक-इन-इंटरव्यू के माध्यम से संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी पदों की नियुक्ति के लिए एक अधिसूचना जारी की है। सीआरपीएफ अस्पताल, सिलचर में सर्जन और प्रसूति एवं स्त्री रोग पदों के लिए कुल 2 रिक्तियां हैं। योग्य और इच्छुक उम्मीदवार आवश्यक दस्तावेजों की मूल प्रतियों और फोटोकॉपी के साथ 15 दिसंबर 2026 को सुबह 09:00 बजे साक्षात्कार के लिए उपस्थित हो सकते हैं। उम्मीदवारों को यह सुनिश्चित करना चाहिए कि वे साक्षात्कार में भाग लेने से पहले शैक्षिक योग्यताओं और 70 वर्ष से कम आयु सीमा को पूरा करते हैं।",
+    "intro_en": "Central Reserve Police Force (CRPF) has released a notification for the walk-in-interview appointment of Specialist Medical Officers on a contractual basis at CRPF Hospital. There are a total of 2 vacancies for Surgeon and Obs & Gynea posts. The walk-in-interview will be conducted on 15 Dec 2026 at Composite Hospital, CRPF, Silchar. Eligible candidates below 70 years of age with the required medical qualifications and experience should attend the interview directly with all necessary original and photocopied documents.",
+    "intro_hi": "केन्द्रीय रिजर्व पुलिस बल (सीआरपीएफ) ने सीआरपीएफ अस्पताल में संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी के पदों पर नियुक्ति के लिए वॉक-इन-इंटरव्यू का विज्ञापन जारी किया है। सर्जन और प्रसूति एवं स्त्री रोग पदों के लिए कुल 2 रिक्तियां हैं। वॉक-इन-इंटरव्यू 15 दिसंबर 2026 को कंपोजिट अस्पताल, सीआरपीएफ, सिलचर में आयोजित किया जाएगा। 70 वर्ष से कम आयु के योग्य उम्मीदवार आवश्यक शैक्षणिक योग्यता और अनुभव के साथ सीधे साक्षात्कार में शामिल हो सकते हैं।",
     "last_date": null,
     "mistakes_en": [
       "Failing to bring original documents along with photocopies.",
-      "Not superscribing the name of the post applied for on the application paper."
+      "Not superscribing the name of the post applied for on the plain paper application."
     ],
     "mistakes_hi": [
       "फोटोकॉपी के साथ मूल दस्तावेज लाना भूल जाना।",
-      "आवेदन पत्र पर आवेदन किए गए पद का नाम स्पष्ट रूप से न लिखना।"
+      "सादे कागज के आवेदन पर उस पद का नाम न लिखना जिसके लिए आवेदन किया गया है।"
     ],
     "not_en": [
-      "Candidates aged 70 years or above as on the date of walk-in-interview.",
-      "Candidates without the required post-graduate qualification and experience."
+      "Candidates above 70 years of age.",
+      "Candidates without the requisite post-graduate qualification and required post-qualification experience."
     ],
     "not_hi": [
-      "वॉक-इन-इंटरव्यू की तिथि के अनुसार 70 वर्ष या उससे अधिक आयु के उम्मीदवार।",
-      "आवश्यक स्नातकोत्तर योग्यता और अनुभव के बिना उम्मीदवार।"
+      "70 वर्ष से अधिक आयु के उम्मीदवार।",
+      "अपेक्षित स्नातकोत्तर योग्यता और आवश्यक अनुभव के बिना उम्मीदवार।"
     ],
-    "notice_date": "2026-11-23",
+    "notice_date": null,
     "official_site": "https://rect.crpf.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
@@ -253,7 +258,7 @@
       {
         "label_en": "Posts",
         "label_hi": "पद",
-        "value_en": "Specialist Medical Officers (Surgeon, Obs & Gynea)",
+        "value_en": "Specialist Medical Officer (Surgeon, Obs & Gynea)",
         "value_hi": "विशेषज्ञ चिकित्सा अधिकारी (सर्जन, प्रसूति एवं स्त्री रोग)"
       },
       {
@@ -263,30 +268,36 @@
         "value_hi": "2"
       },
       {
-        "label_en": "Walk-in-interview date",
-        "label_hi": "वॉक-इन-इंटरव्यू तिथि",
-        "value_en": "15 Dec 2026",
-        "value_hi": "15 दिसंबर 2026"
+        "label_en": "Interview Date",
+        "label_hi": "साक्षात्कार तिथि",
+        "value_en": "15 Dec 2026 at 09:00 hrs",
+        "value_hi": "15 दिसंबर 2026 को सुबह 09:00 बजे"
+      },
+      {
+        "label_en": "Venue",
+        "label_hi": "स्थान",
+        "value_en": "Composite Hospital, CRPF, Silchar",
+        "value_hi": "कंपोजिट अस्पताल, सीआरपीएफ, सिलचर"
       },
       {
         "label_en": "Age limit",
         "label_hi": "आयु सीमा",
         "value_en": "Below 70 years as on interview date",
-        "value_hi": "साक्षात्कार तिथि के अनुसार 70 वर्ष से कम"
+        "value_hi": "साक्षात्कार तिथि पर 70 वर्ष से कम"
       },
       {
         "label_en": "Remuneration",
         "label_hi": "वेतन",
         "value_en": "₹85,000 per month",
-        "value_hi": "₹85,000 प्रति माह"
+        "value_hi": "₹85,000 प्रतिमाह"
       }
     ],
     "salary": [
       {
-        "label_en": "Remuneration",
-        "label_hi": "वेतन",
-        "value_en": "₹85,000 per month",
-        "value_hi": "₹85,000 प्रति माह"
+        "label_en": "Monthly Remuneration",
+        "label_hi": "मासिक पारिश्रमिक",
+        "value_en": "₹85,000",
+        "value_hi": "₹85,000"
       }
     ],
     "selection_en": [
@@ -307,8 +318,8 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "CRPF invites eligible candidates for a walk-in-interview for Specialist Medical Officer posts on a contractual basis. Check the details and attend the interview on 15 Dec 2026 with required documents.",
-    "summary_hi": "केंद्रीय रिजर्व पुलिस बल ने संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी पदों के लिए वॉक-इन-इंटरव्यू आमंत्रित किए हैं। विवरण देखें और आवश्यक दस्तावेजों के साथ 15-12-2026 को साक्षात्कार में उपस्थित हों।",
+    "summary_en": "CRPF invites eligible candidates for a walk-in-interview to fill Specialist Medical Officer posts on a contractual basis. Interested candidates should check the interview schedule and attend with original documents and photocopies. The interview is scheduled for 15 Dec 2026.",
+    "summary_hi": "केन्द्रीय रिजर्व पुलिस बल ने संविदा के आधार पर विशेषज्ञ चिकित्सा अधिकारी पदों के लिए वॉक-इन-इंटरव्यू आमंत्रित किया है। योग्य उम्मीदवार साक्षात्कार तिथि पर मूल दस्तावेजों और फोटोकॉपी के साथ उपस्थित हों। साक्षात्कार 15 दिसंबर 2026 को निर्धारित है।",
     "vacancies": [
       {
         "detail_en": "Composite Hospital, CRPF, Silchar",
@@ -339,11 +350,11 @@
     "sha256": "189c4a24bf9e14944fb06de66250eff2748fbd5220dc33628b99143fd9ea27f7",
     "text_kind": "text"
   },
-  "published_at": "2026-12-07T09:01:24Z",
+  "published_at": "2026-12-07T09:18:56Z",
   "qual": [
     "postgraduate"
   ],
-  "slug": "crpf-specialist-medical-officer-walk-in-interview-2026-2-posts",
+  "slug": "crpf-specialist-medical-officer-walk-in-interview-2026",
   "source_id": "crpf-recruitment",
   "status": "approved",
   "title": "2 WALK-IN-INTERVIEW IN CRPF FOR APPOINTMENT OF SPECIALIST MEDICAL OFFICERS 23-Nov-2026 (146 KB)",
