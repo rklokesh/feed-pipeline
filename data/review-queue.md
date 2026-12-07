@@ -1,9 +1,15 @@
-# Review queue — 83 pending
+# Review queue — 89 pending
 
-_Updated 2026-12-07T19:15:01+00:00_
+_Updated 2026-12-07T19:40:47+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | MHA | other | Filling up of Five (05) posts of Laboratory Technician Grade-l in National Fire Service Co | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVACANCIES_01122026.pdf) |
+| 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/CEPIvacancy2_07122026.pdf) |
+| 2026-12-07 | MHA | other | Filling up of one post of Chief Instructor in National Fire Service College, Nagpur under  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVac_03122026.pdf) |
+| 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division clerk (UDC) on a deputation basis in the o | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/CEPIvacancy1_07122026.pdf) |
+| 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesenmyPro_03122026.PDF) |
+| 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Vacancy_03122026.PDF) |
 | 2026-12-07 | CISF | syllabus | Announcement of tentative date to conduct Written Examination through Computer Based Exami | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=EVeRpdnpS3e2uH6c6wrgbIIfG3Jt2GpJZjaXoufDp4i1d_pP2N-3iQO0WTfinhBmPYiuRBcSbBs7PogNYhBM_Q) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (377 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf) |
 | 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F41D3C2ADD08477CB9917B6A29C97BA5.pdf) |
