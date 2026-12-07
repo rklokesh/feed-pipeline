@@ -1,21 +1,13 @@
-# Review queue — 157 pending
+# Review queue — 149 pending
 
-_Updated 2026-12-07T09:29:06+00:00_
+_Updated 2026-12-07T09:59:17+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Continuing Airwor | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_CAM_07_12_2026.pdf) |
+| 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | HPSC | info | Announcement dated 27.11.2026 regarding Inspection of Answer Booklet of the Subject Knowle | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Inspection_SKT_ADA_27_11_2026.pdf) |
-| 2026-12-07 | ESIC | result | 10 ESIC Medical College & Hospital Naroda-Bapunagar, Ahmedabad RESULT OF INTERVIEW FOR THE | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_INTERVIEW_FOR_THE_POSTS_OF_FACULTY_AND_SENIOR_RESIDENT_SR_HELD_ON_26_amp_27_NOVEMBER_2026_1796296621.pdf) |
-| 2026-12-07 | MPPSC | syllabus | Exam Plan and Syllabus - State Service Examination 2027, Dated 26/11/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Exam_Plan_and_Syllabus_State_Service_Examination_2027_Dated_26_11_2026.pdf) |
-| 2026-12-07 | MHA | other | Filling up of one (01) post of Inspector on a deputation basis in the Office of the Custod | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesA_25112026.pdf) |
-| 2026-12-07 | ESIC | result | 7 ESIC MCH Faridabad Result are the details of candidates selected for the post Of Senior  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_are_the_details_of_candidates_selected_for_the_post_Of_Senior_Resident_the_interview_held_on_27_11_2026_1796371067.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611261020877379.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/65CFDC57F0CE42AC96CA8608816D2C3C.pdf) |
-| 2026-12-07 | DSSSB | result | Result Notice No. 1674 :- Post Name - Head Librarian under Post Code 39/25 in Urdu Academy | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1674_0001.pdf) |
-| 2026-12-07 | RRB | notification | RRB CEN 06/2026: Notice regarding Tentative CBT-1 Exam dates under CEN-06 2026 (NTPC Gradu | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments) |
 | 2026-12-07 | UP Police | other | आरक्षी नागरिक पुलिस, आरक्षी सशस्त्र पुलिस एवं आरक्षी पी०ए०सी० से आरक्षी चालक के पद पर चयन  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/MT_notice_website600048d1-6b7c-4f10-9fe5-d9c0f2dd0169.pdf) |
 | 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1309377160.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/60825A5039AC4D68A9F9FC2A5E8C3928.pdf) |
