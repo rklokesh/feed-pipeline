@@ -1,6 +1,6 @@
-# Review queue — 107 pending
+# Review queue — 89 pending
 
-_Updated 2026-12-07T15:41:50+00:00_
+_Updated 2026-12-07T16:11:34+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,26 +9,8 @@ _Updated 2026-12-07T15:41:50+00:00_
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
-| 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Continuing Airwor | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_CAM_07_12_2026.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | DSSSB | result | Result Notice No. 1675 Post Name:- PGT Agriculture Male under Post Code 10/25 in DOE. Date | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1675_0001.pdf) |
-| 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120414.pdf) |
-| 2026-12-07 | JKSSB | notification | 12 of 2026 -- (02/12/2026) | 2027-02-17 | — | — | 500, 600 | [open](https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A619D1427DE147FEB840A3E4F4E5D307.pdf) |
-| 2026-12-07 | MPPSC | answer_key | Provisional Answer Key - Assistant Director Farmer Welfare and Agriculture Development Dep | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Prov_Ans_Key_AD_Farmer_Welfare_Agri_Dev_Dept__Field_Ext_Exam_2025_26_11_2026.pdf) |
-| 2026-12-07 | DSSSB | result | RESULT NOTICE No: 390 For Post code: 05/25, PGT (English) Male in Directorate of Education | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_390.pdf) |
-| 2026-12-07 | MPPSC | other | आंतरिक लेखा परीक्षण अधिकारी - 2026 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने के उपरांत प्राप | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Candidature_Rejection_Internal_Accounts_Examiner_Officer_Exam_2026_Dated_27_11_20261.pdf) |
-| 2026-12-07 | UKPSC | result | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1620067176.pdf) |
-| 2026-12-07 | PPSC | other | PUBLIC NOTICE AND ANNEXURE-A FOR SCRUTINY REGARDING PROVISIONALLY SHORTLISTED CANDIDATES F | — | — | — | — | [open](https://ppsc.gov.in/index.aspx?page=2810&tabid=10&tablinkid=6849) |
-| 2026-12-07 | CRPF | notification | 1 WINDOW ADVERTISEMENT WALK-IN-INTERVIEW IN CRPF 30-Nov-2026 (233 KB) | — | 19 (AI) | None–70 (AI) | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/WINDOW_ADVERTISEMENT_WALK_IN_INTERVIEW_IN_CRPF_339112026-463.pdf) |
-| 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ANNEXTURE_FOR_PTS_FTS_SR_1796617968.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/08D625EDC970456683B6D08FA8C9357B.pdf) |
-| 2026-12-07 | RRB | notification | RRB CEN 06/2026: Notice on Application Status CEN-06-2026 | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1795638880094Notice_on_Application_Status_CEN-06-2026.pdf/examsDocuments) |
-| 2026-12-07 | Supreme Court of India | admit_card | Link to download Admit Card for Objective Type Test (Multiple Choice Questions) for the po | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120245.pdf) |
-| 2026-12-07 | MPPSC | other | ग्रंथपाल परीक्षा - 2024 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने संबंधी सूचना, दिनांक 01/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Candidature_Rejection_Librarian_Exam_2024_Dated_01_12_2026.pdf) |
-| 2026-12-07 | RSSB Rajasthan | notification | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : Last Chance of Editing | 2026-07-23 (AI) | — | — | female 300, general 300, obc 300, pwd 300, sc_st 300 (AI) | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796439420.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D944876E38874BC78CBA01BCB00641C6.pdf) |
 | 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-11-परीक्षा / 2024, स्वास्थ्य कार्यकर्ता (महिला) मुख्य परीक्षा (प... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCRFqJkrftU+5wynnNv24dkbIDwh3zkJsj4=) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/7C7BCD5EDE3743C4A893094850C8F563.pdf) |
