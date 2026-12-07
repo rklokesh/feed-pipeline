@@ -42,12 +42,12 @@
   "org": "DSSSB",
   "page": {
     "after_en": [
-      "Document verification through e-dossier submission",
-      "Final selection and appointment by the department"
+      "Document verification through e-dossier scrutiny",
+      "Final selection and appointment by the user department"
     ],
     "after_hi": [
-      "ई-ड dossier जमा करने के माध्यम से दस्तावेज सत्यापन",
-      "विभाग द्वारा अंतिम चयन और नियुक्ति"
+      "ई-ड dossier संवीक्षा के माध्यम से दस्तावेज़ सत्यापन",
+      "उपयोगकर्ता विभाग द्वारा अंतिम चयन और नियुक्ति"
     ],
     "age": [],
     "apply_start": null,
@@ -55,67 +55,65 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify your roll number in the qualified candidates list",
-      "Keep all educational and category documents ready",
-      "Upload e-dossier on the OARS portal between 01 Dec 2026 and 15 Dec 2026"
+      "Check your qualification status on the OARS portal",
+      "Keep all scanned educational and category certificates ready",
+      "Upload e-dossier documents between 01.12.2026 and 15.12.2026"
     ],
     "checklist_hi": [
-      "योग्य उम्मीदवारों की सूची में अपने रोल नंबर की जांच करें",
-      "सभी शैक्षणिक और श्रेणी दस्तावेजों को तैयार रखें",
-      "01 दिसं 2026 से 15 दिसं 2026 के बीच ओएआरएस पोर्टल पर ई-ड dossier अपलोड करें"
+      "OARS पोर्टल पर अपनी योग्यता स्थिति की जाँच करें",
+      "सभी स्कैन किए गए शैक्षणिक और श्रेणी प्रमाण पत्र तैयार रखें",
+      "01.12.2026 से 15.12.2026 के बीच ई-ड dossier दस्तावेज़ अपलोड करें"
     ],
     "conducted_by_en": "Delhi Subordinate Services Selection Board (DSSSB)",
     "conducted_by_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)",
     "dates": [
       {
-        "label_en": "Skill Test Date",
+        "label_en": "Skill test date",
         "label_hi": "कौशल परीक्षा तिथि",
         "value_en": "25 Jul 2026",
-        "value_hi": "25 जुल 2026"
+        "value_hi": "25 जुलाई 2026"
       },
       {
-        "label_en": "E-Dossier Upload Start Date",
-        "label_hi": "ई-ड dossier अपलोड शुरू होने की तिथि",
+        "label_en": "E-dossier submission start date",
+        "label_hi": "ई-ड dossier जमा करने की प्रारंभिक तिथि",
         "value_en": "01 Dec 2026",
-        "value_hi": "01 दिसं 2026"
+        "value_hi": "01 दिसंबर 2026"
       },
       {
-        "label_en": "E-Dossier Upload Last Date",
-        "label_hi": "ई-ड dossier अपलोड अंतिम तिथि",
+        "label_en": "E-dossier submission last date",
+        "label_hi": "ई-ड dossier जमा करने की अंतिम तिथि",
         "value_en": "15 Dec 2026",
-        "value_hi": "15 दिसं 2026"
+        "value_hi": "15 दिसंबर 2026"
       }
     ],
     "documents_en": [
-      "Educational qualification certificates and marksheets",
-      "Degree / Provisional certificate",
-      "Category certificate (if applicable)",
+      "Educational qualification certificates and mark sheets",
+      "Category/Caste certificate (if applicable)",
       "Disability certificate (if applicable)",
-      "Proof of Government Servant / Ex-Servicemen (if applicable)",
-      "First and last page of Admit Card duly signed by the invigilator at the exam centre"
+      "Proof of Govt. Servant/Ex-Servicemen",
+      "First page of admit card duly signed by the invigilator at the examination centre"
     ],
     "documents_hi": [
       "शैक्षणिक योग्यता प्रमाण पत्र और अंक पत्र",
-      "डिग्री / प्रोविजनल प्रमाण पत्र",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "श्रेणी/जाति प्रमाण पत्र (यदि लागू हो)",
       "विकलांगता प्रमाण पत्र (यदि लागू हो)",
-      "सरकारी सेवक / भूतपूर्व सैनिक का प्रमाण (यदि लागू हो)",
-      "परीक्षा केंद्र पर कक्ष निरीक्षक द्वारा विधिवत हस्ताक्षरित प्रवेश पत्र का पहला और अंतिम पृष्ठ"
+      "सरकारी सेवक/भूतपूर्व सैनिक का प्रमाण",
+      "परीक्षा केंद्र पर वीक्षक द्वारा विधिवत हस्ताक्षरित प्रवेश पत्र का पहला पृष्ठ"
     ],
     "eligibility": [
       {
-        "label_en": "Cutoff Date for Eligibility",
+        "label_en": "Cutoff date for eligibility",
         "label_hi": "पात्रता के लिए कटऑफ तिथि",
         "value_en": "17 Apr 2024",
-        "value_hi": "17 अप्रै 2024"
+        "value_hi": "17 अप्रैल 2024"
       }
     ],
     "exam_date": "2026-07-25",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the declaration of results for the skill test conducted for the Personal Assistant post in DSIIDC under advertisement number A5124, listing candidates shortlisted for e-dossier submission.",
-        "a_hi": "यह विज्ञापन संख्या A5124 के तहत DSIIDC में व्यक्तिगत सहायक पद के लिए आयोजित कौशल परीक्षा के परिणामों की घोषणा है, जिसमें ई-ड dossier जमा करने के लिए शॉर्टलिस्ट किए गए उम्मीदवारों की सूची दी गई है।",
+        "a_en": "It is the declaration of results for the skill test (shorthand test) conducted for the Personal Assistant recruitment under DSIIDC by DSSSB, along with the list of candidates shortlisted for e-dossier uploading.",
+        "a_hi": "यह DSSSB द्वारा DSIIDC के तहत व्यक्तिगत सहायक भर्ती के लिए आयोजित कौशल परीक्षा (शॉर्टहैंड परीक्षा) के परिणामों की घोषणा है, साथ ही ई-ड dossier अपलोड करने के लिए शॉर्टलिस्ट किए गए उम्मीदवारों की सूची भी है।",
         "q_en": "What is DSSSB Personal Assistant Post Code 66/24 Result?",
         "q_hi": "DSSSB व्यक्तिगत सहायक पोस्ट कोड 66/24 परिणाम क्या है?"
       }
@@ -123,22 +121,28 @@
     "extra": [],
     "faq": [
       {
-        "a_en": "The e-dossier link is active from 01 December 2026 to 15 December 2026.",
-        "a_hi": "ई-ड dossier लिंक 01 दिसंबर 2026 से 15 दिसंबर 2026 तक सक्रिय है।",
-        "q_en": "What are the e-dossier upload dates for DSSSB Personal Assistant Post Code 66/24?",
-        "q_hi": "DSSSB व्यक्तिगत सहायक पोस्ट कोड 66/24 के लिए ई-ड dossier अपलोड करने की तिथियां क्या हैं?"
+        "a_en": "The skill test for Personal Assistant Post Code 66/24 was held on 25.07.2026.",
+        "a_hi": "व्यक्तिगत सहायक पोस्ट कोड 66/24 के लिए कौशल परीक्षा 25.07.2026 को आयोजित की गई थी।",
+        "q_en": "When was the DSSSB Personal Assistant skill test held?",
+        "q_hi": "DSSSB व्यक्तिगत सहायक कौशल परीक्षा कब आयोजित की गई थी?"
       },
       {
-        "a_en": "Candidates can view their marks by logging into their account on the OARS module at www.dsssbonline.nic.in.",
-        "a_hi": "उम्मीदवार www.dsssbonline.nic.in पर OARS मॉड्यूल पर अपने खाते में लॉगिन करके अपने अंक देख सकते हैं।",
-        "q_en": "Where can I check my marks for the DSSSB Personal Assistant written exam?",
-        "q_hi": "मैं DSSSB व्यक्तिगत सहायक लिखित परीक्षा के अपने अंक कहां देख सकता हूं?"
+        "a_en": "The e-dossier link will be active from 01.12.2026 to 15.12.2026.",
+        "a_hi": "ई-ड dossier लिंक 01.12.2026 से 15.12.2026 तक सक्रिय रहेगा।",
+        "q_en": "What are the dates for uploading the e-dossier?",
+        "q_hi": "ई-ड dossier अपलोड करने की तिथियां क्या हैं?"
       },
       {
-        "a_en": "A total of 09 candidates have qualified the skill test (shorthand test).",
-        "a_hi": "कुल 09 उम्मीदवारों ने कौशल परीक्षा (शॉर्टहैंड परीक्षा) उत्तीर्ण की है।",
-        "q_en": "How many candidates qualified the skill test for Post Code 66/24?",
-        "q_hi": "पोस्ट कोड 66/24 के लिए कौशल परीक्षा कितने उम्मीदवारों ने उत्तीर्ण की है?"
+        "a_en": "Candidates can view their marks by logging into their account on the OARS module of the Board's website at dsssbonline.nic.in.",
+        "a_hi": "उम्मीदवार बोर्ड की वेबसाइट dsssbonline.nic.in पर OARS मॉड्यूल पर अपने खाते में लॉगिन करके अपने अंक देख सकते हैं।",
+        "q_en": "How can I check my marks for DSSSB Personal Assistant Post Code 66/24?",
+        "q_hi": "मैं DSSSB व्यक्तिगत सहायक पोस्ट कोड 66/24 के लिए अपने अंक कैसे देख सकता हूँ?"
+      },
+      {
+        "a_en": "A total of 09 candidates qualified the skill test for the Personal Assistant post under Post Code 66/24.",
+        "a_hi": "पोस्ट कोड 66/24 के तहत व्यक्तिगत सहायक पद के लिए कुल 09 उम्मीदवारों ने कौशल परीक्षा उत्तीर्ण की।",
+        "q_en": "How many candidates qualified the skill test?",
+        "q_hi": "कितने उम्मीदवारों ने कौशल परीक्षा उत्तीर्ण की?"
       }
     ],
     "fees": [],
@@ -146,32 +150,32 @@
     "h1_hi": "DSSSB व्यक्तिगत सहायक रिज़ल्ट 2026 – पोस्ट कोड 66/24 कौशल परीक्षा सूची",
     "hindi_notice_url": null,
     "how_en": [
-      "Log in to your account on the DSSSB OARS module website at www.dsssbonline.nic.in.",
-      "Check your marks and result status for Post Code 66/24.",
-      "If shortlisted, navigate to the e-dossier module in your OARS account.",
-      "Upload all required educational certificates, marksheets, category certificates, and admit card copy within the given timeline."
+      "Visit the official DSSSB OARS portal at dsssbonline.nic.in.",
+      "Log in using your credentials to check your marks and qualification status.",
+      "If shortlisted, navigate to the e-dossier module in your account.",
+      "Upload all requisite and applicable documents within the stipulated time period (01.12.2026 to 15.12.2026)."
     ],
     "how_hi": [
-      "www.dsssbonline.nic.in पर डीएसएसएसबी ओएआरएस मॉड्यूल वेबसाइट पर अपने खाते में लॉगिन करें।",
-      "पोस्ट कोड 66/24 के लिए अपने अंक और परिणाम की स्थिति की जांच करें।",
-      "यदि शॉर्टलिस्ट किया गया है, तो अपने ओएआरएस खाते में ई-ड dossier मॉड्यूल पर जाएं।",
-      "निर्धारित समय सीमा के भीतर सभी आवश्यक शैक्षणिक प्रमाण पत्र, अंक पत्र, श्रेणी प्रमाण पत्र और प्रवेश पत्र की प्रति अपलोड करें।"
+      "आधिकारिक DSSSB OARS पोर्टल dsssbonline.nic.in पर जाएं।",
+      "अपने अंक और योग्यता स्थिति की जांच करने के लिए अपने क्रेडेंशियल्स का उपयोग करके लॉगिन करें।",
+      "यदि शॉर्टलिस्ट किया गया है, तो अपने खाते में ई-ड dossier मॉड्यूल पर जाएं।",
+      "निर्धारित समय अवधि (01.12.2026 से 15.12.2026) के भीतर सभी आवश्यक और लागू दस्तावेज़ अपलोड करें।"
     ],
-    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released the result for the skill test (shorthand test) held on 25 July 2026 for the post of Personal Assistant under Post Code 66/24 in Delhi State Industrial and Infrastructure Development Corporation Ltd. (DSIIDC). Candidates who appeared in the online written examination and qualified the skill test can now check their results. Shortlisted candidates are required to upload their e-dossiers along with necessary documents through the OARS module within the specified window from 01 December 2026 to 15 December 2026.",
-    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने दिल्ली स्टेट इंडस्ट्रियल एंड इंफ्रास्ट्रक्चर डेवलपमेंट कॉरपोरेशन लिमिटेड (DSIIDC) के अंतर्गत पोस्ट कोड 66/24 के व्यक्तिगत सहायक पद के लिए 25 जुलाई 2026 को आयोजित कौशल परीक्षा (शॉर्टहैंड परीक्षा) का परिणाम जारी कर दिया है। ऑनलाइन लिखित परीक्षा में उपस्थित होने वाले और कौशल परीक्षा उत्तीर्ण करने वाले उम्मीदवार अब अपना परिणाम देख सकते हैं। शॉर्टलिस्ट किए गए उम्मीदवारों को 01 दिसंबर 2026 से 15 दिसंबर 2026 तक की निर्धारित अवधि के भीतर OARS मॉड्यूल के माध्यम से आवश्यक दस्तावेजों के साथ अपने ई-ड dossier अपलोड करने होंगे।",
+    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released the result for the skill test held on 25.07.2026 for the post of Personal Assistant under Post Code 66/24 in Delhi State Industrial and Infrastructure Development Corporation Ltd. (DSIIDC). Candidates who appeared for the skill test can check their results and shortlisted status. The e-dossier link for shortlisted candidates will remain active from 01.12.2026 to 15.12.2026.",
+    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने दिल्ली स्टेट इंडस्ट्रियल एंड इंफ्रास्ट्रक्चर डेवलपमेंट कॉरपोरेशन लिमिटेड (DSIIDC) के तहत पोस्ट कोड 66/24 के अंतर्गत व्यक्तिगत सहायक पद के लिए 25.07.2026 को आयोजित कौशल परीक्षा का परिणाम जारी कर दिया है। कौशल परीक्षा में शामिल होने वाले उम्मीदवार अपना परिणाम और शॉर्टलिस्ट की गई स्थिति देख सकते हैं। शॉर्टलिस्ट किए गए उम्मीदवारों के लिए ई-ड dossier लिंक 01.12.2026 से 15.12.2026 तक सक्रिय रहेगा।",
     "last_date": null,
     "mistakes_en": [
-      "Do not miss the e-dossier upload deadline of 15 Dec 2026, as no extension or second opportunity will be given.",
-      "Ensure all uploaded documents are clear and valid as per the cutoff date."
+      "Failing to upload the e-dossier within the specified timeline (01.12.2026 to 15.12.2026) will result in cancellation of candidature.",
+      "Not reporting technical glitches in the OARS module within the 48-hour window after the expiry of the e-dossier submission period."
     ],
     "mistakes_hi": [
-      "15 दिसं 2026 की ई-ड dossier अपलोड करने की समय सीमा न चूकें, क्योंकि कोई विस्तार या दूसरा अवसर नहीं दिया जाएगा।",
-      "सुनिश्चित करें कि कटऑफ तिथि के अनुसार सभी अपलोड किए गए दस्तावेज स्पष्ट और वैध हैं।"
+      "निर्दिष्ट समय सीमा (01.12.2026 से 15.12.2026) के भीतर ई-ड dossier अपलोड करने में विफल रहने पर उम्मीदवारी रद्द कर दी जाएगी।",
+      "ई-ड dossier जमा करने की अवधि समाप्त होने के बाद 48 घंटे की खिड़की के भीतर OARS मॉड्यूल में तकनीकी खराबी की रिपोर्ट न करना।"
     ],
     "not_en": [],
     "not_hi": [],
     "notice_date": "2026-11-26",
-    "official_site": "https://dsssb.delhi.gov.in/",
+    "official_site": "https://dsssb.delhi.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
@@ -189,7 +193,7 @@
       },
       {
         "label_en": "Total Vacancies",
-        "label_hi": "कुल रिक्तियां",
+        "label_hi": "कुल वैकेंसी",
         "value_en": "4",
         "value_hi": "4"
       },
@@ -197,53 +201,53 @@
         "label_en": "Skill Test Date",
         "label_hi": "कौशल परीक्षा तिथि",
         "value_en": "25 Jul 2026",
-        "value_hi": "25 जुल 2026"
+        "value_hi": "25 जुलाई 2026"
       },
       {
         "label_en": "E-Dossier Upload Dates",
         "label_hi": "ई-ड dossier अपलोड तिथियां",
         "value_en": "01 Dec 2026 to 15 Dec 2026",
-        "value_hi": "01 दिसं 2026 से 15 दिसं 2026"
+        "value_hi": "01 दिसंबर 2026 से 15 दिसंबर 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Tier-I Written Examination",
+      "Tier-I online written examination",
       "Skill Test (Shorthand Test)",
-      "E-Dossier Upload & Document Verification"
+      "E-dossier uploading and document verification"
     ],
     "selection_hi": [
-      "टीयर-I लिखित परीक्षा",
+      "टियर-I ऑनलाइन लिखित परीक्षा",
       "कौशल परीक्षा (शॉर्टहैंड परीक्षा)",
-      "ई-ड dossier अपलोड और दस्तावेज सत्यापन"
+      "ई-ड dossier अपलोड और दस्तावेज़ सत्यापन"
     ],
     "share_card": {
-      "headline_en": "Skill Test Result 2026",
-      "headline_hi": "कौशल परीक्षा परिणाम 2026",
+      "headline_en": "Skill Test Result Out",
+      "headline_hi": "कौशल परीक्षा परिणाम जारी",
       "kind": "result",
       "line_en": "Personal Assistant Post 66/24",
-      "line_hi": "व्यक्तिगत सहायक पद 66/24",
+      "line_hi": "व्यक्तिगत सहायक पोस्ट 66/24",
       "posts": 4
     },
     "status_en": "Skill test result declared and e-dossier dates announced",
     "status_hi": "कौशल परीक्षा परिणाम घोषित और ई-ड dossier तिथियां घोषित",
-    "summary_en": "Delhi Subordinate Services Selection Board has declared the skill test result and e-dossier upload dates for Personal Assistant under Post Code 66/24. Shortlisted candidates must upload their e-dossiers from 01 Dec 2026 to 15 Dec 2026.",
-    "summary_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड ने पोस्ट कोड 66/24 के तहत व्यक्तिगत सहायक के लिए कौशल परीक्षा परिणाम और ई-ड dossier अपलोड करने की तिथियां घोषित कर दी हैं। शॉर्टलिस्ट किए गए उम्मीदवार 01 दिसं 2026 से 15 दिसं 2026 तक ई-ड dossier अपलोड कर सकते हैं।",
+    "summary_en": "DSSSB has declared the result of the skill test and announced e-dossier uploading dates for the Personal Assistant post code 66/24. Shortlisted candidates must upload their e-dossier from 01.12.2026 to 15.12.2026.",
+    "summary_hi": "DSSSB ने व्यक्तिगत सहायक पोस्ट कोड 66/24 के कौशल परीक्षा का परिणाम घोषित कर दिया है और ई-ड dossier अपलोड करने की तिथियों की घोषणा की है। शॉर्टलिस्ट किए गए उम्मीदवार 01.12.2026 से 15.12.2026 तक अपना ई-ड dossier अपलोड कर सकते हैं।",
     "vacancies": [
       {
         "detail_en": "UR 3, OBC 1, EWS 0, SC 0, ST 0",
         "detail_hi": "सामान्य 3, अन्य पिछड़ा वर्ग 1, ईडब्ल्यूएस 0, एससी 0, एसटी 0",
-        "post_en": "Personal Assistant",
-        "post_hi": "व्यक्तिगत सहायक",
+        "post_en": "Personal Assistant (Post Code 66/24)",
+        "post_hi": "व्यक्तिगत सहायक (पोस्ट कोड 66/24)",
         "total": "4"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the DSSSB Personal Assistant Post Code 66/24 skill test"
+      "Candidates who appeared for the Personal Assistant Post Code 66/24 skill test"
     ],
     "who_hi": [
-      "वे उम्मीदवार जो डीएसएसएसबी व्यक्तिगत सहायक पोस्ट कोड 66/24 कौशल परीक्षा के लिए उपस्थित हुए थे"
+      "वे उम्मीदवार जो व्यक्तिगत सहायक पोस्ट कोड 66/24 कौशल परीक्षा में शामिल हुए थे"
     ]
   },
   "pdf": {
@@ -253,10 +257,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-07T11:08:49Z",
-  "qual": [
-    "12th"
-  ],
-  "rewrite": true,
   "slug": "dsssb-personal-assistant-result-2026-post-code-66-24-skill-test",
   "source_id": "dsssb-home",
   "status": "approved",

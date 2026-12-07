@@ -65,35 +65,37 @@
   "org": "WBPSC",
   "page": {
     "after_en": [
-      "Candidates qualifying the preliminary exam will appear for the main examination, followed by a personality test for final selection."
+      "Candidates who clear the preliminary examination will be called for the main examination",
+      "Candidates qualifying the main examination will appear for the personality test followed by document verification and final appointment"
     ],
     "after_hi": [
-      "प्रारंभिक परीक्षा उत्तीर्ण करने वाले उम्मीदवार मुख्य परीक्षा में शामिल होंगे, जिसके बाद अंतिम चयन के लिए व्यक्तित्व परीक्षण होगा।"
+      "प्रारंभिक परीक्षा पास करने वाले उम्मीदवारों को मुख्य परीक्षा के लिए बुलाया जाएगा",
+      "मुख्य परीक्षा उत्तीर्ण करने वाले उम्मीदवार दस्तावेज़ सत्यापन और अंतिम नियुक्ति के बाद व्यक्तित्व परीक्षण के लिए उपस्थित होंगे"
     ],
     "age": [
       {
         "label_en": "Maximum age",
         "label_hi": "अधिकतम आयु",
-        "value_en": "41 years",
-        "value_hi": "41 वर्ष"
-      },
-      {
-        "label_en": "As on date",
-        "label_hi": "इस तिथि के अनुसार",
-        "value_en": "01.01.2023",
-        "value_hi": "01.01.2023"
+        "value_en": "41 years as on 01.01.2023",
+        "value_hi": "01.01.2023 के अनुसार 41 वर्ष"
       },
       {
         "label_en": "SC/ST relaxation",
         "label_hi": "एससी/एसटी छूट",
-        "value_en": "5 years (West Bengal candidates only)",
-        "value_hi": "5 वर्ष (केवल पश्चिम बंगाल के उम्मीदवार)"
+        "value_en": "5 years (for West Bengal candidates only)",
+        "value_hi": "5 वर्ष (केवल पश्चिम बंगाल के उम्मीदवारों के लिए)"
       },
       {
         "label_en": "OBC relaxation",
         "label_hi": "अन्य पिछड़ा वर्ग छूट",
-        "value_en": "3 years (West Bengal candidates only)",
-        "value_hi": "3 वर्ष (केवल पश्चिम बंगाल के उम्मीदवार)"
+        "value_en": "3 years (for West Bengal candidates only)",
+        "value_hi": "3 वर्ष (केवल पश्चिम बंगाल के उम्मीदवारों के लिए)"
+      },
+      {
+        "label_en": "PwBD relaxation",
+        "label_hi": "दिव्यांग छूट",
+        "value_en": "Up to 45 years",
+        "value_hi": "45 वर्ष तक"
       }
     ],
     "apply_start": "2026-12-02",
@@ -101,18 +103,24 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify age and educational qualifications",
-      "Keep scanned photo and signature ready",
-      "Ensure valid ID proof details are correct"
+      "Verify essential educational qualifications before applying",
+      "Keep scanned copies of photograph, signature, and required certificates ready",
+      "Check details carefully before submitting the online form"
     ],
     "checklist_hi": [
-      "आयु और शैक्षणिक योग्यता सत्यापित करें",
-      "स्कैन की गई फोटो और हस्ताक्षर तैयार रखें",
-      "सुनिश्चित करें कि वैध आईडी प्रमाण विवरण सही हैं"
+      "आवेदन करने से पहले आवश्यक शैक्षणिक योग्यता की जांच करें",
+      "फोटो, हस्ताक्षर और आवश्यक प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें",
+      "ऑनलाइन फॉर्म जमा करने से पहले विवरण की सावधानीपूर्वक जांच करें"
     ],
     "conducted_by_en": "Public Service Commission, West Bengal (WBPSC)",
-    "conducted_by_hi": "लोक सेवा आयोग, पश्चिम बंगाल (पीडब्ल्यूबीपीएससी)",
+    "conducted_by_hi": "लोक सेवा आयोग, पश्चिम बंगाल",
     "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "23 Dec 2023",
+        "value_hi": "23 दिसं 2023"
+      },
       {
         "label_en": "Online application starts",
         "label_hi": "ऑनलाइन आवेदन शुरू",
@@ -128,43 +136,37 @@
     ],
     "documents_en": [
       "Madhyamik or equivalent certificate for Date of Birth",
-      "Educational qualification certificates",
-      "Category certificate (SC/ST/OBC/EWS) if applicable",
-      "Photo ID proof"
+      "Bachelor's degree or professional qualification certificates",
+      "Category certificate (SC/ST/OBC/EWS/PwBD) from competent authority of West Bengal if claiming reservation",
+      "Valid Photo ID Card (Madhyamik certificate, Passport, PAN Card, Voter ID, Driving Licence, or Central/State ID)"
     ],
     "documents_hi": [
       "जन्म तिथि के लिए माध्यमिक या समकक्ष प्रमाण पत्र",
-      "शैक्षणिक योग्यता प्रमाण पत्र",
-      "श्रेणी प्रमाण पत्र (एससी/एसटी/ओबीसी/ईडब्ल्यूएस) यदि लागू हो",
-      "फोटो आईडी प्रमाण"
+      "स्नातक या पेशेवर योग्यता प्रमाण पत्र",
+      "यदि आरक्षण का दावा कर रहे हैं तो पश्चिम बंगाल के सक्षम प्राधिकारी से श्रेणी प्रमाण पत्र (एससी/एसटी/ओबीसी/ईडब्ल्यूएस/दिव्यांग)",
+      "वैध फोटो पहचान पत्र (माध्यमिक प्रमाण पत्र, पासपोर्ट, पैन कार्ड, मतदाता पहचान पत्र, ड्राइविंग लाइसेंस, या केंद्रीय/राज्य आईडी)"
     ],
     "eligibility": [
       {
         "label_en": "Education",
         "label_hi": "शिक्षा",
-        "value_en": "Bachelor’s degree in Commerce from a recognized University OR Member of ICAI / ICMAI OR MBA/PGDM (Finance) 2-year full time regular course.",
-        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से वाणिज्य में स्नातक या आईसीएआई / आईसीएएमआई के सदस्य या एमबीए/पीजीडीएम (वित्त) 2-वर्षीय नियमित पाठ्यक्रम।"
+        "value_en": "Bachelor's degree in Commerce from a recognized University, or Member of ICAI, or Member of ICSI/Cost Accountants of India, or MBA/PGDM (Finance) or equivalent Post Graduation Degree in Finance under 2 years full time regular course approved by AICTE.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से वाणिज्य में स्नातक, या आईसीएआई के सदस्य, या कॉस्ट अकाउंटेंट्स ऑफ इंडिया के सदस्य, या अखिल भारतीय तकनीकी शिक्षा परिषद द्वारा अनुमोदित 2 वर्ष का पूर्णकालिक नियमित पाठ्यक्रम वित्त में एमबीए/पीजीडीएम।"
       },
       {
         "label_en": "Language",
         "label_hi": "भाषा",
-        "value_en": "Ability to read, write and speak in Bengali (Not required for Nepali mother tongue candidates).",
-        "value_hi": "बंगाली पढ़ने, लिखने और बोलने की क्षमता (नेपाली मातृभाषा वाले उम्मीदवारों के लिए आवश्यक नहीं)।"
-      },
-      {
-        "label_en": "Nationality",
-        "label_hi": "राष्ट्रीयता",
-        "value_en": "Citizen of India",
-        "value_hi": "भारत का नागरिक"
+        "value_en": "Ability to read, write and speak in Bengali (Not required for those candidates whose mother tongue is Nepali).",
+        "value_hi": "बंगाली पढ़ने, लिखने और बोलने की क्षमता (उन उम्मीदवारों के लिए आवश्यक नहीं जिनकी मातृभाषा नेपाली है)।"
       }
     ],
     "exam_date": "2027-02-01",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a competitive exam conducted by the Public Service Commission, West Bengal to recruit officers for the West Bengal Audit and Accounts Service under the Finance Department.",
-        "a_hi": "यह वित्त विभाग के तहत पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस के लिए अधिकारियों की भर्ती हेतु लोक सेवा आयोग, पश्चिम बंगाल द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
-        "q_en": "What is the WB Audit and Accounts Service Examination?",
+        "a_en": "It is a competitive recruitment examination conducted by the Public Service Commission, West Bengal, to select officers for the West Bengal Audit and Accounts Service under the Finance Department.",
+        "a_hi": "यह वित्त विभाग के तहत पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस के लिए अधिकारियों का चयन करने के लिए लोक सेवा आयोग, पश्चिम बंगाल द्वारा आयोजित एक प्रतियोगी भर्ती परीक्षा है।",
+        "q_en": "What is the West Bengal Audit and Accounts Service Examination?",
         "q_hi": "पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस परीक्षा क्या है?"
       }
     ],
@@ -172,34 +174,52 @@
       {
         "label_en": "Pay Scale",
         "label_hi": "वेतनमान",
-        "value_en": "Level 16, Rs. 56,100 - 1,44,300 (WBS ROPA Rules, 2019)",
-        "value_hi": "लेवल 16, ₹ 56,100 - 1,44,300"
+        "value_en": "Level 16, ₹56,100–1,44,300 as per WBS (ROPA) Rules, 2019",
+        "value_hi": "स्तर 16, पश्चिम बंगाल (रोपा) नियम, 2019 के अनुसार ₹56,100–1,44,300"
+      },
+      {
+        "label_en": "Preliminary Exam Centres",
+        "label_hi": "प्रारंभिक परीक्षा केंद्र",
+        "value_en": "Kolkata and Darjeeling",
+        "value_hi": "कोलकाता और दार्जिलिंग"
       }
     ],
     "faq": [
       {
-        "a_en": "There are a total of 20 vacancies announced.",
+        "a_en": "A total of 20 vacancies have been announced.",
         "a_hi": "कुल 20 रिक्तियों की घोषणा की गई है।",
-        "q_en": "What is the total number of vacancies for WB Audit and Accounts Service 2023?",
-        "q_hi": "पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस 2023 के लिए कुल रिक्तियां कितनी हैं?"
+        "q_en": "How many total vacancies are announced for WBPSC Audit and Accounts Service 2023?",
+        "q_hi": "पीडब्ल्यूबीपीएससी ऑडिट एंड अकाउंट्स सर्विस 2023 के लिए कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
-        "a_en": "Candidates must have a Bachelor’s degree in Commerce, or be a member of ICAI/ICMAI, or hold an MBA/PGDM (Finance) degree.",
-        "a_hi": "उम्मीदवार के पास वाणिज्य में स्नातक की डिग्री होनी चाहिए, या आईसीएआई/आईसीएएमआई का सदस्य होना चाहिए, या एमबीए/पीजीडीएम (वित्त) की डिग्री होनी चाहिए।",
+        "a_en": "All eligible candidates are exempted from paying examination fees as per government order.",
+        "a_hi": "सरकारी आदेश के अनुसार सभी योग्य उम्मीदवारों को परीक्षा शुल्क से छूट दी गई है।",
+        "q_en": "What is the application fee for WBPSC Audit and Accounts Service Recruitment?",
+        "q_hi": "पीडब्ल्यूबीपीएससी ऑडिट एंड अकाउंट्स सर्विस भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Candidates must possess a Bachelor's degree in Commerce, or be a member of ICAI or ICSI/Cost Accountants of India, or hold an MBA/PGDM (Finance) or equivalent AICTE-approved 2-year full-time regular degree.",
+        "a_hi": "उम्मीदवार के पास वाणिज्य में स्नातक की डिग्री होनी चाहिए, या आईसीएआई या कॉस्ट अकाउंटेंट्स ऑफ इंडिया का सदस्य होना चाहिए, या एमबीए/पीजीडीएम (वित्त) या समकक्ष एआईसीटीई-अनुमोदित 2 वर्ष की पूर्णकालिक नियमित डिग्री होनी चाहिए।",
         "q_en": "What is the educational qualification required?",
         "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
       },
       {
-        "a_en": "As per G.O. dated 26/11/2026, all eligible candidates are exempted from paying examination fees.",
-        "a_hi": "दिनांक 26/11/2026 के शासनादेश के अनुसार, सभी योग्य उम्मीदवारों को परीक्षा शुल्क से छूट दी गई है।",
-        "q_en": "What is the application fee?",
-        "q_hi": "आवेदन शुल्क क्या है?"
+        "a_en": "The upper age limit is 41 years as on 01.01.2023, with relaxation applicable for reserved categories of West Bengal.",
+        "a_hi": "01.01.2023 के अनुसार अधिकतम आयु सीमा 41 वर्ष है, जिसमें पश्चिम बंगाल की आरक्षित श्रेणियों के लिए छूट लागू है।",
+        "q_en": "What is the upper age limit to apply?",
+        "q_hi": "आवेदन करने के लिए अधिकतम आयु सीमा क्या है?"
       },
       {
         "a_en": "The Preliminary Examination is likely to be held in February 2027.",
-        "a_hi": "प्रारंभिक परीक्षा फरवरी 2027 में आयोजित होने की संभावना है।",
-        "q_en": "When will the Preliminary Exam be held?",
-        "q_hi": "प्रारंभिक परीक्षा कब आयोजित होगी?"
+        "a_hi": "प्रारंभिक परीक्षा फरवरी 2027 में होने की संभावना है।",
+        "q_en": "When will the Preliminary Examination be held?",
+        "q_hi": "प्रारंभिक परीक्षा कब आयोजित की जाएगी?"
+      },
+      {
+        "a_en": "Selected candidates will be placed in Pay Level 16 (₹56,100–1,44,300) as per WBS (ROPA) Rules, 2019.",
+        "a_hi": "चयनित उम्मीदवारों को पश्चिम बंगाल (रोपा) नियम, 2019 के अनुसार वेतन स्तर 16 (₹56,100–1,44,300) में रखा जाएगा।",
+        "q_en": "What is the pay scale for this position?",
+        "q_hi": "इस पद के लिए वेतनमान क्या है?"
       }
     ],
     "fees": [
@@ -213,36 +233,38 @@
     "h1_hi": "पीडब्ल्यूबीपीएससी ऑडिट एंड अकाउंट्स सर्विस भर्ती 2023 – 20 पदों के लिए ऑनलाइन आवेदन करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website psc.wb.gov.in.",
-      "Read the detailed advertisement and check your eligibility.",
-      "Fill out the online application form and upload necessary documents.",
-      "Submit the application before the closing date and keep a printout."
+      "Visit the official WBPSC website at psc.wb.gov.in",
+      "Check the detailed advertisement and verify your eligibility",
+      "Submit the online application form before the closing date",
+      "Upload necessary documents and retain a printout of the application"
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट psc.wb.gov.in पर जाएं।",
-      "विस्तृत विज्ञापन पढ़ें और अपनी पात्रता जांचें।",
-      "ऑनलाइन आवेदन पत्र भरें और आवश्यक दस्तावेज अपलोड करें।",
-      "अंतिम तिथि से पहले आवेदन जमा करें और प्रिंटआउट अपने पास रखें।"
+      "पीडब्ल्यूबीपीएससी की आधिकारिक वेबसाइट psc.wb.gov.in पर जाएं",
+      "विस्तृत विज्ञापन की जांच करें और अपनी पात्रता सत्यापित करें",
+      "अंतिम तिथि से पहले ऑनलाइन आवेदन पत्र जमा करें",
+      "आवश्यक दस्तावेज अपलोड करें और आवेदन का प्रिंटआउट अपने पास रखें"
     ],
-    "intro_en": "The Public Service Commission, West Bengal (WBPSC) has issued the notification for the West Bengal Audit and Accounts Service Recruitment Examination, 2023. A total of 20 vacancies are available under the Finance Department, Government of West Bengal. Eligible candidates holding a degree in Commerce, CA, ICWA, or MBA/PGDM in Finance can apply. The preliminary examination is scheduled to be held in February 2027.",
-    "intro_hi": "लोक सेवा आयोग, पश्चिम बंगाल (पीडब्ल्यूबीपीएससी) ने पश्चिम बंगाल लेखा परीक्षा और लेखा सेवा भर्ती परीक्षा, 2023 के लिए अधिसूचना जारी कर दी है। पश्चिम बंगाल सरकार के वित्त विभाग के तहत कुल 20 रिक्तियां उपलब्ध हैं। वाणिज्य, सीए, आईसीडब्ल्यूए या वित्त में एमबीए/पीजीडीएम की डिग्री रखने वाले योग्य उम्मीदवार आवेदन कर सकते हैं। प्रारंभिक परीक्षा फरवरी 2027 में आयोजित होने की संभावना है।",
+    "intro_en": "The Public Service Commission, West Bengal (WBPSC) has issued the notification for the West Bengal Audit and Accounts Service Recruitment Examination, 2023 (Advt. No. 18/2023). There are 20 vacancies available for eligible candidates possessing a degree in Commerce, CA, Cost Accountancy, or MBA/PGDM (Finance). Online applications start from 02 December 2026. The preliminary examination is scheduled for February 2027.",
+    "intro_hi": "लोक सेवा आयोग, पश्चिम बंगाल (पीडब्ल्यूबीपीएससी) ने पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस भर्ती परीक्षा, 2023 (विज्ञापन संख्या 18/2023) के लिए अधिसूचना जारी कर दी है। वाणिज्य, सीए, कॉस्ट अकाउंटेंसी या एमबीए/पीजीडीएम (वित्त) की डिग्री रखने वाले योग्य उम्मीदवारों के लिए 20 रिक्तियां उपलब्ध हैं। ऑनलाइन आवेदन 02 दिसंबर 2026 से शुरू होंगे। प्रारंभिक परीक्षा फरवरी 2027 में निर्धारित है।",
     "last_date": null,
     "mistakes_en": [
-      "Submitting more than one application form.",
-      "Failing to produce valid category certificates issued by West Bengal authorities for reservation benefits."
+      "Submitting more than one application form is strictly forbidden and may lead to cancellation",
+      "Failing to produce valid category or reservation certificates issued by West Bengal authorities on or before the closing date will result in rejection"
     ],
     "mistakes_hi": [
-      "एक से अधिक आवेदन पत्र जमा करना।",
-      "आरक्षण लाभ के लिए पश्चिम बंगाल के अधिकारियों द्वारा जारी वैध श्रेणी प्रमाण पत्र प्रस्तुत करने में विफल रहना।"
+      "एक से अधिक आवेदन पत्र जमा करना सख्त मना है और इससे उम्मीदवारी रद्द हो सकती है",
+      "अंतिम तिथि पर या उससे पहले पश्चिम बंगाल के अधिकारियों द्वारा जारी वैध श्रेणी या आरक्षण प्रमाण पत्र प्रस्तुत करने में विफल रहने पर अस्वीकृति हो जाएगी"
     ],
     "not_en": [
-      "Candidates without the required educational qualifications or those exceeding the age limit."
+      "Candidates who do not possess the essential educational qualifications by the closing date",
+      "Candidates exceeding the maximum age limit without applicable relaxation"
     ],
     "not_hi": [
-      "आवश्यक शैक्षणिक योग्यता के बिना या आयु सीमा पार करने वाले उम्मीदवार।"
+      "वे उम्मीदवार जिनके पास अंतिम तिथि तक आवश्यक शैक्षणिक योग्यता नहीं है",
+      "लागू छूट के बिना अधिकतम आयु सीमा से अधिक आयु के उम्मीदवार"
     ],
     "notice_date": null,
-    "official_site": "https://psc.wb.gov.in",
+    "official_site": "https://psc.wb.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
@@ -259,10 +281,10 @@
         "value_hi": "20"
       },
       {
-        "label_en": "Apply online",
-        "label_hi": "ऑनलाइन आवेदन",
-        "value_en": "02 Dec 2026 onwards",
-        "value_hi": "02 दिसं 2026 से"
+        "label_en": "Apply online starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "02 Dec 2026",
+        "value_hi": "02 दिसं 2026"
       },
       {
         "label_en": "Exam date",
@@ -273,20 +295,14 @@
       {
         "label_en": "Educational qualification",
         "label_hi": "शैक्षणिक योग्यता",
-        "value_en": "Bachelor’s degree in Commerce / ICA / ICMA / MBA (Finance) / PGDM (Finance)",
-        "value_hi": "कॉमर्स में स्नातक / आईसीए / आईसीएएम / एमबीए (वित्त) / पीजीडीएम (वित्त)"
+        "value_en": "Bachelor's degree in Commerce / CA / Cost Accountant / MBA / PGDM (Finance)",
+        "value_hi": "वाणिज्य में स्नातक / सीए / कॉस्ट अकाउंटेंट / एमबीए / पीजीडीएम (वित्त)"
       },
       {
         "label_en": "Age limit",
         "label_hi": "आयु सीमा",
         "value_en": "Not more than 41 years as on 01.01.2023",
         "value_hi": "01.01.2023 को 41 वर्ष से अधिक नहीं"
-      },
-      {
-        "label_en": "Selection process",
-        "label_hi": "चयन प्रक्रिया",
-        "value_en": "Preliminary Exam, Main Exam, and Personality Test",
-        "value_hi": "प्रारंभिक परीक्षा, मुख्य परीक्षा और व्यक्तित्व परीक्षण"
       },
       {
         "label_en": "Advertisement number",
@@ -300,16 +316,16 @@
         "label_en": "Pay Scale",
         "label_hi": "वेतनमान",
         "value_en": "Level 16 (₹56,100–1,44,300)",
-        "value_hi": "लेवल 16 (₹56,100–1,44,300)"
+        "value_hi": "स्तर 16 (₹56,100–1,44,300)"
       }
     ],
     "selection_en": [
-      "Preliminary Examination (Objective Multiple Choice)",
+      "Preliminary Examination (Objective Multiple Choice Question)",
       "Main Examination (Conventional Type)",
       "Personality Test"
     ],
     "selection_hi": [
-      "प्रारंभिक परीक्षा (वस्तुनिष्ठ बहुविकल्पीय)",
+      "प्रारंभिक परीक्षा (वस्तुनिष्ठ बहुविकल्पीय प्रश्न)",
       "मुख्य परीक्षा (पारंपरिक प्रकार)",
       "व्यक्तित्व परीक्षण"
     ],
@@ -323,23 +339,23 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Public Service Commission, West Bengal has released the notification for the West Bengal Audit and Accounts Service Recruitment Examination, 2023 for 20 vacancies. Eligible candidates with a Commerce degree or equivalent can apply online. Check details on eligibility, exam pattern, and dates.",
-    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने 20 रिक्तियों के लिए पश्चिम बंगाल लेखा परीक्षा और लेखा सेवा भर्ती परीक्षा, 2023 की अधिसूचना जारी कर दी है। वाणिज्य डिग्री या समकक्ष योग्यता वाले योग्य उम्मीदवार ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Public Service Commission West Bengal has released the detailed notification for Audit and Accounts Service Examination 2023 for 20 vacancies. Eligible candidates should review the official notification and apply online.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने 20 रिक्तियों के लिए लेखा परीक्षा और लेखा सेवा परीक्षा 2023 की विस्तृत अधिसूचना जारी कर दी है। योग्य उम्मीदवार आधिकारिक अधिसूचना पढ़ें और ऑनलाइन आवेदन करें।",
     "vacancies": [
       {
         "detail_en": "UR 09, EWS 03, OBC(NCL) 02, SC 04, ST 02",
-        "detail_hi": "अनारक्षित 09, ईडब्ल्यूएस 03, ओबीसी 02, एससी 04, एसटी 02",
-        "post_en": "West Bengal Audit and Accounts Service Officer",
-        "post_hi": "पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस ऑफिसर",
+        "detail_hi": "अनारक्षित 09, ईडब्ल्यूएस 03, ओबीसी (एनसीएल) 02, एससी 04, एसटी 02",
+        "post_en": "West Bengal Audit and Accounts Service",
+        "post_hi": "पश्चिम बंगाल ऑडिट एंड अकाउंट्स सर्विस",
         "total": "20"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Commerce graduates and finance postgraduates aged up to 41 years."
+      "Graduates in Commerce or holders of MBA/PGDM (Finance) or recognized accounting qualifications aged up to 41 years"
     ],
     "who_hi": [
-      "कॉमर्स स्नातक और 41 वर्ष तक की आयु के वित्त स्नातकोत्तर।"
+      "वाणिज्य में स्नातक या एमबीए/पीजीडीएम (वित्त) धारक या 41 वर्ष तक की आयु के मान्यता प्राप्त लेखा योग्यता वाले उम्मीदवार"
     ]
   },
   "pdf": {
@@ -349,10 +365,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-07T11:08:57Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "wbpsc-audit-and-accounts-service-recruitment-2023-apply-online-f",
   "source_id": "wbpsc-home",
   "status": "approved",
