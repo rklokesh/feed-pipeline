@@ -1,6 +1,6 @@
-# Review queue — 89 pending
+# Review queue — 85 pending
 
-_Updated 2026-12-07T16:11:34+00:00_
+_Updated 2026-12-07T16:40:33+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11,10 +11,6 @@ _Updated 2026-12-07T16:11:34+00:00_
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D944876E38874BC78CBA01BCB00641C6.pdf) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-11-परीक्षा / 2024, स्वास्थ्य कार्यकर्ता (महिला) मुख्य परीक्षा (प... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCRFqJkrftU+5wynnNv24dkbIDwh3zkJsj4=) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/7C7BCD5EDE3743C4A893094850C8F563.pdf) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-09-परीक्षा/2026, विधान भवन रक्षक एवं विधान भवन आग्निक / अग्निरक्... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=) |
 | 2026-12-07 | CRPF | notification | 1 Advertisement Notice For Recruitment To The Posts Of Assistant Sub-Inspector (Stenograph | 2027-01-07 | 4 | 18–25 | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf) |
 | 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1672171771.pdf) |
 | 2026-12-07 | Central Warehousing Corporation | notification | Engagement of Young Professionals-2026-02 Click here to know more | — | — | — | — | [open](https://cwceportal.com/YPcareers/Guidelines/18/18_Notice%20for%20Engagement%20of%20Young%20Professionals%202026-02_43a88eb8-4f6b-468b-b6ce-a986a906044d.pdf) |
