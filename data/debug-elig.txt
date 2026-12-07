@@ -1,3 +1,11 @@
-2026-12-07T15:39:04.419761
-providers: ['gemini/gemini-flash-lite-latest', 'github-models']
-gemini/gemini-flash-lite-latest: HTTP 200
+2026-12-07T16:05:08.093078
+providers: ['gemini/gemini-flash-lite-latest', 'gemini/gemini-flash-latest', 'github-models']
+gemini/gemini-flash-lite-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+gemini/gemini-flash-lite-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+gemini/gemini-flash-lite-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+gemini/gemini-flash-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+gemini/gemini-flash-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+gemini/gemini-flash-latest: HTTP 429 '[{\n  "error": {\n    "code": 429,\n    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'
+github-models: HTTP 200
+parse failed: JSONDecodeError: 'OK\r\n'
+AI unavailable

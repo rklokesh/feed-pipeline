@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://rssb.rajasthan.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Common Eligibility Test (Senior Secondary Level)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Rajasthan Staff Selection Board has provided a last chance for candidates to edit their Common Eligibility Test (Senior Secondary Level) 2026 online application form from December 5, 2026, to December 11, 2026.",
+    "summary_hi": "राजस्थान कर्मचारी चयन बोर्ड ने समान पात्रता परीक्षा सीनियर सेकेंडरी स्तर 2026 के ऑनलाइन आवेदन पत्र में संशोधन करने के लिए 5 दिसंबर 2026 से 11 दिसंबर 2026 तक अंतिम अवसर प्रदान किया है।",
+    "title_en": "RSSB CET Senior Secondary Level 2026 Application Correction",
+    "title_hi": "राजस्थान सीईटी सीनियर सेकेंडरी स्तर 2026 आवेदन सुधार",
+    "type": "Update",
+    "vacancies": null
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -132,6 +149,8 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "84f3f9b9289e",
+  "issue": 2657,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "RSSB Rajasthan",
   "pdf": {
@@ -140,8 +159,12 @@
     "sha256": "25534e58695d5b10550b00a2f9439c9fef5598a1c1328cf77a3391fec67a36b1",
     "text_kind": "text"
   },
+  "published_at": "2026-12-07T15:45:59Z",
+  "qual": [
+    "12th"
+  ],
   "source_id": "rssb-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : Last Chance of Editing for online application form",
   "url": "https://rssb.rajasthan.gov.in/storage/news_item/1796439420.pdf"
 }
