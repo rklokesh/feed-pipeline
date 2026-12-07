@@ -1,22 +1,14 @@
-# Review queue — 149 pending
+# Review queue — 140 pending
 
-_Updated 2026-12-07T09:59:17+00:00_
+_Updated 2026-12-07T10:29:49+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Continuing Airwor | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_CAM_07_12_2026.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | UP Police | other | आरक्षी नागरिक पुलिस, आरक्षी सशस्त्र पुलिस एवं आरक्षी पी०ए०सी० से आरक्षी चालक के पद पर चयन  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/MT_notice_website600048d1-6b7c-4f10-9fe5-d9c0f2dd0169.pdf) |
-| 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1309377160.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/60825A5039AC4D68A9F9FC2A5E8C3928.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F63EE2DF87F1426EB5491A039AB02F51.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBNGiy9lvefCgDWNe2dk9MTlUr51YXV/R6s=) |
-| 2026-12-07 | NABARD | notification | Advertisement- FSDD print | 2026-12-07 (AI) | 24 (AI) | 24–45 | female 850, general 850, obc 850, pwd 150, sc_st 150 (AI) | [open](https://www.nabard.org/auth/writereaddata/CareerNotices/1759673432Advertisement- FSDD.pdf) |
-| 2026-12-07 | PPSC | other | PUBLIC NOTICE AND ANNEXURE-A FOR SCRUTINY REGARDING PROVISIONALLY SHORTLISTED CANDIDATES F | — | — | — | — | [open](https://ppsc.gov.in/index.aspx?page=2809&tabid=10&tablinkid=6848) |
-| 2026-12-07 | UKPSC | other | 2 {"meta_value":"Uttarakhand Public Service Commission"} 25-11-2026 19-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/1770238889.pdf) |
-| 2026-12-07 | DSSSB | result | Result Notice No. 1673 Post Name- PGT Engineering Graphics (Male) under Post Code 03/25 in | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1673_0001.pdf) |
 | 2026-12-07 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE VARIOUS POSTS AGAINST A | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a1-f2fb4f520008/publicNotice) |
 | 2026-12-07 | HPSC | result | Result-IV dated 04.12.2026 (In continuation of result dated 23.10.2025, 19.11.2025 & 23.04 | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_IV_PGT_Eco_04_12_2026.pdf) |
 | 2026-12-07 | HSSC | notification | PUBLIC NOTICE TO THE FEMALE ABSENTEE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE  | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-25d4ea51001b/publicNotice) |
@@ -152,4 +144,3 @@ _Updated 2026-12-07T09:59:17+00:00_
 | 2026-11-16 | KVS | other | केंद्रीय विद्यालय संगठन में सहायक अनुभाग अधिकारी के वेतन स्तर-6 के 57 पदों के प्रत्यर्पण क | — | 45 | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf) |
 | 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-05-परीक्षा/2026, सहायक सांख्यिकीय अधिकारी / सहायक शोध अधिकारी (स... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDtwe7rXQmj509ApOnD6vpwheKciC0G8jNk=) |
 | 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-06-परीक्षा/2026, प्राविधिक सहायक ग्रुप-सी मुख्य परीक्षा (प्रा०अ०... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDsPHIxdRkEhea5E0gYFF6thFXnhz5TBpzQ=) |
-| 2026-11-14 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?HjcKtIJgOg3BCXF0cy57jMjRci5B14XCBq/Mjz3KyIM=) |

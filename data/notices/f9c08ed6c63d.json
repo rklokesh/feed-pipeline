@@ -1,0 +1,48 @@
+{
+  "board_url": "https://rect.crpf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "who were to appear at SSB Narkatiaganj as mentioned in the Admit Cards, now have to appear for PET & PST at new location i.e. Group Centre, CRPF, Mokamaghat, Patna, Bihar- 803303 on same date and time. Sd-07/1",
+      "source": "rule",
+      "value": "2026-12-07"
+    },
+    "advt_no": {
+      "evidence": "adesmen and Pioneer) Examination-2026 1. In continuation to Advertisement notice dated 08/04/2026 and notice dated 04/12/2026. 2. This is to inform that due to administrative reasons, loca",
+      "source": "rule",
+      "value": "tice dated 08/04/2026 and notice"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Constable (Tech. & Tradesmen and Pioneer)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Constable (Tech. & Tradesmen and Pioneer)"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T10:26:16+00:00",
+  "id": "f9c08ed6c63d",
+  "kind": "notification",
+  "org": "CRPF",
+  "pdf": {
+    "bytes": 138651,
+    "pages": 1,
+    "sha256": "b0e5ababa02c007bcc1825651546a9edcc4811445ca06238486266e4480b51b0",
+    "text_kind": "text"
+  },
+  "source_id": "crpf-recruitment",
+  "status": "pending_review",
+  "title": "1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And Pioneer) Examination – 2026 07-Dec-2026 (135 KB)",
+  "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf"
+}
