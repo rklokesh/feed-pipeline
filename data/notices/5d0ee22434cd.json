@@ -1,0 +1,70 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "t Recruitment to the post of Industrial Development Officer(Advt. No.-15/2024). In continuation of the Advertisement No. 15/2024, it is hereby notified for inf",
+      "source": "rule",
+      "value": "15/2024)"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "Advt. No.-15/2024"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "2.2026 Candidates are advised to visit the official website https://psc.wb.gov.in. Deputy Secretary PSC,W.B.",
+      "source": "rule",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://psc.wb.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Industrial Development Officer"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Recruitment to the post of Industrial Development Officer(Advt. No.-15/2024)"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "5d0ee22434cd",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 131394,
+    "pages": 1,
+    "sha256": "0b5808c95e674af0928cb7741c04a2a21e0414427f64834b44d4d946575cc7e5",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
+  "url": "https://psc.wb.gov.in/Download?param1=An_20261127153456_Rescheduled_IDO.pdf&param2=advertisement"
+}

@@ -1,0 +1,98 @@
+{
+  "board_url": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ADVERTISEMENT No. 05",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "05"
+    },
+    "age_limit": {
+      "evidence": "Job Profile (as on 01.10.2026) 1. Junior Project Associates 24 - 45 years Age Mandatory • Graduate degree in Agriculture with a minimum of 55% marks in a",
+      "source": "rule",
+      "value": {
+        "max": 45,
+        "min": 24
+      }
+    },
+    "apply_last": {
+      "evidence": "from 21.11.2026 to 07.12.2026.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-07"
+    },
+    "apply_or_official_url": {
+      "evidence": "at “Candidate Grievance Lodging and Redressal Mechanism” at https://cgrs.ibps.in/. Do not forget to mention “NABARD – Recruitment to the post of Specialists on co",
+      "source": "rule",
+      "value": "https://cgrs.ibps.in/"
+    },
+    "apply_start": {
+      "evidence": "from 21.11.2026 to 07.12.2026.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-11-21"
+    },
+    "apply_url": {
+      "evidence": "www.nabard.org",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.nabard.org"
+    },
+    "fee": {
+      "evidence": "For SC/ ST/ PWBD NIL 150 150*\nFor all others 700 150 850*",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 850,
+        "general": 850,
+        "obc": 850,
+        "pwd": 150,
+        "sc_st": 150
+      }
+    },
+    "fee_last": {
+      "evidence": "21.11.2026 to 07.12.2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-07"
+    },
+    "post_names": {
+      "evidence": "Junior Project Associate\nSenior Project Associate",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Junior Project Associate",
+        "Senior Project Associate"
+      ]
+    },
+    "qualification": {
+      "evidence": "Graduate degree in Agriculture with a minimum of 55% marks in aggregate from a University/Institution recognized by the\nGovernment of India/UGC.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduate degree in Agriculture with a minimum of 55% marks in aggregate from a University/Institution recognized by the Government of India/UGC."
+    },
+    "total_vacancies": {
+      "evidence": "engagement of 24 Specialists on contract",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 24
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "44906330d217",
+  "kind": "notification",
+  "org": "NABARD",
+  "pdf": {
+    "bytes": 394866,
+    "pages": 14,
+    "sha256": "bddee59364088260f2f1727a74b9fa93a0224b454d4d45b36ba9347e4c199d45",
+    "text_kind": "text"
+  },
+  "source_id": "nabard-careers",
+  "status": "pending_review",
+  "title": "Advertisement- FSDD print",
+  "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1759673432Advertisement- FSDD.pdf"
+}

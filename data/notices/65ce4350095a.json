@@ -1,0 +1,32 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "gate Mumbai – 400 020. NOTICE Sub: Departmental Selection – Call Letter for CBT scheduled on 05th and 12th Dec, 2026 1. A link to download the Call Letter for the Departmental Computer Based Test (CBT) scheduled",
+      "source": "rule",
+      "value": "2026-12-12"
+    },
+    "apply_or_official_url": {
+      "evidence": "(CBT) scheduled on 05th & 12th December, 2026 is as under: https://cdn.digialm.com/EForms/configuredHtml/33166/103627/xtSSy3dWJXm1oKGcgr/login.html 2. To download the Call Letter, employees shall first log in using their “Uniqu",
+      "source": "rule",
+      "value": "https://cdn.digialm.com/EForms/configuredHtml/33166/103627/xtSSy3dWJXm1oKGcgr/login.html"
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "65ce4350095a",
+  "kind": "admit_card",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 1234797,
+    "pages": 57,
+    "sha256": "d4748e338e9369b5b6c225285f4e74077eccd8f1cc2470f8fa3f8ab496393280",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "Clcik here to view/downlaod Notice regarding downloading of Call Letters for CBT scheduled on 5th and 12th December, 2026 - Uploaded on 01.12.2026",
+  "url": "https://www.rrc-wr.com/rrwc/Files/6a23ae7f-3a2c-4a41-9646-b22827cba5ef.pdf"
+}

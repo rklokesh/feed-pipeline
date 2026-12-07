@@ -1,0 +1,85 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No. 07/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN No. 07/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "बोड(cid:330) / RAILWAY RECRUITMENT BOARDS वेबसाइट/Website: https://rrb.indianrailways.gov.in CEN No. 07/2026 [Various posts of Non-Technical Popular Categories (Under Gradu",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "वेबसाइट/Website: https://rrb.indianrailways.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "1st week of January, 2027"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "tentatively planned to start in the 1st week of January, 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Non-Technical Popular Categories (Under Graduate)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Various posts of Non-Technical Popular Categories (Under Graduate)"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "c42b9d1cd0a2",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 710404,
+    "pages": 1,
+    "sha256": "3c3a2c711314dc8e796db572b353f1a553e7094cc2be39fba2a1aef63f914c75",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 07/2026: CEN 07-2026 CBT-1 tentative schedule (1)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments"
+}

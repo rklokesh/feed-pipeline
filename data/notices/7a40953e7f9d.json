@@ -1,0 +1,117 @@
+{
+  "board_url": "https://rect.crpf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 70,
+        "min": null
+      }
+    },
+    "age_limit_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "age_limit": "below 70 years as on date of Walk-in-interview"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "G Diploma. . Note:- (i) Candidates may refer to our website https://rect.crpf.gov.in for terms and conditions/full details as applicable for contractual appointment",
+      "source": "rule",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://rect.crpf.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "15/12/2026, 17/12/2026 and 21/12/2026"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "Date and Venue/ Interview/Medical time of Interview/Specialization to be held for CHs"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Specialist Medical Officers"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "FOR APPOINTMENT OF SPECIALIST MEDICAL OFFICERS"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduate Degree/Diploma in the concerned specialty with experience"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Should also possess Post Graduate Degree/Diploma in the concerned specialty mentioned in Section”A” or in Section “B” in Schedule-I or equivalent and one and half years’ experience in the concerned specialty after obtaining PG Degree or two and half years experience after obtaining PG Diploma."
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 19
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "Total Vacancies 19"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "7a40953e7f9d",
+  "kind": "notification",
+  "org": "CRPF",
+  "pdf": {
+    "bytes": 239424,
+    "pages": 2,
+    "sha256": "8dbb8e4a484f72b65f9540d64eae435ac32238d6e0eb24233a804a1c3944ee2f",
+    "text_kind": "text"
+  },
+  "source_id": "crpf-recruitment",
+  "status": "pending_review",
+  "title": "1 WINDOW ADVERTISEMENT WALK-IN-INTERVIEW IN CRPF 30-Nov-2026 (233 KB)",
+  "url": "https://rect.crpf.gov.in/Upload/Recruitment/WINDOW_ADVERTISEMENT_WALK_IN_INTERVIEW_IN_CRPF_339112026-463.pdf"
+}

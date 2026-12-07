@@ -1,0 +1,70 @@
+{
+  "board_url": "https://rect.crpf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": "below 70 years as on date of walk-in-interview",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 70,
+        "min": null
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "PG Diploma. Note:- (i) Candidates may refer to our website https://rect.crpf.gov.in for terms and conditions/full details as applicable for contractual appointment",
+      "source": "rule",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "apply_url": {
+      "evidence": "https://rect.crpf.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "exam_date": {
+      "evidence": "15/12/2026 at Composite Hospital",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-15"
+    },
+    "post_names": {
+      "evidence": "Surgeon. 01\nObs & Gynea 01",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Surgeon",
+        "Obs & Gynea"
+      ]
+    },
+    "qualification": {
+      "evidence": "Should also possess Post Graduate Degree/Diploma in the concerned specialty",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduate Degree/Diploma in the concerned specialty and experience"
+    },
+    "total_vacancies": {
+      "evidence": "Surgeon. 01\nObs & Gynea 01",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 2
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "2a2e011ed398",
+  "kind": "notification",
+  "org": "CRPF",
+  "pdf": {
+    "bytes": 150246,
+    "pages": 1,
+    "sha256": "189c4a24bf9e14944fb06de66250eff2748fbd5220dc33628b99143fd9ea27f7",
+    "text_kind": "text"
+  },
+  "source_id": "crpf-recruitment",
+  "status": "pending_review",
+  "title": "2 WALK-IN-INTERVIEW IN CRPF FOR APPOINTMENT OF SPECIALIST MEDICAL OFFICERS 23-Nov-2026 (146 KB)",
+  "url": "https://rect.crpf.gov.in/Upload/Recruitment/WALK-IN-INTERVIEW_IN_CRPF_FOR_APPOINTMENT_OF_SPECIALIST_MEDICAL_OFFICERS_338112026-371.pdf"
+}

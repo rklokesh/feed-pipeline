@@ -1,0 +1,48 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.psc.wb.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.psc.wb.gov.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "The above examination will be held in the Examination Halls of the Commission on 4th, 5th & 6th January, 2027."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-04"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Limited Departmental Examination for Promotion to the post of West Bengal Junior Social Welfare Service under the Department of Women & Child Development and Social Welfare, 2025"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "West Bengal Junior Social Welfare Service"
+      ]
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "22d1c2672ebb",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 1056285,
+    "pages": 11,
+    "sha256": "f634d26a9758379f3a71fa0c55cff09a7e213c062ecb9f129291c9591e10f704",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
+  "url": "https://psc.wb.gov.in/Download?param1=An_20261128114720_limited_departmental_announcement.pdf&param2=advertisement"
+}

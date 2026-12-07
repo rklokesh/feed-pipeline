@@ -1,0 +1,84 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN NO. 06/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN NO. 06/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": ", MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARDS Website: https://rrb.indianrailways.gov.in NOTICE REGARDING TENTATIVE SCHEDULE OF COMPUTER BASED TEST-1 (CBT-1) FOR VARIOU",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "Website: https://rrb.indianrailways.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "e Exam Schedule for the above CEN is as under: Sl. CEN EXAM Exam Dates No Various posts of Non-Technical 23rd, 24th, 28th 29th, 30th 1 CEN 06/2026 Popular Categories (Graduate) & 31th Dec 2026 (Computer Based",
+      "source": "rule",
+      "value": "2026-12-31"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "23rd, 24th, 28th 29th, 30th & 31th Dec 2026"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Non-Technical Popular Categories (Graduate)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Various posts of Non-Technical Popular Categories (Graduate) UNDER CEN NO. 06/2026"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "35bc03482b19",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 623297,
+    "pages": 1,
+    "sha256": "96d9fd705dfbbb2d2289f47e243cdd5635bfb2c440451a10a81817bc85edfd41",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 06/2026: Notice regarding Tentative CBT-1 Exam dates under CEN-06 2026 (NTPC Graduate)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments"
+}

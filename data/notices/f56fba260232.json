@@ -1,0 +1,85 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "RRB/ADI/E/R&T/08/2025/Isolated Category"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "No. RRB/ADI/E/R&T/08/2025/Isolated Category Dt. 25.11.2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "ates are advised regularly to visit RRB’S official website (https://rrb.indianrailways.gov.in) for the updates. Important: Beware of the touts and brokers trying to deceive",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "Candidates are advised regularly to visit RRB’S official website (https://rrb.indianrailways.gov.in) for the updates."
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Welfare Inspector"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "provisionally empanelled for the post of Welfare Inspector Cat. No. 05 of CEN No 08/2025"
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 2
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "following 02 Candidates, whose roll nos. are given below, are provisionally empanelled"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "f56fba260232",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 748282,
+    "pages": 1,
+    "sha256": "443f3dc552d1385ca69ed13f2a954155997c5145cb55fa9abbd285b6f491d31a",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 08/2025: CEN 08-2025 CAT 05 (Staff and Welfare Inspector) panel 25-11-2026",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1795685634564CEN_08-2025_CAT_05_(Staff_and_Welfare_Inspector)_panel_25-11-2026.pdf/examsDocuments"
+}

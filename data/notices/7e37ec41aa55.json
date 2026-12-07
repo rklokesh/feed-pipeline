@@ -1,0 +1,85 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "06/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "सीईएन सं. 06/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "कार रेल मं(cid:287)ालय रेल भत(cid:568) बोड(cid:91) वेबसाइट: https://rrb.indianrailways.gov.in आवेदन (cid:304)(cid:725)ित सूचना सीईएन सं. 06/2026 के अंतग(cid:330)त गैर तकनीकी",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.rrbapply.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.rrbapply.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "गैर तकनीकी लोकप्रिय कोटियों (स्नातक) के विभिन्न पद"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "गैर तकनीकी लोकप्रिय कोटियों (स्नातक) के विभिन्न पद"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "स्नातक"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "गैर तकनीकी लोकप्रिय कोटियों (स्नातक)"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "7e37ec41aa55",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 876526,
+    "pages": 1,
+    "sha256": "a13afac188c6a5a8a39d83162d71f8a379d67436f4ab2b687ac177001782719f",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 06/2026: Notice on Application Status CEN-06-2026",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1795638880094Notice_on_Application_Status_CEN-06-2026.pdf/examsDocuments"
+}

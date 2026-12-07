@@ -1,0 +1,71 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "23/2024"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "23/2024"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "ed advertisement to be published on Commission’s Website at https://psc.wb.gov.in as well as in the Commission’s Enquiry. The date of Written Test will be announ",
+      "source": "rule",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://psc.wb.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Livestock Development Assistant in the Directorate of Animal Resources and Animal Health under the Department of Animal Resources Development, Govt. of West Bengal."
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Livestock Development Assistant in the Directorate of Animal Resources and Animal Health under the Department of Animal Resources Development, Govt. of West Bengal."
+      }
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "ce21fc43ff09",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 238508,
+    "pages": 1,
+    "sha256": "86f3caddb1ae97a8ba52d097e589d3ed1bb0d44fbaab0b06cc7e442630ab6feb",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
+  "url": "https://psc.wb.gov.in/Download?param1=An_20261128113545_IMP_ANN_LIVESTOCK_23_2024.pdf&param2=advertisement"
+}

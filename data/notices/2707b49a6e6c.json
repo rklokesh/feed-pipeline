@@ -1,0 +1,57 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "0 a.m. to 12:30 p.m. (Sunday) Candidates may download their e-Admit Cards for the Clerkship Examination (Part-I), 2024 from the Commission’s website at http://psc.wb.gov.in from the 14th December, 2026. Ther",
+      "source": "rule",
+      "value": "2026-12-14"
+    },
+    "advt_no": {
+      "evidence": "C(I) Date: 24th November, 2026 CLERKSHIP EXAMINATION, 2024 [Advertisement No. 12/2024] IMPORTANT ANNOUNCEMENT The Clerkship Examination (Part-I), 2024 is scheduled t",
+      "source": "rule",
+      "value": "12/2024"
+    },
+    "apply_or_official_url": {
+      "evidence": "Examination (Part-I), 2024 from the Commission’s website at http://psc.wb.gov.in from the 14th December, 2026. There will be no arrangements for issue of duplic",
+      "source": "rule",
+      "value": "http://psc.wb.gov.in"
+    },
+    "apply_url": {
+      "evidence": "http://psc.wb.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "http://psc.wb.gov.in"
+    },
+    "exam_date": {
+      "evidence": "26.12.2026 ... 27.12.2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-26 to 2027-12-27"
+    },
+    "post_names": {
+      "evidence": "CLERKSHIP EXAMINATION, 2024",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Clerk"
+      ]
+    }
+  },
+  "first_seen": "2026-12-07T07:38:39+00:00",
+  "id": "2707b49a6e6c",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 287114,
+    "pages": 1,
+    "sha256": "c7940e9f12657ff55e2cefc47613efaf2460013873cd147598daf4f6d5f8c231",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
+  "url": "https://psc.wb.gov.in/Download?param1=25112026104610_AnnouncementClerk.pdf&param2=advertisement"
+}
