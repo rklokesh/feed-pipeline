@@ -1,21 +1,11 @@
-# Review queue — 177 pending
+# Review queue — 167 pending
 
-_Updated 2026-12-07T08:16:47+00:00_
+_Updated 2026-12-07T08:29:42+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (4 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0BF48BEB423D46CFAA927330B86B4DFE.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 07-12-2026 - Pre - Primary Education Teacher (NTT) 2018 : Final Recommendation Of 01 Candi | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796626373.pdf) |
-| 2026-12-07 | UP Police | notification | LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf) |
-| 2026-12-07 | MHA | other | Filling up of one (01) post of Assistant Custodian of Enemy Property (ACEP) on deputation  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesC_25112026.pdf) |
-| 2026-12-07 | MPPSC | syllabus | Exam Plan and Syllabus - State Forest Service (Main) Examination 2027, Dated 26/11/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Exam_Plan_and_Syllabus_State_Forest_Service_Main_Examination_2027_Dated_26_11_2026.pdf) |
-| 2026-12-07 | MHA | notification | Filling up of vacancies for the posts of Assistant Section Officer and Assistant Communica | — | 2026 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesDCPW_25112026.PDF) |
-| 2026-12-07 | ESIC | result | 4 ESIC Hospital Bikaner Rajasthan Result of Walk-in-interview held on 27.11.2026 at ESIC H | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_interview_held_on_27_11_2026_at_ESIC_Hospital_Bikaner_for_the_post_of_Contractual_Specialists_Senior_Resident_amp_SR_JR_against_the_vacant_post_of_GDMO_for_1_Year_1796615697.pdf) |
-| 2026-12-07 | ESIC | result | 5 ESIC Medical College and Hospital, Bihta, Patna- 801103 Result for walk- in- interview c | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_walk_in_interview_conducted_on_19_11_2026_and_20_11_2026_for_recruitment_of_Teaching_Faculty_on_contract_basis_1796383583.pdf) |
-| 2026-12-07 | HPSC | result | Roll No. wise marks dated 30.11.2026 of interviewed candidates - Lecturer in Library Scien | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/marks_library.pdf) |
 | 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 01-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388253.pdf) |
 | 2026-12-07 | HPSC | result | Final Result dated 30.11.2026 - Lecturer in Medical Laboratory Technology (Advt. No. 11(xv | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/f_medical_30_11_26.pdf) |
 | 2026-12-07 | KVS | other | श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने क | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf) |
