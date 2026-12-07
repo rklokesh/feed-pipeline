@@ -1,6 +1,6 @@
-# Review queue — 140 pending
+# Review queue — 130 pending
 
-_Updated 2026-12-07T10:29:49+00:00_
+_Updated 2026-12-07T11:00:26+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,16 +9,6 @@ _Updated 2026-12-07T10:29:49+00:00_
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE VARIOUS POSTS AGAINST A | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a1-f2fb4f520008/publicNotice) |
-| 2026-12-07 | HPSC | result | Result-IV dated 04.12.2026 (In continuation of result dated 23.10.2025, 19.11.2025 & 23.04 | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_IV_PGT_Eco_04_12_2026.pdf) |
-| 2026-12-07 | HSSC | notification | PUBLIC NOTICE TO THE FEMALE ABSENTEE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE  | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-25d4ea51001b/publicNotice) |
-| 2026-12-07 | RRC Western Railway | result | to view/download Provisional Merit List of Employees Qualified For Document Verification - | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/38549f28-f51d-44cd-ae29-23060198a6af.pdf) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-08-परीक्षा/2026, आबकारी सिपाही मुख्य परीक्षा (प्रा०अ०प०-2025)/09... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtqOWXIXTFmxiUe0KktwiXhw2Xihe5ighK8=) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | 2019 | — | — | [open](https://psc.wb.gov.in/Download?param1=Ad_20261130144343_Detailed_Advt_Veterinary_Pharmacist.pdf&param2=advertisement) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=) |
-| 2026-12-07 | HPSC | result | Roll No. wise marks dated 30.11.2026 of interviewed candidates - Lecturer in Agriculture E | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/marks_agri.pdf) |
-| 2026-12-07 | Supreme Court of India | answer_key | Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Junior Cou | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/11/2026112212.pdf) |
-| 2026-12-07 | RPSC | answer_key | 06/12/2026 Model Answer Key for Raj. State And Sub. Services Comb. Comp. (Pre) Exam - 2026 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/0AA20A21-9A8E-44BF-BC44-2145FFEAEA91.pdf) |
 | 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Terms_and_Conditions_for_Recruitment_1796617968.pdf) |
 | 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 01-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388176.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261130943692816.pdf) |
