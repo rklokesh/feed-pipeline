@@ -1,21 +1,15 @@
-# Review queue — 167 pending
+# Review queue — 166 pending
 
-_Updated 2026-12-07T08:29:42+00:00_
+_Updated 2026-12-07T08:59:40+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (4 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 01-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388253.pdf) |
-| 2026-12-07 | HPSC | result | Final Result dated 30.11.2026 - Lecturer in Medical Laboratory Technology (Advt. No. 11(xv | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/f_medical_30_11_26.pdf) |
-| 2026-12-07 | KVS | other | श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने क | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf) |
-| 2026-12-07 | CRPF | result | 2 List of selected candidates on compassionate appointment in CRPF (Vacancy released on 03 | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/List_of_selected_candidates_on_compassionate_appointment_in_CRPF-334.pdf) |
-| 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261128114720_limited_departmental_announcement.pdf&param2=advertisement) |
-| 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 03-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388427.pdf) |
-| 2026-12-07 | HPSC | result | Roll No. wise marks dated 30.11.2026 of interviewed candidates - Lecturer in Medical Labor | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/marks_medical.pdf) |
-| 2026-12-07 | UKPSC | answer_key | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1342929744.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=25112026104610_AnnouncementClerk.pdf&param2=advertisement) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (566 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261203115518962.pdf) |
+| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=) |
+| 2026-12-07 | RSSB Rajasthan | other | 07-12-2026 - Pre - Primary Education Teacher (NTT) 2018 : Final Recommendation Of 01 Candi | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796626373.pdf) |
 | 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261202143204_SS_JSWS.pdf&param2=advertisement) |
 | 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | 8 | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_ON_16TH_DECEMBER_2026_FOR_THE_POST_OF_FULL_TIME_PART_TIME_CONTRACTUAL_SPECIALISTSAT_AND_CONTRACTUAL_SENIOR_RESIDENT_3_YEARS_1_YEAR_TENURE_ESIC_HOSPITAL_MAHARASHTRA_416003_1796617968.pdf) |
 | 2026-12-07 | CRPF | notification | 2 WALK-IN-INTERVIEW IN CRPF FOR APPOINTMENT OF SPECIALIST MEDICAL OFFICERS 23-Nov-2026 (14 | — | 2 (AI) | None–70 (AI) | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/WALK-IN-INTERVIEW_IN_CRPF_FOR_APPOINTMENT_OF_SPECIALIST_MEDICAL_OFFICERS_338112026-371.pdf) |
@@ -171,3 +165,8 @@ _Updated 2026-12-07T08:29:42+00:00_
 | 2026-12-07 | RRB | notification | RRB CEN 08/2025: CEN 08-2025 CAT 05 (Staff and Welfare Inspector) panel 25-11-2026 | — | 2 (AI) | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1795685634564CEN_08-2025_CAT_05_(Staff_and_Welfare_Inspector)_panel_25-11-2026.pdf/examsDocuments) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WjeLlXSUKU5KxRxA3jrPbhYDkZJhG0lZA=) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/9291EDFF77A841C3B83EF4B2168E5434.pdf) |
+| 2026-11-16 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261109327718160.pdf) |
+| 2026-11-16 | KVS | other | केंद्रीय विद्यालय संगठन में सहायक अनुभाग अधिकारी के वेतन स्तर-6 के 57 पदों के प्रत्यर्पण क | — | 45 | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf) |
+| 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-05-परीक्षा/2026, सहायक सांख्यिकीय अधिकारी / सहायक शोध अधिकारी (स... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDtwe7rXQmj509ApOnD6vpwheKciC0G8jNk=) |
+| 2026-11-15 | UPSSSC | notification | विज्ञापन संख्या-06-परीक्षा/2026, प्राविधिक सहायक ग्रुप-सी मुख्य परीक्षा (प्रा०अ०... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?viSrKKYPvDsPHIxdRkEhea5E0gYFF6thFXnhz5TBpzQ=) |
+| 2026-11-14 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?HjcKtIJgOg3BCXF0cy57jMjRci5B14XCBq/Mjz3KyIM=) |
