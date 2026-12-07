@@ -1,0 +1,124 @@
+{
+  "board_url": "https://bpsc.bihar.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "27/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "विज्ञापन सं+-27,/2026"
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-22"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "ऑनलाइन आवेदन भरने की अंतिम तिथि 22.01.2027"
+      }
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-23"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "ऑनलाइन आवेदन प्रारम्भ करने की तिथि 23.12.2026"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.bpse.bihar.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.bpse.bihar.gov.in"
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-21"
+    },
+    "fee_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "fee_last": "भुगतान की अंतिम तिथि 21.01.2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "अन्वेषण एवं उत्खनन पदाधिकारी",
+        "सहायक निदेशक (संरक्षण)",
+        "संरक्षण पदाधिकारी (बिहार पुरातत्व सेवा)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "कला एवं संस्कृति विभाग, बिहार के अन्तर्गत अन्वेषण एवं उत्खनन पदाधिकारी /सहायक निदेशक (संरक्षण)//संरक्षण पदाधिकारी (बिहार पुरातत्व सेवा)"
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 2
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "कुल-02"
+      }
+    }
+  },
+  "first_seen": "2026-12-07T13:08:57+00:00",
+  "id": "f80a189277ec",
+  "kind": "notification",
+  "org": "BPSC",
+  "pdf": {
+    "bytes": 25008,
+    "pages": 1,
+    "sha256": "43e3b022b96984226f5f791dcc3e7401468a3604003daf9e746627f58836477a",
+    "text_kind": "ocr"
+  },
+  "source_id": "bpsc-home",
+  "status": "pending_review",
+  "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+  "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf"
+}

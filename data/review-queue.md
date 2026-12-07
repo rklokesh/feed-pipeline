@@ -1,24 +1,18 @@
-# Review queue — 130 pending
+# Review queue — 124 pending
 
-_Updated 2026-12-07T11:00:26+00:00_
+_Updated 2026-12-07T13:08:57+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | BPSC | other | Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Comb | — | — | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf) |
+| 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Continuing Airwor | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_CAM_07_12_2026.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
 | 2026-12-07 | ESIC | notification | 1 कर्मचारी राज्य बीमा निगम अस्पताल, कोल्हापूर ESIC Hospital, Kolhapur WALK IN INTERVIEW ON | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Terms_and_Conditions_for_Recruitment_1796617968.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 01-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388176.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261130943692816.pdf) |
-| 2026-12-07 | RPSC | answer_key | 03/12/2026 Model Answer Key for Protection Officer (W.C.D. Deptt.) Comp. Exam-2025 (Social | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8D2A4557-2C8D-49FF-9CBA-366B72E59F18.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261127153456_Rescheduled_IDO.pdf&param2=advertisement) |
-| 2026-12-07 | CRPF | admit_card | 1 Notice Admit Cards for the post of Constable (Tech & Tradesmen and Pioneer) Examination- | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/Notice_Admit Cards for the post of Constable (Tech & Tradesmen and Pioneer) Examination-2026-396.pdf) |
-| 2026-12-07 | DSSSB | result | Declaration of Result for Skill Test (Shorthand Test) held on 25.07.2026 for the post of P | — | 4 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66_24.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | 20 | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261202124856_DetailedAdvtWBAAS2302.pdf&param2=advertisement) |
-| 2026-12-07 | UPSSSC | other | 01 जनवरी, 2027 से 31 मार्च, 2027 तक आयोजित होने वाली परीक्षाओं व साक्षात्कार हेत... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?Ym6yUxX2cM1wcrmIEumyx6N1mf0oNOmvSxJDTqyunY8=) |
 | 2026-12-07 | ESIC | result | 2 ESIC Hospital, Udyogamandal, Ernakulam, Kerala Result of Walk in Interview conducted for | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_Interview_conducted_for_the_recruitment_of_Allopathy_Doctors_on_02_12_2026_1796617155.pdf) |
 | 2026-12-07 | HPSC | result | Result-III dated 04.12.2026 (In continuation of result dated 10.02.2025 & 05.11.2025) for  | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_III_PGT_Comm_04_12_2026.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3024A3564E344A8CB378BA6477F97F95.pdf) |
