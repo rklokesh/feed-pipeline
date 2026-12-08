@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "medium",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Various Posts",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Incomplete notice text and outdated recruitment from 2016",
+    "summary_en": "This is an older recruitment notification from 2016 by UPSSSC.",
+    "summary_hi": "यह उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग की 2016 की पुरानी भर्ती अधिसूचना है।",
+    "title_en": "UPSSSC Various Posts Direct Recruitment 2016",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग विभिन्न पद सीधी भर्ती 2016",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-18(5)/2016, सीधी भर्ती (सामान्य चयन) 2016 के अंतर्गत निदेशक, प्र...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrYae1UneNa7V2641lZJhw6XrIiWIXL7PE="
 }
