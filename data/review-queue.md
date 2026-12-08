@@ -1,6 +1,6 @@
-# Review queue — 51 pending
+# Review queue — 49 pending
 
-_Updated 2026-12-08T14:12:07+00:00_
+_Updated 2026-12-08T14:44:11+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,8 +10,6 @@ _Updated 2026-12-08T14:12:07+00:00_
 | 2026-12-08 | UPPSC | admit_card | 17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3) |
 | 2026-12-08 | UPPSC | admit_card | 1. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Urdu) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/37128A5E28B14B94A5DC11B7AE4E8668.pdf) |
-| 2026-12-08 | MPPSC | other | tester Obtained Mark List - Gynaecology Specialist Examination 2022 Dated 06/12/2022 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Obtained_Mark_List_-_Gynaecology_Specialist_Examination_2022.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Coach (Kabaddi)) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D2590D1AE5D14F6BBC1B147212ECD1CB.pdf) |
 | 2026-12-08 | MPPSC | update | Tester TYest Test Recruitment Advertisement for Assistant Director, Farmer Welfare and Agr | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/dummy-pdf_2.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Maths) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/876F8DB7B4194A1391D187D5E77181EE.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Coach (Handball)) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/9714E86B7E354B8BB119A6C0723EFDA7.pdf) |
