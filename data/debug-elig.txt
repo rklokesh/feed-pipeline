@@ -1,3 +1,8 @@
-2026-12-08T10:23:54.237391
+2026-12-08T11:01:37.798735
 providers: ['gemini/gemini-flash-lite-latest', 'github-models']
-gemini/gemini-flash-lite-latest: HTTP 200
+gemini/gemini-flash-lite-latest: HTTP 503 '[{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n]'
+gemini/gemini-flash-lite-latest: HTTP 503 '[{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n]'
+gemini/gemini-flash-lite-latest: HTTP 503 '[{\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n]'
+github-models: HTTP 200
+parse failed: JSONDecodeError: 'OK\r\n'
+AI unavailable

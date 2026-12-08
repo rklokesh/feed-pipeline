@@ -1,6 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal administrative circular regarding creation and surrender of posts, not a job vacancy or recruitment notice",
+    "summary_en": "Kendriya Vidyalaya Sangathan has issued an administrative order regarding the creation of 45 posts of Section Officer in lieu of 57 posts of Assistant Section Officer.",
+    "summary_hi": "केंद्रीय विद्यालय संगठन ने सहायक अनुभाग अधिकारी के 57 पदों के बदले अनुभाग अधिकारी के 45 पदों के सृजन के संबंध में प्रशासनिक आदेश जारी किया है।",
+    "title_en": "KVS Creation of Section Officer Posts",
+    "title_hi": "केन्द्रीय विद्यालय संगठन अनुभाग अधिकारी पद सृजन",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -27,7 +41,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "केंद्रीय विद्यालय संगठन में सहायक अनुभाग अधिकारी के वेतन स्तर-6 के 57 पदों के प्रत्यर्पण के बदले वेतन स्तर-7 में अनुभाग अधिकारी के 45 पदों के सृजन की स्वीकृति के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026111641.pdf"
 }

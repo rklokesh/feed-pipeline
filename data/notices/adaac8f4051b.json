@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.upsc.gov.in/whats-new",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Accessibility and menu navigation text, not a job notice",
+    "summary_en": "This is a navigational link page and does not contain any recruitment notice.",
+    "summary_hi": "यह एक नेविगेशन लिंक पेज है और इसमें कोई भर्ती सूचना नहीं है।",
+    "title_en": "UPSC Notice",
+    "title_hi": "संघ लोक सेवा आयोग सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "adaac8f4051b",
@@ -12,7 +27,7 @@
     "text_kind": "not-pdf"
   },
   "source_id": "upsc-whats-new",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Skip to Main Content text_decrease text_fields text_increase | contrast | accessibility_new | | rss_feed",
   "url": "https://www.upsc.gov.in/whats-new/#main-content"
 }
