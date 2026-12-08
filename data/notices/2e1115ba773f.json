@@ -1,20 +1,6 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
-  "card": {
-    "confidence": "low",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": "Moharrir",
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "INCOMPLETE_NOTICE",
-    "summary_en": "The notice details are incomplete in the source document.",
-    "summary_hi": "स्रोत दस्तावेज़ में सूचना का विवरण अधूरा है।",
-    "title_en": "UPSSSC Moharrir Main Exam Notice",
-    "title_hi": "उप्र अधीनस्थ सेवा चयन आयोग मोहर्रिर मुख्य परीक्षा नोटिस",
-    "type": "Update",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 1438254,
     "pages": 3,
     "sha256": "51f804613e70247f02c8d313247a696745b58a77325c1067216cb28041eca3ec",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "upsssc-home",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "विज्ञापन संख्या-07-परीक्षा/2022, मोहर्रिर मुख्य परीक्षा-(प्रा०अ०प0-2021)/07 की द...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCSvRbOtkcs3rTQtWELkclgSuLm+sWSbYhs="
 }
