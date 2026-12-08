@@ -651,6 +651,45 @@ a:not(.btn):not(.sg-chip):not(.logo):not(.house):hover, .list li.lr:hover .t, .l
 .browsep .bp a:hover { background: var(--soft); }
 html.nb .browsep .h { font-size: 1.2rem; font-weight: 700; }
 @media print { .browsep { display: none; } }
+
+/* ===== v3: calm editorial notice page ===== */
+html.v3 { --serif: Georgia, "Times New Roman", "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
+html.v3 .strip { display: none !important; }
+html.v3 .title { display: block !important; text-align: left !important; padding-top: 6px; }
+html.v3 .title > * { text-align: left !important; margin-left: 0 !important; margin-right: 0 !important; }
+html.v3 .crumb { display: block !important; font-size: .74rem !important; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); margin: 0 0 12px !important; }
+html.v3 .crumb a, html.v3 .crumb .here { color: var(--ink) !important; text-decoration: none; }
+html.v3 .crumb .sep { margin: 0 6px; color: var(--grey); }
+html.v3 .title h1 { font-family: var(--serif) !important; font-weight: 400 !important; font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.7rem) !important; line-height: 1.14 !important; letter-spacing: -.01em !important; margin: 0 0 12px !important; }
+html.v3 .title .lead { display: block !important; order: initial !important; font-family: var(--serif); font-size: 1.16rem !important; line-height: 1.45 !important; color: color-mix(in srgb, var(--ink) 78%, var(--page)) !important; margin: 0 0 14px !important; max-width: 38em; }
+html.v3 .title .meta { font-size: .8rem !important; color: var(--grey) !important; margin: 0 0 16px !important; }
+html.v3 .status { display: flex !important; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; font-size: .95rem !important; margin: 0 0 16px !important; padding: 0 !important; background: none !important; border: 0 !important; }
+html.v3 .status #state { font-weight: 700; }
+html.v3 .walert, html.v3 details.toc, html.v3 .doit .btn.wa { display: none !important; }
+html.v3 .doit { display: flex !important; flex-wrap: wrap; gap: 8px !important; margin: 0 0 22px !important; grid-template-columns: none !important; }
+html.v3 .doit .btn { display: inline-flex !important; align-items: center; gap: 7px; width: auto !important; min-height: 0 !important; padding: 8px 15px !important; border-radius: 999px !important; font-size: .88rem !important; font-weight: 600 !important; border: 1px solid var(--line) !important; background: var(--page) !important; color: var(--ink) !important; box-shadow: none !important; }
+html.v3 .doit .btn.pri { background: var(--ink) !important; color: var(--page) !important; border-color: var(--ink) !important; }
+html.v3 .doit .btn svg { width: 15px; height: 15px; }
+html.v3 .doit .v3share { padding: 8px 11px !important; }
+html.v3 .glance { border-top: 1px solid var(--line); padding-top: 18px; }
+html.v3 .title { display: flex !important; flex-direction: column !important; align-items: flex-start !important; justify-items: start !important; }
+html.v3 .title .crumb, html.v3 .title .meta, html.v3 .title .status, html.v3 .title .lead, html.v3 .title h1 { align-self: stretch; justify-content: flex-start !important; text-align: left !important; }
+html.v3 .doit .btn { white-space: nowrap; }
+@media (max-width: 400px) { html.v3 .doit .btn:not(.pri):not(.v3share) span { font-size: .84rem; } }
+html.v3 .title, html.v3 main { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+html.v3 .title > * { max-width: 100%; }
+html.v3 .title { margin-top: 0 !important; padding-top: 0 !important; }
+html.v3 .doit .btn { padding: 8px 13px !important; font-size: .84rem !important; gap: 6px; }
+html.v3 .doit .v3share { padding: 8px 10px !important; }
+html.v3 .status { font-size: .9rem !important; }
+html.v3 .status #state { color: var(--calm); }
+
+/* narrow reading column: left-aligned text that sits centred on the page */
+html.v3 main { max-width: 40rem !important; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 640px) { html.v3 main { padding-left: 4px !important; padding-right: 4px !important; box-sizing: border-box; } }
+html.v3 .title h1 { max-width: none !important; width: 100%; text-wrap: balance; }
+@media (min-width: 641px) { html.v3 .title h1 { font-size: 2.55rem !important; } }
+html.v3 .title .ogimg { order: initial !important; width: 100%; height: auto; margin: 2px 0 18px !important; border-radius: 10px !important; border: 1px solid var(--line); }
 </style>
 <script>/* Notice A/B: version B (calm reading layout) is the default; ?classic shows A (boxed). NB_SPLIT=true at launch = 50/50 per browser, with counts. */
 (function(){var NB_SPLIT=false,h=document.documentElement,q=location.search,v="b",f=1;
@@ -675,20 +714,19 @@ if(v==="b")h.classList.add("nb");if(!f)window.SC_ABN=v})()</script>
   </header>
 
   <main>
-    <div class="title">
+    <div class="title"><script>document.documentElement.classList.add("v3")</script>
       <nav class="crumb" aria-label="Breadcrumb"><a href="/?cat=all" data-t="crumbType">Updates</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page" data-t="org">NTA</span></nav>
       <h1 data-t="h1">Joint CSIR UGC NET December 2026 Exam City Change Link</h1>
+      <img class="ogimg" id="ogimg" src="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og.png" data-en="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og.png" data-hi="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og-hi.png" width="1200" height="675" alt="Joint CSIR UGC NET December 2026 Exam City Change Link — summary card" decoding="async" onerror="this.hidden=true">
+      <script>(function(){var i=document.getElementById("ogimg");function s(){var h=document.documentElement.lang==="hi";var u=i.dataset[h?"hi":"en"];if(i.getAttribute("src")!==u){i.hidden=false;i.src=u;}}s();new MutationObserver(s).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();</script>
+      <p class="lead" data-t="summary">Eligible candidates allotted an examination city outside their four preferences can select a new city through the candidate portal by 1 December 2026.</p>
       <p class="meta g" data-t="metaV">Updated 5 Dec 2026 · Source: nta.ac.in</p>
       <p class="exjump"><a href="#exam" data-t="exJump">4 more updates for NTA Joint CSIR UGC NET December 2026 ↓</a></p>
       <p class="status"><span id="state">Exam city selection window open till 1 December 2026 for candidates allotted outside preferences</span><span id="left"></span><span id="views" class="g" hidden></span></p>
       <div class="doit" id="doit">
         <a class="btn" href="https://nta.ac.in/Download/Notice/Notice_20261128230042.PDF" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span data-t="aPdf">Official notice (PDF)</span></a>
-        <a class="btn wa js-share" href="#"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00E676" d="M12 .9a11 11 0 0 0-9.6 16.4L.9 23.1l6-1.6A11 11 0 1 0 12 .9z"/><path fill="#F5FFF9" transform="translate(12 11.6) scale(1.32) translate(-12 -12)" d="M16.6 13.9c-.3-.1-1.6-.8-1.8-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1.1-.2.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.5-1.8-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.2.9 2.6.7 3.1.7.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg><span data-t="share">Share on WhatsApp</span></a>
+        <a class="btn v3share js-share" href="#" aria-label="Share" title="Share"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l6 6-6 6M21 11H10a6 6 0 0 0-6 6v2"/></svg></a>
       </div>
-      <p class="walert"><a href="https://whatsapp.com/channel/0029Vb9M2x930LKIvmiBrY2s" target="_blank" rel="noopener" data-t="waAlert">Get the next NTA Joint CSIR UGC NET December update on WhatsApp, free →</a></p>
-      <p class="lead" data-t="summary">Eligible candidates allotted an examination city outside their four preferences can select a new city through the candidate portal by 1 December 2026.</p>
-      <img class="ogimg" id="ogimg" src="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og.png" data-en="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og.png" data-hi="/notice/joint-csir-ugc-net-december-2026-exam-city-change-link/og-hi.png" width="1200" height="675" alt="Joint CSIR UGC NET December 2026 Exam City Change Link — summary card" decoding="async" onerror="this.hidden=true">
-      <script>(function(){var i=document.getElementById("ogimg");function s(){var h=document.documentElement.lang==="hi";var u=i.dataset[h?"hi":"en"];if(i.getAttribute("src")!==u){i.hidden=false;i.src=u;}}s();new MutationObserver(s).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();</script>
     </div>
     <section class="kv glance" id="glance" data-t-aria="key">
       <h2 class="h" data-t="key">At a glance</h2>
