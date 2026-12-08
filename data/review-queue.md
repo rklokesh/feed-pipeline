@@ -1,9 +1,10 @@
-# Review queue — 49 pending
+# Review queue — 50 pending
 
-_Updated 2026-12-08T14:44:11+00:00_
+_Updated 2026-12-08T15:13:01+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | NTA | notification | Correction in Particulars of the Online Application Form of Common Entrance Examination fo | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261208203717.pdf) |
 | 2026-12-08 | UPPSC | admit_card | 2. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rp+wwdWl3whS) |
 | 2026-12-08 | UPPSC | admit_card | 16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR) |
 | 2026-12-08 | UPPSC | admit_card | 3. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RgI+LngGrC7E) |
