@@ -3,20 +3,25 @@
   "board_url": "https://rrb.indianrailways.gov.in/",
   "card": {
     "confidence": "high",
-    "exam_date": "2027-01-07",
+    "exam_date": "2027-01-01",
     "last_date": null,
     "list": true,
     "posts": "Non-Technical Popular Categories (Under Graduate)",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
-    "summary_en": "RRB has announced that the 1st Stage CBT for CEN 07/2026 (Under Graduate NTPC posts) is tentatively planned to start in the first week of January 2027.",
-    "summary_hi": "आरआरबी ने घोषणा की है कि CEN 07/2026 (अंडर ग्रेजुएट एनटीपीसी पदों) के लिए प्रथम चरण की सीबीटी जनवरी 2027 के पहले सप्ताह में शुरू होने की संभावना है।",
-    "title_en": "RRB NTPC Under Graduate Exam Date 2026 – CEN 07 CBT 1 Schedule",
-    "title_hi": "आरआरबी एनटीपीसी अंडर ग्रेजुएट परीक्षा तिथि 2026 – CEN 07 CBT 1 शेड्यूल",
+    "summary_en": "The 1st Stage CBT for RRB CEN 07/2026 Under Graduate NTPC posts is tentatively scheduled for the first week of January 2027. Candidates should check official websites for updates.",
+    "summary_hi": "रेलवे भर्ती बोर्ड CEN 07/2026 एन.टी.पी.सी. स्नातक पदों के लिए प्रथम चरण की कंप्यूटर आधारित परीक्षा जनवरी 2027 के पहले सप्ताह में संभावित है। अभ्यर्थी आधिकारिक वेबसाइट पर नजर रखें।",
+    "title_en": "RRB NTPC Under Graduate Exam Date 2026 – CEN 07/2026 CBT 1 Schedule",
+    "title_hi": "रेलवे भर्ती बोर्ड एन.टी.पी.सी. अंडर ग्रेजुएट परीक्षा तिथि 2026 – CEN 07/2026 शेड्यूल",
     "type": "Update",
     "vacancies": null
   },
   "editor_notes": [],
+  "exam": {
+    "key": "rrb-ntpc-undergraduate-2026",
+    "name_en": "RRB NTPC Undergraduate 2026",
+    "name_hi": "आरआरबी एनटीपीसी अंडरग्रेजुएट 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -87,19 +92,21 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "c42b9d1cd0a2",
-  "issue": 2716,
+  "issue": 2724,
   "issue_tidy": true,
   "kind": "notification",
   "notice_date": "2026-11-30",
   "org": "RRB",
   "page": {
     "after_en": [
-      "Release of detailed exam dates and city intimation slip",
-      "Issuance of e-call letters (admit cards)"
+      "Release of detailed exam date announcement and exam cityintimation slips",
+      "Issuance of e-call letters (admit cards) 4 days prior to the exam",
+      "Conduct of CBT-1 exam"
     ],
     "after_hi": [
-      "विस्तृत परीक्षा तिथियों और शहर सूचना पर्ची की रिलीज़",
-      "ई-कॉल लेटर (एडमिट कार्ड) जारी करना"
+      "विस्तृत परीक्षा तिथि घोषणा और परीक्षा शहर सूचना पर्ची जारी करना",
+      "परीक्षा से 4 दिन पहले ई-कॉल लेटर (एडमिट कार्ड) जारी करना",
+      "CBT-1 परीक्षा का आयोजन"
     ],
     "age": [],
     "apply_start": null,
@@ -107,104 +114,110 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Keep checking official RRB websites regularly",
-      "Prepare according to the tentative schedule"
+      "Note the tentative exam month (January 2027)",
+      "Regularly check official RRB websites for updates",
+      "Keep your registration details handy"
     ],
     "checklist_hi": [
-      "नियमित रूप से आधिकारिक आरआरबी वेबसाइटों की जाँच करते रहें",
-      "संभावित कार्यक्रम के अनुसार तैयारी करें"
+      "संभावित परीक्षा माह (जनवरी 2027) नोट करें",
+      "अपडेट के लिए नियमित रूप से आधिकारिक RRB वेबसाइटों की जांच करें",
+      "अपने पंजीकरण विवरण तैयार रखें"
     ],
     "conducted_by_en": "Railway Recruitment Boards (RRB)",
     "conducted_by_hi": "रेलवे भर्ती बोर्ड (RRB)",
     "dates": [
       {
         "label_en": "Notice Date",
-        "label_hi": "नोटिस तिथि",
+        "label_hi": "नोटिस की तिथि",
         "value_en": "30 Nov 2026",
-        "value_hi": "30 नवंबर 2026"
+        "value_hi": "30 नव 2026"
       },
       {
-        "label_en": "1st Stage CBT (Tentative)",
-        "label_hi": "प्रथम चरण सीबीटी (संभावित)",
-        "value_en": "1st week of January 2027",
+        "label_en": "CBT-1 Exam Date (Tentative)",
+        "label_hi": "सीबीटी-1 परीक्षा तिथि (संभावित)",
+        "value_en": "1st week of January, 2027",
         "value_hi": "जनवरी 2027 का पहला सप्ताह"
       }
     ],
     "documents_en": [
-      "Official updates from RRB websites"
+      "Admit Card (when released)",
+      "Original Photo ID Proof"
     ],
     "documents_hi": [
-      "आरआरबी वेबसाइटों से आधिकारिक अपडेट"
+      "एडमिट कार्ड (जारी होने पर)",
+      "मूल फोटो पहचान पत्र"
     ],
-    "eligibility": [
-      {
-        "label_en": "Qualification",
-        "label_hi": "योग्यता",
-        "value_en": "Under Graduate posts",
-        "value_hi": "अंडर ग्रेजुएट पद"
-      }
-    ],
-    "exam_date": "2027-01-07",
+    "eligibility": [],
+    "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a recruitment examination conducted by Railway Recruitment Boards for various Non-Technical Popular Categories posts meant for under-graduate candidates.",
-        "a_hi": "यह अंडर-ग्रेजुएट उम्मीदवारों के लिए विभिन्न नॉन-टेक्निकल पॉपुलर कैटेगरी के पदों हेतु रेलवे भर्ती बोर्ड द्वारा आयोजित एक भर्ती परीक्षा है।",
-        "q_en": "What is RRB NTPC Under Graduate Exam?",
-        "q_hi": "आरआरबी एनटीपीसी अंडर ग्रेजुएट परीक्षा क्या है?"
+        "a_en": "It is the first stage computer-based test conducted by Railway Recruitment Boards for various Non-Technical Popular Categories posts meant for undergraduate candidates under advertisement number CEN 07/2026.",
+        "a_hi": "यह विज्ञापन संख्या CEN 07/2026 के तहत अंडर ग्रेजुएट उम्मीदवारों के लिए विभिन्न नॉन-टेक्निकल पॉपुलर कैटेगरी पदों हेतु रेलवे भर्ती बोर्ड द्वारा आयोजित पहली चरण की कंप्यूटर आधारित परीक्षा है।",
+        "q_en": "What is RRB NTPC Under Graduate CEN 07/2026 CBT-1?",
+        "q_hi": "RRB NTPC अंडर ग्रेजुएट CEN 07/2026 CBT-1 क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Selection Basis",
+        "label_hi": "चयन का आधार",
+        "value_en": "Strictly on merit through Computer Based Test (CBT)",
+        "value_hi": "कम्प्यूटर आधारित परीक्षा (CBT) के माध्यम से पूरी तरह से मेरिट पर"
+      }
+    ],
     "faq": [
       {
         "a_en": "The 1st Stage CBT is tentatively planned to start in the 1st week of January 2027.",
-        "a_hi": "प्रथम चरण सीबीटी जनवरी 2027 के पहले सप्ताह में शुरू होने की संभावना है।",
+        "a_hi": "प्रथम चरण की सीबीटी परीक्षा जनवरी 2027 के पहले सप्ताह में संभावित है।",
         "q_en": "When is the RRB CEN 07/2026 CBT-1 exam tentatively scheduled?",
-        "q_hi": "आरआरबी CEN 07/2026 सीबीटी-1 परीक्षा संभावित रूप से कब निर्धारित है?"
+        "q_hi": "RRB CEN 07/2026 CBT-1 परीक्षा कब संभावित है?"
       },
       {
-        "a_en": "You can check the official websites of the Railway Recruitment Boards (RRB).",
-        "a_hi": "आप रेलवे भर्ती बोर्ड (RRB) की आधिकारिक वेबसाइटों पर देख सकते हैं।",
+        "a_en": "The advertisement number is CEN No. 07/2026.",
+        "a_hi": "विज्ञापन संख्या CEN No. 07/2026 है।",
+        "q_en": "What is the advertisement number for RRB Under Graduate NTPC posts?",
+        "q_hi": "RRB अंडर ग्रेजुएट NTPC पदों के लिए विज्ञापन संख्या क्या है?"
+      },
+      {
+        "a_en": "You can check official updates on the official website of Railway Recruitment Boards at https://rrb.indianrailways.gov.in.",
+        "a_hi": "आप रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट https://rrb.indianrailways.gov.in पर आधिकारिक अपडेट देख सकते हैं।",
         "q_en": "Where can I check the official updates for RRB CEN 07/2026?",
-        "q_hi": "मैं आरआरबी CEN 07/2026 के लिए आधिकारिक अपडेट कहां देख सकता हूं?"
+        "q_hi": "मैं RRB CEN 07/2026 के लिए आधिकारिक अपडेट कहां देख सकता हूं?"
       }
     ],
     "fees": [],
-    "h1_en": "RRB NTPC Under Graduate Exam Date 2026 – CEN 07 CBT 1 Schedule",
-    "h1_hi": "आरआरबी एनटीपीसी अंडर ग्रेजुएट परीक्षा तिथि 2026 – CEN 07 CBT 1 शेड्यूल",
+    "h1_en": "RRB NTPC Under Graduate Exam Date 2026 – CEN 07/2026 CBT 1 Schedule",
+    "h1_hi": "रेलवे भर्ती बोर्ड एन.टी.पी.सी. अंडर ग्रेजुएट परीक्षा तिथि 2026 – CEN 07/2026 शेड्यूल",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website of RRB",
-      "Check for updates regarding CEN 07/2026 exam dates",
-      "Download the exam city slip and admit card when released"
+      "Visit the official website of your regional Railway Recruitment Board.",
+      "Check the latest notices for CEN No. 07/2026 CBT-1 updates and exam city/date slips when released."
     ],
     "how_hi": [
-      "आरआरबी की आधिकारिक वेबसाइट पर जाएं",
-      "CEN 07/2026 परीक्षा तिथियों से संबंधित अपडेट देखें",
-      "जारी होने पर परीक्षा शहर पर्ची और एडमिट कार्ड डाउनलोड करें"
+      "अपने क्षेत्रीय रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट पर जाएं।",
+      "CEN No. 07/2026 CBT-1 अपडेट और परीक्षा शहर/तिथि पर्ची जारी होने पर नवीनतम सूचनाएं देखें।"
     ],
-    "intro_en": "The Railway Recruitment Boards (RRB) have released an indicative notice regarding the tentative schedule for the 1st Stage Computer Based Test (CBT-I) for CEN No. 07/2026. The examination for various Non-Technical Popular Categories (Under Graduate) posts is planned to commence in the first week of January 2027. A detailed notice announcing exact examination dates will be published later. Candidates are advised to rely solely on official RRB websites for authentic updates.",
-    "intro_hi": "रेलवे भर्ती बोर्ड (RRB) ने CEN No. 07/2026 के लिए प्रथम चरण कंप्यूटर आधारित परीक्षा (CBT-I) के संभावित शेड्यूल के संबंध में एक सूचना जारी की है। विभिन्न नॉन-टेक्निकल पॉपुलर कैटेगरी (अंडर ग्रेजुएट) पदों के लिए परीक्षा जनवरी 2027 के पहले सप्ताह में शुरू होने की योजना है। सटीक परीक्षा तिथियों की घोषणा करने वाला एक विस्तृत नोटिस बाद में प्रकाशित किया जाएगा।",
+    "intro_en": "The Railway Recruitment Boards (RRB) have released an indicative notice regarding the tentative schedule for the 1st Stage Computer Based Test (CBT-1) under CEN No. 07/2026 for various Non-Technical Popular Categories (Under Graduate) posts. According to the official notice, the exam is tentatively planned to start in the 1st week of January 2027. A separate detailed notice announcing the exact examination dates will be published soon on official RRB websites. Candidates who applied for these posts are advised to stay updated through official channels only and avoid unauthenticated sources.",
+    "intro_hi": "रेलवे भर्ती बोर्ड (RRB) ने CEN No. 07/2026 के तहत विभिन्न नॉन-टेक्निकल पॉपुलर कैटेगरी (अंडर ग्रेजुएट) पदों के लिए प्रथम चरण की कंप्यूटर आधारित परीक्षा (CBT-1) के संभावित शेड्यूल के संबंध में एक सूचना जारी की है। आधिकारिक नोटिस के अनुसार, परीक्षा जनवरी 2027 के पहले सप्ताह में शुरू होने की संभावना है। सटीक परीक्षा तिथियों की घोषणा करने वाला एक अलग विस्तृत नोटिस जल्द ही आधिकारिक वेबसाइटों पर प्रकाशित किया जाएगा। इन पदों के लिए आवेदन करने वाले अभ्यर्थियों को सलाह दी जाती है कि वे केवल आधिकारिक माध्यमों से अपडेट रहें और फर्जी स्रोतों से बचें।",
     "last_date": null,
     "mistakes_en": [
-      "Do not believe unauthenticated sources or fake promises of jobs by touts."
+      "Do not rely on unauthenticated sources or fake news regarding exam dates.",
+      "Beware of touts promising jobs through illegal considerations."
     ],
     "mistakes_hi": [
-      "अपुष्ट स्रोतों या दलालों द्वारा नौकरी के झूठे वादों पर विश्वास न करें।"
+      "परीक्षा तिथियों के संबंध में अप्रमाणित स्रोतों या फर्जी खबरों पर भरोसा न करें।",
+      "अवैध माध्यमों से नौकरी दिलाने का वादा करने वाले दलालों से सावधान रहें।"
     ],
-    "not_en": [
-      "Candidates relying on unauthenticated sources or touts"
-    ],
-    "not_hi": [
-      "अदक्ष स्रोतों या दलालों पर निर्भर रहने वाले उम्मीदवार"
-    ],
+    "not_en": [],
+    "not_hi": [],
     "notice_date": "2026-11-30",
     "official_site": "https://rrb.indianrailways.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Advertisement No.",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "CEN No. 07/2026",
         "value_hi": "CEN No. 07/2026"
@@ -216,42 +229,46 @@
         "value_hi": "नॉन-टेक्निकल पॉपुलर कैटेगरी (अंडर ग्रेजुएट)"
       },
       {
-        "label_en": "Tentative Exam Date",
-        "label_hi": "संभावित परीक्षा तिथि",
-        "value_en": "1st week of January 2027",
+        "label_en": "Exam Date (Tentative)",
+        "label_hi": "परीक्षा तिथि (संभावित)",
+        "value_en": "1st week of January, 2027",
         "value_hi": "जनवरी 2027 का पहला सप्ताह"
+      },
+      {
+        "label_en": "Notice Date",
+        "label_hi": "नोटिस की तिथि",
+        "value_en": "30 Nov 2026",
+        "value_hi": "30 नव 2026"
       }
     ],
     "salary": [],
     "selection_en": [
       "1st Stage Computer Based Test (CBT-I)",
-      "Further stages as per official notification",
-      "Merit based selection"
+      "Further selection stages as per official notification"
     ],
     "selection_hi": [
       "प्रथम चरण कंप्यूटर आधारित परीक्षा (CBT-I)",
-      "आधिकारिक अधिसूचना के अनुसार आगे के चरण",
-      "मेधा के आधार पर चयन"
+      "आधिकारिक अधिसूचना के अनुसार आगे के चयन चरण"
     ],
     "share_card": {
-      "headline_en": "Exam Schedule 2027",
-      "headline_hi": "परीक्षा शेड्यूल 2027",
+      "headline_en": "CBT-1 Schedule Out",
+      "headline_hi": "सीबीटी-1 शेड्यूल जारी",
       "kind": "sched",
-      "line_en": "NTPC Under Graduate CBT-1",
-      "line_hi": "एनटीपीसी अंडर ग्रेजुएट CBT-1",
+      "line_en": "NTPC Under Graduate CEN 07/2026",
+      "line_hi": "एनटीपीसी अंडर ग्रेजुएट CEN 07/2026",
       "posts": null
     },
-    "status_en": "1st Stage CBT tentative schedule released, exam planned for January 2027",
-    "status_hi": "प्रथम चरण सीबीटी का संभावित शेड्यूल जारी, परीक्षा जनवरी 2027 के लिए नियोजित",
-    "summary_en": "RRB has announced the tentative schedule for the 1st Stage CBT of CEN 07/2026 for Under Graduate NTPC posts. The exam is planned to start in the first week of January 2027. Candidates should check official RRB websites for final dates.",
-    "summary_hi": "आरआरबी ने अंडर ग्रेजुएट एनटीपीसी पदों के लिए CEN 07/2026 के प्रथम चरण के सीबीटी का संभावित शेड्यूल जारी कर दिया है। परीक्षा जनवरी 2027 के पहले सप्ताह में शुरू होने की योजना है।",
+    "status_en": "CBT-1 tentative schedule released, exam planned for 1st week of January 2027",
+    "status_hi": "सीबीटी-1 का संभावित शेड्यूल जारी, परीक्षा जनवरी 2027 के पहले सप्ताह में संभावित",
+    "summary_en": "The 1st Stage Computer Based Test (CBT-1) for RRB CEN 07/2026 Under Graduate NTPC posts is tentatively scheduled for the 1st week of January 2027. Candidates should check official RRB websites for final exam dates and updates.",
+    "summary_hi": "रेलवे भर्ती बोर्ड CEN 07/2026 अंडर ग्रेजुएट एन.टी.पी.सी. पदों के लिए प्रथम चरण की कंप्यूटर आधारित परीक्षा जनवरी 2027 के पहले सप्ताह में संभावित है। अभ्यर्थी अंतिम परीक्षा तिथियों के लिए आधिकारिक वेबसाइट देखते रहें।",
     "vacancies": [
       {
         "detail_en": "Various posts under CEN 07/2026",
-        "detail_hi": "CEN 07/2026 के तहत विभिन्न पद",
+        "detail_hi": "CEN 07/2026 के अंतर्गत विभिन्न पद",
         "post_en": "Non-Technical Popular Categories (Under Graduate)",
         "post_hi": "नॉन-टेक्निकल पॉपुलर कैटेगरी (अंडर ग्रेजुएट)",
-        "total": "Not specified"
+        "total": null
       }
     ],
     "video_url": null,
@@ -259,7 +276,7 @@
       "Candidates who applied for RRB CEN 07/2026 Under Graduate NTPC posts"
     ],
     "who_hi": [
-      "जिन उम्मीदवारों ने आरआरबी CEN 07/2026 अंडर ग्रेजुएट एनटीपीसी पदों के लिए आवेदन किया है"
+      "वे अभ्यर्थी जिन्होंने RRB CEN 07/2026 अंडर ग्रेजुएट NTPC पदों के लिए आवेदन किया है"
     ]
   },
   "pdf": {
@@ -268,21 +285,13 @@
     "sha256": "3c3a2c711314dc8e796db572b353f1a553e7094cc2be39fba2a1aef63f914c75",
     "text_kind": "text"
   },
-  "published_at": "2026-12-08T11:22:12Z",
+  "published_at": "2026-12-08T11:44:00Z",
   "qual": [
     "12th"
   ],
-  "rewrite": true,
-  "slug": "rrb-ntpc-under-graduate-exam-date-2026-cen-07-cbt-1-schedule",
+  "slug": "rrb-ntpc-under-graduate-exam-date-2026-cen-07-2026-cbt-1-schedul",
   "source_id": "rrb-unified",
   "status": "approved",
   "title": "RRB CEN 07/2026: CEN 07-2026 CBT-1 tentative schedule (1)",
-  "url": "https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments",
-  "verify": {
-    "at": "2026-12-08",
-    "missing": [
-      "Exam date: 2027-01-07"
-    ],
-    "tries": 1
-  }
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments"
 }

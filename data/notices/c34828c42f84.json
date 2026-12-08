@@ -9,14 +9,19 @@
     "posts": "Junior Engineer, Depot Material Superintendent, Chemical & Metallurgical Assistant",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
-    "summary_en": "RRB has extended the deadline to view question papers, responses, and raise objections for the CBT-I exam of CEN 04/2026 up to 20-11-2026.",
-    "summary_hi": "रेलवे भर्ती बोर्ड ने केंद्रीय रोजगार सूचना संख्या 04/2026 की प्रथम चरण परीक्षा के लिए प्रश्न पत्र, उत्तर कुंजी देखने और आपत्ति दर्ज करने की तिथि 20-11-2026 तक बढ़ा दी है।",
+    "summary_en": "RRB has extended the deadline to view question papers, responses, and raise objections for CBT-I of CEN 04/2026 until 20-11-2026.",
+    "summary_hi": "आरआरबी ने सीईएन 04/2026 के सीबीटी-1 के लिए प्रश्न पत्र, प्रतिक्रियाएं देखने और आपत्तियां दर्ज कराने की अंतिम तिथि 20-11-2026 तक बढ़ा दी है।",
     "title_en": "RRB JE Answer Key 2026 – Objection Tracker Date Extended",
-    "title_hi": "रेलवे भर्ती बोर्ड जेई आंसर की 2026 – आपत्ति ट्रैकर तिथि बढ़ाई गई",
+    "title_hi": "आरआरबी जेई आंसर की 2026 – आपत्ति ट्रैकर तिथि बढ़ाई गई",
     "type": "Update",
     "vacancies": null
   },
   "editor_notes": [],
+  "exam": {
+    "key": "rrb-je-2026",
+    "name_en": "RRB JE 2026",
+    "name_hi": "आरआरबी जेई 2026"
+  },
   "extraction": {
     "ai": null
   },
@@ -29,19 +34,19 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "c34828c42f84",
-  "issue": 2715,
+  "issue": 2723,
   "issue_tidy": true,
   "kind": "update",
   "notice_date": "2026-11-18",
   "org": "RRB",
   "page": {
     "after_en": [
-      "Review of raised objections by subject experts",
-      "Declaration of CBT-I final results based on revised answer keys"
+      "Review of raised objections by experts",
+      "Declaration of CBT-I results and final answer keys"
     ],
     "after_hi": [
-      "विषय विशेषज्ञों द्वारा उठाई गई आपत्तियों की समीक्षा",
-      "संशोधित उत्तर कुंजी के आधार पर सीबीटी-I के अंतिम परिणामों की घोषणा"
+      "विशेषज्ञों द्वारा दर्ज आपत्तियों की समीक्षा",
+      "सीबीटी-1 परिणाम और अंतिम उत्तर कुंजी की घोषणा"
     ],
     "age": [],
     "apply_start": null,
@@ -52,37 +57,45 @@
         "new_hi": "20 नवंबर 2026 (23:59 बजे)",
         "old_en": "17 Nov 2026 (23:59 hrs)",
         "old_hi": "17 नवंबर 2026 (23:59 बजे)",
-        "what_en": "Objection tracker closing date",
-        "what_hi": "आपत्ति ट्रैकर बंद होने की तिथि"
+        "what_en": "Last date to view question papers, responses and raise objections for CBT-I",
+        "what_hi": "सीबीटी-1 के लिए प्रश्न पत्र, प्रतिक्रियाएं देखने और आपत्तियां दर्ज कराने की अंतिम तिथि"
       }
     ],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your responses before the deadline",
-      "Keep documentary proof ready if raising objections"
+      "Keep login credentials ready",
+      "Check questions and answers carefully before raising objections",
+      "Submit before 20 Nov 2026 (23:59 hrs)"
     ],
     "checklist_hi": [
-      "अंतिम तिथि से पहले अपने उत्तरों की जांच करें",
-      "आपत्ति दर्ज करते समय दस्तावेजी प्रमाण तैयार रखें"
+      "लॉगिन विवरण तैयार रखें",
+      "आपत्ति दर्ज करने से पहले प्रश्नों और उत्तरों की सावधानीपूर्वक जांच करें",
+      "20 नवंबर 2026 (23:59 बजे) से पहले जमा करें"
     ],
     "conducted_by_en": "Railway Recruitment Boards (RRB)",
     "conducted_by_hi": "रेलवे भर्ती बोर्ड (आरआरबी)",
     "dates": [
       {
-        "label_en": "Initial objection notice date",
-        "label_hi": "आरंभिक आपत्ति नोटिस तिथि",
+        "label_en": "Initial notice date for objection tracker",
+        "label_hi": "आपत्ति ट्रैकर के लिए प्रारंभिक सूचना तिथि",
         "value_en": "10 Nov 2026",
         "value_hi": "10 नवंबर 2026"
       },
       {
+        "label_en": "Previous objection last date",
+        "label_hi": "पिछली आपत्ति अंतिम तिथि",
+        "value_en": "17 Nov 2026",
+        "value_hi": "17 नवंबर 2026"
+      },
+      {
         "label_en": "Extended objection last date",
-        "label_hi": "बढ़ाई गई आपत्ति की अंतिम तिथि",
-        "value_en": "20 Nov 2026 (23:59 hrs)",
-        "value_hi": "20 नवंबर 2026 (23:59 बजे तक)"
+        "label_hi": "बढ़ाई गई आपत्ति अंतिम तिथि",
+        "value_en": "20 Nov 2026",
+        "value_hi": "20 नवंबर 2026"
       }
     ],
     "documents_en": [
-      "Registration number",
+      "Registration Number",
       "Password / Date of Birth"
     ],
     "documents_hi": [
@@ -94,56 +107,64 @@
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an online portal provided by Railway Recruitment Boards that allows candidates to view their attempted question papers, recorded responses, official answer keys, and raise objections against any discrepancies for the CBT-I exam.",
-        "a_hi": "यह रेलवे भर्ती बोर्ड द्वारा प्रदान किया गया एक ऑनलाइन पोर्टल है जो उम्मीदवारों को सीबीटी-I परीक्षा के लिए अपने प्रश्न पत्र, दर्ज किए गए उत्तर, आधिकारिक उत्तर कुंजी देखने और किसी भी विसंगति के खिलाफ आपत्ति दर्ज करने की अनुमति देता है।",
-        "q_en": "What is the RRB CEN 04/2026 Objection Tracker?",
-        "q_hi": "आरआरबी कें.रो.सू. 04/2026 आपत्ति ट्रैकर क्या है?"
+        "a_en": "It is an official notice by Railway Recruitment Boards extending the deadline for candidates to view their CBT-I question papers, responses, answer keys, and submit objections for Junior Engineer and other posts.",
+        "a_hi": "यह रेलवे भर्ती बोर्ड द्वारा जारी एक आधिकारिक सूचना है जो कनिष्ठ अभियंता और अन्य पदों के लिए उम्मीदवारों को अपने सीबीटी-1 प्रश्न पत्र, प्रतिक्रियाएं, उत्तर कुंजी देखने और आपत्तियां दर्ज कराने की अंतिम तिथि बढ़ाती है।",
+        "q_en": "What is the RRB CEN 04/2026 Objection Tracker extension?",
+        "q_hi": "आरआरबी सीईएन 04/2026 आपत्ति ट्रैकर विस्तार क्या है?"
       }
     ],
     "extra": [
       {
         "label_en": "Notice Reference",
-        "label_hi": "नोटिस संदर्भ",
-        "value_en": "CEN No. 04/2026",
-        "value_hi": "कें.रो.सू. संख्या 04/2026"
+        "label_hi": "सूचना संदर्भ",
+        "value_en": "CEN 04/2026",
+        "value_hi": "सीईएन 04/2026"
       }
     ],
     "faq": [
       {
-        "a_en": "The last date to raise objections has been extended up to 20 November 2026 (23:59 hrs).",
-        "a_hi": "आपत्ति दर्ज करने की अंतिम तिथि बढ़ाकर 20 नवंबर 2026 (23:59 बजे तक) कर दी गई है।",
-        "q_en": "What is the last date to raise objections for RRB CEN 04/2026 CBT-I?",
-        "q_hi": "आरआरबी कें.रो.सू. 04/2026 सीबीटी-I के लिए आपत्ति दर्ज करने की अंतिम तिथि क्या है?"
+        "a_en": "The new last date to view responses and raise objections is 20 Nov 2026 up to 23:59 hrs.",
+        "a_hi": "प्रतिक्रियाएं देखने और आपत्तियां दर्ज कराने की नई अंतिम तिथि 20 नवंबर 2026 को 23:59 बजे तक है।",
+        "q_en": "What is the new last date to raise objections for RRB CEN 04/2026 CBT-I?",
+        "q_hi": "आरआरबी सीईएन 04/2026 सीबीटी-1 के लिए आपत्ति दर्ज कराने की नई अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "It covers various posts of Junior Engineer, Depot Material Superintendent, and Chemical & Metallurgical Assistant.",
-        "a_hi": "इसमें कनिष्ठ अभियंता, डिपो सामग्री अधीक्षक और रासायनिक एवं धातुकर्म सहायक के विभिन्न पद शामिल हैं।",
+        "a_en": "Junior Engineer, Depot Material Superintendent, and Chemical & Metallurgical Assistant posts are covered.",
+        "a_hi": "कनिष्ठ अभियंता, डिपो सामग्री अधीक्षक, और रासायनिक एवं धातुकर्म सहायक पद शामिल हैं।",
         "q_en": "Which posts are covered under RRB CEN 04/2026?",
-        "q_hi": "आरआरबी कें.रो.सू. 04/2026 के अंतर्गत कौन से पद शामिल हैं?"
+        "q_hi": "आरआरबी सीईएन 04/2026 के तहत कौन से पद शामिल हैं?"
+      },
+      {
+        "a_en": "You can access the link on the official website of Railway Recruitment Boards (rrb.indianrailways.gov.in).",
+        "a_hi": "आप रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट (rrb.indianrailways.gov.in) पर लिंक प्राप्त कर सकते हैं।",
+        "q_en": "Where can I access the objection tracker link?",
+        "q_hi": "मैं आपत्ति ट्रैकर लिंक कहां प्राप्त कर सकता हूं?"
       }
     ],
     "fees": [],
     "h1_en": "RRB JE Answer Key 2026 – Objection Tracker Date Extended",
-    "h1_hi": "रेलवे भर्ती बोर्ड जेई आंसर की 2026 – आपत्ति ट्रैकर तिथि बढ़ाई गई",
+    "h1_hi": "आरआरबी जेई आंसर की 2026 – आपत्ति ट्रैकर तिथि बढ़ाई गई",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website of Railway Recruitment Boards.",
-      "Click on the CBT-I question paper view and objection tracker link for CEN 04/2026.",
-      "Log in using your credentials to view responses and submit objections if any."
+      "Go to the official website of RRB.",
+      "Click on the link for viewing question papers, responses, and raising objections for CEN 04/2026 CBT-I.",
+      "Log in using your credentials.",
+      "View your responses and submit objections if any by 20 Nov 2026."
     ],
     "how_hi": [
-      "रेलवे भर्ती बोर्ड की आधिकारिक वेबसाइट पर जाएं।",
-      "कें.रो.सू. 04/2026 के लिए सीबीटी-I प्रश्न पत्र देखने और आपत्ति ट्रैकर लिंक पर क्लिक करें।",
-      "अपने विवरण दर्ज करके लॉगिन करें और उत्तर देखें तथा आवश्यकतानुसार आपत्ति दर्ज करें।"
+      "आरआरबी की आधिकारिक वेबसाइट पर जाएं।",
+      "सीईएन 04/2026 सीबीटी-1 के लिए प्रश्न पत्र, प्रतिक्रियाएं देखने और आपत्तियां दर्ज कराने के लिंक पर क्लिक करें।",
+      "अपने विवरण का उपयोग करके लॉगिन करें।",
+      "अपनी प्रतिक्रियाएं देखें और 20 नवंबर 2026 तक यदि कोई आपत्ति हो तो दर्ज करें।"
     ],
-    "intro_en": "The Railway Recruitment Boards (RRB) have issued a notice extending the deadline for viewing question papers, responses, and raising objections for the Computer Based Test (CBT-I) under CEN 04/2026. The facility, which was earlier scheduled to close on 17 November 2026, is now available until 23:59 hrs on 20 November 2026. Candidates who appeared for the Junior Engineer, Depot Material Superintendent, and Chemical & Metallurgical Assistant exams can utilize this extended window through the official website.",
-    "intro_hi": "रेलवे भर्ती बोर्ड (आरआरबी) ने केंद्रीय रोजगार सूचना 04/2026 के तहत प्रथम चरण कंप्यूटर आधारित परीक्षा (सीबीटी-I) के लिए प्रश्न पत्र, उत्तर कुंजी देखने और आपत्तियां उठाने की समय सीमा बढ़ाने के संबंध में नोटिस जारी किया है। यह सुविधा, जो पहले 17 नवंबर 2026 को समाप्त होने वाली थी, अब 20 नवंबर 2026 को रात 23:59 बजे तक उपलब्ध है। कनिष्ठ अभियंता, डिपो सामग्री अधीक्षक और रासायनिक एवं धातुकर्म सहायक परीक्षाओं में शामिल हुए उम्मीदवार आधिकारिक वेबसाइट के माध्यम से इस बढ़ी हुई अवधि का लाभ उठा सकते हैं।",
+    "intro_en": "Railway Recruitment Boards (RRB) have issued an extension notice for CEN 04/2026 (Junior Engineer, Depot Material Superintendent, and Chemical & Metallurgical Assistant). The deadline to view question papers, responses, answer keys, and to raise objections for CBT-I has been extended from 17 Nov 2026 to 20 Nov 2026 (23:59 hrs). Candidates who appeared for the exam should check their responses and submit objections before the revised deadline.",
+    "intro_hi": "रेलवे भर्ती बोर्ड (आरआरबी) ने सीईएन 04/2026 (कनिष्ठ अभियंता, डिपो सामग्री अधीक्षक, और रासायनिक एवं धातुकर्म सहायक) के लिए एक विस्तार सूचना जारी की है। सीबीटी-1 के लिए प्रश्न पत्र, प्रतिक्रियाएं, उत्तर कुंजियां देखने और आपत्तियां दर्ज कराने की अंतिम तिथि 17 नवंबर 2026 से बढ़ाकर 20 नवंबर 2026 (23:59 बजे) कर दी गई है। जिन उम्मीदवारों ने परीक्षा दी है, वे संशोधित समय सीमा से पहले अपनी प्रतिक्रियाएं देख सकते हैं और आपत्तियां दर्ज कर सकते हैं।",
     "last_date": null,
     "mistakes_en": [
-      "Do not wait until the final hours of 20 November 2026 to raise objections, to avoid server congestion."
+      "Do not wait until the last minute on 20 Nov 2026 to avoid website congestion."
     ],
     "mistakes_hi": [
-      "सर्वर की भीड़ से बचने के लिए 20 नवंबर 2026 के अंतिम घंटों तक आपत्ति दर्ज करने का इंतज़ार न करें।"
+      "वेबसाइट की भीड़भाड़ से बचने के लिए 20 नवंबर 2026 को अंतिम समय तक प्रतीक्षा न करें।"
     ],
     "not_en": [],
     "not_hi": [],
@@ -153,22 +174,22 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Advertisement No.",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "CEN 04/2026",
-        "value_hi": "कें.रो.सू. 04/2026"
+        "value_hi": "सीईएन 04/2026"
       },
       {
-        "label_en": "Posts",
-        "label_hi": "पद",
+        "label_en": "Posts Involved",
+        "label_hi": "शामिल पद",
         "value_en": "Junior Engineer, Depot Material Superintendent, Chemical & Metallurgical Assistant",
         "value_hi": "कनिष्ठ अभियंता, डिपो सामग्री अधीक्षक, रासायनिक और धातुकर्म सहायक"
       },
       {
-        "label_en": "Extended Objection Last Date",
-        "label_hi": "बढ़ाई गई आपत्ति की अंतिम तिथि",
+        "label_en": "Extended Objection Date",
+        "label_hi": "बढ़ाई गई आपत्ति तिथि",
         "value_en": "20 Nov 2026 (23:59 hrs)",
-        "value_hi": "20 नवंबर 2026 (23:59 बजे तक)"
+        "value_hi": "20 नवंबर 2026 (23:59 बजे)"
       }
     ],
     "salary": [],
@@ -179,20 +200,20 @@
       "headline_hi": "आपत्ति तिथि बढ़ाई गई",
       "kind": "corr",
       "line_en": "CEN 04/2026 JE CBT-I",
-      "line_hi": "कें.रो.सू. 04/2026 जेई सीबीटी-I",
+      "line_hi": "सीईएन 04/2026 जेई सीबीटी-1",
       "posts": null
     },
-    "status_en": "Objection tracker date extended up to 20 Nov 2026",
-    "status_hi": "आपत्ति ट्रैकर की तिथि 20 नवंबर 2026 तक बढ़ाई गई",
-    "summary_en": "Railway Recruitment Boards have extended the deadline to view question papers, responses, and raise objections for the CBT-I exam under CEN 04/2026 up to 20 November 2026.",
-    "summary_hi": "रेलवे भर्ती बोर्ड ने केंद्रीय रोजगार सूचना 04/2026 के अंतर्गत प्रथम चरण परीक्षा के लिए प्रश्न पत्र, उत्तर कुंजी देखने और आपत्ति दर्ज करने की अंतिम तिथि 20 नवंबर 2026 तक बढ़ा दी है।",
+    "status_en": "Objection tracker last date extended till 20 Nov 2026",
+    "status_hi": "आपत्ति ट्रैकर की अंतिम तिथि 20 नवंबर 2026 तक बढ़ाई गई",
+    "summary_en": "RRB has extended the deadline to view question papers, responses, and raise objections for CBT-I of CEN 04/2026 until 20 Nov 2026 (23:59 hrs). Candidates can use the official link to submit objections.",
+    "summary_hi": "आरआरबी ने सीईएन 04/2026 के सीबीटी-1 के लिए प्रश्न पत्र, प्रतिक्रियाएं देखने और आपत्तियां दर्ज कराने की अंतिम तिथि 20 नवंबर 2026 (23:59 बजे) तक बढ़ा दी है।",
     "vacancies": [],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the RRB CEN 04/2026 CBT-I exam"
+      "Candidates who appeared for RRB CEN 04/2026 CBT-I and wish to raise objections against the answer key."
     ],
     "who_hi": [
-      "आरआरबी कें.रो.सू. 04/2026 सीबीटी-I परीक्षा में शामिल होने वाले उम्मीदवार"
+      "वे उम्मीदवार जो आरआरबी सीईएन 04/2026 सीबीटी-1 में शामिल हुए हैं और उत्तर कुंजी के खिलाफ आपत्ति दर्ज कराना चाहते हैं।"
     ]
   },
   "pdf": {
@@ -201,7 +222,7 @@
     "sha256": "01e37ddb2929a7a971a1c47a629d8dbf8fd7456790ae22d49ce6a6052cb2aeeb",
     "text_kind": "text"
   },
-  "published_at": "2026-12-08T11:21:49Z",
+  "published_at": "2026-12-08T11:43:51Z",
   "qual": [
     "diploma",
     "graduate"

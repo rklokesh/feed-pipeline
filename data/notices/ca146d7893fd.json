@@ -6,17 +6,22 @@
     "exam_date": null,
     "last_date": null,
     "list": true,
-    "posts": "Non-Technical Popular Categories (Graduate)",
+    "posts": "Non-Technical Popular Categories Graduate",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
-    "summary_en": "Railway Recruitment Boards have released the application status for NTPC Graduate posts under CEN 06/2026. Candidates can check their status by logging in on the official website.",
-    "summary_hi": "रेलवे भर्ती बोर्डों ने CEN 06/2026 के तहत NTPC स्नातक पदों के लिए आवेदन की स्थिति जारी कर दी है। उम्मीदवार आधिकारिक वेबसाइट पर लॉगिन करके अपनी स्थिति देख सकते हैं।",
+    "summary_en": "Railway Recruitment Boards has released the application status notice for Non-Technical Popular Categories Graduate posts under CEN 06/2026. Candidates can check their status by logging in to the official website.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने केंद्रीकृत रोजगार अधिसूचना 06/2026 के तहत गैर-तकनीकी लोकप्रिय श्रेणियां स्नातक पदों के लिए आवेदन स्थिति नोटिस जारी कर दिया है। उम्मीदवार आधिकारिक वेबसाइट पर लॉग इन करके अपनी स्थिति की जांच कर सकते हैं।",
     "title_en": "RRB NTPC Graduate CEN 06/2026 Application Status Link 2026",
-    "title_hi": "RRB NTPC स्नातक CEN 06/2026 आवेदन स्थिति लिंक 2026",
+    "title_hi": "रेलवे भर्ती बोर्ड एनटीपीसी स्नातक CEN 06/2026 आवेदन स्थिति लिंक 2026",
     "type": "Update",
     "vacancies": null
   },
   "editor_notes": [],
+  "exam": {
+    "key": "rrb-cen-01-2026",
+    "name_en": "RRB CEN 01 2026",
+    "name_hi": "आरआरबी सीईएन 01 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -87,54 +92,52 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "ca146d7893fd",
-  "issue": 2719,
+  "issue": 2728,
   "issue_tidy": true,
   "kind": "notification",
   "notice_date": "2026-11-26",
   "org": "RRB",
   "page": {
     "after_en": [
-      "Candidates with accepted applications should await further notices regarding examination schedules and admit cards from RRB."
+      "Further stages of the recruitment process including admit card release and exams for accepted candidates."
     ],
     "after_hi": [
-      "स्वीकृत आवेदनों वाले उम्मीदवारों को RRB से परीक्षा कार्यक्रम और प्रवेश पत्र से संबंधित आगे की सूचनाओं की प्रतीक्षा करनी चाहिए।"
+      "स्वीकृत उम्मीदवारों के लिए एडमिट कार्ड जारी करने और परीक्षाओं सहित भर्ती प्रक्रिया के अगले चरण।"
     ],
     "age": [],
     "apply_start": null,
-    "apply_url": "https://www.rrbapply.gov.in",
+    "apply_url": "www.rrbapply.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
       "Keep your login credentials ready",
-      "Check application status on the official website",
-      "Note down rejection reasons if applicable"
+      "Check the official status link on www.rrbapply.gov.in"
     ],
     "checklist_hi": [
       "अपने लॉगिन क्रेडेंशियल तैयार रखें",
-      "आधिकारिक वेबसाइट पर आवेदन की स्थिति जांचें",
-      "यदि लागू हो तो अस्वीकृति के कारणों को नोट करें"
+      "www.rrbapply.gov.in पर आधिकारिक स्थिति लिंक की जांच करें"
     ],
     "conducted_by_en": "Railway Recruitment Boards (RRB)",
     "conducted_by_hi": "रेलवे भर्ती बोर्ड (RRB)",
     "dates": [
       {
-        "label_en": "Notification Date",
-        "label_hi": "अधिसूचना तिथि",
+        "label_en": "Original notification date",
+        "label_hi": "मूल अधिसूचना तिथि",
         "value_en": "08 Oct 2026",
-        "value_hi": "08 अक्तूबर 2026"
+        "value_hi": "08 Oct 2026"
       },
       {
-        "label_en": "Application Status Link Live",
-        "label_hi": "आवेदन स्थिति लिंक लाइव",
+        "label_en": "Application status link live date",
+        "label_hi": "आवेदन स्थिति लिंक लाइव तिथि",
         "value_en": "26 Nov 2026",
-        "value_hi": "26 नवंबर 2026"
+        "value_hi": "26 Nov 2026"
       }
     ],
     "documents_en": [
-      "User credentials (registration details / password) to log in"
+      "User credentials (registration details / password)"
     ],
     "documents_hi": [
-      "लॉग इन करने के लिए यूजर क्रेडेंशियल (पंजीकरण विवरण / पासवर्ड)"
+      "यूजर क्रेडेंशियल (पंजीकरण विवरण / पासवर्ड)"
     ],
     "eligibility": [
       {
@@ -148,18 +151,18 @@
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an update from Railway Recruitment Boards showing whether a candidate's submitted application has been provisionally accepted, accepted with conditions, or rejected for the Graduate level posts under CEN 06/2026.",
-        "a_hi": "यह रेलवे भर्ती बोर्डों का एक अपडेट है जो यह दर्शाता है कि CEN 06/2026 के तहत स्नातक स्तर के पदों के लिए उम्मीदवार का जमा किया गया आवेदन अनंतिम रूप से स्वीकार कर लिया गया है, शर्तों के साथ स्वीकार किया गया है, या अस्वीकार कर दिया गया है।",
-        "q_en": "What is RRB NTPC Graduate CEN 06/2026 Application Status?",
-        "q_hi": "RRB NTPC स्नातक CEN 06/2026 आवेदन स्थिति क्या है?"
+        "a_en": "It is an update from Railway Recruitment Boards indicating whether a candidate's submitted application under CEN 06/2026 has been provisionally accepted, accepted with conditions, or rejected.",
+        "a_hi": "यह रेलवे भर्ती बोर्ड का एक अपडेट है जो यह दर्शाता है कि CEN 06/2026 के तहत उम्मीदवार द्वारा प्रस्तुत आवेदन अनंतिम रूप से स्वीकार किया गया है, शर्तों के साथ स्वीकार किया गया है, या अस्वीकार कर दिया गया है।",
+        "q_en": "What is RRB NTPC Graduate Application Status?",
+        "q_hi": "आरआरबी एनटीपीसी ग्रेजुएट आवेदन स्थिति क्या है?"
       }
     ],
     "extra": [
       {
         "label_en": "Helpdesk Phone",
-        "label_hi": "हेल्पलाइन फोन",
+        "label_hi": "हेल्पलाइन नंबर",
         "value_en": "9592-001-188 & 0172-565-3333",
-        "value_hi": "9592-001-188 और 0172-565-3333"
+        "value_hi": "9592-001-188 & 0172-565-3333"
       },
       {
         "label_en": "Helpdesk Email",
@@ -170,52 +173,58 @@
     ],
     "faq": [
       {
-        "a_en": "The application status link is live from 26 November 2026.",
-        "a_hi": "आवेदन स्थिति का लिंक 26 नवंबर 2026 से लाइव है।",
-        "q_en": "When did the application status link become live for RRB NTPC Graduate CEN 06/2026?",
-        "q_hi": "RRB NTPC स्नातक CEN 06/2026 के लिए आवेदन स्थिति लिंक कब लाइव हुआ?"
+        "a_en": "The application status link went live on 26 November 2026.",
+        "a_hi": "आवेदन स्थिति लिंक 26 नवंबर 2026 को लाइव हुआ।",
+        "q_en": "When did the RRB NTPC Graduate Application Status link go live?",
+        "q_hi": "आरआरबी एनटीपीसी ग्रेजुएट आवेदन स्थिति लिंक कब लाइव हुआ?"
       },
       {
         "a_en": "You can check your application status by logging in at www.rrbapply.gov.in.",
-        "a_hi": "आप www.rrbapply.gov.in पर लॉगिन करके अपने आवेदन की स्थिति देख सकते हैं।",
-        "q_en": "Where can I check my RRB NTPC Graduate application status?",
-        "q_hi": "मैं अपनी RRB NTPC स्नातक आवेदन स्थिति कहां देख सकता हूं?"
+        "a_hi": "आप www.rrbapply.gov.in पर लॉग इन करके अपनी आवेदन स्थिति देख सकते हैं।",
+        "q_en": "Where can I check my RRB CEN 06/2026 application status?",
+        "q_hi": "मैं अपनी आरआरबी CEN 06/2026 आवेदन स्थिति कहां देख सकता हूं?"
       },
       {
-        "a_en": "The application status shows whether applications are provisionally accepted, provisionally accepted with conditions, or rejected along with reasons.",
-        "a_hi": "आवेदन की स्थिति दर्शाती है कि आवेदन अनंतिम रूप से स्वीकार किए गए हैं, शर्तों के साथ अनंतिम रूप से स्वीकार किए गए हैं, या कारणों के साथ अस्वीकार किए गए हैं।",
-        "q_en": "What categories of application status are displayed?",
-        "q_hi": "आवेदन स्थिति की कौन सी श्रेणियां प्रदर्शित की जाती हैं?"
+        "a_en": "The statuses are (i) Provisionally accepted, (ii) Provisionally accepted with conditions, and (iii) Rejected (along with reasons).",
+        "a_hi": "स्थितियां हैं (i) अनंतिम रूप से स्वीकार, (ii) शर्तों के साथ अनंतिम रूप से स्वीकार, और (iii) अस्वीकृत (कारणों सहित)।",
+        "q_en": "What are the possible application statuses provided by RRB?",
+        "q_hi": "आरआरबी द्वारा प्रदान की जाने वाली संभावित आवेदन स्थितियां क्या हैं?"
       },
       {
-        "a_en": "Yes, SMS and email will be sent to the candidates' registered mobile number and email ID.",
-        "a_hi": "हां, उम्मीदवारों के पंजीकृत मोबाइल नंबर और ईमेल आईडी पर एसएमएस और ईमेल भेजा जाएगा।",
+        "a_en": "Yes, SMS and email are sent to the registered mobile number and email ID of the candidates.",
+        "a_hi": "हां, उम्मीदवारों के पंजीकृत मोबाइल नंबर और ईमेल आईडी पर एसएमएस और ईमेल भेजे जाते हैं।",
         "q_en": "Will I receive any notification regarding my application status?",
         "q_hi": "क्या मुझे मेरी आवेदन स्थिति के संबंध में कोई सूचना मिलेगी?"
+      },
+      {
+        "a_en": "RRB regrets inability to entertain any correspondence from ineligible or rejected candidates as per the notice guidelines.",
+        "a_hi": "नोटिस दिशानिर्देशों के अनुसार आरआरबी अपात्र या अस्वीकृत उम्मीदवारों से किसी भी पत्राचार पर विचार करने में असमर्थ है।",
+        "q_en": "What should I do if my application is rejected?",
+        "q_hi": "यदि मेरा आवेदन अस्वीकार कर दिया जाता है तो मुझे क्या करना चाहिए?"
       }
     ],
     "fees": [],
     "h1_en": "RRB NTPC Graduate CEN 06/2026 Application Status Link 2026",
-    "h1_hi": "RRB NTPC स्नातक CEN 06/2026 आवेदन स्थिति लिंक 2026",
+    "h1_hi": "रेलवे भर्ती बोर्ड एनटीपीसी स्नातक CEN 06/2026 आवेदन स्थिति लिंक 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official application website www.rrbapply.gov.in.",
-      "Log in using your user credentials.",
-      "View your application status as provisionally accepted, accepted with conditions, or rejected."
+      "Visit the official application website: www.rrbapply.gov.in",
+      "Log in using your user credentials",
+      "View your application status (Provisionally accepted, accepted with conditions, or rejected along with reasons)"
     ],
     "how_hi": [
-      "आधिकारिक आवेदन वेबसाइट www.rrbapply.gov.in पर जाएं।",
-      "अपने यूजर क्रेडेंशियल का उपयोग करके लॉगिन करें।",
-      "अनंतिम रूप से स्वीकृत, शर्तों के रूप में स्वीकृत या अस्वीकृत के रूप में अपनी आवेदन स्थिति देखें।"
+      "आधिकारिक आवेदन वेबसाइट पर जाएं: www.rrbapply.gov.in",
+      "अपने यूजर क्रेडेंशियल का उपयोग करके लॉग इन करें",
+      "अपनी आवेदन स्थिति देखें (अनंतिम रूप से स्वीकार, शर्तों के साथ स्वीकार, या कारणों सहित अस्वीकृत)"
     ],
-    "intro_en": "Railway Recruitment Boards (RRB) have published the application status notice for Non-Technical Popular Categories (Graduate) posts under CEN No. 06/2026. The scrutiny of applications submitted following the notification dated 08.10.2026 is now complete. Registered candidates can check their application status categorized as provisionally accepted, provisionally accepted with conditions, or rejected. The status link is active from 26 November 2026 on the official application website.",
-    "intro_hi": "रेलवे भर्ती बोर्ड (RRB) ने CEN No. 06/2026 के तहत गैर-तकनीकी लोकप्रिय श्रेणियों (स्नातक) पदों के लिए आवेदन स्थिति सूचना प्रकाशित कर दी है। 08.10.2026 को जारी अधिसूचना के बाद जमा किए गए आवेदनों की संवीक्षा पूरी हो चुकी है। पंजीकृत उम्मीदवार अनंतिम रूप से स्वीकृत, शर्तों के साथ अनंतिम रूप से स्वीकृत, या अस्वीकृत के रूप में वर्गीकृत अपनी आवेदन स्थिति की जांच कर सकते हैं। स्थिति लिंक आधिकारिक आवेदन वेबसाइट पर 26 नवंबर 2026 से सक्रिय है।",
+    "intro_en": "Railway Recruitment Boards (RRB) has completed the scrutiny of applications for Non-Technical Popular Categories (Graduate) posts under CEN No. 06/2026. Candidates who applied for this recruitment can now check their application status online. The status link is active from 26 November 2026. Applicants can check if their application is provisionally accepted, accepted with conditions, or rejected by logging in with their credentials.",
+    "intro_hi": "रेलवे भर्ती बोर्ड (RRB) ने CEN No. 06/2026 के तहत गैर-तकनीकी लोकप्रिय श्रेणियां (स्नातक) पदों के लिए आवेदनों की जांच पूरी कर ली है। जिन उम्मीदवारों ने इस भर्ती के लिए आवेदन किया था, वे अब अपनी आवेदन स्थिति ऑनलाइन देख सकते हैं। स्थिति लिंक 26 नवंबर 2026 से सक्रिय है। आवेदक अपने क्रेडेंशियल के साथ लॉग इन करके देख सकते हैं कि उनका आवेदन अनंतिम रूप से स्वीकार किया गया है, शर्तों के साथ स्वीकार किया गया है, या अस्वीकार कर दिया गया है।",
     "last_date": null,
     "mistakes_en": [
-      "Do not rely on unauthenticated sources; refer only to the official RRB website."
+      "Do not refer to unauthenticated websites or sources for application status."
     ],
     "mistakes_hi": [
-      "अप्रमाणित स्रोतों पर भरोसा न करें; केवल आधिकारिक RRB वेबसाइट देखें।"
+      "आवेदन स्थिति के लिए गैर-प्रमाणित वेबसाइटों या स्रोतों का संदर्भ न लें।"
     ],
     "not_en": [],
     "not_hi": [],
@@ -237,40 +246,41 @@
         "value_hi": "गैर-तकनीकी लोकप्रिय श्रेणियां (स्नातक)"
       },
       {
-        "label_en": "Application Status Link Active",
-        "label_hi": "आवेदन स्थिति लिंक सक्रिय",
+        "label_en": "Status Link Active From",
+        "label_hi": "स्थिति लिंक सक्रिय तिथि",
         "value_en": "26 Nov 2026",
-        "value_hi": "26 नव 2026"
+        "value_hi": "26 Nov 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Application scrutiny and status check",
-      "Further recruitment stages as per RRB guidelines"
+      {
+        "label_en": "Application Scrutiny",
+        "label_hi": "",
+        "value_en": "Checking provisional acceptance or rejection of submitted forms",
+        "value_hi": ""
+      }
     ],
-    "selection_hi": [
-      "आवेदन संवीक्षा और स्थिति जांच",
-      "RRB दिशानिर्देशों के अनुसार आगे के भर्ती चरण"
-    ],
+    "selection_hi": [],
     "share_card": {
       "headline_en": "Application Status Out",
       "headline_hi": "आवेदन स्थिति जारी",
       "kind": "job",
       "line_en": "NTPC Graduate CEN 06/2026",
-      "line_hi": "NTPC स्नातक CEN 06/2026",
+      "line_hi": "एनटीपीसी ग्रेजुएट CEN 06/2026",
       "posts": null
     },
-    "status_en": "Application status released",
-    "status_hi": "आवेदन स्थिति जारी",
-    "summary_en": "Railway Recruitment Boards have released the application status for NTPC Graduate posts under CEN 06/2026. Candidates can check whether their application is accepted, accepted with conditions, or rejected by logging in with their credentials. The application status link is live from 26 November 2026.",
-    "summary_hi": "रेलवे भर्ती बोर्डों ने CEN 06/2026 के तहत NTPC स्नातक पदों के लिए आवेदन की स्थिति जारी कर दी है। उम्मीदवार अपने क्रेडेंशियल के साथ लॉगिन करके यह देख सकते हैं कि उनका आवेदन स्वीकृत हुआ है, शर्तों के साथ स्वीकृत हुआ है या अस्वीकृत हुआ है। आवेदन स्थिति का लिंक 26 नवंबर 2026 से सक्रिय है।",
+    "status_en": "Application status link live from 26 Nov 2026",
+    "status_hi": "आवेदन स्थिति लिंक 26 Nov 2026 से लाइव",
+    "summary_en": "Railway Recruitment Boards has released the application status notice for Non-Technical Popular Categories (Graduate) posts under CEN No. 06/2026. Candidates can check whether their application is provisionally accepted or rejected by logging in at the official website.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने CEN No. 06/2026 के तहत गैर-तकनीकी लोकप्रिय श्रेणियां (स्नातक) पदों के लिए आवेदन स्थिति नोटिस जारी कर दिया है। उम्मीदवार आधिकारिक वेबसाइट पर लॉग इन करके देख सकते हैं कि उनका आवेदन स्वीकार हुआ है या अस्वीकार।",
     "vacancies": [],
     "video_url": null,
     "who_en": [
-      "Candidates who applied for RRB NTPC Graduate CEN 06/2026 posts"
+      "Candidates who applied for RRB NTPC Graduate CEN 06/2026 recruitment"
     ],
     "who_hi": [
-      "जिन उम्मीदवारों ने RRB NTPC स्नातक CEN 06/2026 पदों के लिए आवेदन किया है"
+      "जिन उम्मीदवारों ने आरआरबी एनटीपीसी ग्रेजुएट CEN 06/2026 भर्ती के लिए आवेदन किया है"
     ]
   },
   "pdf": {
@@ -279,7 +289,7 @@
     "sha256": "003e90f7aa59d379dad6fb7c6bcfffd6bfdc9de95f515885382772cfab178ee6",
     "text_kind": "text"
   },
-  "published_at": "2026-12-08T11:23:11Z",
+  "published_at": "2026-12-08T11:44:29Z",
   "qual": [
     "graduate"
   ],
