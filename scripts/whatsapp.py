@@ -36,7 +36,7 @@ log: list[str] = []
 
 
 def call(method, path, **kw):
-    r = requests.request(method, API + path, headers=H, timeout=40, **kw)
+    r = requests.request(method, API + path, headers=H, timeout=20, **kw)
     try:
         j = r.json()
     except ValueError:
@@ -102,6 +102,16 @@ def main():
         names = [(n.get("name") or (n.get("metadata") or {}).get("name") or "?") for n in items]
         log.append(f"channels -> {code2} {names}"[:300])
         return finish(state)
+    if "--test" not in sys.argv:   # is the WhatsApp number still linked? if not, say so once and stop (no slow retries)
+        try:
+            code, j = call("GET", "/health")
+            st = ((j.get("status") or {}) if isinstance(j, dict) else {})
+            txt = str(st.get("text") or st.get("code") or "").upper()
+        except requests.RequestException as e:
+            code, txt = 0, type(e).__name__
+        if code != 200 or not any(k in txt for k in ("AUTH", "CONNECTED", "ONLINE")) or "DISCONNECT" in txt:
+            log.append(f"NOT CONNECTED: Whapi health -> {code} {txt}. Re-link WhatsApp in the Whapi dashboard (scan the QR code) and update the WHAPI_TOKEN secret if it changed.")
+            return finish(state)
     chan = find_channel(state)
     if not chan:
         return finish(state)
@@ -145,6 +155,10 @@ def main():
             break
         if post(chan, n):
             done.add(n["id"]); sent += 1; state["today"] += 1
+            state["posted"] = sorted(done)
+            STATE.write_text(json.dumps(state, indent=1))   # saved after every post: a stopped run can never repeat it
+        else:
+            break   # one failure: stop, try again next run instead of waiting on every notice
         time.sleep(8)
     state["posted"] = sorted(done)
     log.append(f"posted {sent}; {state['today']} today")

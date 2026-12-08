@@ -103,6 +103,8 @@ def main():
             break
         if post(n):
             done.add(n["id"]); sent += 1; state["today"] += 1
+            state["posted"] = sorted(done)
+            STATE.write_text(json.dumps(state, indent=1))   # saved after every post: a stopped run can never repeat it
         time.sleep(10)
     state["posted"] = sorted(done)
     log.append(f"posted {sent}; {state['today']} today")

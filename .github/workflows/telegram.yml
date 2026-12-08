@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: telegram
@@ -33,7 +34,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,6 +52,7 @@ jobs:
         if: inputs.whatsapp_test != 'true' && inputs.whatsapp_status != 'true' && inputs.facebook_test != 'true' && inputs.facebook_status != 'true'
         run: python scripts/telegram.py ${{ inputs.test == 'true' && '--test' || '' }}
       - name: Post to Facebook page
+        timeout-minutes: 4
         continue-on-error: true   # Facebook trouble must never stop the others
         if: inputs.whatsapp_test != 'true' && inputs.whatsapp_status != 'true'
         env:
@@ -59,11 +61,23 @@ jobs:
         run: python scripts/facebook.py ${{ inputs.facebook_status == 'true' && '--status' || '' }} ${{ inputs.facebook_test == 'true' && '--test' || '' }}
       - name: Post to WhatsApp channel
         if: inputs.facebook_test != 'true' && inputs.facebook_status != 'true'
+        timeout-minutes: 4
         continue-on-error: true   # WhatsApp trouble must never stop Telegram
         env:
           WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
         run: python scripts/whatsapp.py ${{ inputs.whatsapp_status == 'true' && '--status' || '' }} ${{ inputs.whatsapp_test == 'true' && '--test' || '' }}
+      - name: Tell the owner if WhatsApp is not linked
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+        run: |
+          grep -q "NOT CONNECTED" reports/whatsapp.txt 2>/dev/null || exit 0
+          cd scripts && python alert.py whatsapp-down "WhatsApp channel posting stopped: the WhatsApp number is no longer linked in Whapi. Open the Whapi dashboard, scan the QR code again, and if Whapi shows a new token, update the WHAPI_TOKEN secret in GitHub."
       - name: Save
+        if: always()   # always keep what was already posted, even if a later step failed or timed out
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

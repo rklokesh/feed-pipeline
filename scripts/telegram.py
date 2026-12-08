@@ -20,6 +20,7 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@sarkarichart")
 SITE = os.environ.get("SITE_URL", "https://sarkarichart.com")
+PER_RUN, FRESH_H = 8, 48   # at most 8 posts a run; only notices published in the last 48 hours
 STATE = ROOT / "data/telegram.json"
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 REPORT = ROOT / "reports/telegram.txt"
@@ -74,7 +75,18 @@ def main():
         log.append(f"first run: recorded {len(live)} existing notices, posted none")
     else:
         new = sorted([n for n in live if n["id"] not in done], key=lambda n: n.get("published_at") or "")
-        for n in new[:20]:
+        now = dt.datetime.now(dt.timezone.utc)
+        sent = 0
+        for n in new:
+            pub = n.get("published_at") or n.get("first_seen") or ""
+            try:
+                age_h = (now - dt.datetime.fromisoformat(pub.replace("Z", "+00:00"))).total_seconds() / 3600
+            except ValueError:
+                age_h = 999
+            if age_h > FRESH_H:   # missed while away: too old to post now, never post it late
+                done.add(n["id"]); continue
+            if sent >= PER_RUN:
+                break
             text, url = caption(n)
             img = f"{SITE}/notice/{n['slug']}/og.png"
             code, j = api("sendPhoto", chat_id=CHANNEL, photo=img, caption=text, parse_mode="HTML")
@@ -82,7 +94,9 @@ def main():
                 code, j = api("sendMessage", chat_id=CHANNEL, text=text, parse_mode="HTML")
             log.append(f"{n['id']} -> {code} {j.get('ok')} {j.get('description', '')}")
             if j.get("ok"):
-                done.add(n["id"])
+                done.add(n["id"]); sent += 1
+                state["posted"] = sorted(done)
+                STATE.write_text(json.dumps(state, indent=1))   # saved after every post: a stopped run can never repeat it
             time.sleep(4)   # stay well under Telegram's limits
         state["posted"] = sorted(done)
     STATE.write_text(json.dumps(state, indent=1))
