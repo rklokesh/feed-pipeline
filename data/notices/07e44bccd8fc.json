@@ -1,0 +1,132 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "No. ESICKKN/PAN-SIM/2026/01"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "No. ESICKKN/PAN-SIM/2026/01"
+      }
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 35,
+        "min": null
+      }
+    },
+    "age_limit_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "age_limit": "Age limit: 35 years"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "the Candidates to regularly check the Institute website ii (https://mcchennai.esic.gov.in/) for declaration of result. I 11 • For any queries, please contact Dept ofC omm",
+      "source": "rule",
+      "value": "https://mcchennai.esic.gov.in/"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://mcchennai.esic.gov.in/"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://mcchennai.esic.gov.in/"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-17"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "Date of interview: 17.12.2026 (Thursday)"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Project Research Scientist I (Non Medical)",
+        "Project Technical Support III"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Project Research Scientist I (Non Medical) \n Project Technical Support III"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post graduate degree in relevant subject/field including integrated PG degrees, or Master of Public Health (MPH) / Three years graduate degree in relevant subject/field plus three years' post qualification work experience OR Master's degree in relevant subject/field"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Essential: Post graduate degree m relevant subject/field including integrated PG degrees, or Master of Public Health (MPH)."
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 2
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "Project Research Scientist I (One)\nProject Technical Support III (One)"
+      }
+    }
+  },
+  "first_seen": "2026-12-08T09:39:11+00:00",
+  "id": "07e44bccd8fc",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 472652,
+    "pages": 2,
+    "sha256": "42e509346affbebed7df7b3c78eebcfcc450a94b62afb52848c062be94a7f382",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Medical College & Hospital K K Nagar, Chennai Recruitment notice of ICMR Project- PDF size:(461.57 KB) . 2026-12-08 Interview(2026-12-17) 12828/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_notice_of_ICMR_Project_1796721936.pdf"
+}

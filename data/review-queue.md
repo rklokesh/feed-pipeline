@@ -1,16 +1,16 @@
-# Review queue — 85 pending
+# Review queue — 77 pending
 
-_Updated 2026-12-08T09:14:25+00:00_
+_Updated 2026-12-08T09:41:54+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | NTA | admit_card | Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026- | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf) |
+| 2026-12-08 | ESIC | notification | 1 ESIC Medical College & Hospital K K Nagar, Chennai Recruitment notice of ICMR Project- P | — | 2 (AI) | None–35 (AI) | — | [open](https://esic.gov.in/attachments/recruitmentfile/Recruitment_notice_of_ICMR_Project_1796721936.pdf) |
 | 2026-12-08 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf) |
 | 2026-12-08 | NTA | admit_card | Release of Admit Card for UGC-NET December 2026-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf) |
-| 2026-12-08 | ESIC | notification | 1 Recruitment Branch Advertisement for Recruitment of Insurance Medical Officers Grade-II  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Details_of_candidates_of_CMSE_2025_of_UPSC_1796709134.pdf) |
 | 2026-12-08 | ESIC | notification | 1 Recruitment Branch Advertisement for Recruitment of Insurance Medical Officers Grade-II  | 2027-02-01 | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf) |
 | 2026-12-08 | RRB | answer_key | RRB CEN 05/2026: CEN No 05 2025 Viewing of question papers responses and keys raising of o | 2026-12-14 | — | — | 50 | [open](https://rrb.indianrailways.gov.in/-/image/1796709219859CEN_No_05_2025_Viewing_of_question_papers__responses_and_keys__raising_of_objections.pdf/examsDocuments) |
 | 2026-12-08 | ESIC | update | 1 ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर, हैदराबाद / ESIC Super Speciality Hospital, Sanat | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ADDENDUM_TO_WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_Notice_dated_01_12_2026_Advertisement_No_04_of_2026_console_No_12801_1796706267.pdf) |
-| 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesenmyPro_03122026.PDF) |
 | 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Vacancy_03122026.PDF) |
 | 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F41D3C2ADD08477CB9917B6A29C97BA5.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
@@ -18,14 +18,6 @@ _Updated 2026-12-08T09:14:25+00:00_
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | RPSC | answer_key | 06/12/2026 Press Note regarding Online Objection on Model Answer Key for Raj. State And Su | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/4F7EE014-1085-40E6-A224-035286E6E341.pdf) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BD1C34AE98B04028A1E928DB3C0DBF8C.pdf) |
-| 2026-12-07 | ESIC | update | 9 ESIC Hospital, Kakinada, Andhra Pradesh Addendum to Notice dated 01.12.2026 / Advertisem | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Addendum_to_Notice_dated_01_12_2026_Advertisement_No_05_of_2026_walk_in_interview_to_be_held_on_08_12_2026_Eligibility_criteria_for_the_post_of_Specialist_Dental_Department_1796297744.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtoTG4wr9/BqZoOzuGTbs9BMBNpqrzR56A0=) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261202112725_SS_WBAAS2023.pdf&param2=advertisement) |
-| 2026-12-07 | MPPSC | other | सहायक प्राध्‍यापक (रसायनशास्त्र) परीक्षा - 2024 के पद हेतु साक्षात्‍कार आयोजन संबंधी सूचना | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Chemistry_Exam_2024_Dated_23_11_2026.pdf) |
-| 2026-12-07 | CTET | other | Press release: Do’s and Don’ts for candidates for CTET Dec., 2026 | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/12/20261206659424708.pdf) |
-| 2026-12-07 | HPSC | result | Result-III dated 04.12.2026 (In continuation of result dated 03.01.2025 & 16.07.2025) for  | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_III_PGT_Pol_Sci_04_12_2026.pdf) |
 | 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-04-परीक्षा/2024, कनिष्ठ विश्लेषक (खाद्य) मुख्य परीक्षा- (प्रा०अ०... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?fLOxCwysx4IsP0rZdPoEsYfd1JDQJayXi2fuxP4aZRY=) |
 | 2026-12-07 | CRPF | update | 3 CORRIGENDUM/ADDENDUMFOR CONTRACTUAL APPOINTMENT OF 19 SPECIALIST MEDICAL OFFICERS IN VAR | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/CORRIGENDUM_ADDENDUM_Walk-in-interview_for_19_Specialist_Medical_Officers_337112026-391.pdf) |
 | 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | 2019 | — | — | [open](https://psc.wb.gov.in/Download?param1=Ad_20261130150624_Detailed_Advt_Livestock_Development_Assistant-23_2024.pdf&param2=advertisement) |
