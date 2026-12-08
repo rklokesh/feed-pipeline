@@ -1,0 +1,35 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "2026. MISCELLANEOUS SERVICES RECRUITMENT EXAMINATION, 2023 (Advertisement No. 11/2023). Schedule of Personality Test. Phase-II Reporting Time : 09:45 a.m. (First Half)",
+      "source": "rule",
+      "value": "11/2023)"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Miscellaneous Services"
+      ]
+    }
+  },
+  "first_seen": "2026-12-08T11:39:19+00:00",
+  "id": "73fe0a691285",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 756679,
+    "pages": 12,
+    "sha256": "a252cba14f64b76580d1fdd367ac9e20b054b0140457028fb458ccc8f54a21b0",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
+  "url": "https://psc.wb.gov.in/Download?param1=20261208170745_Schedule_MSRE23_Phase_II.pdf&param2=advertisement"
+}

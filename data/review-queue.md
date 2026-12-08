@@ -1,12 +1,11 @@
-# Review queue — 51 pending
+# Review queue — 43 pending
 
-_Updated 2026-12-08T11:20:58+00:00_
+_Updated 2026-12-08T11:42:01+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261208170745_Schedule_MSRE23_Phase_II.pdf&param2=advertisement) |
 | 2026-12-08 | ESIC | result | 1 ESIC Medical College and Hospital Gulbarga, Kalaburagi Ex. Faculty results for the notif | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notings_regarding_Ex_Faculty_Notification_21_10_2026_1796727341.pdf) |
-| 2026-12-08 | ESIC | notification | 2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Senior_Residents_and_Super_Specialist_Senior_Residents_at_ESIC_Medical_College_amp_Hospital_Bihta_Patna_1796727176.pdf) |
-| 2026-12-08 | ESIC | result | 1 ESIC Medical College and Hospital Gulbarga, Kalaburagi Ex. Faculty results for the notif | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Ex_Faculty_results_for_the_notification_dated_21_10_2026_1796727341.pdf) |
 | 2026-12-08 | ESIC | notification | 2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents  | — | — | — | female 0, general 500, obc 500, pwd 0, sc_st 0 (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf) |
 | 2026-12-08 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf) |
 | 2026-12-08 | RRB | answer_key | RRB CEN 05/2026: CEN No 05 2025 Viewing of question papers responses and keys raising of o | 2026-12-14 | — | — | 50 | [open](https://rrb.indianrailways.gov.in/-/image/1796709219859CEN_No_05_2025_Viewing_of_question_papers__responses_and_keys__raising_of_objections.pdf/examsDocuments) |
@@ -15,13 +14,6 @@ _Updated 2026-12-08T11:20:58+00:00_
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
-| 2026-12-07 | Supreme Court of India | admit_card | Link to download Admit Card for Objective Type Test (Multiple Choice Questions) for the po | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120254-1.pdf) |
-| 2026-12-07 | RRB | update | RRB CEN 04/2026: Extension Notice Objection Tracker CBT-I CEN 04-2026 (JE) 18.11.2026 | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1795007398320Extension_Notice_Objection_Tracker_CBT-I_CEN_04-2026_(JE)_18.11.2026.pdf/examsDocuments) |
-| 2026-12-07 | RRB | notification | RRB CEN 07/2026: CEN 07-2026 CBT-1 tentative schedule (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796045711369CEN_07-2026_CBT-1_tentative_schedule_(1).pdf/examsDocuments) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-18(5)/2016, सीधी भर्ती (सामान्य चयन) 2016 के अंतर्गत निदेशक, प्र... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtrYae1UneNa7V2641lZJhw6XrIiWIXL7PE=) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BFDA9EC5E10243CB93044F013BD7A897.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 03-12-2026 - Lab Assistant 2026 : List of Additional Considered Candidates for Document ve | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388880.pdf) |
-| 2026-12-07 | RRB | notification | RRB CEN 06/2026: Notice on Application Status CEN-06 2026 (English) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1795637618256Notice_on_Application_Status_CEN-06_2026_(English).pdf/examsDocuments) |
 | 2026-12-07 | KVS | other | सब-स्टाफ पद की अंतिम वरिष्ठता सूची, वर्ष 2026 के संबंध मे । नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112633.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=) |
 | 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 02-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388302.pdf) |
