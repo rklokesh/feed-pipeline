@@ -1,6 +1,6 @@
-# Review queue — 67 pending
+# Review queue — 57 pending
 
-_Updated 2026-12-08T10:13:08+00:00_
+_Updated 2026-12-08T10:41:44+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,20 +9,10 @@ _Updated 2026-12-08T10:13:08+00:00_
 | 2026-12-08 | RRB | answer_key | RRB CEN 05/2026: CEN No 05 2025 Viewing of question papers responses and keys raising of o | 2026-12-14 | — | — | 50 | [open](https://rrb.indianrailways.gov.in/-/image/1796709219859CEN_No_05_2025_Viewing_of_question_papers__responses_and_keys__raising_of_objections.pdf/examsDocuments) |
 | 2026-12-08 | ESIC | update | 1 ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर, हैदराबाद / ESIC Super Speciality Hospital, Sanat | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ADDENDUM_TO_WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_Notice_dated_01_12_2026_Advertisement_No_04_of_2026_console_No_12801_1796706267.pdf) |
 | 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Vacancy_03122026.PDF) |
-| 2026-12-07 | RPSC | result | 07/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/F41D3C2ADD08477CB9917B6A29C97BA5.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
-| 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | ESIC | other | 8 Regional Office Mumbai Walk In Interview for appointment of contractual part time specia | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_In_Interview_for_appointment_of_contractual_part_time_specialist_Senior_Resident_and_Medical_Officer_on_contract_basis_in_ESI_Society_Hospital_Mulund_1796363382.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261130144920_Indicative_Advt-Veterinary_Officer.pdf&param2=advertisement) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261127154344_Important_instructions_IDO.pdf&param2=advertisement) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/ECB8BCAA59374B43908679087B2281FE.pdf) |
-| 2026-12-07 | DSSSB | other | REJECTION NOTICE No. 391 for the post of PGT (English) Male in Directorate of Education un | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_391.pdf) |
-| 2026-12-07 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | 2026-11-30 | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261130143600_Indicative_Advt_No_06-2026.pdf&param2=advertisement) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=) |
-| 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Agriculture Dept. Exam - 20 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/ECAFAD05BA1D422BBF28861F11A6CDE8.pdf) |
 | 2026-12-07 | UPSC | other | Skip to Main Content text_decrease text_fields text_increase / contrast / accessibility_ne | — | — | — | — | [open](https://www.upsc.gov.in/whats-new/#main-content) |
 | 2026-12-07 | MPPSC | other | सहायक प्राध्‍यापक (रसायनशास्‍त्र) परीक्षा - 2024 के पद हेतु उम्‍मीदवारी निरस्‍त किए आवेदको | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Chemistry_Exam_2024_Dated_01_12_2026.pdf) |
 | 2026-12-07 | RPSC | other | 06/12/2026 Question Paper for Raj. State And Sub. Services Comb. Comp. (Pre) Exam - 2026 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PreviousQuestionPaper/2D0E8EFA-D5E1-485E-BF68-094C883E46C7.pdf) |
