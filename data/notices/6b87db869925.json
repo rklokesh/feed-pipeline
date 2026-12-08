@@ -1,20 +1,6 @@
 {
   "board_url": "https://sssc.uk.gov.in/document-category/result-answer-keys/",
-  "card": {
-    "confidence": "high",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": null,
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "document is an accessible version or formatting file without substantive recruitment content",
-    "summary_en": "This notice does not contain any recruitment information or job details.",
-    "summary_hi": "इस सूचना में कोई भर्ती जानकारी या नौकरी का विवरण नहीं है।",
-    "title_en": "UKSSSC Notice",
-    "title_hi": "यूकेएसएसएससी सूचना",
-    "type": "Update",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 582641,
     "pages": 2,
     "sha256": "8594d9835742b12504d71876001c1b0b4d79b0c8ed944f201d86d285b41275d9",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "uksssc-results",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "Accessible Version : View (569 KB)",
   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf"
 }
