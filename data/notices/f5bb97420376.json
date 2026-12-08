@@ -1,0 +1,53 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "CEN 07/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 07/2026"
+    },
+    "apply_or_official_url": {
+      "evidence": "r to the exam date on the unified official RRB website i.e. https://rrb.indianrailways.gov.in. 3) Downloading of E-Call letters will start 4 days prior to exam date mentioned",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "https://rrb.indianrailways.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "exam_date": {
+      "evidence": "2nd, 4th,5th,6th,7th,8th,9th & 11th\nJanuary, 2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2nd, 4th, 5th, 6th, 7th, 8th, 9th & 11th January, 2027"
+    },
+    "post_names": {
+      "evidence": "CEN 07/2026 Non-Technical Popular Categories (Under Graduate)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Non-Technical Popular Categories (Under Graduate)"
+      ]
+    }
+  },
+  "first_seen": "2026-12-08T12:09:21+00:00",
+  "id": "f5bb97420376",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 260627,
+    "pages": 1,
+    "sha256": "8c18247f4f6caa606f6ec4eddfc035755a1e9d78a7d9858984289082cb0cd9e7",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 07/2026: Tentative schedule notice for CBT-1 under CEN 07-2026 English (1)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments"
+}
