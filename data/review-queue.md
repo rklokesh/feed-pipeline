@@ -1,9 +1,10 @@
-# Review queue — 98 pending
+# Review queue — 99 pending
 
-_Updated 2026-12-08T03:41:42+00:00_
+_Updated 2026-12-08T04:11:44+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | ESIC | notification | 1 ESIC Hospital, Gorimedu, Puducherry WALK-IN INTERVIEW FOR ENGAGEMENT OF FULL TIME/PART T | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_01_YEAR_amp_SENIOR_RESIDENTS_UNDER_THE_RESIDENCY_SCHEME_03_YEARS_ON_CONTRACT_BASIS_1796702757.pdf) |
 | 2026-12-07 | MHA | other | Filling up of Five (05) posts of Laboratory Technician Grade-l in National Fire Service Co | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVACANCIES_01122026.pdf) |
 | 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/CEPIvacancy2_07122026.pdf) |
 | 2026-12-07 | MHA | other | Filling up of one post of Chief Instructor in National Fire Service College, Nagpur under  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVac_03122026.pdf) |

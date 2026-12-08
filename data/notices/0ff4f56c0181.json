@@ -1,0 +1,27 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest:bad-response:'{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\\\n  \\\\\"post_names\\\\\": [\\\\n    \\\\\"Full-Time/Part-Time Contractual Specialists\\\\\",\\\\n    - \\\\\"Senior'"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "621/2026 File No: 551-A/12/16/2026/ESICH Date:#Signed Date# ADVERTISEMENT NO.01/2026 WALK-IN INTERVIEW FOR ENGAGEMENT OF FULL TIME/PART TIME SPECIALISTS (01 YEAR) &",
+      "source": "rule",
+      "value": "01/2026"
+    }
+  },
+  "first_seen": "2026-12-08T04:08:50+00:00",
+  "id": "0ff4f56c0181",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 732563,
+    "pages": 14,
+    "sha256": "7b882f17f3e31d21634872af60a19236bd970f7699f1578062e0e6432ec20188",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Hospital, Gorimedu, Puducherry WALK-IN INTERVIEW FOR ENGAGEMENT OF FULL TIME/PART TIME SPECIALISTS (01 YEAR) & SENIOR RESIDENTS UNDER THE RESIDENCY SCHEME (03 YEARS) ON CONTRACT BASIS - PDF size:(715.39 KB) . 2026-12-08 Interview(2026-12-17) 12825/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_01_YEAR_amp_SENIOR_RESIDENTS_UNDER_THE_RESIDENCY_SCHEME_03_YEARS_ON_CONTRACT_BASIS_1796702757.pdf"
+}
