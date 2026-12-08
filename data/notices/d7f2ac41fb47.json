@@ -1,0 +1,57 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ng expression and with open eyes directed at the camera. 1. Advertisement No. 1 8 & Year 2026 2. Post applied for: 3. Department in which applied: 4. Choice of Mo",
+      "source": "rule",
+      "value": "1 8"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "1. Advertisement No. 1 8 & Year 2026"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obc": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "fee_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": "(SC/ST/Female/ ESIC (Regular Employee)/, Defence Ex-servicemen & PH)",
+        "general": "Demand Draft of Rs. 500/- as Interview Fee, if applicable",
+        "obc": "Demand Draft of Rs. 500/- as Interview Fee, if applicable",
+        "pwd": "(SC/ST/Female/ ESIC (Regular Employee)/, Defence Ex-servicemen & PH)",
+        "sc_st": "(SC/ST/Female/ ESIC (Regular Employee)/, Defence Ex-servicemen & PH)"
+      }
+    }
+  },
+  "first_seen": "2026-12-08T11:09:17+00:00",
+  "id": "d7f2ac41fb47",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 447757,
+    "pages": 5,
+    "sha256": "fd5a92f7cb5c9a699a91b2749f3a760f63e95dcc9d62a0274153afb7b1738bd9",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents and Super Specialist Senior Residents at ESIC Medical College & Hospital, Bihta, Patna.- PDF size:(371.82 KB) . Application Form of advertisement no 18 of 2026- PDF size:(437.26 KB) . 2026-12-08 Interview (2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf"
+}

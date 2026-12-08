@@ -1,0 +1,27 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest:503"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "/12/28/2026(S.R.) Date: # Approved Date Walk- in- Interview Advertisement No: 18 of 2026 Recruitment of Senior Residents and Super Specialist Senior Residents at ESIC M",
+      "source": "rule",
+      "value": "18 of 2026"
+    }
+  },
+  "first_seen": "2026-12-08T11:09:17+00:00",
+  "id": "1ca20622f869",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 380741,
+    "pages": 4,
+    "sha256": "b0c577e8ef748f368b6df1153deff5e8aaf8ec390f1fcf453e32afa7c8cf62dd",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents and Super Specialist Senior Residents at ESIC Medical College & Hospital, Bihta, Patna.- PDF size:(371.82 KB) . Application Form of advertisement no 18 of 2026- PDF size:(437.26 KB) . 2026-12-08 Interview (2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Senior_Residents_and_Super_Specialist_Senior_Residents_at_ESIC_Medical_College_amp_Hospital_Bihta_Patna_1796727176.pdf"
+}
