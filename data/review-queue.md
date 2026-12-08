@@ -1,14 +1,16 @@
-# Review queue — 55 pending
+# Review queue — 57 pending
 
-_Updated 2026-12-08T13:15:48+00:00_
+_Updated 2026-12-08T13:41:57+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | UPPSC | admit_card | 2. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rp+wwdWl3whS) |
+| 2026-12-08 | UPPSC | admit_card | 16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR) |
+| 2026-12-08 | UPPSC | admit_card | 3. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RgI+LngGrC7E) |
+| 2026-12-08 | UPPSC | admit_card | 17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3) |
+| 2026-12-08 | RSSB Rajasthan | other | 08-12-2026 - Village Development Officer 2025 : Order And Schedule for Medical Verificatio | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796732762.pdf) |
 | 2026-12-08 | UPPSC | admit_card | 18 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV) |
 | 2026-12-08 | UPPSC | admit_card | 1. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Public Administration | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/5F0722B62C064C308AFB67126B34D845.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Political Science) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D17A23EC8F45F0B403B42D1174D490.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Coach (Basketball)) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0D10BB62602540098203C1FD63D42C48.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Home Science) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/6850C2006F96427E9E7EEB3516067863.PDF) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Sanskrit) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/FA4E7C39658E413B8E182F5BBA5E48EC.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Physical Education) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BC54F8F3F7C64F408ED382B4D037D536.pdf) |
