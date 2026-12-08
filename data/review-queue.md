@@ -1,6 +1,6 @@
-# Review queue — 105 pending
+# Review queue — 95 pending
 
-_Updated 2026-12-08T08:12:03+00:00_
+_Updated 2026-12-08T08:41:56+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,11 +10,6 @@ _Updated 2026-12-08T08:12:03+00:00_
 | 2026-12-08 | ESIC | notification | 1 Recruitment Branch Advertisement for Recruitment of Insurance Medical Officers Grade-II  | 2027-02-01 | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf) |
 | 2026-12-08 | RRB | answer_key | RRB CEN 05/2026: CEN No 05 2025 Viewing of question papers responses and keys raising of o | 2026-12-14 | — | — | 50 | [open](https://rrb.indianrailways.gov.in/-/image/1796709219859CEN_No_05_2025_Viewing_of_question_papers__responses_and_keys__raising_of_objections.pdf/examsDocuments) |
 | 2026-12-08 | ESIC | update | 1 ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर, हैदराबाद / ESIC Super Speciality Hospital, Sanat | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ADDENDUM_TO_WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_Notice_dated_01_12_2026_Advertisement_No_04_of_2026_console_No_12801_1796706267.pdf) |
-| 2026-12-08 | ESIC | notification | 1 ESIC Hospital, Gorimedu, Puducherry WALK-IN INTERVIEW FOR ENGAGEMENT OF FULL TIME/PART T | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_01_YEAR_amp_SENIOR_RESIDENTS_UNDER_THE_RESIDENCY_SCHEME_03_YEARS_ON_CONTRACT_BASIS_1796702757.pdf) |
-| 2026-12-07 | MHA | other | Filling up of Five (05) posts of Laboratory Technician Grade-l in National Fire Service Co | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVACANCIES_01122026.pdf) |
-| 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/CEPIvacancy2_07122026.pdf) |
-| 2026-12-07 | MHA | other | Filling up of one post of Chief Instructor in National Fire Service College, Nagpur under  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/NFSCVac_03122026.pdf) |
-| 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division clerk (UDC) on a deputation basis in the o | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/CEPIvacancy1_07122026.pdf) |
 | 2026-12-07 | MHA | other | Filling up of two (02) posts of Assistant Custodian of Enemy Property (ACEP) on deputation | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/VacanciesenmyPro_03122026.PDF) |
 | 2026-12-07 | MHA | other | Filling up of Five (05) posts of Upper Division Clerk (UDC) on a deputation basis in the O | — | 2 | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Vacancy_03122026.PDF) |
 | 2026-12-07 | CISF | syllabus | Announcement of tentative date to conduct Written Examination through Computer Based Exami | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=EVeRpdnpS3e2uH6c6wrgbIIfG3Jt2GpJZjaXoufDp4i1d_pP2N-3iQO0WTfinhBmPYiuRBcSbBs7PogNYhBM_Q) |
@@ -27,12 +22,7 @@ _Updated 2026-12-08T08:12:03+00:00_
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
 | 2026-12-07 | HPSC | notification | Announcement dated 07.12.2026 regarding Final Rejection for the Posts of Assistant Directo | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Final_Rej_Asst_Dir_07_12_2026.pdf) |
 | 2026-12-07 | ESIC | notification | 1 ESIC MCH Faridabad Notice for Interview for the post of Field Worker under the HPV Proje | — | 1 (AI) | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Notice_for_Interview_for_the_post_of_Field_Worker_under_the_HPV_Project_1796635475.pdf) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011682249489.pdf) |
 | 2026-12-07 | UKSSSC | other | Accessible Version : View (5 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf) |
-| 2026-12-07 | KVS | other | श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने क | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-07-परीक्षा/2022, मोहर्रिर मुख्य परीक्षा-(प्रा०अ०प0-2021)/07 की द... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCSvRbOtkcs3rTQtWELkclgSuLm+sWSbYhs=) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611261020877379.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?gNpENB7hIBNGiy9lvefCgDWNe2dk9MTlUr51YXV/R6s=) |
 | 2026-12-07 | CRPF | notification | 1 Advertisement Notice For Recruitment To The Posts Of Assistant Sub-Inspector (Stenograph | 2027-01-07 | 4 | 18–25 | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf) |
 | 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 19-11-2026 19-11-2026 19-11-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1672171771.pdf) |
