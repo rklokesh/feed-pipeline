@@ -1,25 +1,23 @@
-# Review queue — 35 pending
+# Review queue — 33 pending
 
-_Updated 2026-12-08T12:12:56+00:00_
+_Updated 2026-12-08T12:43:05+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-08 | Supreme Court of India | answer_key | Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Senior Per | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120824.pdf) |
+| 2026-12-08 | BSSC | other | 08-12-2026 03/25 Important Notice regarding Adv. No.- 03/25, Post- Field Assistant (Mains  | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5405_03_25_exam_postpone.pdf) |
+| 2026-12-08 | BSSC | other | 08-12-2026 08/25 Important Notice regarding Adv. No.- 08/25, Post- Sports Trainer | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5407_08_25_exam_postpone.pdf) |
+| 2026-12-08 | RPSC | result | 08/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/8006C498D82F4A3093C4D9F40E130BEB.pdf) |
+| 2026-12-08 | RRB | notification | RRB CEN 05/2025: Part Panel CEN 05-2025 JE 08.12.2026 (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796732908431Part_Panel_CEN_05-2025_JE_08.12.2026_(1).pdf/examsDocuments) |
+| 2026-12-08 | RPSC | result | 08/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/7C6180BD612D426AAFA9826E49027FA9.pdf) |
+| 2026-12-08 | RPSC | result | 08/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/84D166CA82ED440E862B6E3629F31165.pdf) |
+| 2026-12-08 | RPSC | result | 08/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/4CE7511CB0C34D39BD30B02553F473B8.pdf) |
+| 2026-12-08 | RPSC | result | 08/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/717DB3DD69E44F4793BADE94E083C321.pdf) |
 | 2026-12-08 | RRB | notification | RRB CEN 07/2026: Tentative schedule notice for CBT-1 under CEN 07-2026 English (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments) |
-| 2026-12-08 | ESIC | notification | 2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents  | — | — | — | female 0, general 500, obc 500, pwd 0, sc_st 0 (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf) |
 | 2026-12-08 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf) |
 | 2026-12-08 | ESIC | update | 1 ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर, हैदराबाद / ESIC Super Speciality Hospital, Sanat | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ADDENDUM_TO_WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_Notice_dated_01_12_2026_Advertisement_No_04_of_2026_console_No_12801_1796706267.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
-| 2026-12-07 | DSSSB | result | Notice:- Declaration of marks of candidates for the post of Special Education Teacher in D | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_42_25.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 03-12-2026 - LDC Grade II / Junior Assistant 2026 : Directions and Link for Mock Test (Typ | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796300943.pdf) |
-| 2026-12-07 | UKPSC | other | 3 {"meta_value":"Uttarakhand Public Service Commission"} 18-11-2026 17-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/167178512.pdf) |
-| 2026-12-07 | ESIC | result | 3 ESIC Medical College & Hospital K K Nagar, Chennai RESULT OF THE INTERVIEW HELD ON 16/11 | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_THE_INTERVIEW_HELD_ON_16_11_2026_FOR_THE_ENGAGEMENT_OF_TEACHING_FACULTY_ON_CONTRACT_BASIS_1796615947.pdf) |
-| 2026-12-07 | DSSSB | result | Notice:- Declaration of marks of online written examination (Tier-II) candidates for the p | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/declaration_marks_44_25.pdf) |
-| 2026-12-07 | CRPF | admit_card | 1 IMPORTANT NOTICE Regarding PET/PST of CT/GD Exam-2026 18-Nov-2026 (203 KB) | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/IMPORTANT_NOTICE_Regarding_PET_PST_of_CT_GD_Exam-2026-455.pdf) |
-| 2026-12-07 | ESIC | update | 9 ESIC Hospital, Kakinada, Andhra Pradesh Addendum to Notice dated 01.12.2026 / Advertisem | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/application_format_1796297744.pdf) |
-| 2026-12-07 | RSSB Rajasthan | other | 04-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : QuestionPaper 02-12-20 | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796388362.pdf) |
 | 2026-12-07 | HPSC | result | Final Result dated 30.11.2026 - Lecturer in Agriculture Engineering (Advt. No. 72/2024) in | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/g_agri_30_11_26.pdf) |
 | 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-13-परीक्षा/2026, गन्ना पर्यवेक्षक मुख्य परीक्षा (प्रा0अ0प0-2025)... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCTa17GE4L+zK8v7sNLD1j6IlygjdtPjjls=) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=) |

@@ -1,0 +1,75 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No 05/2025"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN No 05/2025"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "ates are advised regularly to visit RRB’S official website (https://rrb.indianrailways.gov.in) for the updates. Important: Beware of the touts and brokers trying to deceive",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "Candidates are advised regularly to visit RRB’S official website (https://rrb.indianrailways.gov.in) for the updates."
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "JUNIOR ENGINEER / ELECTRICAL EMU",
+        "JUNIOR ENGINEER / ELECTRICAL TRS",
+        "JUNIOR ENGINEER / ELECTRICAL / TRD",
+        "JUNIOR ENGINEER / ELECTRICAL / GENERAL SERVICES",
+        "JUNIOR ENGINEER / P WAY"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Part Panel of Cat. 2A of JUNIOR ENGINEER / ELECTRICAL EMU CEN No 05/2025"
+      }
+    }
+  },
+  "first_seen": "2026-12-08T12:39:22+00:00",
+  "id": "433d9c417283",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 1060871,
+    "pages": 15,
+    "sha256": "7bcb1d1b9e072271caf032c6a9dc0617a18cbf4d915cd920ac397cf9211971a9",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 05/2025: Part Panel CEN 05-2025 JE 08.12.2026 (1)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796732908431Part_Panel_CEN_05-2025_JE_08.12.2026_(1).pdf/examsDocuments"
+}
