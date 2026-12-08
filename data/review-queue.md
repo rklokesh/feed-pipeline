@@ -1,6 +1,6 @@
-# Review queue — 51 pending
+# Review queue — 60 pending
 
-_Updated 2026-12-08T18:42:32+00:00_
+_Updated 2026-12-08T19:12:07+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,12 +32,21 @@ _Updated 2026-12-08T18:42:32+00:00_
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Sociology) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0C4F4C5E676542CE886FD53524B1A823.pdf) |
 | 2026-12-08 | MPPSC | update | New Revised Obtained Mark List - Surgery Specialist 2024, Dated 11/07/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/New_Revised_Obtained_Mark_List_Surgery_Specialist_2024_Dated_11_07_2026.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Agriculture) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/6E813C95282A4264B340A48C552373E3.pdf) |
+| 2026-12-08 | BSSC | other | 08-12-2026 08/25 Important Notice regarding Adv. No.- 08/25, Post- Sports Trainer | — | — | — | — | [open](https://bssc.bihar.gov.in/Advertisement/5407_08_25_exam_postpone.pdf) |
 | 2026-12-08 | RRB | notification | RRB CEN 07/2026: Tentative schedule notice for CBT-1 under CEN 07-2026 English (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796730171756Tentative_schedule_notice_for_CBT-1_under_CEN__07-2026__English_(1).pdf/examsDocuments) |
 | 2026-12-08 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf) |
 | 2026-12-08 | ESIC | update | 1 ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर, हैदराबाद / ESIC Super Speciality Hospital, Sanat | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ADDENDUM_TO_WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_Notice_dated_01_12_2026_Advertisement_No_04_of_2026_console_No_12801_1796706267.pdf) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (377 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf) |
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
+| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261130943692816.pdf) |
+| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=) |
+| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtqVDzZuyoY09fiOxnQBJoZ1/xE/EKuG1vI=) |
+| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?AgwXOOKNwGh7O9F8cEA/REsttaNtr43pPDJr7Doq0/0=) |
+| 2026-12-07 | UKSSSC | other | Accessible Version : View (569 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf) |
+| 2026-12-07 | India Post | other | Application Security Audit Report (PDF, opens in a new tab) | — | — | — | — | [open](https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=) |
 | 2026-12-07 | RPSC | answer_key | 03/12/2026 Press Note regarding Online Objection on Model Answer Key for Protection Office | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/9DD41185-F82A-4B6A-AF83-AC84FA56470B.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/29F5AD4106A2422B86572C4ADF2123AB.pdf) |
