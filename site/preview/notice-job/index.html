@@ -666,8 +666,6 @@ if(v==="b")h.classList.add("nb");if(!f)window.SC_ABN=v})()</script>
 /* ===== v3: calm editorial notice page ===== */
 html.v3 { --serif: Georgia, "Times New Roman", "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
 html.v3 .strip { display: none !important; }
-html.v3 .top .soc, html.v3 .top .nav-r > a[href="/about/"] { display: none !important; }
-html.v3 .top { border-bottom: 1px solid var(--line) !important; box-shadow: none !important; }
 html.v3 .title { display: block !important; text-align: left !important; padding-top: 6px; }
 html.v3 .title > * { text-align: left !important; margin-left: 0 !important; margin-right: 0 !important; }
 html.v3 .crumb { display: block !important; font-size: .74rem !important; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); margin: 0 0 12px !important; }
@@ -687,22 +685,19 @@ html.v3 .doit .v3share { padding: 8px 11px !important; }
 html.v3 .glance { border-top: 1px solid var(--line); padding-top: 18px; }
 html.v3 .title { display: flex !important; flex-direction: column !important; align-items: flex-start !important; justify-items: start !important; }
 html.v3 .title .crumb, html.v3 .title .meta, html.v3 .title .status, html.v3 .title .lead, html.v3 .title h1 { align-self: stretch; justify-content: flex-start !important; text-align: left !important; }
-html.v3 .top { position: static !important; margin: 0 0 22px !important; padding: 10px 0 !important; align-items: center !important; }
-html.v3 .top .logo .mark { width: 60px !important; height: 60px !important; }
-html.v3 .hback { background: none !important; box-shadow: none !important; border: 0 !important; width: auto !important; height: auto !important; padding: 0 !important; }
-html.v3 .hback span { display: none !important; }
 html.v3 .doit .btn { white-space: nowrap; }
 @media (max-width: 400px) { html.v3 .doit .btn:not(.pri):not(.v3share) span { font-size: .84rem; } }
-html.v3 #fback { display: none !important; }
-html.v3 .top .hback { visibility: visible !important; width: 44px !important; height: 44px !important; justify-content: flex-start; }
 html.v3 .title, html.v3 main { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 html.v3 .title > * { max-width: 100%; }
-html.v3 main { padding-top: 0 !important; margin-top: 0 !important; }
 html.v3 .title { margin-top: 0 !important; padding-top: 0 !important; }
 html.v3 .doit .btn { padding: 8px 13px !important; font-size: .84rem !important; gap: 6px; }
 html.v3 .doit .v3share { padding: 8px 10px !important; }
 html.v3 .status { font-size: .9rem !important; }
 html.v3 .status #state { color: var(--calm); }
+
+/* narrow reading column: left-aligned text that sits centred on the page */
+html.v3 main { max-width: 34rem !important; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 640px) { html.v3 main { padding-left: 10px !important; padding-right: 10px !important; box-sizing: border-box; } }
 </style>
 </head>
 <body>
