@@ -385,15 +385,15 @@ def render(n: dict, slug: str, related: list | None = None, exam_groups: dict | 
     if n_other:   # one quiet line near the top that jumps to "All updates for <exam>" at the bottom
         en["exJump"] = f'{n_other} more update{"s" if n_other > 1 else ""} for {exam_g["name_en"]}\u00a0↓'
         hi["exJump"] = f'{exam_g["name_hi"] or exam_g["name_en"]} के {n_other} और अपडेट\u00a0↓'
-    main = [f'''    <div class="title">
+    main = [f'''    <div class="title"><script>document.documentElement.classList.add("v3")</script>
       <nav class="crumb" aria-label="Breadcrumb"><a href="{CAT_PAGE.get(typ) or "/?cat=" + CAT_SLUG.get(typ, "jobs")}" data-t="crumbType">{esc(en["crumbType"])}</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page" data-t="org">{esc(en["org"])}</span></nav>
       <h1 data-t="h1">{esc(en["h1"])}</h1>
+      <img class="ogimg" id="ogimg" src="/notice/{slug}/og.png" data-en="/notice/{slug}/og.png" data-hi="/notice/{slug}/og-hi.png" width="1200" height="675" alt="{esc(en["h1"])} — summary card" decoding="async" onerror="this.hidden=true">
+      <script>(function(){{var i=document.getElementById("ogimg");function s(){{var h=document.documentElement.lang==="hi";var u=i.dataset[h?"hi":"en"];if(i.getAttribute("src")!==u){{i.hidden=false;i.src=u;}}}}s();new MutationObserver(s).observe(document.documentElement,{{attributes:true,attributeFilter:["lang"]}});}})();</script>
+      {f'<p class="lead" data-t="summary">{esc(en["summary"])}</p>' if en["summary"] else ""}
       <p class="meta g" data-t="metaV">{esc(en["metaV"])}</p>
       {f'<p class="exjump"><a href="#exam" data-t="exJump">{esc(en["exJump"])}</a></p>' if n_other else ""}
       <p class="status"><span id="state">{esc(en["statusV"])}</span><span id="left"></span><span id="views" class="g" hidden></span></p>
-      {f'<p class="lead" data-t="summary">{esc(en["summary"])}</p>' if en["summary"] else ""}
-      <img class="ogimg" id="ogimg" src="/notice/{slug}/og.png" data-en="/notice/{slug}/og.png" data-hi="/notice/{slug}/og-hi.png" width="1200" height="675" alt="{esc(en["h1"])} — summary card" decoding="async" onerror="this.hidden=true">
-      <script>(function(){{var i=document.getElementById("ogimg");function s(){{var h=document.documentElement.lang==="hi";var u=i.dataset[h?"hi":"en"];if(i.getAttribute("src")!==u){{i.hidden=false;i.src=u;}}}}s();new MutationObserver(s).observe(document.documentElement,{{attributes:true,attributeFilter:["lang"]}});}})();</script>
     </div>''',
             '    <section class="kv glance" id="glance" data-t-aria="key">\n      <div class="h" data-t="key">At a glance</div>\n' +
             "".join(f'      <div class="r"><span data-t="{lk}">{esc(en[lk])}</span><span class="v" data-t="{vk}">{esc(en[vk])}</span></div>\n'
@@ -427,21 +427,29 @@ def render(n: dict, slug: str, related: list | None = None, exam_groups: dict | 
     doc = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>'
     bell = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>'
     btns = []
+    if p_url and n.get("url") and p_lab and p_lab[0] == "Official website":   # no task button: the notice itself is the main action
+        btns.append(f'<a class="btn pri" href="{esc(n["url"])}"{ext}>{doc}<span data-t="aPdf">{esc(en["aPdf"])}</span></a>')
+        btns.append(f'<a class="btn" href="{esc(p_url)}"{ext}><span data-t="aGo">{esc(en["aGo"])}</span>{arrow}</a>')
+        p_url = None; _pdf_done = True
+    else:
+        _pdf_done = False
     if p_url:
         dap = ' data-apply' if p_lab and p_lab[0] == "Apply online" else ''
         btns.append(f'<a class="btn pri"{dap} href="{esc(p_url)}"{ext}><span data-t="aGo">{esc(en["aGo"])}</span>{arrow}</a>')
-    if n.get("url"):
+    if n.get("url") and not _pdf_done:
         btns.append(f'<a class="btn" href="{esc(n["url"])}"{ext}>{doc}<span data-t="aPdf">{esc(en["aPdf"])}</span></a>')
-    btns.append(f'<a class="btn wa js-share" href="#">{wa}<span data-t="share">Share on WhatsApp</span></a>')
     if last:
         btns.append(f'<a class="btn" id="remind" href="/notice/{slug}/remind.ics" download="last-date-{slug[:40]}.ics" data-gcal="{esc(gcal_url(en["h1"], last, slug))}" hidden>{bell}<span data-t="aRemind">{esc(en["aRemind"])}</span></a>')
+    share_i = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l6 6-6 6M21 11H10a6 6 0 0 0-6 6v2"/></svg>'
+    btns.append(f'<a class="btn v3share js-share" href="#" aria-label="Share" title="Share">{share_i}</a>')
     box = '      <div class="doit" id="doit">\n        ' + "\n        ".join(btns) + '\n      </div>\n'
     from exams import strip_year as _sy   # one quiet line under the buttons: follow this exam on the WhatsApp channel
     _e = n.get("exam") or {}
     _ne = _sy(_e.get("name_en") or "") or (n.get("org") or "")
     _nh = _sy(_e.get("name_hi") or "") or _ne
     en["waAlert"], hi["waAlert"] = (f"Get the next {_ne} update on WhatsApp, free →", f"{_nh} का अगला अपडेट व्हाट्सऐप पर पाएँ, मुफ़्त →") if _ne else ("Get every new govt job alert on WhatsApp, free →", "हर नई सरकारी नौकरी की सूचना व्हाट्सऐप पर पाएँ, मुफ़्त →")
-    box += f'      <p class="walert"><a href="https://whatsapp.com/channel/0029Vb9M2x930LKIvmiBrY2s" target="_blank" rel="noopener" data-t="waAlert">{esc(en["waAlert"])}</a></p>\n'
+    if False:   # v3: one WhatsApp invite lower on the page is enough
+        box += f'      <p class="walert"><a href="https://whatsapp.com/channel/0029Vb9M2x930LKIvmiBrY2s" target="_blank" rel="noopener" data-t="waAlert">{esc(en["waAlert"])}</a></p>\n'
     i_ = main[0].index('<p class="status">')
     j_ = main[0].index("\n", i_) + 1      # right after the status / last-date line, before the summary
     main[0] = main[0][:j_] + box + main[0][j_:]

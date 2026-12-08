@@ -648,6 +648,45 @@ a:not(.btn):not(.sg-chip):not(.logo):not(.house):hover, .list li.lr:hover .t, .l
 .browsep .bp a:hover { background: var(--soft); }
 html.nb .browsep .h { font-size: 1.2rem; font-weight: 700; }
 @media print { .browsep { display: none; } }
+
+/* ===== v3: calm editorial notice page ===== */
+html.v3 { --serif: Georgia, "Times New Roman", "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
+html.v3 .strip { display: none !important; }
+html.v3 .title { display: block !important; text-align: left !important; padding-top: 6px; }
+html.v3 .title > * { text-align: left !important; margin-left: 0 !important; margin-right: 0 !important; }
+html.v3 .crumb { display: block !important; font-size: .74rem !important; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); margin: 0 0 12px !important; }
+html.v3 .crumb a, html.v3 .crumb .here { color: var(--ink) !important; text-decoration: none; }
+html.v3 .crumb .sep { margin: 0 6px; color: var(--grey); }
+html.v3 .title h1 { font-family: var(--serif) !important; font-weight: 400 !important; font-size: clamp(1.9rem, 1.4rem + 2.4vw, 2.7rem) !important; line-height: 1.14 !important; letter-spacing: -.01em !important; margin: 0 0 12px !important; }
+html.v3 .title .lead { display: block !important; order: initial !important; font-family: var(--serif); font-size: 1.16rem !important; line-height: 1.45 !important; color: color-mix(in srgb, var(--ink) 78%, var(--page)) !important; margin: 0 0 14px !important; max-width: 38em; }
+html.v3 .title .meta { font-size: .8rem !important; color: var(--grey) !important; margin: 0 0 16px !important; }
+html.v3 .status { display: flex !important; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; font-size: .95rem !important; margin: 0 0 16px !important; padding: 0 !important; background: none !important; border: 0 !important; }
+html.v3 .status #state { font-weight: 700; }
+html.v3 .walert, html.v3 details.toc, html.v3 .doit .btn.wa { display: none !important; }
+html.v3 .doit { display: flex !important; flex-wrap: wrap; gap: 8px !important; margin: 0 0 22px !important; grid-template-columns: none !important; }
+html.v3 .doit .btn { display: inline-flex !important; align-items: center; gap: 7px; width: auto !important; min-height: 0 !important; padding: 8px 15px !important; border-radius: 999px !important; font-size: .88rem !important; font-weight: 600 !important; border: 1px solid var(--line) !important; background: var(--page) !important; color: var(--ink) !important; box-shadow: none !important; }
+html.v3 .doit .btn.pri { background: var(--ink) !important; color: var(--page) !important; border-color: var(--ink) !important; }
+html.v3 .doit .btn svg { width: 15px; height: 15px; }
+html.v3 .doit .v3share { padding: 8px 11px !important; }
+html.v3 .glance { border-top: 1px solid var(--line); padding-top: 18px; }
+html.v3 .title { display: flex !important; flex-direction: column !important; align-items: flex-start !important; justify-items: start !important; }
+html.v3 .title .crumb, html.v3 .title .meta, html.v3 .title .status, html.v3 .title .lead, html.v3 .title h1 { align-self: stretch; justify-content: flex-start !important; text-align: left !important; }
+html.v3 .doit .btn { white-space: nowrap; }
+@media (max-width: 400px) { html.v3 .doit .btn:not(.pri):not(.v3share) span { font-size: .84rem; } }
+html.v3 .title, html.v3 main { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+html.v3 .title > * { max-width: 100%; }
+html.v3 .title { margin-top: 0 !important; padding-top: 0 !important; }
+html.v3 .doit .btn { padding: 8px 13px !important; font-size: .84rem !important; gap: 6px; }
+html.v3 .doit .v3share { padding: 8px 10px !important; }
+html.v3 .status { font-size: .9rem !important; }
+html.v3 .status #state { color: var(--calm); }
+
+/* narrow reading column: left-aligned text that sits centred on the page */
+html.v3 main { max-width: 40rem !important; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 640px) { html.v3 main { padding-left: 4px !important; padding-right: 4px !important; box-sizing: border-box; } }
+html.v3 .title h1 { max-width: none !important; width: 100%; text-wrap: balance; }
+@media (min-width: 641px) { html.v3 .title h1 { font-size: 2.55rem !important; } }
+html.v3 .title .ogimg { order: initial !important; width: 100%; height: auto; margin: 2px 0 18px !important; border-radius: 10px !important; border: 1px solid var(--line); }
 </style>
 <script>/* Notice A/B: version B (calm reading layout) is the default; ?classic shows A (boxed). NB_SPLIT=true at launch = 50/50 per browser, with counts. */
 (function(){var NB_SPLIT=false,h=document.documentElement,q=location.search,v="b",f=1;
