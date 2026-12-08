@@ -1,6 +1,6 @@
-# Review queue — 57 pending
+# Review queue — 51 pending
 
-_Updated 2026-12-08T13:41:57+00:00_
+_Updated 2026-12-08T14:12:07+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8,13 +8,7 @@ _Updated 2026-12-08T13:41:57+00:00_
 | 2026-12-08 | UPPSC | admit_card | 16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR) |
 | 2026-12-08 | UPPSC | admit_card | 3. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RgI+LngGrC7E) |
 | 2026-12-08 | UPPSC | admit_card | 17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3) |
-| 2026-12-08 | RSSB Rajasthan | other | 08-12-2026 - Village Development Officer 2025 : Order And Schedule for Medical Verificatio | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796732762.pdf) |
-| 2026-12-08 | UPPSC | admit_card | 18 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV) |
 | 2026-12-08 | UPPSC | admit_card | 1. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Home Science) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/6850C2006F96427E9E7EEB3516067863.PDF) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Sanskrit) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/FA4E7C39658E413B8E182F5BBA5E48EC.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Physical Education) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BC54F8F3F7C64F408ED382B4D037D536.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Music) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/7127316D5A584B089331EACF3BD2F232.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Urdu) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/37128A5E28B14B94A5DC11B7AE4E8668.pdf) |
 | 2026-12-08 | MPPSC | other | tester Obtained Mark List - Gynaecology Specialist Examination 2022 Dated 06/12/2022 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Obtained_Mark_List_-_Gynaecology_Specialist_Examination_2022.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Coach (Kabaddi)) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D2590D1AE5D14F6BBC1B147212ECD1CB.pdf) |
