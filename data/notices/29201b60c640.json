@@ -43,17 +43,19 @@
   "org": "MHA",
   "page": {
     "after_en": [
-      "Selected officers will be appointed on deputation and will not be permitted to withdraw their candidature subsequently."
+      "Scrutiny of received applications by MHA",
+      "Final selection and relieving of the officer by the parent department to join the assigned branch office"
     ],
     "after_hi": [
-      "चयनित अधिकारियों को प्रतिनियुक्ति पर नियुक्त किया जाएगा और बाद में उनकी उम्मीदवारी वापस लेने की अनुमति नहीं दी जाएगी।"
+      "गृह मंत्रालय द्वारा प्राप्त आवेदनों की संवीक्षा",
+      "मूल विभाग द्वारा अधिकारी का अंतिम चयन और कार्यभार संभालने के लिए कार्यमुक्त करना"
     ],
     "age": [
       {
         "label_en": "Maximum age limit",
         "label_hi": "अधिकतम आयु सीमा",
-        "value_en": "56 years as on the closing date",
-        "value_hi": "अंतिम तिथि के अनुसार 56 वर्ष"
+        "value_en": "56 years as on the closing date of the receipt of applications",
+        "value_hi": "आवेदन प्राप्त करने की अंतिम तिथि के अनुसार 56 वर्ष"
       }
     ],
     "apply_start": null,
@@ -61,29 +63,31 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify eligibility criteria including age and service conditions.",
-      "Complete the bio-data proforma and gather all 6 mandatory documents.",
-      "Route the application through your parent department/cadre controlling authority before 18 Dec 2026."
+      "Check eligibility criteria (Central Government employee status, service length, and experience).",
+      "Fill out the application proforma completely.",
+      "Obtain all required clearances, NOC, and attested APARs from the parent department.",
+      "Send advance email copy and mail the physical application to reach before 18 December 2026."
     ],
     "checklist_hi": [
-      "आयु और सेवा शर्तों सहित पात्रता मानदंडों की जाँच करें।",
-      "बायो-डाटा प्रोफार्मा पूरा करें और सभी 6 आवश्यक दस्तावेज एकत्र करें।",
-      "18 दिसंबर 2026 से पहले अपने मूल विभाग/कैडर नियंत्रण प्राधिकरण के माध्यम से आवेदन भेजें।"
+      "पात्रता मानदंडों की जांच करें (केंद्रीय सरकार के कर्मचारी की स्थिति, सेवा की लंबाई और अनुभव)।",
+      "आवेदन प्रपत्र पूरी तरह से भरें।",
+      "मूल विभाग से सभी आवश्यक निकासी, एनओसी और सत्यापित एपीएआर प्राप्त करें।",
+      "अग्रिम ईमेल प्रति भेजें और 18 दिसंबर 2026 से पहले भौतिक आवेदन मेल करें।"
     ],
-    "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय",
+    "conducted_by_en": "Ministry of Home Affairs, Office of the Custodian of Enemy Property for India (MHA)",
+    "conducted_by_hi": "गृह मंत्रालय, भारत के शत्रु संपत्ति अभिरक्षक का कार्यालय",
     "dates": [
       {
-        "label_en": "Notification date",
+        "label_en": "Notification Date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "30 Nov 2026",
-        "value_hi": "30 नवंबर 2026"
+        "value_hi": "30 नवं 2026"
       },
       {
-        "label_en": "Last date of submission",
-        "label_hi": "आवेदन की अंतिम तिथि",
-        "value_en": "18 Dec 2026",
-        "value_hi": "18 दिसंबर 2026"
+        "label_en": "Last Date of Submission",
+        "label_hi": "जमा करने की अंतिम तिथि",
+        "value_en": "18 Dec 2026 by 5:00 PM",
+        "value_hi": "18 दिसं 2026 शाम 5:00 बजे तक"
       }
     ],
     "documents_en": [
@@ -91,29 +95,29 @@
       "Attested copies of ACRs/APARs for the last 5 years",
       "Vigilance Clearance Certificate",
       "Integrity Certificate",
-      "Statement showing major/minor penalties imposed during last 10 years",
-      "No Objection Certificate (NOC) from employer"
+      "Statement of major/minor penalties imposed in the last 10 years",
+      "No Objection Certificate (NOC) from employer/cadre controlling authority"
     ],
     "documents_hi": [
-      "निर्धारित प्रोफार्मा में विस्तृत बायो-डाटा",
-      "पिछले 5 वर्षों के एसीआर/एपीएआर की सत्यापित प्रतियां",
+      "निर्धारित प्रपत्र में विस्तृत बायोडाटा",
+      "पिछले 5 वर्षों की एसीआर/एपीएआर की सत्यापित प्रतियां",
       "सतर्कता निकासी प्रमाण पत्र",
       "अखंडता प्रमाण पत्र",
-      "पिछले 10 वर्षों के दौरान लगाए गए प्रमुख/मामूली दंड दर्शाने वाला विवरण",
-      "नियोक्ता से अनापत्ति प्रमाण पत्र (NOC)"
+      "पिछले 10 वर्षों में लगाए गए प्रमुख/मामूली दंड का विवरण",
+      "नियोक्ता/कैडर नियंत्रक प्राधिकारी से अनापत्ति प्रमाण पत्र (NOC)"
     ],
     "eligibility": [
       {
-        "label_en": "Nationality / Service",
-        "label_hi": "राष्ट्रीयता / सेवा",
+        "label_en": "Nationality / Employment",
+        "label_hi": "राष्ट्रीयता / रोजगार",
         "value_en": "Exclusively open to officers currently working under the Central Government.",
-        "value_hi": "विशेष रूप से वर्तमान में केंद्र सरकार के अधीन कार्यरत अधिकारियों के लिए खुला है।"
+        "value_hi": "विशेष रूप से केंद्रीय सरकार के अधीन वर्तमान में कार्यरत अधिकारियों के लिए खुला है।"
       },
       {
-        "label_en": "Educational/Service Criteria",
-        "label_hi": "शैक्षणिक/सेवा मानदंड",
-        "value_en": "Holding analogous posts on a regular basis OR having 5 years regular service in Pay Level 6.",
-        "value_hi": "नियमित आधार पर समान पद धारण करना या वेतन स्तर 6 में 5 वर्ष की नियमित सेवा होना।"
+        "label_en": "Service Criteria",
+        "label_hi": "सेवा मानदंड",
+        "value_en": "Holding analogous posts on a regular basis OR 5 years regular service in Pay Band-2 with Grade Pay ₹4,200 (Level 6) or equivalent.",
+        "value_hi": "नियमित आधार पर समतुल्य पद धारण करना या वेतन बैंड-2 में ग्रेड पे ₹4,200 (लेवल 6) के साथ 5 वर्ष की नियमित सेवा।"
       },
       {
         "label_en": "Experience",
@@ -126,8 +130,8 @@
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "ACEP is an officer post under the Office of the Custodian of Enemy Property for India (O/o CEPI), Ministry of Home Affairs, responsible for assisting in managing enemy properties located in India.",
-        "a_hi": "ACEP भारत के शत्रु संपत्ति अभिरक्षक कार्यालय (O/o CEPI), गृह मंत्रालय के तहत एक अधिकारी पद है, जो भारत में स्थित शत्रु संपत्तियों के प्रबंधन में सहायता करने के लिए जिम्मेदार है।",
+        "a_en": "Assistant Custodian of Enemy Property is a deputation post under the Ministry of Home Affairs in the Office of the Custodian of Enemy Property for India. Selected officers assist in managing enemy properties located at branch offices like Kolkata and Mumbai.",
+        "a_hi": "सहायक शत्रु संपत्ति अभिरक्षक भारत के शत्रु संपत्ति अभिरक्षक कार्यालय में गृह मंत्रालय के तहत एक प्रतिनियुक्ति पद है। चयनित अधिकारी कोलकाता और मुंबई जैसे शाखा कार्यालयों में स्थित शत्रु संपत्तियों के प्रबंधन में सहायता करते हैं।",
         "q_en": "What is Assistant Custodian of Enemy Property (ACEP)?",
         "q_hi": "सहायक शत्रु संपत्ति अभिरक्षक (ACEP) क्या है?"
       }
@@ -137,7 +141,7 @@
         "label_en": "Period of Deputation",
         "label_hi": "प्रतिनियुक्ति की अवधि",
         "value_en": "Ordinarily not exceeding 3 years",
-        "value_hi": "आमतौर पर 3 वर्ष से अधिक नहीं"
+        "value_hi": "सामान्यतः 3 वर्ष से अधिक नहीं"
       }
     ],
     "faq": [
@@ -148,29 +152,28 @@
         "q_hi": "गृह मंत्रालय ACEP भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 2 vacancies are announced (1 each for Kolkata and Mumbai Branch Offices).",
-        "a_hi": "कुल 2 रिक्तियों की घोषणा की गई है (कोलकाता और मुंबई शाखा कार्यालयों के लिए 1-1)।",
-        "q_en": "How many vacancies are announced for ACEP?",
-        "q_hi": "ACEP के लिए कुल कितनी रिक्तियों की घोषणा की गई है?",
-        "q_hi_en": ""
+        "a_en": "There are a total of 2 vacancies—one each at the Kolkata and Mumbai Branch Offices.",
+        "a_hi": "कुल 2 रिक्तियां हैं - कोलकाता और मुंबई शाखा कार्यालयों में एक-एक।",
+        "q_en": "How many vacancies are available for Assistant Custodian of Enemy Property?",
+        "q_hi": "सहायक शत्रु संपत्ति अभिरक्षक के लिए कुल कितनी रिक्तियां उपलब्ध हैं?"
       },
       {
-        "a_en": "The maximum age limit shall not exceed 56 years as on the closing date of receipt of applications.",
-        "a_hi": "आवेदन प्राप्त होने की अंतिम तिथि के अनुसार अधिकतम आयु सीमा 56 वर्ष से अधिक नहीं होनी चाहिए।",
-        "q_en": "What is the age limit for MHA ACEP Deputation?",
-        "q_hi": "गृह मंत्रालय ACEP प्रतिनियुक्ति के लिए आयु सीमा क्या है?"
+        "a_en": "Only officers currently working under the Central Government holding analogous posts or with 5 years regular service in Level 6 with 2 years administrative/accounts experience are eligible.",
+        "a_hi": "केवल वे अधिकारी पात्र हैं जो वर्तमान में केंद्रीय सरकार के अधीन समतुल्य पद पर कार्यरत हैं या लेवल 6 में 5 साल की नियमित सेवा और 2 साल के प्रशासनिक/लेखा अनुभव के साथ हैं।",
+        "q_en": "Who is eligible to apply for these posts?",
+        "q_hi": "इन पदों के लिए आवेदन करने के कौन पात्र है?"
       },
       {
-        "a_en": "The post carries Pay Level 7 of the 7th CPC Pay Matrix.",
-        "a_hi": "इस पद पर 7वें सीपीसी वेतन मैट्रिक्स का वेतन स्तर 7 मिलता है।",
-        "q_en": "What is the pay scale for Assistant Custodian of Enemy Property?",
-        "q_hi": "सहायक शत्रु संपत्ति अभिरक्षक के लिए वेतनमान क्या है?"
+        "a_en": "The maximum age limit is 56 years as on the closing date of the receipt of applications.",
+        "a_hi": "आवेदन प्राप्त होने की अंतिम तिथि के अनुसार अधिकतम आयु सीमा 56 वर्ष है।",
+        "q_en": "What is the maximum age limit for MHA ACEP deputation?",
+        "q_hi": "गृह मंत्रालय ACEP प्रतिनियुक्ति के लिए अधिकतम आयु सीमा क्या है?"
       },
       {
-        "a_en": "Officers currently working under the Central Government holding analogous posts or with 5 years regular service in Pay Level 6 with administration and accounts experience are eligible.",
-        "a_hi": "वर्तमान में केंद्र सरकार के अधीन कार्यरत अधिकारी जो समान पद धारण करते हैं या प्रशासन और लेखा अनुभव के साथ वेतन स्तर 6 में 5 वर्ष की नियमित सेवा रखते हैं, पात्र हैं।",
-        "q_en": "Who is eligible to apply for this deputation vacancy?",
-        "q_hi": "इस प्रतिनियुक्ति रिक्ति के लिए आवेदन करने के लिए कौन पात्र है?"
+        "a_en": "The physical application must be sent to The Deputy Secretary (Admin), O/o CEPI, 1st Floor, East Wing, Shivaji Stadium, Connaught Place, New Delhi-110001.",
+        "a_hi": "भौतिक आवेदन उप सचिव (प्रशासन), O/o CEPI, पहली मंजिल, ईस्ट विंग, शिवाजी स्टेडियम, कनॉट प्लेस, नई दिल्ली-110001 पर भेजा जाना चाहिए।",
+        "q_en": "Where should the physical application be sent?",
+        "q_hi": "भौतिक आवेदन कहाँ भेजा जाना चाहिए?"
       }
     ],
     "fees": [],
@@ -178,35 +181,37 @@
     "h1_hi": "गृह मंत्रालय सहायक शत्रु संपत्ति अभिरक्षक भर्ती 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Check eligibility as per the notification details.",
-      "Fill out the bio-data in the prescribed proforma (Annexure).",
-      "Attach attested copies of ACRs/APARs for the last 5 years, vigilance clearance, integrity certificate, and NOC.",
-      "Send an advance scanned PDF copy via email to dctakra.edu@gov.in and bikram.munda@gov.in.",
-      "Send the physical application through proper channel to The Deputy Secretary (Admin), O/o CEPI, 1st Floor, East Wing, Shivaji Stadium, Connaught Place, New Delhi-110001."
+      "Fill out the application proforma provided in the notification.",
+      "Attach attested copies of ACRs/APARs for the last 5 years, Vigilance Clearance, Integrity Certificate, and NOC.",
+      "Route the application through your parent department/Ministry.",
+      "Send an advance scanned PDF copy via email to dctakra.edu@gov.in & bikram.munda@gov.in (for reference only).",
+      "Ensure the physical copy reaches The Deputy Secretary (Admin), O/o CEPI, 1st Floor, East Wing, Shivaji Stadium, Connaught Place, New Delhi-110001 by 18 December 2026."
     ],
     "how_hi": [
-      "अधिसूचना विवरण के अनुसार पात्रता की जाँच करें।",
-      "निर्धारित प्रोफार्मा (अनुलग्नक) में बायो-डाटा भरें।",
-      "पिछले 5 वर्षों के एसीआर/एपीएआर की सत्यापित प्रतियां, सतर्कता निकासी, अखंडता प्रमाण पत्र और अनापत्ति प्रमाण पत्र संलग्न करें।",
-      "dctakra.edu@gov.in और bikram.munda@gov.in पर ईमेल के माध्यम से एक अग्रिम स्कैन की गई पीडीएफ प्रति भेजें।",
-      "भौतिक आवेदन को उचित माध्यम से उप सचिव (प्रशासन), O/o CEPI, पहली मंजिल, ईस्ट विंग, शिवाजी स्टेडियम, क नॉट प्लेस, नई दिल्ली-110001 पर भेजें।"
+      "अधिसूचना में दिए गए आवेदन प्रपत्र को भरें।",
+      "पिछले 5 वर्षों की एसीआर/एपीएआर की सत्यापित प्रतियां, सतर्कता निकासी, अखंडता प्रमाण पत्र और अनापत्ति प्रमाण पत्र संलग्न करें।",
+      "अपने मूल विभाग/मंत्रालय के माध्यम से आवेदन अग्रेषित करें।",
+      "ईमेल द्वारा अग्रिम स्कैन की गई पीडीएफ प्रति dctakra.edu@gov.in और bikram.munda@gov.in पर भेजें।",
+      "सुनिश्चित करें कि भौतिक प्रति 18 दिसंबर 2026 तक उप सचिव (प्रशासन), O/o CEPI, पहली मंजिल, ईस्ट विंग, शिवाजी स्टेडियम, कनॉट प्लेस, नई दिल्ली-110001 पर पहुँच जाए।"
     ],
-    "intro_en": "The Ministry of Home Affairs has released a notification to fill two posts of Assistant Custodian of Enemy Property (ACEP) on a deputation basis in the Office of the Custodian of Enemy Property for India (O/o CEPI) at the Kolkata and Mumbai Branch Offices. Eligible and willing central government officers can apply through the proper channel. The closing date for the receipt of applications is 18 December 2026 by 5:00 PM. Interested candidates must review the eligibility criteria, required documents, and submission guidelines before applying.",
-    "intro_hi": "गृह मंत्रालय ने कोलकाता और मुंबई शाखा कार्यालयों में भारत के शत्रु संपत्ति अभिरक्षक कार्यालय (O/o CEPI) में प्रतिनियुक्ति के आधार पर सहायक शत्रु संपत्ति अभिरक्षक के दो पदों को भरने के लिए एक अधिसूचना जारी की है। पात्र और इच्छुक केंद्रीय सरकारी अधिकारी उचित माध्यम से आवेदन कर सकते हैं। आवेदन प्राप्त होने की अंतिम तिथि 18 दिसंबर 2026 शाम 5:00 बजे तक है।",
+    "intro_en": "The Ministry of Home Affairs (MHA) has released a recruitment notification for filling up two (02) posts of Assistant Custodian of Enemy Property (ACEP) on a deputation basis in the Office of the Custodian of Enemy Property for India (O/o CEPI) at Kolkata and Mumbai Branch Offices. Eligible and willing Central Government officers currently holding analogous posts or with requisite regular service in the parent cadre may apply. The maximum age limit for applicants is 56 years as on the closing date of applications. Applications must be routed through the proper channel along with mandatory documents to reach the designated office on or before 18 December 2026 by 5:00 PM.",
+    "intro_hi": "गृह मंत्रालय (MHA) ने कोलकाता और मुंबई शाखा कार्यालयों में भारत के शत्रु संपत्ति अभिरक्षक के कार्यालय (O/o CEPI) में प्रतिनियुक्ति के आधार पर सहायक शत्रु संपत्ति अभिरक्षक (ACEP) के दो (02) पदों को भरने के लिए भर्ती अधिसूचना जारी की है। पात्र और इच्छुक केंद्रीय सरकारी अधिकारी आवेदन कर सकते हैं। आवेदन की प्राप्ति की अंतिम तिथि के अनुसार आवेदकों की अधिकतम आयु सीमा 56 वर्ष है। आवेदन उचित माध्यम से सभी आवश्यक दस्तावेजों के साथ 18 दिसंबर 2026 को शाम 5:00 बजे या उससे पहले तक पहुँच जाने चाहिए।",
     "last_date": "2026-12-18",
     "mistakes_en": [
-      "Do not send applications directly without proper channel routing; advance copies alone are not considered for final selection.",
-      "Ensure all required certificates and past 5 years APARs are attested by an officer not below the rank of Under Secretary."
+      "Sending advance copies without proper channel routing.",
+      "Submitting incomplete applications or missing required certificates (APARs, Vigilance, Integrity).",
+      "Applications reaching after the closing date of 18 December 2026."
     ],
     "mistakes_hi": [
-      "उचित माध्यम के बिना सीधे आवेदन न भेजें; केवल अग्रिम प्रतियों को अंतिम चयन के लिए नहीं माना जाएगा।",
-      "सुनिश्चित करें कि सभी आवश्यक प्रमाण पत्र और पिछले 5 वर्षों के एपीएआर अंडर सचिव के पद से नीचे के अधिकारी द्वारा सत्यापित न हों।"
+      "उचित माध्यम के बिना अग्रिम प्रतियां भेजना।",
+      "अधूरे आवेदन जमा करना या आवश्यक प्रमाण पत्र (एपीएआर, सतर्कता, अखंडता) गायब होना।",
+      "18 दिसंबर 2026 की अंतिम तिथि के बाद आवेदन पहुँचना।"
     ],
     "not_en": [
-      "State government employees, PSU employees, autonomous body employees, and private candidates are not eligible."
+      "State Government employees, PSU employees, Autonomous Body employees, and private candidates are not eligible."
     ],
     "not_hi": [
-      "राज्य सरकार के कर्मचारी, पीएसयू कर्मचारी, स्वायत्त निकाय के कर्मचारी और निजी उम्मीदवार पात्र नहीं हैं।"
+      "राज्य सरकार के कर्मचारी, सार्वजनिक क्षेत्र के उपक्रमों के कर्मचारी, स्वायत्त निकाय के कर्मचारी और निजी उम्मीदवार पात्र नहीं हैं।"
     ],
     "notice_date": "2026-11-30",
     "official_site": "https://www.mha.gov.in",
@@ -220,61 +225,59 @@
         "value_hi": "सहायक शत्रु संपत्ति अभिरक्षक"
       },
       {
-        "label_en": "Total vacancies",
+        "label_en": "Total Vacancies",
         "label_hi": "कुल रिक्तियां",
         "value_en": "2",
         "value_hi": "2"
       },
       {
-        "label_en": "Apply online (start to last date)",
-        "label_hi": "आवेदन करने की अंतिम तिथि",
-        "value_en": "Up to 18 Dec 2026",
-        "value_hi": "18 दिसंबर 2026 तक"
+        "label_en": "Last Date to Apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "18 Dec 2026",
+        "value_hi": "18 दिसं 2026"
       },
       {
-        "label_en": "Age limit",
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level 7 (₹44,900–1,42,400) / Pre-revised PB-2 with GP ₹4,600",
+        "value_hi": "लेवल 7 (₹44,900–1,42,400)"
+      },
+      {
+        "label_en": "Age Limit",
         "label_hi": "आयु सीमा",
-        "value_en": "Max 56 years as on 18 Dec 2026",
-        "value_hi": "अधिकतम 56 वर्ष (18 दिसंबर 2026 के अनुसार)"
+        "value_en": "Maximum 56 years",
+        "value_hi": "अधिकतम 56 वर्ष"
       },
       {
-        "label_en": "Selection process",
-        "label_hi": "चयन प्रक्रिया",
-        "value_en": "Deputation based on service records and proper channel application",
-        "value_hi": "सेवा रिकॉर्ड और उचित माध्यम से आवेदन के आधार पर प्रतिनियुक्ति"
-      },
-      {
-        "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "F. No. CEPI/DELHI/OU/09/2021",
-        "value_en_hi": "एफ. नो. CEPI/DELHI/OU/09/2021"
+        "label_en": "Mode of Application",
+        "label_hi": "आवेदन का माध्यम",
+        "value_en": "Offline / Through Proper Channel",
+        "value_hi": "ऑफ़लाइन / उचित माध्यम से"
       }
     ],
     "salary": [
       {
         "label_en": "Pay Scale",
         "label_hi": "वेतनमान",
-        "value_en": "Pay Level 7 of 7th CPC Pay Matrix (Pre-revised PB-2 with Grade Pay of ₹4,600)",
-        "value_hi": "सातवें सीपीसी वेतन मैट्रिक्स का वेतन स्तर 7 (संशोधित पूर्व पीबी-2 ग्रेड पे ₹4,600 के साथ)"
+        "value_en": "Level 7 of the 7th CPC Pay Matrix (Pre-revised PB-2 with GP ₹4,600)",
+        "value_hi": "सातवें वेतन आयोग का लेवल 7 (संशोधित पूर्व PB-2 ग्रेड पे ₹4,600)"
       }
     ],
     "selection_en": [
       "Screening of applications received through proper channel",
-      "Verification of service records, ACRs/APARs, and vigilance clearance",
-      "Final appointment on deputation basis"
+      "Deputation selection as per government guidelines"
     ],
     "selection_hi": [
-      "उचित माध्यम से प्राप्त आवेदनों की जाँच",
-      "सेवा रिकॉर्ड, एसीआर/एपीएआर और सतर्कता निकासी का सत्यापन",
-      "प्रतिनियुक्ति के आधार पर अंतिम नियुक्ति"
+      "उचित माध्यम से प्राप्त आवेदनों की छंटनी",
+      "सरकारी दिशा-निर्देशों के अनुसार प्रतिनियुक्ति चयन"
     ],
     "share_card": {
-      "headline_en": "Recruitment 2026",
-      "headline_hi": "भर्ती 2026",
+      "headline_en": "Deputation Vacancy 2026",
+      "headline_hi": "प्रतिनियुक्ति रिक्ति 2026",
       "kind": "job",
-      "line_en": "ACEP Deputation Vacancy",
-      "line_hi": "ACEP प्रतिनियुक्ति रिक्ति",
-      "posts": 2
+      "line_en": "Assistant Custodian of Enemy",
+      "line_hi": "सहायक शत्रु संपत्ति अभिरक्षक",
+      "posts": "2"
     },
     "status_en": "",
     "status_hi": "",
@@ -284,24 +287,24 @@
       {
         "detail_en": "Kolkata Branch Office",
         "detail_hi": "कोलकाता शाखा कार्यालय",
-        "post_en": "Assistant Custodian of Enemy Property (Kolkata Branch Office)",
-        "post_hi": "सहायक शत्रु संपत्ति अभिरक्षक (कोलकाता शाखा कार्यालय)",
+        "post_en": "Assistant Custodian of Enemy Property (ACEP) - Kolkata Branch Office",
+        "post_hi": "सहायक शत्रु संपत्ति अभिरक्षक - कोलकाता शाखा कार्यालय",
         "total": "1"
       },
       {
         "detail_en": "Mumbai Branch Office",
         "detail_hi": "मुंबई शाखा कार्यालय",
-        "post_en": "Assistant Custodian of Enemy Property (Mumbai Branch Office)",
-        "post_hi": "सहायक शत्रु संपत्ति अभिरक्षक (मुंबई शाखा कार्यालय)",
+        "post_en": "Assistant Custodian of Enemy Property (ACEP) - Mumbai Branch Office",
+        "post_hi": "सहायक शत्रु संपत्ति अभिरक्षक - मुंबई शाखा कार्यालय",
         "total": "1"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Central government officers holding analogous posts or with 5 years service in Level 6 with administration and accounts experience."
+      "Central Government officers holding analogous posts or with required regular service wanting a deputation posting in Kolkata or Mumbai."
     ],
     "who_hi": [
-      "केंद्र सरकार के अधिकारी जो समान पद धारण करते हैं या प्रशासन और लेखा अनुभव के साथ स्तर 6 में 5 वर्ष की सेवा रखते हैं।"
+      "कोलकाता या मुंबई में प्रतिनियुक्ति चाहते वाले समतुल्य पदों पर कार्यरत केंद्रीय सरकार के अधिकारी।"
     ]
   },
   "pdf": {
@@ -311,10 +314,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-08T08:13:43Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mha-assistant-custodian-of-enemy-property-recruitment-2026",
   "source_id": "mha-vacancies",
   "status": "approved",

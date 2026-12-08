@@ -1,5 +1,30 @@
 {
+  "auto_published": true,
   "board_url": "https://rect.crpf.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-07",
+    "list": true,
+    "posts": "Assistant Sub Inspector (Stenographer) and Head Constable (Ministerial)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "CRPF invites offline applications from eligible dependent family members of deceased personnel for compassionate appointment to ASI and HC posts. Apply by 7 January 2027.",
+    "summary_hi": "सीआरपीएफ ने मृत कर्मियों के पात्र आश्रित परिवार के सदस्यों से एएसआई और एचसी पदों पर अनुकंपा नियुक्ति के लिए आवेदन आमंत्रित किए हैं। 7 जनवरी 2027 तक आवेदन करें।",
+    "title_en": "CRPF ASI Steno and HC Ministerial Recruitment 2026 – Apply for 30 Compassionate Posts",
+    "title_hi": "सीआरपीएफ एएसआई स्टेनो और एचसी मिनिस्ट्रियल भर्ती 2026 – 30 अनुकंपा पदों के लिए आवेदन करें",
+    "type": "Job",
+    "vacancies": 30
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 25,
+    "age_min": 18,
+    "age_on": null,
+    "domicile": null,
+    "qual": "12th",
+    "relax": {}
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -67,16 +92,399 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "8d31bc04a499",
+  "issue": 2677,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-03",
   "org": "CRPF",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will undergo pre-assessment training, physical tests, skill tests, and written examinations as per schedule.",
+      "Final appointment offers will be issued by the competent authority based on merit and vacancy availability."
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवार अनुसूची के अनुसार पूर्व-मूल्यांकन प्रशिक्षण, शारीरिक परीक्षण, कौशल परीक्षा और लिखित परीक्षा से गुजरेंगे.",
+      "मेरिट और रिक्ति की उपलब्धता के आधार पर सक्षम प्राधिकारी द्वारा अंतिम नियुक्ति प्रस्ताव जारी किए जाएंगे।"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "18 years",
+        "value_hi": "18 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "25 years",
+        "value_hi": "25 वर्ष"
+      },
+      {
+        "label_en": "Upper age relaxation for widow",
+        "label_hi": "विधवा के लिए ऊपरी आयु में छूट",
+        "value_en": "Up to 40 years",
+        "value_hi": "40 वर्ष तक"
+      }
+    ],
+    "apply_start": "2026-12-07",
+    "apply_url": "https://crpf.mha.gov.in/",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your eligibility under the compassionate appointment rules.",
+      "Fill out the offline application completely and accurately.",
+      "Enclose self-attested copies of all mandatory documents.",
+      "Dispatch the application via registered/speed post or hand delivery well before 7 January 2027."
+    ],
+    "checklist_hi": [
+      "अनुकंपा नियुक्ति नियमों के तहत अपनी पात्रता सत्यापित करें।",
+      "ऑफ़लाइन आवेदन पत्र को पूरी तरह और सटीक रूप से भरें।",
+      "सभी अनिवार्य दस्तावेजों की स्व-सत्यापित प्रतियां संलग्न करें।",
+      "7 जनवरी 2027 से पहले पंजीकृत/स्पीड पोस्ट या हाथ से आवेदन भेजें।"
+    ],
+    "conducted_by_en": "Central Reserve Police Force (CRPF)",
+    "conducted_by_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "03 Dec 2026",
+        "value_hi": "03 दिस 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "07 Dec 2026",
+        "value_hi": "07 दिस 2026"
+      },
+      {
+        "label_en": "Closing date of application",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "07 Jan 2027",
+        "value_hi": "07 जन 2027"
+      }
+    ],
+    "documents_en": [
+      "Educational qualification certificates",
+      "Proof of date of birth",
+      "Dependent certificate / relationship proof",
+      "Caste certificate (if applicable)",
+      "Two recent passport size colour photographs",
+      "Original valid Photo ID Proof (Aadhar Card, Voter ID, PAN Card, Passport, Driving License, etc.)"
+    ],
+    "documents_hi": [
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "जन्म तिथि का प्रमाण",
+      "आश्रित प्रमाण पत्र / संबंध प्रमाण",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "दो हालिया पासपोर्ट साइज रंगीन फोटोग्राफ",
+      "मूल वैध फोटो आईडी प्रूफ (आधार कार्ड, वोटर आईडी, पैन कार्ड, पासपोर्ट, ड्राइविंग लाइसेंस आदि)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Intermediate (10+2) or equivalent from a recognized board or university.",
+        "value_hi": "मान्यता प्राप्त बोर्ड या विश्वविद्यालय से इंटरमीडिएट (10+2) या समकक्ष।"
+      },
+      {
+        "label_en": "Target Group",
+        "label_hi": "लक्षित समूह",
+        "value_en": "Dependent family members of CRPF personnel killed, died in service, invalidated out before 55 years, or missing.",
+        "value_hi": "सीआरपीएफ कर्मियों के आश्रित परिवार के सदस्य जो सेवा में शहीद हुए, जिनकी मृत्यु हुई, 55 वर्ष से पहले अयोग्य घोषित किए गए, या लापता हैं।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [
+      {
+        "marks": "20",
+        "part_en": "Hindi/English Language (Optional)",
+        "part_hi": "हिंदी/अंग्रेजी भाषा (वैकल्पिक)",
+        "questions": "20",
+        "time": ""
+      },
+      {
+        "marks": "20",
+        "part_en": "General Intelligence",
+        "part_hi": "सामान्य बुद्धिमत्ता",
+        "questions": "20",
+        "time": ""
+      },
+      {
+        "marks": "20",
+        "part_en": "Numerical Aptitude",
+        "part_hi": "संख्यात्मक योग्यता",
+        "questions": "20",
+        "time": ""
+      },
+      {
+        "marks": "20",
+        "part_en": "Clerical Aptitude",
+        "part_hi": "लिपिकीय योग्यता",
+        "questions": "20",
+        "time": ""
+      },
+      {
+        "marks": "20",
+        "part_en": "Computer Knowledge",
+        "part_hi": "कंप्यूटर ज्ञान",
+        "questions": "20",
+        "time": "1 Hour 40 Minutes"
+      }
+    ],
+    "explain": [
+      {
+        "a_en": "It is a special recruitment drive conducted by the Central Reserve Police Force to provide employment to eligible dependent family members of personnel who died in service, were killed in action, invalidated out, or went missing.",
+        "a_hi": "यह सेवा के दौरान मरने वाले, कार्रवाई में शहीद होने वाले, अयोग्य घोषित होने वाले या लापता होने वाले कर्मियों के पात्र आश्रित परिवार के सदस्यों को रोजगार प्रदान करने के लिए केंद्रीय रिजर्व पुलिस बल द्वारा आयोजित एक विशेष भर्ती अभियान है।",
+        "q_en": "What is CRPF Compassionate Recruitment?",
+        "q_hi": "सीआरपीएफ अनुकंपा भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Application submission mode",
+        "label_hi": "आवेदन जमा करने का तरीका",
+        "value_en": "Offline via Registered/Speed Post or by Hand",
+        "value_hi": "पंजीकृत/स्पीड पोस्ट या हाथ से ऑफ़लाइन"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to submit offline applications is 7 January 2027.",
+        "a_hi": "ऑफ़लाइन आवेदन जमा करने की अंतिम तिथि 7 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply for CRPF Compassionate Recruitment 2026-27?",
+        "q_hi": "सीआरपीएफ अनुकंपा भर्ती 2026-27 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The posts available are Assistant Sub-Inspector (Stenographer) and Head Constable (Ministerial).",
+        "a_hi": "उपलब्ध पद सहायक उप-निरीक्षक (स्टेनोग्राफर) और हेड कांस्टेबल (मिनिस्ट्रियल) हैं।",
+        "q_en": "What are the posts available in this CRPF recruitment drive?",
+        "q_hi": "इस सीआरपीएफ भर्ती अभियान में कौन से पद उपलब्ध हैं?"
+      },
+      {
+        "a_en": "There are a total of 30 vacancies (4 for ASI Steno and 26 for HC Ministerial).",
+        "a_hi": "कुल 30 रिक्तियां हैं (एएसआई स्टेनो के लिए 4 और एचसी मिनिस्ट्रियल के लिए 26)।",
+        "q_en": "What is the total number of vacancies?",
+        "q_hi": "कुल रिक्तियों की संख्या क्या है?"
+      },
+      {
+        "a_en": "Eligible dependent family members of CRPF personnel killed in action, died in service, invalidated out before 55 years of age, or missing in service can apply.",
+        "a_hi": "कार्रवाई में शहीद हुए, सेवा में मरने वाले, 55 वर्ष की आयु से पहले अयोग्य घोषित किए गए, या सेवा में लापता सीआरपीएफ कर्मियों के पात्र आश्रित परिवार के सदस्य आवेदन कर सकते हैं।",
+        "q_en": "Who is eligible to apply for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आवेदन करने के लिए कौन पात्र है?"
+      },
+      {
+        "a_en": "The age limit is 18 to 25 years, with upper age relaxation applicable for widows up to 40 years.",
+        "a_hi": "आयु सीमा 18 से 25 वर्ष है, जिसमें विधवाओं के लिए ऊपरी आयु में 40 वर्ष तक की छूट लागू है।",
+        "q_en": "What is the age limit for CRPF Compassionate Recruitment?",
+        "q_hi": "सीआरपीएफ अनुकंपा भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Candidates must have passed Intermediate (10+2) or equivalent examination from a recognized board or university.",
+        "a_hi": "उम्मीदवारों को किसी मान्यता प्राप्त बोर्ड या विश्वविद्यालय से इंटरमीडिएट (10+2) या समकक्ष परीक्षा उत्तीर्ण होनी चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Applications must be submitted offline through registered/speed post or by hand to the unit/office where the government servant last served.",
+        "a_hi": "आवेदन पंजीकृत/स्पीड पोस्ट के माध्यम से या उस यूनिट/कार्यालय में हाथ से ऑफ़लाइन जमा किया जाना चाहिए जहाँ सरकारी कर्मचारी ने अंतिम बार सेवा की थी।",
+        "q_en": "How should the application be submitted?",
+        "q_hi": "आवेदन कैसे प्रस्तुत किया जाना चाहिए?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "CRPF ASI Steno and HC Ministerial Recruitment 2026 – Apply for 30 Compassionate Posts",
+    "h1_hi": "सीआरपीएफ एएसआई स्टेनो और एचसी मिनिस्ट्रियल भर्ती 2026 – 30 अनुकंपा पदों के लिए आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Check eligibility as a dependent family member of a deceased/missing CRPF personnel.",
+      "Fill out the offline application form as per the format specified in the notification.",
+      "Attach self-attested copies of required educational, identity, and supporting certificates.",
+      "Send the completed application form to the unit/office where the government servant last served through registered/speed post or submit by hand before 7 January 2027."
+    ],
+    "how_hi": [
+      "मृत/लापता सीआरपीएफ कर्मी के आश्रित परिवार के सदस्य के रूप में अपनी पात्रता की जांच करें।",
+      "अधिसूचना में निर्दिष्ट प्रारूप के अनुसार ऑफ़लाइन आवेदन पत्र भरें।",
+      "आवश्यक शैक्षणिक, पहचान और सहायक प्रमाण पत्र की स्व-सत्यापित प्रतियां संलग्न करें।",
+      "पूर्ण रूप से भरे हुए आवेदन पत्र को उस यूनिट/कार्यालय में पंजीकृत/स्पीड पोस्ट द्वारा या हाथ से 7 जनवरी 2027 से पहले भेजें जहां सरकारी कर्मचारी ने अंतिम बार सेवा की थी।"
+    ],
+    "intro_en": "Central Reserve Police Force (CRPF) has released a special recruitment notice for compassionate appointment to the posts of Assistant Sub-Inspector (Stenographer) and Head Constable (Ministerial). A total of 30 vacancies are available under this drive. Eligible dependent family members of CRPF personnel killed in action, who died in service, were invalidated out on medical grounds before 55 years of age, or went missing in service can apply. The last date to submit offline applications is 7 January 2027.",
+    "intro_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ) ने सहायक उप-निरीक्षक (स्टेनोग्राफर) और हेड कांस्टेबल (मिनिस्ट्रियल) के पदों पर अनुकंपा नियुक्ति के लिए एक विशेष भर्ती नोटिस जारी किया है। इस अभियान के तहत कुल 30 रिक्तियां उपलब्ध हैं। कार्रवाई में शहीद हुए, सेवा के दौरान मरने वाले, 55 वर्ष की आयु से पहले चिकित्सा आधार पर सेवा से अयोग्य घोषित किए गए, या सेवा के दौरान लापता हुए सीआरपीएफ कर्मियों के पात्र आश्रित परिवार के सदस्य आवेदन कर सकते हैं। ऑफलाइन आवेदन जमा करने की अंतिम तिथि 7 जनवरी 2027 है।",
+    "last_date": "2027-01-07",
+    "mistakes_en": [
+      "Submitting applications after the closing date of 7 January 2027.",
+      "Sending applications to incorrect offices instead of the unit where the government servant last served."
+    ],
+    "mistakes_hi": [
+      "7 जनवरी 2027 की अंतिम तिथि के बाद आवेदन जमा करना।",
+      "उस यूनिट के बजाय जहां सरकारी कर्मचारी ने अंतिम सेवा की थी, गलत कार्यालयों में आवेदन भेजना।"
+    ],
+    "not_en": [
+      "Candidates who do not meet the dependent criteria or age/educational requirements.",
+      "Remarried widows of deceased personnel."
+    ],
+    "not_hi": [
+      "उम्मीदवार जो आश्रित मानदंडों या आयु/शैक्षणिक आवश्यकताओं को पूरा नहीं करते हैं।",
+      "मृत कर्मियों की पुनर्विवाहित विधवाएं।"
+    ],
+    "notice_date": "2026-12-03",
+    "official_site": "https://crpf.mha.gov.in/",
+    "physical": [
+      {
+        "label_en": "Height (Male - General/OBC/SC)",
+        "label_hi": "लंबाई (पुरुष - सामान्य/ओबीसी/एससी)",
+        "value_en": "165 cm",
+        "value_hi": "165 सेमी"
+      },
+      {
+        "label_en": "Height (Female - General/OBC/SC)",
+        "label_hi": "लंबाई (महिला - सामान्य/ओबीसी/एससी)",
+        "value_en": "155 cm",
+        "value_hi": "155 सेमी"
+      },
+      {
+        "label_en": "Chest (Male - Unexpanded/Expanded)",
+        "label_hi": "छाती (पुरुष - बिना फुलाए/फुलाकर)",
+        "value_en": "77 cm / 82 cm",
+        "value_hi": "77 सेमी / 82 सेमी"
+      },
+      {
+        "label_en": "PET (Male)",
+        "label_hi": "पीईटी (पुरुष)",
+        "value_en": "1.6 Kms race in 6 minutes & 30 seconds",
+        "value_hi": "6 मिनट 30 सेकंड में 1.6 किमी दौड़"
+      },
+      {
+        "label_en": "PET (Female)",
+        "label_hi": "पीईटी (महिला)",
+        "value_en": "800 Meter race in 4 minutes & 45 seconds",
+        "value_hi": "4 मिनट 45 सेकंड में 800 मीटर दौड़"
+      }
+    ],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Assistant Sub-Inspector (Stenographer) & Head Constable (Ministerial)",
+        "value_hi": "सहायक उप-निरीक्षक (स्टेनोग्राफर) और हेड कांस्टेबल (मिनिस्ट्रियल)"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "30",
+        "value_hi": "30"
+      },
+      {
+        "label_en": "Apply mode",
+        "label_hi": "आवेदन का तरीका",
+        "value_en": "Offline (By Post / Hand)",
+        "value_hi": "ऑफ़लाइन (डाक द्वारा / हाथ से)"
+      },
+      {
+        "label_en": "Application last date",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "07 Jan 2027",
+        "value_hi": "07 जन 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Intermediate (10+2) or equivalent",
+        "value_hi": "इंटरमीडिएट (10+2) या समकक्ष"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "18 to 25 years (As on date of application)",
+        "value_hi": "18 से 25 वर्ष (आवेदन की तिथि के अनुसार)"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "PST/PET, Document Verification, Skill Test, Written Test, Medical Examination",
+        "value_hi": "पीएसटी/पीईटी, दस्तावेज सत्यापन, कौशल परीक्षा, लिखित परीक्षा, चिकित्सा परीक्षा"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "ASI (Stenographer)",
+        "label_hi": "एएसआई (स्टेनोग्राफर)",
+        "value_en": "Pay Level 5 (₹29,200–92,300)",
+        "value_hi": "वेतन स्तर 5 (₹29,200–92,300)"
+      },
+      {
+        "label_en": "Head Constable (Ministerial)",
+        "label_hi": "हेड कांस्टेबल (मिनिस्ट्रियल)",
+        "value_en": "Pay Level 4 (₹25,500–81,100)",
+        "value_hi": "वेतन स्तर 4 (₹25,500–81,100)"
+      }
+    ],
+    "selection_en": [
+      "Pre-assessment training (15 days at designated GCs)",
+      "Physical Standard Test (PST) and Physical Efficiency Test (PET)",
+      "Document Verification (DV)",
+      "Skill Test (Typing / Shorthand)",
+      "Written Test",
+      "Detailed Medical Examination (DME) / Review Medical Examination (RME)"
+    ],
+    "selection_hi": [
+      "पूर्व-मूल्यांकन प्रशिक्षण (निर्दिष्ट जीसी पर 15 दिन)",
+      "शारीरिक मानक परीक्षण (पीएसटी) और शारीरिक दक्षता परीक्षण (पीईटी)",
+      "दस्तावेज़ सत्यापन (डीवी)",
+      "कौशल परीक्षा (टाइपिंग / शॉर्टहैंड)",
+      "लिखित परीक्षा",
+      "विस्तृत चिकित्सा परीक्षा (डीएमई) / समीक्षा चिकित्सा परीक्षा (आरएमई)"
+    ],
+    "share_card": {
+      "headline_en": "Compassionate Drive",
+      "headline_hi": "अनुकंपा भर्ती अभियान",
+      "kind": "job",
+      "line_en": "ASI Steno & HC Ministerial",
+      "line_hi": "एएसआई स्टेनो और एचसी मिनिस्ट्रियल",
+      "posts": 30
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Central Reserve Police Force (CRPF) has invited offline applications for compassionate appointment to Assistant Sub-Inspector (Stenographer) and Head Constable (Ministerial) posts. Eligible dependent family members of deceased CRPF personnel can apply through registered/speed post or by hand by 7 January 2027.",
+    "summary_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ) ने सहायक उप-निरीक्षक (स्टेनोग्राफर) और हेड कांस्टेबल (मिनिस्ट्रियल) के पदों पर अनुकंपा नियुक्ति के लिए ऑफलाइन आवेदन आमंत्रित किए हैं। मृत सीआरपीएफ कर्मियों के पात्र आश्रित परिवार के सदस्य 7 जनवरी 2027 तक रजिस्टर्ड/स्पीड पोस्ट या हाथ से आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Pay Level 5 (₹29,200–92,300)",
+        "detail_hi": "वेतन स्तर 5 (₹29,200–92,300)",
+        "post_en": "Assistant Sub Inspector (Stenographer)",
+        "post_hi": "सहायक उप निरीक्षक (स्टेनोग्राफर)",
+        "total": "04"
+      },
+      {
+        "detail_en": "Pay Level 4 (₹25,500–81,100)",
+        "detail_hi": "वेतन स्तर 4 (₹25,500–81,100)",
+        "post_en": "Head Constable (Ministerial)",
+        "post_hi": "हेड कांस्टेबल (मिनिस्ट्रियल)",
+        "total": "26"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Eligible dependent family members of deceased or missing CRPF personnel."
+    ],
+    "who_hi": [
+      "मृत या लापता सीआरपीएफ कर्मियों के पात्र आश्रित परिवार के सदस्य।"
+    ]
+  },
   "pdf": {
     "bytes": 475651,
     "pages": 11,
     "sha256": "b6fdffaa52450d32b7f075f66bd5001079f6537b533619e75254aa03d267c10b",
     "text_kind": "text"
   },
+  "published_at": "2026-12-08T08:43:41Z",
+  "qual": [
+    "12th"
+  ],
+  "slug": "crpf-asi-steno-and-hc-ministerial-recruitment-2026-apply-for-30",
   "source_id": "crpf-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "1 Advertisement Notice For Recruitment To The Posts Of Assistant Sub-Inspector (Stenographer) And Head Constable (Ministerial) On Compassionate Grounds 03-Dec-2026 (464 KB)",
   "url": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf"
 }

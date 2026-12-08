@@ -1,6 +1,20 @@
 {
   "board_url": "https://sssc.uk.gov.in/recruitment-notification/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "वाहन चालक / प्रवर्तन चालक",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Candidature cancellation notice for a single candidate, not useful for the general job listing",
+    "summary_en": "UKSSSC has cancelled the candidature of one candidate for being absent during the document verification for the driver recruitment.",
+    "summary_hi": "उत्तराखण्ड अधीनस्थ सेवा चयन आयोग ने वाहन चालक भर्ती के अभिलेख सत्यापन में अनुपस्थित रहने के कारण एक अभ्यर्थी का अभ्यर्थन निरस्त कर दिया है।",
+    "title_en": "UKSSSC Driver Document Verification Cancellation",
+    "title_hi": "उत्तराखण्ड अधीनस्थ सेवा चयन आयोग वाहन चालक अभ्यर्थन निरस्तीकरण",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "uksssc-recruitment",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Accessible Version : View (492 KB)",
   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120332585193.pdf"
 }
