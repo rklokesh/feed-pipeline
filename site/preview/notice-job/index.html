@@ -696,8 +696,10 @@ html.v3 .status { font-size: .9rem !important; }
 html.v3 .status #state { color: var(--calm); }
 
 /* narrow reading column: left-aligned text that sits centred on the page */
-html.v3 main { max-width: 34rem !important; margin-left: auto !important; margin-right: auto !important; }
-@media (max-width: 640px) { html.v3 main { padding-left: 10px !important; padding-right: 10px !important; box-sizing: border-box; } }
+html.v3 main { max-width: 40rem !important; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 640px) { html.v3 main { padding-left: 4px !important; padding-right: 4px !important; box-sizing: border-box; } }
+html.v3 .title h1 { max-width: none !important; width: 100%; text-wrap: balance; }
+@media (min-width: 641px) { html.v3 .title h1 { font-size: 2.55rem !important; } }
 </style>
 </head>
 <body>
@@ -1242,10 +1244,10 @@ if(navigator.sendBeacon)navigator.sendBeacon("/api/views?slug=zz-visitors-"+m);}
 <script>
 (function(){var d=document.getElementById("doit");if(!d)return;
 var pdf=d.querySelector('a[href$=".pdf"]'),apply=d.querySelector("[data-apply]"),pri=d.querySelector(".btn.pri"),wa=d.querySelector(".btn.wa");
-if(!apply&&pdf&&pri&&pdf!==pri){pri.classList.remove("pri");pdf.classList.add("pri");d.prepend(pdf);}
+if(!apply&&pdf&&pri&&pdf!==pri){pri.classList.remove("pri")bpdf.classList.add("pri")bd.prepend(pdf);}
 else if(apply&&pdf){apply.after(pdf);}
 if(wa){wa.classList.remove("wa");wa.classList.add("v3share");wa.setAttribute("aria-label","Share");wa.setAttribute("title","Share");
- wa.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l6 6-6 6M21 11H10a6 6 0 0 0-6 6v2"/></svg>';d.append(wa);}
+ wa.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l6 6-6 6M21 11H10a6 6 0 0 0-6 6v2"/></svg>'bd.append(wa);}
 var t=document.querySelector(".title");if(t){var h1=t.querySelector("h1"),lead=t.querySelector(".lead"),meta=t.querySelector(".meta");if(h1&&lead){h1.after(lead);if(meta)lead.after(meta);}}
 })();
 </script>
