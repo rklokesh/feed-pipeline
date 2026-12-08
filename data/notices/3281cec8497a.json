@@ -11,8 +11,8 @@
     "skip_reason": "",
     "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the exam plan and syllabus for the State Service Examination 2027.",
     "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य सेवा परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम जारी कर दिया है।",
-    "title_en": "MPPSC State Service Exam Plan and Syllabus 2027 Out – Download",
-    "title_hi": "एमपीपीएससी राज्य सेवा परीक्षा योजना और पाठ्यक्रम 2027 जारी – डाउनलोड करें",
+    "title_en": "MPPSC State Service Exam Plan and Syllabus 2027 – Download PDF",
+    "title_hi": "एमपीपीएससी राज्य सेवा परीक्षा योजना और पाठ्यक्रम 2027 – पीडीएफ डाउनलोड करें",
     "type": "Update",
     "vacancies": null
   },
@@ -37,10 +37,12 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Release of official notification and start of online applications"
+      "Candidates who qualify the preliminary examination will be eligible to appear for the State Service Main Examination.",
+      "Main examination shortlisting will be up to 20 times the total number of vacancies category-wise."
     ],
     "after_hi": [
-      "आधिकारिक अधिसूचना जारी होना और ऑनलाइन आवेदन शुरू होना"
+      "प्रारंभिक परीक्षा उत्तीर्ण करने वाले उम्मीदवार राज्य सेवा मुख्य परीक्षा में शामिल होने के लिए पात्र होंगे।",
+      "मुख्य परीक्षा के लिए शॉर्टलिस्ट किए जाने वाले उम्मीदवारों की संख्या कुल रिक्त पदों की संख्या से श्रेणीवार अधिकतम 20 गुना होगी।"
     ],
     "age": [],
     "apply_start": null,
@@ -48,89 +50,111 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Read the detailed syllabus thoroughly",
-      "Check the exam pattern and marking scheme"
+      "Download the official syllabus PDF",
+      "Check the exam pattern and marking scheme",
+      "Start preparation according to the updated syllabus topics"
     ],
     "checklist_hi": [
-      "विस्तृत पाठ्यक्रम को अच्छी तरह से पढ़ें",
-      "परीक्षा पैटर्न और अंकन योजना की जाँच करें"
+      "आधिकारिक पाठ्यक्रम पीडीएफ डाउनलोड करें",
+      "परीक्षा पैटर्न और अंकन योजना की जाँच करें",
+      "अद्यतन पाठ्यक्रम विषयों के अनुसार तैयारी शुरू करें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
     "dates": [
       {
         "label_en": "Notice Date",
-        "label_hi": "नोटिस दिनांक",
+        "label_hi": "अधिसूचना तिथि",
         "value_en": "26 Nov 2026",
-        "value_hi": "26 नवम् 2026"
+        "value_hi": "26 नव 2026"
       }
     ],
     "documents_en": [],
     "documents_hi": [],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Preliminary Exam Qualification",
+        "label_hi": "प्रारंभिक परीक्षा योग्यता",
+        "value_en": "Unreserved category and unreserved women candidates must obtain a minimum of 40% marks in each paper. SC, ST, OBC, EWS, and PwD candidates must obtain a minimum of 30% marks.",
+        "value_hi": "अनारक्षित श्रेणी और अनारक्षित महिला उम्मीदवारों को प्रत्येक प्रश्न पत्र में न्यूनतम 40 प्रतिशत अंक प्राप्त करना अनिवार्य है। अनुसूचित जाति, अनुसूचित जनजाति, अन्य पिछड़ा वर्ग, आर्थिक रूप से कमजोर वर्ग और दिव्यांगजन उम्मीदवारों हेतु न्यूनतम अर्हकारी अंक 30 प्रतिशत होंगे।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [
       {
-        "marks": "200",
-        "part_en": "Preliminary Examination - Paper I (General Studies)",
-        "part_hi": "प्रारंभिक परीक्षा - प्रश्न पत्र I (सामान्य अध्ययन)",
-        "questions": "",
+        "marks": "300",
+        "part_en": "General Studies (Paper 1)",
+        "part_hi": "सामान्य अध्ययन (प्रथम प्रश्न पत्र)",
+        "questions": "100",
         "time": "2 Hours"
       },
       {
-        "marks": "200",
-        "part_en": "Preliminary Examination - Paper II (General Aptitude Test)",
-        "part_hi": "प्रारंभिक परीक्षा - प्रश्न पत्र II (सामान्य अभिरुचि परीक्षण)",
-        "questions": "",
+        "marks": "300",
+        "part_en": "General Aptitude Test (Paper 2)",
+        "part_hi": "सामान्य अभिरुचि परीक्षण (द्वितीय प्रश्न पत्र)",
+        "questions": "100",
         "time": "2 Hours"
+      },
+      {
+        "marks": "1 mark deducted for every incorrect answer",
+        "part_en": "Negative marking",
+        "part_hi": "ऋणात्मक मूल्यांकन",
+        "questions": "",
+        "time": ""
       }
     ],
     "explain": [
       {
-        "a_en": "The exam plan outlines the structure, phases, marks, and subjects for the preliminary and main examinations conducted by MPPSC for administrative positions in Madhya Pradesh.",
-        "a_hi": "परीक्षा योजना मध्य प्रदेश में प्रशासनिक पदों के लिए MPPSC द्वारा आयोजित प्रारंभिक और मुख्य परीक्षाओं की संरचना, चरणों, अंकों और विषयों को रेखांकित करती है।",
-        "q_en": "What is the MPPSC State Service Examination 2027 Exam Plan?",
-        "q_hi": "एमपीपीएससी राज्य सेवा परीक्षा 2027 परीक्षा योजना क्या है?"
+        "a_en": "The State Service Examination is conducted by the Madhya Pradesh Public Service Commission for recruitment to various civil services and administrative posts in the state of Madhya Pradesh.",
+        "a_hi": "राज्य सेवा परीक्षा मध्य प्रदेश राज्य में विभिन्न सिविल सेवाओं और प्रशासनिक पदों पर भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित की जाती है।",
+        "q_en": "What is MPPSC State Service Examination?",
+        "q_hi": "एमपीपीएससी राज्य सेवा परीक्षा क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Exam Type",
-        "label_hi": "परीक्षा का प्रकार",
-        "value_en": "State Service and State Forest Service (Preliminary) Exam 2027",
-        "value_hi": "राज्य सेवा और राज्य वन सेवा (प्रारंभिक) परीक्षा 2027"
+        "label_en": "Negative Marking",
+        "label_hi": "ऋणात्मक मूल्यांकन",
+        "value_en": "3 marks awarded for correct answer, 1 mark deducted for incorrect answer.",
+        "value_hi": "प्रत्येक सही उत्तर के लिए 3 अंक दिए जाएंगे एवं प्रत्येक गलत उत्तर के लिए 1 अंक काटा जाएगा।"
       }
     ],
     "faq": [
       {
-        "a_en": "The exam plan and syllabus were released on 26 November 2026.",
-        "a_hi": "परीक्षा योजना और पाठ्यक्रम 26 नवंबर 2026 को जारी किया गया था।",
-        "q_en": "When was the MPPSC State Service Examination 2027 syllabus released?",
-        "q_hi": "एमपीपीएससी राज्य सेवा परीक्षा 2027 का पाठ्यक्रम कब जारी किया गया था?"
+        "a_en": "The preliminary exam consists of two objective type papers: General Studies (Paper 1) and General Aptitude Test (Paper 2), carrying 300 marks each with a duration of 2 hours per paper.",
+        "a_hi": "प्रारंभिक परीक्षा में दो वस्तुनिष्ठ प्रकार के प्रश्न पत्र होते हैं: सामान्य अध्ययन (प्रथम प्रश्न पत्र) और सामान्य अभिरुचि परीक्षण (द्वितीय प्रश्न पत्र), प्रत्येक 300 अंकों का होता है और प्रत्येक प्रश्न पत्र की अवधि 2 घंटे होती है।",
+        "q_en": "What is the exam pattern for MPPSC State Service Preliminary Exam 2027?",
+        "q_hi": "एमपीपीएससी राज्य सेवा प्रारंभिक परीक्षा 2027 के लिए परीक्षा पैटर्न क्या है?"
       },
       {
-        "a_en": "You can download the syllabus PDF from the official MPPSC website at https://mppsc.mp.gov.in.",
-        "a_hi": "आप आधिकारिक MPPSC वेबसाइट https://mppsc.mp.gov.in से पाठ्यक्रम पीडीएफ डाउनलोड कर सकते हैं।",
-        "q_en": "Where can I download the MPPSC State Service Exam 2027 Syllabus PDF?",
-        "q_hi": "मैं एमपीपीएससी राज्य सेवा परीक्षा 2027 पाठ्यक्रम पीडीएफ कहां से डाउनलोड कर सकता हूं?"
+        "a_en": "Yes, 3 marks are awarded for each correct answer and 1 mark is deducted for each incorrect answer.",
+        "a_hi": "हाँ, प्रत्येक सही उत्तर के लिए 3 अंक दिए जाते हैं और प्रत्येक गलत उत्तर के लिए 1 अंक काटा जाता है।",
+        "q_en": "Is there negative marking in MPPSC State Service Prelims 2027?",
+        "q_hi": "क्या एमपीपीएससी राज्य सेवा प्रारंभिक परीक्षा 2027 में नेगेटिव मार्किंग है?"
+      },
+      {
+        "a_en": "You can download the syllabus from the official MPPSC website at mppsc.mp.gov.in.",
+        "a_hi": "आप आधिकारिक एमपीपीएससी वेबसाइट mppsc.mp.gov.in से पाठ्यक्रम डाउनलोड कर सकते हैं।",
+        "q_en": "Where can I download the MPPSC State Service Exam Syllabus 2027?",
+        "q_hi": "मैं एमपीपीएससी राज्य सेवा परीक्षा पाठ्यक्रम 2027 कहां से डाउनलोड कर सकता हूं?"
       }
     ],
     "fees": [],
-    "h1_en": "MPPSC State Service Exam Plan and Syllabus 2027 Out – Download",
-    "h1_hi": "एमपीपीएससी राज्य सेवा परीक्षा योजना और पाठ्यक्रम 2027 जारी – डाउनलोड करें",
+    "h1_en": "MPPSC State Service Exam Plan and Syllabus 2027 – Download PDF",
+    "h1_hi": "एमपीपीएससी राज्य सेवा परीक्षा योजना और पाठ्यक्रम 2027 – पीडीएफ डाउनलोड करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website at https://mppsc.mp.gov.in",
-      "Click on the exam plan and syllabus link for State Service Examination 2027",
-      "Download or view the PDF file for your reference"
+      "Visit the official MPPSC website at mppsc.mp.gov.in.",
+      "Click on the exam plan and syllabus link for State Service Examination 2027.",
+      "Download and save the PDF for your preparation."
     ],
     "how_hi": [
-      "आधिकारिक MPPSC वेबसाइट https://mppsc.mp.gov.in पर जाएं",
-      "राज्य सेवा परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम लिंक पर क्लिक करें",
-      "संदर्भ के लिए पीडीएफ फाइल डाउनलोड या देखें"
+      "आधिकारिक एमपीपीएससी वेबसाइट mppsc.mp.gov.in पर जाएं।",
+      "राज्य सेवा परीक्षा 2027 के परीक्षा योजना और पाठ्यक्रम लिंक पर क्लिक करें।",
+      "अपनी तैयारी के लिए पीडीएफ डाउनलोड करें और सहेजें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has published the official exam plan and syllabus for the State Service Examination 2027. The notice details the structure of preliminary and main examinations, including paper patterns, marks distribution, and the complete syllabus. Candidates can view and download the syllabus from the official MPPSC website.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने राज्य सेवा परीक्षा 2027 के लिए आधिकारिक परीक्षा योजना और पाठ्यक्रम प्रकाशित किया है। नोटिस में प्रारंभिक और मुख्य परीक्षाओं की संरचना, जिसमें पेपर पैटर्न, अंक वितरण और संपूर्ण पाठ्यक्रम शामिल है, का विवरण दिया गया है। उम्मीदवार आधिकारिक MPPSC वेबसाइट से पाठ्यक्रम देख और डाउनलोड कर सकते हैं।",
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has officially published the exam plan and syllabus for the State Service Examination 2027, State Service Examination 2027 (Special), and State Forest Service Examination 2027. The preliminary exam comprises two objective-type papers: General Studies and General Aptitude Test. Candidates preparing for these competitive examinations can check the detailed syllabus and exam structure released on the official website.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा परीक्षा 2027, राज्य सेवा परीक्षा 2027 (विशेष) और राज्य वन सेवा परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम आधिकारिक तौर पर प्रकाशित कर दिया है। प्रारंभिक परीक्षा में दो वस्तुनिष्ठ प्रकार के प्रश्न पत्र शामिल हैं: सामान्य अध्ययन और सामान्य अभिरुचि परीक्षण। इन प्रतियोगी परीक्षाओं की तैयारी कर रहे उम्मीदवार आधिकारिक वेबसाइट पर जारी विस्तृत पाठ्यक्रम और परीक्षा संरचना की जाँच कर सकते हैं।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
@@ -142,32 +166,32 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Exam Name",
-        "label_hi": "परीक्षा का नाम",
-        "value_en": "State Service Examination 2027",
-        "value_hi": "राज्य सेवा परीक्षा 2027"
+        "label_en": "Notification Date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "26 Nov 2026",
+        "value_hi": "26 नव 2026"
       },
       {
-        "label_en": "Notice Date",
-        "label_hi": "नोटिस दिनांक",
-        "value_en": "26 Nov 2026",
-        "value_hi": "26 नवम् 2026"
+        "label_en": "Examination",
+        "label_hi": "परीक्षा",
+        "value_en": "State Service Examination 2027 & State Forest Service Examination 2027",
+        "value_hi": "राज्य सेवा परीक्षा 2027 और राज्य वन सेवा परीक्षा 2027"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Preliminary Examination",
-      "Main Examination",
+      "State Service Preliminary Examination (Objective type with OMR sheet)",
+      "State Service Main Examination (Written)",
       "Interview"
     ],
     "selection_hi": [
-      "प्रारंभिक परीक्षा",
-      "मुख्य परीक्षा",
+      "राज्य सेवा प्रारंभिक परीक्षा (वस्तुनिष्ठ प्रश्न ओ.एम.आर. शीट आधारित)",
+      "राज्य सेवा मुख्य परीक्षा (लिखित)",
       "साक्षात्कार"
     ],
     "share_card": {
-      "headline_en": "Exam Plan & Syllabus",
-      "headline_hi": "परीक्षा योजना और पाठ्यक्रम",
+      "headline_en": "Syllabus Out",
+      "headline_hi": "पाठ्यक्रम जारी",
       "kind": "job",
       "line_en": "State Service Exam 2027",
       "line_hi": "राज्य सेवा परीक्षा 2027",
@@ -175,15 +199,15 @@
     },
     "status_en": "Exam plan and syllabus released",
     "status_hi": "परीक्षा योजना और पाठ्यक्रम जारी",
-    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the official exam plan and syllabus for the State Service Examination 2027. Candidates preparing for the exam can check the paper structure and detailed syllabus online.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने राज्य सेवा परीक्षा 2027 के लिए आधिकारिक परीक्षा योजना और पाठ्यक्रम जारी कर दिया है। परीक्षा की तैयारी कर रहे उम्मीदवार ऑनलाइन परीक्षा संरचना और विस्तृत पाठ्यक्रम देख सकते हैं।",
+    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the exam plan and syllabus for the State Service Examination 2027 and State Forest Service Examination 2027. Candidates can download the official notification and syllabus from the commission's website.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा परीक्षा 2027 और राज्य वन सेवा परीक्षा 2027 के लिए परीक्षा योजना और पाठ्यक्रम जारी कर दिया है। उम्मीदवार आयोग की वेबसाइट से आधिकारिक अधिसूचना और पाठ्यक्रम डाउनलोड कर सकते हैं।",
     "vacancies": [],
     "video_url": null,
     "who_en": [
-      "Candidates preparing for MPPSC State Service Examination 2027"
+      "Candidates aspiring to appear for MPPSC State Service Examination 2027"
     ],
     "who_hi": [
-      "एमपीपीएससी राज्य सेवा परीक्षा 2027 की तैयारी कर रहे उम्मीदवार"
+      "एमपीपीएससी राज्य सेवा परीक्षा 2027 में शामिल होने के इच्छुक उम्मीदवार"
     ]
   },
   "pdf": {
@@ -193,10 +217,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T09:30:46Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-state-service-exam-plan-and-syllabus-2027-out-download",
   "source_id": "mppsc-home",
   "status": "approved",

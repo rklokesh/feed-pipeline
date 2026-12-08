@@ -4,7 +4,7 @@
   "card": {
     "confidence": "high",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-12-03",
     "list": true,
     "posts": "Assistant District Attorney",
     "provider": "gemini/gemini-flash-lite-latest",
@@ -35,174 +35,203 @@
   "org": "HPSC",
   "page": {
     "after_en": [
-      "Follow the instructions given in the notice to complete the answer booklet inspection."
+      "Check the official HPSC website regularly for the detailed inspection schedule",
+      "Visit the designated venue with the required documents and biometric verification"
     ],
     "after_hi": [
-      "उत्तर पुस्तिका निरीक्षण को पूरा करने के लिए नोटिस में दिए गए निर्देशों का पालन करें।"
+      "विस्तृत निरीक्षण कार्यक्रम के लिए नियमित रूप से आधिकारिक वेबसाइट देखें",
+      "आवश्यक दस्तावेजों और बायोमेट्रिक सत्यापन के साथ निर्धारित स्थल पर जाएं"
     ],
     "age": [],
-    "apply_start": null,
-    "apply_url": null,
+    "apply_start": "2026-12-01",
+    "apply_url": "https://hpsc.gov.in/",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check the official HPSC announcement dated 27.11.2026.",
-      "Verify your roll number and details in the notice."
+      "Apply online between 01.12.2026 and 03.12.2026",
+      "Pay ₹500 fee per answer sheet",
+      "Keep the generated confirmation document and original ID ready"
     ],
     "checklist_hi": [
-      "27.11.2026 की आधिकारिक हरियाणा लोक सेवा आयोग की घोषणा की जाँच करें।",
-      "नोटिस में अपने रोल नंबर और विवरण का सत्यापन करें।"
+      "01.12.2026 और 03.12.2026 के बीच ऑनलाइन आवेदन करें",
+      "प्रति उत्तर पुस्तिका ₹500 शुल्क का भुगतान करें",
+      "जनरेट किया गया पुष्टिकरण दस्तावेज़ और मूल आईडी तैयार रखें"
     ],
     "conducted_by_en": "Haryana Public Service Commission (HPSC)",
-    "conducted_by_hi": "हरियाणा लोक सेवा आयोग (HPSC)",
+    "conducted_by_hi": "हरियाणा लोक सेवा आयोग",
     "dates": [
       {
-        "label_en": "Notice Date",
-        "label_hi": "सूचना तिथि",
-        "value_en": "27 Nov 2026",
-        "value_hi": "27 नव 2026"
+        "label_en": "Notice date",
+        "label_hi": "नोटिस तिथि",
+        "value_en": "27.11.2026",
+        "value_hi": "27.11.2026"
+      },
+      {
+        "label_en": "Inspection application starts",
+        "label_hi": "निरीक्षण आवेदन शुरू",
+        "value_en": "01.12.2026",
+        "value_hi": "01.12.2026"
+      },
+      {
+        "label_en": "Inspection application last date",
+        "label_hi": "निरीक्षण आवेदन की अंतिम तिथि",
+        "value_en": "03.12.2026 (05:00 PM)",
+        "value_hi": "03.12.2026 (शाम 05:00 बजे)"
       }
     ],
     "documents_en": [
-      "Official notice copy",
-      "Candidate identification proof"
+      "Generated one-page application document",
+      "Original photo ID proof"
     ],
     "documents_hi": [
-      "आधिकारिक सूचना प्रति",
-      "उम्मीदवार पहचान प्रमाण"
+      "जनरेट किया गया एक-पृष्ठ आवेदन दस्तावेज़",
+      "मूल फोटो पहचान प्रमाण"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Who can apply",
+        "label_hi": "कौन आवेदन कर सकता है",
+        "value_en": "Candidates who appeared in the Subject Knowledge Test for Assistant District Attorney under Advt. No. 18/2025",
+        "value_hi": "विज्ञापन संख्या 18/2025 के तहत सहायक जिला न्यायवादी के लिए विषय ज्ञान परीक्षा में शामिल होने वाले उम्मीदवार"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an official process where candidates who took the Subject Knowledge Test for the Assistant District Attorney post can inspect their evaluated answer booklets as per the guidelines issued by the Haryana Public Service Commission.",
-        "a_hi": "यह एक आधिकारिक प्रक्रिया है जहाँ सहायक जिला न्यायवादी पद के लिए विषय ज्ञान परीक्षा देने वाले उम्मीदवार हरियाणा लोक सेवा आयोग द्वारा जारी दिशा-निर्देशों के अनुसार अपनी मूल्यांकित उत्तर पुस्तिकाओं का निरीक्षण कर सकते हैं।",
-        "q_en": "What is the HPSC Assistant District Attorney Subject Knowledge Test Answer Booklet Inspection?",
-        "q_hi": "हरियाणा लोक सेवा आयोग सहायक जिला न्यायवादी विषय ज्ञान परीक्षा उत्तर पुस्तिका निरीक्षण क्या है?"
+        "a_en": "It is an opportunity provided by the Haryana Public Service Commission for candidates to inspect their evaluated answer booklets of the Subject Knowledge Test by applying online and paying a nominal fee.",
+        "a_hi": "यह हरियाणा लोक सेवा आयोग द्वारा उम्मीदवारों को ऑनलाइन आवेदन करके और मामूली शुल्क का भुगतान करके विषय ज्ञान परीक्षा की अपनी मूल्यांकित उत्तर पुस्तिकाओं का निरीक्षण करने का अवसर है।",
+        "q_en": "What is the HPSC Assistant District Attorney Answer Booklet Inspection?",
+        "q_hi": "हरियाणा लोक सेवा आयोग सहायक जिला न्यायवादी उत्तर पुस्तिका निरीक्षण क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Advertisement Number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "18/2025",
-        "value_hi": "18/2025"
+        "label_en": "Documents required on inspection day",
+        "label_hi": "निरीक्षण के दिन आवश्यक दस्तावेज",
+        "value_en": "Generated one-page application document and original photo ID proof",
+        "value_hi": "जनरेट किया गया एक-पृष्ठ आवेदन दस्तावेज़ और मूल फोटो पहचान प्रमाण"
       }
     ],
     "faq": [
       {
-        "a_en": "The post name is Assistant District Attorney in the Prosecution Department, Haryana.",
-        "a_hi": "पद का नाम अभियोजन विभाग, हरियाणा में सहायक जिला न्यायवादी है।",
-        "q_en": "What is the post name for HPSC Advt. No. 18/2025?",
-        "q_hi": "हरियाणा लोक सेवा आयोग विज्ञापन संख्या 18/2025 के लिए पद का नाम क्या है?"
+        "a_en": "The online application link is live from 01.12.2026 to 03.12.2026 till 05:00 PM.",
+        "a_hi": "ऑनलाइन आवेदन लिंक 01.12.2026 से 03.12.2026 को शाम 05:00 बजे तक लाइव है।",
+        "q_en": "What are the start and last dates to apply for answer booklet inspection?",
+        "q_hi": "उत्तर पुस्तिका निरीक्षण के लिए आवेदन करने की शुरू और अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The announcement was released on 27 November 2026.",
-        "a_hi": "यह घोषणा 27 नवंबर 2026 को जारी की गई थी।",
-        "q_en": "When was the HPSC ADA answer booklet inspection announcement released?",
-        "q_hi": "हरियाणा लोक सेवा आयोग सहायक जिला न्यायवादी उत्तर पुस्तिका निरीक्षण घोषणा कब जारी की गई थी?"
+        "a_en": "The fee for inspecting each answer sheet is ₹500.",
+        "a_hi": "प्रत्येक उत्तर पुस्तिका के निरीक्षण का शुल्क ₹500 है।",
+        "q_en": "What is the inspection fee per answer sheet?",
+        "q_hi": "प्रति उत्तर पुस्तिका निरीक्षण शुल्क कितना है?"
       },
       {
-        "a_en": "You can check it on the official HPSC website at hpsc.gov.in.",
-        "a_hi": "आप इसे हरियाणा लोक सेवा आयोग की आधिकारिक वेबसाइट hpsc.gov.in पर देख सकते हैं।",
-        "q_en": "Where can I check the official inspection notice?",
-        "q_hi": "मैं आधिकारिक निरीक्षण सूचना कहाँ देख सकता हूँ?"
+        "a_en": "No, only the candidate is allowed to inspect their answer sheet. Representatives or attorneys are strictly not permitted.",
+        "a_hi": "नहीं, केवल उम्मीदवार को अपनी उत्तर पुस्तिका का निरीक्षण करने की अनुमति है। प्रतिनिधियों या वकीलों की सख्त अनुमति नहीं है।",
+        "q_en": "Can a representative inspect the answer sheet on my behalf?",
+        "q_hi": "क्या कोई प्रतिनिधि मेरी ओर से उत्तर पुस्तिका का निरीक्षण कर सकता है?"
       }
     ],
-    "fees": [],
+    "fees": [
+      {
+        "amount": "₹500",
+        "cat_en": "All Candidates (for inspection)",
+        "cat_hi": "सभी उम्मीदवार (निरीक्षण के लिए)"
+      }
+    ],
     "h1_en": "HPSC Assistant District Attorney Answer Booklet Inspection 2026",
     "h1_hi": "हरियाणा लोक सेवा आयोग सहायक जिला न्यायवादी उत्तर पुस्तिका निरीक्षण 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official HPSC website at hpsc.gov.in.",
-      "Click on the announcement regarding the inspection of answer booklets for ADA (Advt. No. 18/2025).",
-      "Download and read the notice carefully for further instructions."
+      "Go to the official HPSC website https://hpsc.gov.in/",
+      "Login using your registered mobile number",
+      "Apply for the answer booklet inspection and pay the fee of ₹500 online",
+      "Take a printout of the generated one-page document containing personal info and payment details"
     ],
     "how_hi": [
-      "हरियाणा लोक सेवा आयोग की आधिकारिक वेबसाइट hpsc.gov.in पर जाएं।",
-      "सहायक जिला न्यायवादी (विज्ञापन संख्या 18/2025) के लिए उत्तर पुस्तिका के निरीक्षण से संबंधित घोषणा पर क्लिक करें।",
-      "आगे के निर्देशों के लिए नोटिस को ध्यान से पढ़ें।"
+      "आधिकारिक वेबसाइट https://hpsc.gov.in/ पर जाएं",
+      "अपने पंजीकृत मोबाइल नंबर का उपयोग करके लॉगिन करें",
+      "उत्तर पुस्तिका निरीक्षण के लिए आवेदन करें और ₹500 का ऑनलाइन भुगतान करें",
+      "व्यक्तिगत जानकारी और भुगतान विवरण वाले जनरेट किए गए एक-पृष्ठ के दस्तावेज़ का प्रिंट आउट लें"
     ],
-    "intro_en": "The Haryana Public Service Commission (HPSC) has published an official announcement dated 27.11.2026 concerning the inspection of answer booklets for the Subject Knowledge Test. This test was conducted for the recruitment of Assistant District Attorney under Advt. No. 18/2025 in the Prosecution Department, Haryana. Candidates interested in inspecting their answer booklets should review the official notification for complete instructions.",
-    "intro_hi": "हरियाणा लोक सेवा आयोग (HPSC) ने विषय ज्ञान परीक्षा की उत्तर पुस्तिका के निरीक्षण के संबंध में 27.11.2026 को एक आधिकारिक घोषणा जारी की है। यह परीक्षा हरियाणा के अभियोजन विभाग में सहायक जिला न्यायवादी के पद (विज्ञापन संख्या 18/2025) के लिए आयोजित की गई थी।",
-    "last_date": null,
+    "intro_en": "Haryana Public Service Commission (HPSC) has issued an announcement for the candidates who appeared in the Subject Knowledge Test for the post of Assistant District Attorney (Advt. No. 18/2025). Candidates who wish to inspect their evaluated answer booklets must apply online through the official website by logging in with their registered mobile number. The application link remains active from 01.12.2026 to 03.12.2026 till 05:00 PM. A fee of ₹500 per answer sheet is required to be paid online.",
+    "intro_hi": "हरियाणा लोक सेवा आयोग (HPSC) ने सहायक जिला न्यायवादी (विज्ञापन संख्या 18/2025) के पद के लिए विषय ज्ञान परीक्षा देने वाले उम्मीदवारों के लिए घोषणा जारी है। जो उम्मीदवार अपनी मूल्यांकित उत्तर पुस्तिकाओं का निरीक्षण करना चाहते हैं, उन्हें अपने पंजीकृत मोबाइल नंबर से लॉगिन करके आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन करना होगा। आवेदन लिंक 01.12.2026 से 03.12.2026 को शाम 05:00 बजे तक सक्रिय रहेगा। प्रति उत्तर पुस्तिका ₹500 का शुल्क ऑनलाइन देना होगा।",
+    "last_date": "2026-12-03",
     "mistakes_en": [
-      "Do not miss reading the specific instructions mentioned in the official PDF notice regarding the inspection process."
+      "Do not miss the deadline of 03.12.2026 (05:00 PM) for applying",
+      "Do not carry mobile phones, pens, pencils, or any electronic/camera devices to the inspection venue"
     ],
     "mistakes_hi": [
-      "निरीक्षण प्रक्रिया के संबंध में आधिकारिक पीडीएफ नोटिस में दिए गए विशिष्ट निर्देशों को पढ़ना न भूलें।"
+      "आवेदन करने के लिए 03.12.2026 (शाम 05:00 बजे) की समय सीमा न चूकें",
+      "निरीक्षण स्थल पर मोबाइल फोन, पेन, पेंसिल या कोई भी इलेक्ट्रॉनिक/कैमरा उपकरण न ले जाएं"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Representatives or attorneys are not allowed to inspect answer sheets on behalf of candidates"
+    ],
+    "not_hi": [
+      "प्रतिनिधियों या वकीलों को उम्मीदवारों की ओर से उत्तर पुस्तिकाओं का निरीक्षण करने की अनुमति नहीं है"
+    ],
     "notice_date": "2026-11-27",
-    "official_site": "https://hpsc.gov.in/en-us/",
+    "official_site": "https://hpsc.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post Name",
+        "label_en": "Post name",
         "label_hi": "पद का नाम",
         "value_en": "Assistant District Attorney",
         "value_hi": "सहायक जिला न्यायवादी"
       },
       {
-        "label_en": "Advertisement Number",
+        "label_en": "Advertisement number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "18/2025",
         "value_hi": "18/2025"
       },
       {
-        "label_en": "Department",
-        "label_hi": "विभाग",
-        "value_en": "Prosecution Department, Haryana",
-        "value_hi": "अभियोजन विभाग, हरियाणा"
+        "label_en": "Apply online dates",
+        "label_hi": "ऑनलाइन आवेदन तिथियां",
+        "value_en": "01.12.2026 to 03.12.2026 (up to 05:00 PM)",
+        "value_hi": "01.12.2026 से 03.12.2026 (शाम 05:00 बजे तक)"
       },
       {
-        "label_en": "Notice Date",
-        "label_hi": "सूचना तिथि",
-        "value_en": "27 Nov 2026",
-        "value_hi": "27 नव 2026"
+        "label_en": "Inspection fee",
+        "label_hi": "निरीक्षण शुल्क",
+        "value_en": "₹500 per answer sheet",
+        "value_hi": "₹500 प्रति उत्तर पुस्तिका"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Subject Knowledge Test",
-      "Answer Booklet Inspection",
-      "Interview / Final Selection"
+      "Apply online for inspection through the registered mobile number",
+      "Pay the required fee of ₹500 per answer sheet online",
+      "Attend the inspection as per the detailed schedule announced by the Commission"
     ],
     "selection_hi": [
-      "विषय ज्ञान परीक्षा",
-      "उत्तर पुस्तिका निरीक्षण",
-      "साक्षात्कार / अंतिम चयन"
+      "पंजीकृत मोबाइल नंबर के माध्यम से निरीक्षण के लिए ऑनलाइन आवेदन करें",
+      "प्रति उत्तर पुस्तिका ₹500 का आवश्यक शुल्क ऑनलाइन भुगतान करें",
+      "आयोग द्वारा घोषित विस्तृत कार्यक्रम के अनुसार निरीक्षण में शामिल हों"
     ],
     "share_card": {
-      "headline_en": "Inspection Notice",
-      "headline_hi": "निरीक्षण सूचना",
-      "kind": "sched",
+      "headline_en": "Inspection Notice 2026",
+      "headline_hi": "निरीक्षण नोटिस 2026",
+      "kind": "job",
       "line_en": "ADA Answer Booklet Inspection",
-      "line_hi": "सहायक जिला न्यायवादी उत्तर पुस्तिका निरीक्षण",
+      "line_hi": "एडीए उत्तर पुस्तिका निरीक्षण",
       "posts": null
     },
-    "status_en": "Answer booklet inspection notice released",
-    "status_hi": "उत्तर पुस्तिका निरीक्षण सूचना जारी",
-    "summary_en": "Haryana Public Service Commission (HPSC) has released an announcement regarding the inspection of answer booklets for the Subject Knowledge Test for the post of Assistant District Attorney (Advt. No. 18/2025). Candidates who appeared for the exam can check the notice for details on how to inspect their answer booklets.",
-    "summary_hi": "हरियाणा लोक सेवा आयोग ने सहायक जिला न्यायवादी (विज्ञापन संख्या 18/2025) के पद के लिए विषय ज्ञान परीक्षा की उत्तर पुस्तिका के निरीक्षण के संबंध में घोषणा जारी कर दी है।",
-    "vacancies": [
-      {
-        "detail_en": "Prosecution Department, Haryana (Advt. No. 18/2025)",
-        "detail_hi": "अभियोजन विभाग, हरियाणा (विज्ञापन संख्या 18/2025)",
-        "post_en": "Assistant District Attorney",
-        "post_hi": "सहायक जिला न्यायवादी",
-        "total": null
-      }
-    ],
+    "status_en": "Answer booklet inspection window open from 01 Dec 2026 to 03 Dec 2026",
+    "status_hi": "उत्तर पुस्तिका निरीक्षण विंडो 01 दिसं 2026 से 03 दिसं 2026 तक खुली है",
+    "summary_en": "HPSC has released an announcement regarding the inspection of answer booklets for the Subject Knowledge Test for Assistant District Attorney (Advt. No. 18/2025). Candidates can apply online for inspection from 01.12.2026 to 03.12.2026. Read the notice for complete guidelines.",
+    "summary_hi": "हरियाणा लोक सेवा आयोग ने सहायक जिला न्यायवादी (विज्ञापन संख्या 18/2025) के लिए विषय ज्ञान परीक्षा की उत्तर पुस्तिका के निरीक्षण के संबंध में घोषणा जारी की है। उम्मीदवार 01.12.2026 से 03.12.2026 तक निरीक्षण के लिए ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the HPSC Assistant District Attorney Subject Knowledge Test under Advt. No. 18/2025."
+      "Candidates who appeared for the Assistant District Attorney Subject Knowledge Test"
     ],
     "who_hi": [
-      "वे उम्मीदवार जिन्होंने विज्ञापन संख्या 18/2025 के तहत हरियाणा लोक सेवा आयोग सहायक जिला न्यायवादी विषय ज्ञान परीक्षा दी है।"
+      "सहायक जिला न्यायवादी विषय ज्ञान परीक्षा में शामिल होने वाले उम्मीदवार"
     ]
   },
   "pdf": {
@@ -212,10 +241,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T09:30:25Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "hpsc-assistant-district-attorney-answer-booklet-inspection-2026",
   "source_id": "hpsc-home",
   "status": "approved",

@@ -1,6 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "उपायुक्त (प्रशा.)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal circular regarding joining of an officer on deputation, not relevant for job aspirants",
+    "summary_en": "Internal circular regarding the assumption of charge by Shri Shiv Ram Meena as Deputy Commissioner (Admin) at KVS Headquarters.",
+    "summary_hi": "श्री शिव राम मीना द्वारा केन्द्रीय विद्यालय संगठन मुख्यालय में उपायुक्त (प्रशासन) के पद पर कार्यभार ग्रहण करने से संबंधित आंतरिक आदेश।",
+    "title_en": "KVS Deputy Commissioner Joining Order",
+    "title_hi": "केन्द्रीय विद्यालय संगठन उपायुक्त कार्यभार ग्रहण आदेश",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "श्री शिव राम मीना के केविसं (मुख्या.) में उपायुक्त (प्रशा.) के पद पर कार्यभार ग्रहण करने के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120796.pdf"
 }

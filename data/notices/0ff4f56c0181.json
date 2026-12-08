@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-12-17",
+    "last_date": null,
+    "list": true,
+    "posts": "Specialists and Senior Residents",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "ESIC Hospital, Gorimedu, Puducherry has announced a walk-in interview for contractual Full Time/Part Time Specialists and Senior Residents. Eligible candidates can attend the interview on 17.12.2026.",
+    "summary_hi": "ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी ने संविदा के आधार पर फुल टाइम/पार्ट टाइम स्पेशलिस्ट्स और सीनियर रेजिडेंट्स के लिए वॉक-इन इंटरव्यू की घोषणा की है। योग्य उम्मीदवार 17.12.2026 को इंटरव्यू में शामिल हो सकते हैं।",
+    "title_en": "ESIC Puducherry Walk-in Interview 2026 – Specialists & Residents",
+    "title_hi": "ईएसआईसी पुडुचेरी वॉक-इन इंटरव्यू 2026 – स्पेशलिस्ट्स और रेजिडेंट्स",
+    "type": "Job",
+    "vacancies": 11
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 69,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "postgraduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest:bad-response:'{\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"{\\\\n  \\\\\"post_names\\\\\": [\\\\n    \\\\\"Full-Time/Part-Time Contractual Specialists\\\\\",\\\\n    - \\\\\"Senior'"
   },
@@ -12,16 +38,288 @@
   },
   "first_seen": "2026-12-08T04:08:50+00:00",
   "id": "0ff4f56c0181",
+  "issue": 2664,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-08",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Selected candidates will be issued an Offer of Appointment and must join duty within 7 days from the receipt of the order.",
+      "Candidates must submit a security deposit of ₹30,000 and execute a contract agreement on a non-judicial stamp paper of ₹100."
+    ],
+    "after_hi": [
+      "चयनित उम्मीदवारों को नियुक्ति पत्र जारी किया जाएगा और उन्हें आदेश प्राप्त होने के 7 दिनों के भीतर ड्यूटी ज्वाइन करनी होगी।",
+      "उम्मीदवारों को ₹30,000 की सुरक्षा जमा राशि जमा करनी होगी और ₹100 के गैर-न्यायिक स्टांप पेपर पर अनुबंध समझौते पर हस्ताक्षर करना होगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Full Time / Part Time Specialist Maximum Age",
+        "label_hi": "फुल टाइम / पार्ट टाइम स्पेशलिस्ट अधिकतम आयु",
+        "value_en": "Not exceeding 69 years as on date of interview",
+        "value_hi": "इंटरव्यू की तिथि को 69 वर्ष से अधिक नहीं"
+      },
+      {
+        "label_en": "Senior Resident Maximum Age",
+        "label_hi": "सीनियर रेजिडेंट अधिकतम आयु",
+        "value_en": "Not to exceed 45 years as on date of interview",
+        "value_hi": "इंटरव्यू की तिथि को 45 वर्ष से अधिक नहीं"
+      }
+    ],
+    "apply_start": null,
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your age and educational qualifications against the official notification.",
+      "Keep your original documents and application form ready.",
+      "Attend the walk-in interview on 17.12.2026."
+    ],
+    "checklist_hi": [
+      "आधिकारिक अधिसूचना के विरुद्ध अपनी आयु और शैक्षणिक योग्यता की जांच करें।",
+      "अपने मूल दस्तावेज और आवेदन पत्र तैयार रखें।",
+      "17.12.2026 को वॉक-इन इंटरव्यू में शामिल हों।"
+    ],
+    "conducted_by_en": "Employees' State Insurance Corporation Hospital, Gorimedu, Puducherry (ESIC)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम अस्पताल, गोरीमेडु, पुडुचेरी (ईएसआईसी)",
+    "dates": [
+      {
+        "label_en": "Walk-in Interview Date",
+        "label_hi": "वॉक-इन इंटरव्यू की तिथि",
+        "value_en": "17 Dec 2026",
+        "value_hi": "17 दिस॰ 2026"
+      }
+    ],
+    "documents_en": [
+      "Duly filled application form / bio-data",
+      "Original certificates and testimonials in support of eligibility",
+      "No Objection Certificate (NOC) from present employer (if in Government Service)",
+      "Valid caste/category certificate (if claiming reservation)"
+    ],
+    "documents_hi": [
+      "विधिवत भरा हुआ आवेदन पत्र / बायो-डेटा",
+      "पात्रता के समर्थन में मूल प्रमाण पत्र और प्रशंसापत्र",
+      "वर्तमान नियोक्ता से अनापत्ति प्रमाण पत्र (यदि सरकारी सेवा में हैं)",
+      "वैध जाति/श्रेणी प्रमाण पत्र (यदि आरक्षण का दावा कर रहे हैं)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Specialists Education",
+        "label_hi": "स्पेशलिस्ट्स की शिक्षा",
+        "value_en": "MBBS with PG Degree or Diploma/Equivalent in concerned specialty from Recognized University and registered with Medical Council of India/State Medical Council with 3 years experience after acquiring PG Degree OR minimum 5 years experience after post-graduate diploma.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से संबंधित स्पेशलिटी में एमबीबीएस के साथ पीजी डिग्री या डिप्लोमा/समकक्ष और भारतीय आयुर्विज्ञान परिषद/राज्य आयुर्विज्ञान परिषद में पंजीकृत, पीजी डिग्री प्राप्त करने के बाद 3 वर्ष का अनुभव या पीजी डिप्लोमा के बाद न्यूनतम 5 वर्ष का अनुभव।"
+      },
+      {
+        "label_en": "Senior Residents Education",
+        "label_hi": "सीनियर रेजिडेंट्स की शिक्षा",
+        "value_en": "MBBS with PG Degree or PG Diploma in concerned specialty from Recognized University and registered with Medical Council of India/State Medical Council.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से संबंधित स्पेशलिटी में एमबीबीएस के साथ पीजी डिग्री या पीजी डिप्लोमा और भारतीय आयुर्विज्ञान परिषद/राज्य आयुर्विज्ञान परिषद में पंजीकृत।"
+      }
+    ],
+    "exam_date": "2026-12-17",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment process conducted by ESIC Hospital, Gorimedu, Puducherry, to engage medical professionals as Full Time/Part Time Specialists and Senior Residents on a contractual basis.",
+        "a_hi": "यह ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी द्वारा चिकित्सा पेशेवरों को संविदा के आधार पर फुल टाइम/पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट के रूप में नियुक्त करने के लिए आयोजित एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is the ESIC Puducherry Walk-in Interview?",
+        "q_hi": "ईएसआईसी पुडुचेरी वॉक-इन इंटरव्यू क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Security Deposit",
+        "label_hi": "सुरक्षा जमा",
+        "value_en": "₹30,000 non-interest-bearing Demand Draft/Banker's Cheque drawn in favour of 'ESI Fund Account No.1', payable at Puducherry.",
+        "value_hi": "पुडुचेरी में देय 'ईएसआई फंड अकाउंट नंबर 1' के पक्ष में ₹30,000 का बिना ब्याज वाला डिमांड ड्राफ्ट/बैंकर चेक।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The walk-in interview is scheduled for 17 December 2026 between 09:00 AM and 04:00 PM.",
+        "a_hi": "वॉक-इन इंटरव्यू 17 दिसंबर 2026 को सुबह 09:00 बजे से दोपहर 04:00 बजे के बीच निर्धारित है।",
+        "q_en": "When is the ESIC Puducherry walk-in interview scheduled?",
+        "q_hi": "ईएसआईसी पुडुचेरी वॉक-इन इंटरव्यू कब निर्धारित है?"
+      },
+      {
+        "a_en": "The interview will be held at ESIC Hospital, Gorimedu, Puducherry – 605006.",
+        "a_hi": "इंटरव्यू ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी - 605006 में आयोजित किया जाएगा।",
+        "q_en": "What is the venue for the interview?",
+        "q_hi": "इंटरव्यू का स्थल क्या है?"
+      },
+      {
+        "a_en": "A total of 11 vacancies are announced for Specialists and Senior Residents.",
+        "a_hi": "स्पेशलिस्ट्स और सीनियर रेजिडेंट्स के लिए कुल 11 रिक्तियों की घोषणा की गई है।",
+        "q_en": "What are the total vacancies announced?",
+        "q_hi": "कुल कितनी रिक्तियों की घोषणा की गई है?"
+      },
+      {
+        "a_en": "The maximum age limit for Full Time and Part Time Specialists is 69 years as on the date of interview.",
+        "a_hi": "इंटरव्यू की तिथि को फुल टाइम और पार्ट टाइम स्पेशलिस्ट्स के लिए अधिकतम आयु सीमा 69 वर्ष है।",
+        "q_en": "What is the maximum age limit for Specialists?",
+        "q_hi": "स्पेशलिस्ट्स के लिए अधिकतम आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The maximum age limit for Senior Residents is 45 years as on the date of interview.",
+        "a_hi": "इंटरव्यू की तिथि को सीनियर रेजिडेंट्स के लिए अधिकतम आयु सीमा 45 वर्ष है।",
+        "q_en": "What is the maximum age limit for Senior Residents?",
+        "q_hi": "सीनियर रेजिडेंट्स के लिए अधिकतम आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The notification does not mention any application fee for attending the walk-in interview.",
+        "a_hi": "अधिसूचना में वॉक-इन इंटरव्यू में शामिल होने के लिए किसी आवेदन शुल्क का उल्लेख नहीं है।",
+        "q_en": "Is there any application fee?",
+        "q_hi": "क्या कोई आवेदन शुल्क है?"
+      },
+      {
+        "a_en": "The tenure for Senior Residents is three years under the Residency Scheme (initially for one year, extendable annually).",
+        "a_hi": "रेजिडेंसी योजना के तहत सीनियर रेजिडेंट्स का कार्यकाल तीन वर्ष है (शुरुआत में एक वर्ष के लिए, जिसे सालाना बढ़ाया जा सकता है)।",
+        "q_en": "What is the tenure for Senior Residents?",
+        "q_hi": "सीनियर रेजिडेंट्स का कार्यकाल क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "ESIC Puducherry Walk-in Interview 2026 – Specialists & Residents",
+    "h1_hi": "ईएसआईसी पुडुचेरी वॉक-इन इंटरव्यू 2026 – स्पेशलिस्ट्स और रेजिडेंट्स",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Check the official notification and ensure eligibility.",
+      "Prepare the duly filled application form or bio-data along with original certificates and testimonials.",
+      "Report at ESIC Hospital, Gorimedu, Puducherry on 17.12.2026 between 09:00 AM and 04:00 PM for the walk-in interview."
+    ],
+    "how_hi": [
+      "आधिकारिक अधिसूचना की जांच करें और पात्रता सुनिश्चित करें।",
+      "मूल प्रमाण पत्र और प्रशंसापत्र के साथ विधिवत भरा हुआ आवेदन पत्र या बायो-डेटा तैयार रखें।",
+      "वॉक-इन इंटरव्यू के लिए 17.12.2026 को सुबह 09:00 बजे से दोपहर 04:00 बजे के बीच ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी में रिपोर्ट करें।"
+    ],
+    "intro_en": "ESIC Hospital, Gorimedu, Puducherry has released an advertisement for the recruitment of Full Time and Part Time Specialists for a 1-year tenure and Senior Residents under the Residency Scheme for a 3-year tenure on a contract basis. Eligible and interested candidates may attend the walk-in interview on 17 December 2026 between 09:00 AM and 04:00 PM at ESIC Hospital, Gorimedu, Puducherry. Candidates must ensure they meet the educational qualifications and age limits before appearing for the interview.",
+    "intro_hi": "ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी ने संविदा के आधार पर 1 वर्ष के कार्यकाल के लिए फुल टाइम और पार्ट टाइम स्पेशलिस्ट्स और 3 वर्ष के कार्यकाल के लिए सीनियर रेजिडेंट्स के पदों पर भर्ती के लिए विज्ञापन जारी किया है। योग्य और इच्छुक उम्मीदवार 17 दिसंबर 2026 को सुबह 09:00 बजे से दोपहर 04:00 बजे के बीच ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी में वॉक-इन इंटरव्यू में शामिल हो सकते हैं। उम्मीदवारों को सलाह दी जाती है कि वे इंटरव्यू में शामिल होने से पहले अपनी शैक्षणिक योग्यता और आयु सीमा की जांच कर लें।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to bring original certificates during the walk-in interview.",
+      "Reporting late to the interview venue."
+    ],
+    "mistakes_hi": [
+      "वॉक-इन इंटरव्यू के दौरान मूल प्रमाण पत्र लाने में विफल रहना।",
+      "इंटरव्यू स्थल पर देर से पहुंचना।"
+    ],
+    "not_en": [
+      "Candidates who do not possess the requisite educational qualifications and experience as on the date of interview.",
+      "Candidates exceeding the maximum age limit."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जिनके पास इंटरव्यू की तिथि पर आवश्यक शैक्षणिक योग्यता और अनुभव नहीं है।",
+      "अधिकतम आयु सीमा पार करने वाले उम्मीदवार।"
+    ],
+    "notice_date": "2026-12-08",
+    "official_site": "https://www.esic.gov.in/recruitments",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Specialists and Senior Residents",
+        "value_hi": "स्पेशलिस्ट्स और सीनियर रेजिडेंट्स"
+      },
+      {
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल पद",
+        "value_en": "11",
+        "value_hi": "11"
+      },
+      {
+        "label_en": "Interview Date",
+        "label_hi": "इंटरव्यू की तिथि",
+        "value_en": "17 Dec 2026",
+        "value_hi": "17 दिस॰ 2026"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "01/2026",
+        "value_hi": "01/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Full Time Specialist Salary",
+        "label_hi": "फुल टाइम स्पेशलिस्ट का वेतन",
+        "value_en": "Basic Pay of ₹67,700 in Level 11 and other allowances as per 7th CPC.",
+        "value_hi": "सातवें वेतन आयोग के अनुसार लेवल 11 में ₹67,700 का मूल वेतन और अन्य भत्ते।"
+      },
+      {
+        "label_en": "Part Time Specialist Salary",
+        "label_hi": "पार्ट टाइम स्पेशलिस्ट का वेतन",
+        "value_en": "₹60,000 per month for 16 hours/week, ₹15,000 extra for emergency calls, and ₹800 per hour for additional hours beyond 16 hours.",
+        "value_hi": "16 घंटे/सप्ताह के लिए ₹60,000 प्रति माह, आपातकालीन कॉल के लिए ₹15,000 अतिरिक्त और 16 घंटे से अधिक के लिए ₹800 प्रति घंटा।"
+      },
+      {
+        "label_en": "Senior Resident Salary",
+        "label_hi": "सीनियर रेजिडेंट का वेतन",
+        "value_en": "Basic Pay of ₹67,700 in Level 11 and other allowances as per 7th CPC.",
+        "value_hi": "सातवें वेतन आयोग के अनुसार लेवल 11 में ₹67,700 का मूल वेतन और अन्य भत्ते।"
+      }
+    ],
+    "selection_en": [
+      "Walk-in Interview",
+      "Document Verification",
+      "Medical Fitness Examination"
+    ],
+    "selection_hi": [
+      "वॉक-इन इंटरव्यू",
+      "दस्तावेज़ सत्यापन",
+      "चिकित्सा फिटनेस परीक्षा"
+    ],
+    "share_card": {
+      "headline_en": "Walk-in Interview 2026",
+      "headline_hi": "वॉक-इन इंटरव्यू 2026",
+      "kind": "job",
+      "line_en": "Specialists & Senior Residents",
+      "line_hi": "स्पेशलिस्ट्स और सीनियर रेजिडेंट्स",
+      "posts": 11
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "ESIC Hospital, Gorimedu, Puducherry has announced a walk-in interview for contractual Full Time/Part Time Specialists and Senior Residents. Eligible candidates can attend the interview on 17.12.2026.",
+    "summary_hi": "ईएसआईसी अस्पताल, गोरीमेडु, पुडुचेरी ने संविदा के आधार पर फुल टाइम/पार्ट टाइम स्पेशलिस्ट्स और सीनियर रेजिडेंट्स के लिए वॉक-इन इंटरव्यू की घोषणा की है। योग्य उम्मीदवार 17.12.2026 को इंटरव्यू में शामिल हो सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Dermatology: 1 (UR), Medicine: 1 (UR), Pediatrics: 1 (UR), Radiology: 1 (OBC), Surgery: 1 (UR)",
+        "detail_hi": "डर्मेटोलॉजी: 1 (अनारक्षित), मेडिसिन: 1 (अनारक्षित), पीडियाट्रिक्स: 1 (अनारक्षित), रेडियोलॉजी: 1 (अन्य पिछड़ा वर्ग), सर्जरी: 1 (अनारक्षित)",
+        "post_en": "Specialists (Full Time / Part Time)",
+        "post_hi": "स्पेशलिस्ट्स (फुल टाइम / पार्ट टाइम)",
+        "total": "5"
+      },
+      {
+        "detail_en": "Anaesthesiology: 1 (UR), Biochemistry: 1 (UR), Medicine: 1 (UR), Orthopaedics: 1 (OBC), Radiology: 1 (UR), Surgery: 1 (UR)",
+        "detail_hi": "एनाएस्थीसियोलॉजी: 1 (अनारक्षित), बायोकेमिस्ट्री: 1 (अनारक्षित), मेडिसिन: 1 (अनारक्षित), ऑर्थोपेडिक्स: 1 (अन्य पिछड़ा वर्ग), रेडियोलॉजी: 1 (अनारक्षित), सर्जरी: 1 (अनारक्षित)",
+        "post_en": "Senior Residents (Under Residency Scheme)",
+        "post_hi": "सीनियर रेजिडेंट्स (रेजिडेंसी योजना के तहत)",
+        "total": "6"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Medical professionals with PG degree or diploma looking for contractual specialist or senior resident roles at ESIC Puducherry."
+    ],
+    "who_hi": [
+      "ईएसआईसी पुडुचेरी में संविदात्मक स्पेशलिस्ट या सीनियर रेजिडेंट पदों की तलाश कर रहे पीजी डिग्री या डिप्लोमा धारक चिकित्सा पेशेवर।"
+    ]
+  },
   "pdf": {
     "bytes": 732563,
     "pages": 14,
     "sha256": "7b882f17f3e31d21634872af60a19236bd970f7699f1578062e0e6432ec20188",
     "text_kind": "text"
   },
+  "published_at": "2026-12-08T08:13:22Z",
+  "qual": [
+    "postgraduate"
+  ],
+  "slug": "esic-puducherry-walk-in-interview-2026-specialists-residents",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "1 ESIC Hospital, Gorimedu, Puducherry WALK-IN INTERVIEW FOR ENGAGEMENT OF FULL TIME/PART TIME SPECIALISTS (01 YEAR) & SENIOR RESIDENTS UNDER THE RESIDENCY SCHEME (03 YEARS) ON CONTRACT BASIS - PDF size:(715.39 KB) . 2026-12-08 Interview(2026-12-17) 12825/2026",
   "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_ENGAGEMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_01_YEAR_amp_SENIOR_RESIDENTS_UNDER_THE_RESIDENCY_SCHEME_03_YEARS_ON_CONTRACT_BASIS_1796702757.pdf"
 }

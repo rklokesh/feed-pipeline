@@ -4,7 +4,7 @@
   "card": {
     "confidence": "medium",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-11-16",
     "list": true,
     "posts": "Inspector",
     "provider": "gemini/gemini-flash-lite-latest",
@@ -18,7 +18,7 @@
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
+    "age_max": 56,
     "age_min": null,
     "age_on": null,
     "domicile": null,
@@ -35,74 +35,145 @@
   "issue": 2592,
   "issue_tidy": true,
   "kind": "other",
-  "notice_date": "2026-11-25",
+  "notice_date": "2026-10-27",
   "org": "MHA",
   "page": {
     "after_en": [
-      "Scrutiny of applications and appointment on deputation basis."
+      "Shortlisted candidates will be appointed on deputation after document verification and approval from the competent authority."
     ],
     "after_hi": [
-      "आवेदन पत्रों की छंटनी और प्रतिनियुक्ति के आधार पर नियुक्ति।"
+      "दस्तावेज सत्यापन और सक्षम प्राधिकारी के अनुमोदन के बाद शॉर्टलिस्ट किए गए उम्मीदवारों को प्रतिनियुक्ति पर नियुक्त किया जाएगा।"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Maximum age limit",
+        "label_hi": "अधिकतम आयु सीमा",
+        "value_en": "56 years as on the closing date of receipt of applications",
+        "value_hi": "आवेदन प्राप्त होने की अंतिम तिथि के अनुसार 56 वर्ष"
+      }
+    ],
     "apply_start": null,
     "apply_url": null,
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify eligibility criteria",
-      "Fill out prescribed application format",
-      "Route through proper channel"
+      "Verify Central Government service status",
+      "Check age limit (max 56 years)",
+      "Prepare all required certificates and APARs",
+      "Submit via email and physical post before 16 Nov 2026"
     ],
     "checklist_hi": [
-      "पात्रता मापदंडों की जांच करें",
-      "निर्धारित आवेदन प्रारूप भरें",
-      "उचित माध्यम से भेजें"
+      "केंद्र सरकार की सेवा स्थिति सत्यापित करें",
+      "आयु सीमा की जाँच करें (अधिकतम 56 वर्ष)",
+      "सभी आवश्यक प्रमाण पत्र और एपीएआर तैयार करें",
+      "16 नव 2026 से पहले ईमेल और भौतिक डाक के माध्यम से जमा करें"
     ],
     "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय (एमएचए)",
-    "dates": [],
+    "conducted_by_hi": "गृह मंत्रालय",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "27 Oct 2026",
+        "value_hi": "27 अक्तूबर 2026"
+      },
+      {
+        "label_en": "Last date for submission of applications",
+        "label_hi": "आवेदन जमा करने की अंतिम तिथि",
+        "value_en": "16 Nov 2026",
+        "value_hi": "16 नवंबर 2026"
+      }
+    ],
     "documents_en": [
-      "Bio-data / Application form",
-      "Educational certificates",
-      "Service records / ACRs as required"
+      "Bio-data in the prescribed proforma (Annexure)",
+      "Vigilance Clearance Certificate",
+      "Integrity Certificate",
+      "Statement of major/minor penalties imposed during the last 10 years",
+      "Attested photocopies of APARs/ACRs for the last 5 years",
+      "Cadre Clearance / No Objection Certificate (NOC) from the employer"
     ],
     "documents_hi": [
-      "बायो-डाटा / आवेदन पत्र",
-      "शैक्षणिक प्रमाण पत्र",
-      "सेवा रिकॉर्ड / एसीआर"
+      "निर्धारित प्रोफार्मा में बायो-डेटा (अनुलग्नक)",
+      "सतर्कता निकासी प्रमाण पत्र",
+      "अखंडता प्रमाण पत्र",
+      "पिछले 10 वर्षों के दौरान लगाए गए प्रमुख/मामूली दंडों का विवरण",
+      "पिछले 5 वर्षों के एपीएआर/एसीआर की सत्यापित फोटोकॉपी",
+      "नियोक्ता से कैडर क्लीयरेंस / अनापत्ति प्रमाण पत्र (एनओसी)"
     ],
     "eligibility": [
       {
-        "label_en": "Basis",
-        "label_hi": "आधार",
-        "value_en": "Deputation basis",
-        "value_hi": "प्रतिनियुक्ति आधार"
+        "label_en": "Category of Officers",
+        "label_hi": "अधिकारियों की श्रेणी",
+        "value_en": "Exclusively from officers currently serving under the Central Government. State Govt, PSUs, Autonomous Bodies, and private candidates are not eligible.",
+        "value_hi": "विशेष रूप से केंद्र सरकार के अधीन सेवारत अधिकारी। राज्य सरकार, पीएसयू, स्वायत्त निकाय और निजी उम्मीदवार पात्र नहीं हैं।"
+      },
+      {
+        "label_en": "Service Criteria",
+        "label_hi": "सेवा मानदंड",
+        "value_en": "Holding analogous posts on a regular basis OR with 5 years of regular service in Pay Band-1 (₹5,200–20,200) with Grade Pay ₹2,400 (pre-revised) or equivalent.",
+        "value_hi": "नियमित आधार पर समतुल्य पद धारण करने वाले या पे बैंड-1 में ₹5,200–20,200 ग्रेड पे ₹2,400 (पूर्व-संशोधित) या समकक्ष में 5 वर्ष की नियमित सेवा वाले।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "At least 2 years of experience in Administration, Establishment, Accounts, or general office management matters.",
+        "value_hi": "प्रशासन, स्थापना, लेखा या सामान्य कार्यालय प्रबंधन के मामलों में कम से कम 2 वर्ष का अनुभव।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a recruitment notification by the Ministry of Home Affairs to fill one post of Inspector on a deputation basis in the Office of the Custodian of Enemy Property for India (CEPI).",
-        "a_hi": "यह भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई) में प्रतिनियुक्ति के आधार पर इंस्पेक्टर के एक पद को भरने के लिए गृह मंत्रालय की एक भर्ती अधिसूचना है।",
-        "q_en": "What is the MHA CEPI Inspector Recruitment?",
-        "q_hi": "गृह मंत्रालय सीईपीआई इंस्पेक्टर भर्ती क्या है?"
+        "a_en": "It is a deputation opportunity offered by the Ministry of Home Affairs for eligible Central Government officers to work as an Inspector in the Office of the Custodian of Enemy Property for India located in New Delhi.",
+        "a_hi": "यह गृह मंत्रालय द्वारा पात्र केंद्रीय सरकारी अधिकारियों के लिए नई दिल्ली में स्थित भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय में इंस्पेक्टर के रूप में काम करने के लिए दी जाने वाली प्रतिनियुक्ति का अवसर है।",
+        "q_en": "What is the CEPI Inspector Deputation?",
+        "q_hi": "सीईपीआई इंस्पेक्टर प्रतिनियुक्ति क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Period of Deputation",
+        "label_hi": "प्रतिनियुक्ति की अवधि",
+        "value_en": "Ordinarily not exceed 3 years",
+        "value_hi": "आमतौर पर 3 वर्ष से अधिक नहीं"
+      }
+    ],
     "faq": [
       {
-        "a_en": "There is a total of 1 vacancy available for the post of Inspector.",
-        "a_hi": "इंस्पेक्टर के पद के लिए कुल 1 वैकेंसी उपलब्ध है।",
-        "q_en": "How many vacancies are available for MHA CEPI Inspector Recruitment?",
-        "q_hi": "गृह मंत्रालय सीईपीआई इंस्पेक्टर भर्ती के लिए कितनी वैकेंसी उपलब्ध हैं?"
+        "a_en": "The last date to submit applications is 16 November 2026 by 05:00 PM.",
+        "a_hi": "आवेदन जमा करने की अंतिम तिथि 16 नवंबर 2026 सायं 05:00 बजे तक है।",
+        "q_en": "What is the last date to apply for MHA CEPI Inspector Recruitment 2026?",
+        "q_hi": "गृह मंत्रालय सीईपीआई इंस्पेक्टर भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The appointment is made on a deputation basis.",
-        "a_hi": "नियुक्ति प्रतिनियुक्ति के आधार पर की जाती है।",
-        "q_en": "What is the mode of appointment for this post?",
-        "q_hi": "इस पद के लिए नियुक्ति का तरीका क्या है?"
+        "a_en": "There is 1 vacancy for the post of Inspector.",
+        "a_hi": "इंस्पेक्टर के पद के लिए 1 वैकेंसी है।",
+        "q_en": "How many vacancies are available?",
+        "q_hi": "कितनी वैकेंसी उपलब्ध हैं?"
+      },
+      {
+        "a_en": "Officers currently serving under the Central Government who hold analogous posts or have 5 years of regular service in the specified pay scale with 2 years of experience in administration/accounts are eligible.",
+        "a_hi": "केंद्र सरकार के अधीन वर्तमान में सेवारत अधिकारी जो समतुल्य पद रखते हैं या निर्दिष्ट वेतनमान में 5 वर्ष की नियमित सेवा और प्रशासन/लेखा में 2 वर्ष का अनुभव रखते हैं, वे पात्र हैं।",
+        "q_en": "Who is eligible to apply for this post?",
+        "q_hi": "इस पद के लिए आवेदन करने के कौन पात्र है?"
+      },
+      {
+        "a_en": "No, State Government employees, PSUs, autonomous bodies, and private candidates are not eligible.",
+        "a_hi": "नहीं, राज्य सरकार के कर्मचारी, पीएसयू, स्वायत्त निकाय और निजी उम्मीदवार पात्र नहीं हैं।",
+        "q_en": "Are State Government employees eligible?",
+        "q_hi": "क्या राज्य सरकार के कर्मचारी पात्र हैं?"
+      },
+      {
+        "a_en": "The maximum age limit is 56 years as on the closing date of receipt of applications.",
+        "a_hi": "आवेदन प्राप्त होने की अंतिम तिथि के अनुसार अधिकतम आयु सीमा 56 वर्ष है।",
+        "q_en": "What is the maximum age limit?",
+        "q_hi": "अधिकतम आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Applications must be sent via email to dclakra.edu@gov.in and bikram.munda@gov.in and physically to The Deputy Secretary (Admin), CEPI, 1st Floor, East Wing, Shivaji Stadium Annexe, Connaught Place, New Delhi - 110001.",
+        "a_hi": "आवेदन dclakra.edu@gov.in और bikram.munda@gov.in पर ईमेल द्वारा और भौतिक रूप से उप सचिव (प्रशासन), सीईपीआई, पहली मंजिल, पूर्वी विंग, शिवाजी स्टेडियम एनेक्सी, कनॉट प्लेस, नई दिल्ली - 110001 पर भेजे जाने चाहिए।",
+        "q_en": "Where should the applications be sent?",
+        "q_hi": "आवेदन कहाँ भेजे जाने चाहिए?"
       }
     ],
     "fees": [],
@@ -110,92 +181,131 @@
     "h1_hi": "गृह मंत्रालय सीईपीआई इंस्पेक्टर भर्ती 2026 – 1 पद के लिए ऑफलाइन आवेदन करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Check eligibility in the official notification.",
-      "Fill out the application form in the prescribed format.",
-      "Send the application through proper channel to the specified address."
+      "Ensure eligibility as per the notification criteria.",
+      "Fill out the bio-data in the prescribed proforma (Annexure).",
+      "Gather required documents including vigilance clearance, integrity certificate, and APARs.",
+      "Send a single readable PDF file of the application via email to dclakra.edu@gov.in and bikram.munda@gov.in.",
+      "Send the physical application through proper channel to The Deputy Secretary (Admin), Office of the Custodian of Enemy Property for India (CEPI), 1st Floor, East Wing, Shivaji Stadium Annexe, Connaught Place, New Delhi - 110001 on or before 16 Nov 2026."
     ],
     "how_hi": [
-      "आधिकारिक अधिसूचना में पात्रता की जांच करें।",
-      "निर्धारित प्रारूप में आवेदन पत्र भरें।",
-      "निर्दिष्ट पते पर उचित माध्यम से आवेदन भेजें।"
+      "अधिसूचना मानदंडों के अनुसार पात्रता सुनिश्चित करें।",
+      "निर्धारित प्रोफार्मा (अनुलग्नक) में बायो-डेटा भरें।",
+      "सतर्कता निकासी, अखंडता प्रमाण पत्र और एपीएआर सहित आवश्यक दस्तावेज एकत्र करें।",
+      "आवेदन की एक एकल पठनीय पीडीएफ फाइल dclakra.edu@gov.in और bikram.munda@gov.in पर ईमेल करें।",
+      "16 नवंबर 2026 को या उससे पहले उप सचिव (प्रशासन), भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), पहली मंजिल, पूर्वी विंग, शिवाजी स्टेडियम एनेक्सी, कनॉट प्लेस, नई दिल्ली - 110001 को उचित माध्यम से भौतिक आवेदन भेजें।"
     ],
-    "intro_en": "The Ministry of Home Affairs (MHA) has released a recruitment notification for filling up one (01) post of Inspector on a deputation basis in the Office of the Custodian of Enemy Property for India (CEPI), Head Office, New Delhi. Eligible candidates who meet the required criteria can submit their applications through proper channel as per the format provided in the official notification. Candidates are advised to check all eligibility conditions before applying.",
-    "intro_hi": "गृह मंत्रालय (एमएचए) ने भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), प्रधान कार्यालय, नई दिल्ली में प्रतिनियुक्ति के आधार पर इंस्पेक्टर के एक (01) पद को भरने के लिए भर्ती अधिसूचना जारी की है। जो योग्य उम्मीदवार आवश्यक मानदंडों को पूरा करते हैं, वे आधिकारिक अधिसूचना में दिए गए प्रारूप के अनुसार उचित माध्यम से अपने आवेदन जमा कर सकते हैं। उम्मीदवारों को सलाह दी जाती है कि वे आवेदन करने से पहले सभी पात्रता शर्तों की जांच कर लें।",
-    "last_date": null,
+    "intro_en": "The Ministry of Home Affairs (MHA) has released a recruitment notification to fill 1 post of Inspector on a deputation basis in the Office of the Custodian of Enemy Property for India (CEPI), Head Office, New Delhi. The position is in Level-05 of the Pay Matrix. Applications are invited exclusively from serving Central Government officers who meet the prescribed service, experience, and educational criteria. The last date to submit complete applications through proper channel, via both email and physical post, is 16 November 2026.",
+    "intro_hi": "गृह मंत्रालय (एमएचए) ने भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), मुख्य कार्यालय, नई दिल्ली में प्रतिनियुक्ति के आधार पर इंस्पेक्टर के 1 पद को भरने के लिए एक भर्ती अधिसूचना जारी की है। यह पद पे मैट्रिक्स के लेवल-05 में है। आवेदन विशेष रूप से उन सेवारत केंद्रीय सरकारी अधिकारियों से आमंत्रित किए जाते हैं जो निर्धारित सेवा, अनुभव और शैक्षणिक मानदंडों को पूरा करते हैं। उचित माध्यम से ईमेल और भौतिक डाक दोनों के माध्यम से पूर्ण आवेदन जमा करने की अंतिम तिथि 16 नवंबर 2026 है।",
+    "last_date": "2026-11-16",
     "mistakes_en": [
-      "Do not send applications without proper channel routing.",
-      "Ensure all required documents are attached."
+      "Do not apply directly if you are a State Government, PSU, or private employee.",
+      "Ensure applications are routed through proper channel.",
+      "Do not miss the deadline of 16 November 2026 at 05:00 PM."
     ],
     "mistakes_hi": [
-      "उचित माध्यम के बिना आवेदन न भेजें।",
-      "सुनिश्चित करें कि सभी आवश्यक दस्तावेज संलग्न हैं।"
+      "यदि आप राज्य सरकार, पीएसयू या निजी कर्मचारी हैं तो सीधे आवेदन न करें।",
+      "सुनिश्चित करें कि आवेदन उचित माध्यम से भेजे गए हैं।",
+      "16 नवंबर 2026 को सायं 05:00 बजे की समय सीमा न चूकें।"
     ],
-    "not_en": [],
-    "not_hi": [],
-    "notice_date": "2026-11-25",
+    "not_en": [
+      "State Government employees",
+      "Public Sector Undertakings (PSUs) employees",
+      "Autonomous Bodies employees",
+      "Private candidates"
+    ],
+    "not_hi": [
+      "राज्य सरकार के कर्मचारी",
+      "सार्वजनिक क्षेत्र के उपक्रमों (पीएसयू) के कर्मचारी",
+      "स्वायत्त निकायों के कर्मचारी",
+      "निजी उम्मीदवार"
+    ],
+    "notice_date": "2026-10-27",
     "official_site": "https://www.mha.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post",
+        "label_en": "Posts",
         "label_hi": "पद",
-        "value_en": "Inspector",
-        "value_hi": "इंस्पेक्टर"
+        "value_en": "Inspector (Enemy Property)",
+        "value_hi": "इंस्पेक्टर (शत्रु संपत्ति)"
       },
       {
-        "label_en": "Total Vacancies",
+        "label_en": "Total vacancies",
         "label_hi": "कुल वैकेंसी",
         "value_en": "1",
         "value_hi": "1"
       },
       {
-        "label_en": "Mode of Application",
-        "label_hi": "आवेदन का तरीका",
-        "value_en": "Offline (through proper channel)",
-        "value_hi": "ऑफलाइन (उचित माध्यम से)"
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "16 Nov 2026 (05:00 PM)",
+        "value_hi": "16 नव 2026 (सायं 05:00 बजे)"
       },
       {
-        "label_en": "Basis of Appointment",
-        "label_hi": "नियुक्ति का आधार",
-        "value_en": "Deputation",
-        "value_hi": "प्रतिनियुक्ति"
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Max 56 years",
+        "value_hi": "अधिकतम 56 वर्ष"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Deputation based on service records and eligibility",
+        "value_hi": "सेवा रिकॉर्ड और पात्रता के आधार पर प्रतिनियुक्ति"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "F. No. CEPI/DELHI/36/08/2023",
+        "value_hi": "F. No. CEPI/DELHI/36/08/2023"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level-05 of the Pay Matrix (Pre-revised: PB-1, ₹5,200–20,200 with Grade Pay of ₹2,800)",
+        "value_hi": "पे मैट्रिक्स का लेवल-05 (पूर्व-संशोधित: पीबी-1, ₹5,200–20,200 ग्रेड पे ₹2,800 के साथ)"
+      }
+    ],
     "selection_en": [
-      "Deputation selection process as per MHA norms"
+      "Screening of applications received through proper channel",
+      "Verification of service records, APARs, and vigilance clearance",
+      "Final selection on deputation basis"
     ],
     "selection_hi": [
-      "गृह मंत्रालय के नियमों के अनुसार प्रतिनियुक्ति चयन प्रक्रिया"
+      "उचित माध्यम से प्राप्त आवेदनों की जाँच",
+      "सेवा रिकॉर्ड, एपीएआर और सतर्कता निकासी का सत्यापन",
+      "प्रतिनियुक्ति के आधार पर अंतिम चयन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2026",
       "headline_hi": "भर्ती 2026",
       "kind": "job",
-      "line_en": "CEPI Inspector",
-      "line_hi": "सीईपीआई इंस्पेक्टर",
+      "line_en": "Inspector",
+      "line_hi": "इंस्पेक्टर",
       "posts": 1
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "The Ministry of Home Affairs invites applications to fill 1 post of Inspector on a deputation basis in the Office of the Custodian of Enemy Property for India (CEPI), New Delhi. Eligible and willing officers through proper channel can apply. Read the notice for details on eligibility and how to apply.",
-    "summary_hi": "गृह मंत्रालय ने भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), नई दिल्ली में प्रतिनियुक्ति के आधार पर इंस्पेक्टर के 1 पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य और इच्छुक अधिकारी उचित माध्यम से आवेदन कर सकते हैं। पात्रता और आवेदन प्रक्रिया की जानकारी के लिए नोटिस पढ़ें।",
+    "summary_en": "The Ministry of Home Affairs invites applications from eligible Central Government officers to fill one post of Inspector on a deputation basis in the Office of the Custodian of Enemy Property for India (CEPI), New Delhi. Eligible candidates must submit their applications through proper channel by 16 November 2026.",
+    "summary_hi": "गृह मंत्रालय ने भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), नई दिल्ली में प्रतिनियुक्ति के आधार पर इंस्पेक्टर के एक पद को भरने के लिए पात्र केंद्रीय सरकार के अधिकारियों से आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 16 नवंबर 2026 तक उचित माध्यम से आवेदन भेज सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Office of the Custodian of Enemy Property for India (CEPI), Head Office, New Delhi",
-        "detail_hi": "भारत के शत्रु संपत्ति के अभिरक्षक कार्यालय (सीईपीआई), प्रधान कार्यालय, नई दिल्ली",
-        "post_en": "Inspector",
-        "post_hi": "इंस्पेक्टर",
+        "detail_en": "Level-05 of the Pay Matrix",
+        "detail_hi": "पे मैट्रिक्स का लेवल-05",
+        "post_en": "Inspector (Enemy Property)",
+        "post_hi": "इंस्पेक्टर (शत्रु संपत्ति)",
         "total": "1"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible officers working in central/state governments fulfilling deputation conditions"
+      "Central Government officers holding analogous posts or with required regular service and office management experience."
     ],
     "who_hi": [
-      "प्रतिनियुक्ति की शर्तों को पूरा करने वाले केंद्र/राज्य सरकारों में कार्यरत योग्य अधिकारी"
+      "समतुल्य पद धारण करने वाले या आवश्यक नियमित सेवा और कार्यालय प्रबंधन अनुभव वाले केंद्र सरकार के अधिकारी।"
     ]
   },
   "pdf": {
@@ -205,8 +315,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T09:30:54Z",
-  "qual": [],
-  "rewrite": true,
   "slug": "mha-cepi-inspector-recruitment-2026-apply-offline-for-1-post",
   "source_id": "mha-vacancies",
   "status": "approved",
