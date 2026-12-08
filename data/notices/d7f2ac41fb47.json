@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "medium",
+    "exam_date": "2026-12-08",
+    "last_date": null,
+    "list": true,
+    "posts": "Senior Residents and Super Specialist Senior Residents",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "ESIC Medical College and Hospital, Bihta, Patna has released the application form for recruitment of Senior Residents and Super Specialist Senior Residents under advertisement number 18/2026. Review the eligibility and submit the application as per the guidelines.",
+    "summary_hi": "ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना ने विज्ञापन संख्या 18/2026 के तहत सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट के पदों के लिए आवेदन फॉर्म जारी किया है। पात्रता की जांच करें और दिशा-निर्देशों के अनुसार आवेदन जमा करें।",
+    "title_en": "ESIC Patna Senior Resident Recruitment 2026 – Application Form",
+    "title_hi": "ईएसआईसी पटना सीनियर रेजिडेंट भर्ती 2026 – आवेदन फॉर्म",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": "2026-02-12",
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -42,16 +68,242 @@
   },
   "first_seen": "2026-12-08T11:09:17+00:00",
   "id": "d7f2ac41fb47",
+  "issue": 2740,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-08",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will be called for the interview and subsequent document verification."
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को इंटरव्यू और उसके बाद दस्तावेज सत्यापन के लिए बुलाया जाएगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Age as on",
+        "label_hi": "आयु इस तिथि को",
+        "value_en": "12 Feb 2026",
+        "value_hi": "12 फ़र॰ 2026"
+      }
+    ],
+    "apply_start": null,
+    "apply_url": "https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify all educational certificates and attempts.",
+      "Ensure active email ID and mobile number are provided.",
+      "Keep the demand draft ready if the fee is applicable."
+    ],
+    "checklist_hi": [
+      "सभी शैक्षणिक प्रमाण पत्र और प्रयासों की जांच करें।",
+      "सुनिश्चित करें कि सक्रिय ईमेल आईडी और मोबाइल नंबर दिया गया है।",
+      "यदि शुल्क लागू हो तो डिमांड ड्राफ्ट तैयार रखें।"
+    ],
+    "conducted_by_en": "ESIC Medical College and Hospital, Bihta, Patna",
+    "conducted_by_hi": "ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना",
+    "dates": [
+      {
+        "label_en": "Interview Date",
+        "label_hi": "इंटरव्यू की तिथि",
+        "value_en": "08 Dec 2026",
+        "value_hi": "08 दिस॰ 2026"
+      }
+    ],
+    "documents_en": [
+      "Demand Draft of Rs. 500/- as Interview Fee",
+      "Class 10th Admit Card / Certificate for Date of Birth",
+      "MBBS Mark Sheets, Attempt Certificate, and Degree Certificate",
+      "MD / MS / DNB Mark Sheets, Attempt Certificate, and Degree Certificate",
+      "EWS / OBC / SC / ST Certificate",
+      "NMC / State Medical Council Registration Certificate",
+      "Aadhaar Card",
+      "Experience and NOC certificates if applicable"
+    ],
+    "documents_hi": [
+      "इंटरव्यू शुल्क के रूप में 500 रुपये का डिमांड ड्राफ्ट",
+      "जन्म तिथि के लिए 10वीं कक्षा का एडमिट कार्ड / प्रमाण पत्र",
+      "एमबीबीएस की अंक तालिकाएं, प्रयास प्रमाण पत्र और डिग्री प्रमाण पत्र",
+      "एमडी / एमएस / डीएनबी की अंक तालिकाएं, प्रयास प्रमाण पत्र और डिग्री प्रमाण पत्र",
+      "ईडब्ल्यूएस / ओबीसी / एससी / एसटी प्रमाण पत्र",
+      "एनएमसी / राज्य चिकित्सा परिषद पंजीकरण प्रमाण पत्र",
+      "आधार कार्ड",
+      "अनुभव और अनापत्ति प्रमाण पत्र यदि लागू हो"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "MBBS / MD / MS / DNB / PG Diploma / BDS / MDS from a recognized board or university with registration.",
+        "value_hi": "मान्यता प्राप्त बोर्ड या विश्वविद्यालय से एमबीबीएस / एमडी / एमएस / डीएनबी / पीजी डिप्लोमा / बीडीएस / एमडीएस और पंजीकरण।"
+      }
+    ],
+    "exam_date": "2026-12-08",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a recruitment process conducted by ESIC Medical College and Hospital, Bihta, Patna to hire qualified medical professionals for Senior Resident and Super Specialist Senior Resident positions through an interview.",
+        "a_hi": "यह ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना द्वारा इंटरव्यू के माध्यम से सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट पदों के लिए योग्य चिकित्सा पेशेवरों को नियुक्त करने की प्रक्रिया है।",
+        "q_en": "What is ESIC Patna Senior Resident Recruitment?",
+        "q_hi": "ईएसआईसी पटना सीनियर रेजिडेंट भर्ती क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "The interview fee is ₹500 for General and OBC candidates. SC, ST, Female, ESIC regular employees, Ex-servicemen, and PH candidates are exempted from the fee.",
+        "a_hi": "सामान्य और ओबीसी उम्मीदवारों के लिए इंटरव्यू शुल्क ₹500 है। एससी, एसटी, महिला, ईएसआईसी नियमित कर्मचारियों, भूतपूर्व सैनिकों और दिव्यांग उम्मीदवारों को शुल्क से छूट दी गई है।",
+        "q_en": "What is the application fee for ESIC Patna Senior Resident Recruitment?",
+        "q_hi": "ईएसआईसी पटना सीनियर रेजिडेंट भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "The interview is scheduled for 08 Dec 2026.",
+        "a_hi": "इंटरव्यू 08 दिस॰ 2026 को निर्धारित है।",
+        "q_en": "What is the interview date for Advertisement No. 18/2026?",
+        "q_hi": "विज्ञापन संख्या 18/2026 के लिए इंटरव्यू की तिथि क्या है?"
+      },
+      {
+        "a_en": "It is conducted by ESIC Medical College and Hospital, Bihta, Patna.",
+        "a_hi": "इसका आयोजन ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना द्वारा किया जा रहा है।",
+        "q_en": "Who is conducting this recruitment?",
+        "q_hi": "इस भर्ती का आयोजन कौन कर रहा है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹500",
+        "cat_en": "General / OBC",
+        "cat_hi": "सामान्य / अन्य पिछड़ा वर्ग"
+      },
+      {
+        "amount": "₹0",
+        "cat_en": "SC / ST / Female / ESIC Employee / Ex-servicemen / PH",
+        "cat_hi": "एससी / एसटी / महिला / ईएसआईसी कर्मचारी / भूतपूर्व सैनिक / दिव्यांग"
+      }
+    ],
+    "h1_en": "ESIC Patna Senior Resident Recruitment 2026 – Application Form",
+    "h1_hi": "ईएसआईसी पटना सीनियर रेजिडेंट भर्ती 2026 – आवेदन फॉर्म",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Download the application form from the official website.",
+      "Fill out the application form in person using clear capital letters.",
+      "Attach the required educational and category documents along with the interview fee demand draft if applicable.",
+      "Submit the application in a single PDF file as per instructions."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट से आवेदन फॉर्म डाउनलोड करें।",
+      "स्पष्ट बड़े अक्षरों में स्वयं आवेदन फॉर्म भरें।",
+      "लागू होने पर इंटरव्यू शुल्क डिमांड ड्राफ्ट के साथ आवश्यक शैक्षणिक और श्रेणी के दस्तावेज संलग्न करें।",
+      "निर्देशों के अनुसार एक ही पीडीएफ फाइल में आवेदन जमा करें।"
+    ],
+    "intro_en": "ESIC Medical College and Hospital, Bihta, Patna has issued the application form for Senior Residents and Super Specialist Senior Residents under Advertisement No. 18/2026. Interested candidates must review the eligibility criteria, fill out the application form in capital letters, and ensure all relevant documents and demand draft are attached. Candidates are advised to read the instructions carefully before submitting their applications.",
+    "intro_hi": "ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना ने विज्ञापन संख्या 18/2026 के तहत सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट के लिए आवेदन फॉर्म जारी किया है। इच्छुक उम्मीदवारों को पात्रता मानदंडों की जांच करनी चाहिए, बड़े अक्षरों में आवेदन फॉर्म भरना चाहिए और यह सुनिश्चित करना चाहिए कि सभी संबंधित दस्तावेज और डिमांड ड्राफ्ट संलग्न हैं।",
+    "last_date": null,
+    "mistakes_en": [
+      "Submitting incomplete application forms.",
+      "Failing to sign across the passport-size photograph."
+    ],
+    "mistakes_hi": [
+      "अधूरे आवेदन फॉर्म जमा करना।",
+      "पासपोर्ट आकार के फोटो पर हस्ताक्षर न करना।"
+    ],
+    "not_en": [
+      "Candidates with incomplete application forms or missing mandatory documents."
+    ],
+    "not_hi": [
+      "अधूरे आवेदन फॉर्म या आवश्यक दस्तावेजों के बिना आवेदन करने वाले उम्मीदवार।"
+    ],
+    "notice_date": "2026-12-08",
+    "official_site": "https://esic.gov.in/recruitments",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Senior Residents and Super Specialist Senior Residents",
+        "value_hi": "सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "18/2026",
+        "value_hi": "18/2026"
+      },
+      {
+        "label_en": "Interview Date",
+        "label_hi": "इंटरव्यू की तिथि",
+        "value_en": "08 Dec 2026",
+        "value_hi": "08 दिस॰ 2026"
+      },
+      {
+        "label_en": "Mode of Exam",
+        "label_hi": "परीक्षा का माध्यम",
+        "value_en": "Offline Interview",
+        "value_hi": "ऑफ़लाइन इंटरव्यू"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Document Verification",
+      "Offline Interview"
+    ],
+    "selection_hi": [
+      "दस्तावेज़ सत्यापन",
+      "ऑफ़लाइन इंटरव्यू"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Senior Resident Recruitment",
+      "line_hi": "सीनियर रेजिडेंट भर्ती",
+      "posts": null
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "ESIC Medical College and Hospital, Bihta, Patna has released the application form for the recruitment of Senior Residents and Super Specialist Senior Residents under advertisement number 18/2026. Eligible medical professionals can check the details, prepare the required documents, and attend the interview.",
+    "summary_hi": "ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, बिहटा, पटना ने विज्ञापन संख्या 18/2026 के तहत सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट के पदों के लिए आवेदन फॉर्म जारी किया है। योग्य चिकित्सा पेशेवर विवरण की जांच कर सकते हैं, आवश्यक दस्तावेज तैयार कर सकते हैं और इंटरव्यू में शामिल हो सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Refer to official notification for category-wise breakdown.",
+        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना देखें।",
+        "post_en": "Senior Residents and Super Specialist Senior Residents",
+        "post_hi": "सीनियर रेजिडेंट और सुपर स्पेशलिस्ट सीनियर रेजिडेंट",
+        "total": null
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Medical graduates and postgraduates seeking senior resident positions at ESIC Patna."
+    ],
+    "who_hi": [
+      "ईएसआईसी पटना में सीनियर रेजिडेंट पदों के लिए आवेदन करने के इच्छुक चिकित्सा स्नातक।"
+    ]
+  },
   "pdf": {
     "bytes": 447757,
     "pages": 5,
     "sha256": "fd5a92f7cb5c9a699a91b2749f3a760f63e95dcc9d62a0274153afb7b1738bd9",
     "text_kind": "text"
   },
+  "published_at": "2026-12-08T12:16:03Z",
+  "qual": [
+    "postgraduate"
+  ],
+  "rewrite": true,
+  "slug": "esic-patna-senior-resident-recruitment-2026-application-form",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "2 ESIC Medical College and Hospital, Bihta, Patna- 801103 Recruitment of Senior Residents and Super Specialist Senior Residents at ESIC Medical College & Hospital, Bihta, Patna.- PDF size:(371.82 KB) . Application Form of advertisement no 18 of 2026- PDF size:(437.26 KB) . 2026-12-08 Interview (2026",
-  "url": "https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf"
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Application_Form_of_advertisement_no_18_of_2026_1796727176.pdf",
+  "verify": {
+    "at": "2026-12-08",
+    "missing": [
+      "Exam date: 2026-12-08"
+    ],
+    "tries": 1
+  }
 }

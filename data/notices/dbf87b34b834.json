@@ -1,11 +1,30 @@
 {
+  "auto_published": true,
   "board_url": "https://rect.crpf.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-12-03",
+    "last_date": null,
+    "list": true,
+    "posts": "Constable GD",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "CRPF has changed the PET/PST exam centre for Kuki community candidates in Manipur for Constable GD Exam 2026. Affected candidates must report to the new centre with their existing admit card.",
+    "summary_hi": "केन्द्रीय रिजर्व पुलिस बल ने सिपाही जीडी परीक्षा 2026 के लिए मणिपुर के कुकी समुदाय के उम्मीदवारों का शारीरिक परीक्षा केंद्र बदल दिया है। प्रभावित उम्मीदवार अपने पुराने प्रवेश पत्र के साथ नए केंद्र पर रिपोर्ट करें।",
+    "title_en": "CRPF Constable GD 2026 PET PST Centre Change Notice",
+    "title_hi": "केन्द्रीय रिजर्व पुलिस बल सिपाही जीडी 2026 शारीरिक परीक्षा केंद्र परिवर्तन सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "dbf87b34b834",
+  "issue": 2743,
+  "issue_tidy": true,
   "kind": "admit_card",
   "org": "CRPF",
   "pdf": {
@@ -14,8 +33,12 @@
     "sha256": "9c5ab30e5083944015189063adf3f96bb63e5f5279ab4282d493aa93af25b880",
     "text_kind": "text"
   },
+  "published_at": "2026-12-08T12:17:53Z",
+  "qual": [
+    "10th"
+  ],
   "source_id": "crpf-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "1 IMPORTANT NOTICE Regarding PET/PST of CT/GD Exam-2026 18-Nov-2026 (203 KB)",
   "url": "https://rect.crpf.gov.in/Upload/Recruitment/IMPORTANT_NOTICE_Regarding_PET_PST_of_CT_GD_Exam-2026-455.pdf"
 }
