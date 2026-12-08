@@ -1,5 +1,20 @@
 {
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "medium",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Civil Service Executive, English Stenographer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "indicative advertisement or bundle of notices without full application details or PDF text",
+    "summary_en": "This is an indicative advertisement for upcoming recruitment examinations by WBPSC. Candidates should check the official website for detailed notifications when released.",
+    "summary_hi": "यह पप्रसाआ द्वारा आगामी भर्ती परीक्षाओं के लिए एक सांकेतिक विज्ञापन है। उम्मीदवारों को विस्तृत अधिसूचना जारी होने पर आधिकारिक वेबसाइट देखनी चाहिए।",
+    "title_en": "WBPSC Civil Service and Steno Exams 2025",
+    "title_hi": "पप्रसाआ बंगाल सिविल सेवा और आशुलिपिक परीक्षा 2025",
+    "type": "Job",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "a4f76d8dad46",
@@ -9,7 +24,7 @@
     "error": "HTTPError: 404 Client Error:  for url: https://psc.wb.gov.in/error-page.jsp/data1/data1/datadisk/WBPSC_DATA/advertisement/An_20261127154751_Appendix-I_IDO.pdf%20(No%20such%20file%20or%20directory)"
   },
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
   "url": "https://psc.wb.gov.in/Download?param1=An_20261127154751_Appendix-I_IDO.pdf&param2=advertisement"
 }

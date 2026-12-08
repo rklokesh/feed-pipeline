@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Livestock Development Assistant",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Public Service Commission West Bengal invites online applications for Livestock Development Assistant recruitment 2024. Eligible candidates can apply online through the official website.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने लाइवस्टॉक डेवलपमेंट असिस्टेंट भर्ती २०२४ के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "WBPSC Livestock Development Assistant Recruitment 2024 – Apply Online for 270 Posts",
+    "title_hi": "डब्लूबीपीएससी लाइवस्टॉक डेवलपमेंट असिस्टेंट भर्ती २०२४ – २७० पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 270
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 45,
+    "age_min": 18,
+    "age_on": "2024-01-01",
+    "domicile": "West Bengal",
+    "qual": "10th",
+    "relax": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -27,16 +57,309 @@
   },
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "a199e19d015e",
+  "issue": 2691,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2024-12-31",
   "org": "WBPSC",
+  "page": {
+    "after_en": [
+      "Candidates will be called for the written examination followed by an interview and document verification before final recommendation."
+    ],
+    "after_hi": [
+      "अंतिम सिफारिश से पहले उम्मीदवारों को लिखित परीक्षा और उसके बाद साक्षात्कार तथा दस्तावेज़ सत्यापन के लिए बुलाया जाएगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "18 years",
+        "value_hi": "१८ वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "45 years",
+        "value_hi": "४५ वर्ष"
+      },
+      {
+        "label_en": "As on date",
+        "label_hi": "इस तिथि के अनुसार",
+        "value_en": "01 Jan 2024",
+        "value_hi": "०१ जनवरी २०२४"
+      },
+      {
+        "label_en": "SC/ST Relaxation",
+        "label_hi": "एससी/एसटी छूट",
+        "value_en": "5 years (for West Bengal candidates only)",
+        "value_hi": "५ वर्ष (केवल पश्चिम बंगाल के उम्मीदवारों के लिए)"
+      },
+      {
+        "label_en": "OBC Relaxation",
+        "label_hi": "ओबीसी छूट",
+        "value_en": "3 years (for West Bengal candidates only)",
+        "value_hi": "३ वर्ष (केवल पश्चिम बंगाल के उम्मीदवारों के लिए)"
+      }
+    ],
+    "apply_start": "2026-12-07",
+    "apply_url": "https://psc.wb.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your age eligibility as on 01.01.2024.",
+      "Keep your scanned photograph, signature, and ID proof ready before applying."
+    ],
+    "checklist_hi": [
+      "०१.०१.२०२४ के अनुसार अपनी आयु की पात्रता की जाँच करें।",
+      "आवेदन करने से पहले अपना स्कैन किया हुआ फोटो, हस्ताक्षर और आईडी प्रमाण तैयार रखें।"
+    ],
+    "conducted_by_en": "Public Service Commission, West Bengal (WBPSC)",
+    "conducted_by_hi": "पश्चिम बंगाल लोक सेवा आयोग (डब्लूबीपीएससी)",
+    "dates": [
+      {
+        "label_en": "Notification Date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "31 Dec 2024",
+        "value_hi": "३१ दिसंबर २०२४"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "07 Dec 2026",
+        "value_hi": "०७ दिसंबर २०२६"
+      }
+    ],
+    "documents_en": [
+      "Madhyamik or equivalent certificate as Photo ID",
+      "Educational certificates and marksheets",
+      "Caste / Category certificate if applicable",
+      "Prani Sampad Bikash Prashikshan certificate"
+    ],
+    "documents_hi": [
+      "फोटो आईडी के रूप में माध्यमिक या समकक्ष प्रमाण पत्र",
+      "शैक्षणिक प्रमाण पत्र और अंक पत्र",
+      "जाति / श्रेणी प्रमाण पत्र यदि लागू हो",
+      "प्राणी संपदा विकास प्रशिक्षण प्रमाण पत्र"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Must have passed Madhyamik Examination (or equivalent) and 1-year Certificate Course on Prani Sampad Bikash Prashikshan.",
+        "value_hi": "माध्यमिक परीक्षा (या समकक्ष) और प्राणी संपदा विकास प्रशिक्षण में १ वर्ष का प्रमाण पत्र पाठ्यक्रम उत्तीर्ण होना चाहिए।"
+      },
+      {
+        "label_en": "Physical Standards",
+        "label_hi": "शारीरिक मानक",
+        "value_en": "Must be physically fit and capable of hard work and cycling.",
+        "value_hi": "शारीरिक रूप से फिट होना चाहिए और कठिन परिश्रम तथा साइकिल चलाने में सक्षम होना चाहिए।"
+      },
+      {
+        "label_en": "Language",
+        "label_hi": "भाषा",
+        "value_en": "Must have knowledge in Bengali or Nepali (Spoken and Written). Ability to read, write and speak Bengali is essential unless mother tongue is Nepali.",
+        "value_hi": "बंगाली या नेपाली (बोलने और लिखने में) का ज्ञान होना चाहिए।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a permanent position under the Animal Resources Development Department, Govt. of West Bengal, responsible for duties related to animal resources and health.",
+        "a_hi": "यह पश्चिम बंगाल सरकार के पशु संसाधन विकास विभाग के अंतर्गत एक स्थायी पद है, जो पशु संसाधनों और स्वास्थ्य से संबंधित कर्तव्यों के लिए जिम्मेदार है।",
+        "q_en": "What is the Livestock Development Assistant post?",
+        "q_hi": "लाइवस्टॉक डेवलपमेंट असिस्टेंट पद क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Directorate",
+        "label_hi": "निदेशालय",
+        "value_en": "Directorate of Animal Resources and Animal Health",
+        "value_hi": "पशु संसाधन और पशु स्वास्थ्य निदेशालय"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 270 vacancies available for the Livestock Development Assistant post.",
+        "a_hi": "लाइवस्टॉक डेवलपमेंट असिस्टेंट पद के लिए कुल २७० रिक्तियां उपलब्ध हैं।",
+        "q_en": "What is the total number of vacancies for WBPSC Livestock Development Assistant?",
+        "q_hi": "डब्लूबीपीएससी लाइवस्टॉक डेवलपमेंट असिस्टेंट के लिए कुल रिक्तियां कितनी हैं?"
+      },
+      {
+        "a_en": "Application fees are fully exempted for candidates of all categories.",
+        "a_hi": "सभी श्रेणियों के उम्मीदवारों के लिए आवेदन शुल्क पूरी तरह से माफ है।",
+        "q_en": "What is the application fee for WBPSC Livestock Development Assistant Recruitment?",
+        "q_hi": "डब्लूबीपीएससी लाइवस्टॉक डेवलपमेंट असिस्टेंट भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Candidates must have passed the Madhyamik Examination and a 1-year Certificate Course on Prani Sampad Bikash Prashikshan.",
+        "a_hi": "उम्मीदवारों ने माध्यमिक परीक्षा और प्राणी संपदा विकास प्रशिक्षण में १ वर्ष का प्रमाण पत्र पाठ्यक्रम उत्तीर्ण किया होना चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Candidates must be between 18 and 45 years of age as on 01.01.2024.",
+        "a_hi": "उम्मीदवारों की आयु ०१.०१.२०२४ के अनुसार १८ से ४५ वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Online applications start on 07 December 2026.",
+        "a_hi": "ऑनलाइन आवेदन ०७ दिसंबर २०२६ से शुरू होते हैं।",
+        "q_en": "When do online applications start?",
+        "q_hi": "ऑनलाइन आवेदन कब शुरू होते हैं?"
+      },
+      {
+        "a_en": "Eligible candidates can apply online through the official website psc.wb.gov.in.",
+        "a_hi": "योग्य उम्मीदवार आधिकारिक वेबसाइट psc.wb.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट क्या है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0 (Exempted)",
+        "cat_en": "All Categories",
+        "cat_hi": "सभी श्रेणियां"
+      }
+    ],
+    "h1_en": "WBPSC Livestock Development Assistant Recruitment 2024 – Apply Online for 270 Posts",
+    "h1_hi": "डब्लूबीपीएससी लाइवस्टॉक डेवलपमेंट असिस्टेंट भर्ती २०२४ – २७० पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official WBPSC website at psc.wb.gov.in.",
+      "Check the recruitment notification and click on the online application link.",
+      "Fill in the required details and upload necessary documents.",
+      "Submit the application form and take a printout for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक डब्लूबीपीएससी वेबसाइट psc.wb.gov.in पर जाएं।",
+      "भर्ती अधिसूचना देखें और ऑनलाइन आवेदन लिंक पर क्लिक करें।",
+      "आवश्यक विवरण भरें और जरूरी दस्तावेज अपलोड करें।",
+      "आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें।"
+    ],
+    "intro_en": "Public Service Commission, West Bengal (WBPSC) has released the detailed advertisement for the recruitment of Livestock Development Assistant under the Animal Resources Development Department, Govt. of West Bengal vide Advertisement No. 23/2024. A total of 270 permanent vacancies are available. Online applications begin on 07 December 2026. Candidates who have passed the Madhyamik Examination along with a 1-year certificate course on Prani Sampad Bikash Prashikshan are eligible to apply.",
+    "intro_hi": "पश्चिम बंगाल लोक सेवा आयोग (डब्लूबीपीएससी) ने विज्ञापन संख्या २३/२०२४ के तहत पश्चिम बंगाल सरकार के पशु संसाधन विकास विभाग में लाइवस्टॉक डेवलपमेंट असिस्टेंट के पदों पर भर्ती के लिए विस्तृत विज्ञापन जारी किया है। कुल २७० स्थायी रिक्तियां उपलब्ध हैं। ऑनलाइन आवेदन ०७ दिसंबर २०२६ से शुरू होंगे। जिन उम्मीदवारों ने माध्यमिक परीक्षा उत्तीर्ण की है और प्राणी संपदा विकास प्रशिक्षण में १ वर्ष का प्रमाण पत्र पाठ्यक्रम किया है, वे आवेदन करने के पात्र हैं।",
+    "last_date": null,
+    "mistakes_en": [
+      "Do not forget to mention a valid Photo ID number in the application form.",
+      "Ensure certificates for reserved categories are issued by competent authorities in West Bengal."
+    ],
+    "mistakes_hi": [
+      "आवेदन पत्र में वैध फोटो आईडी नंबर दर्ज करना न भूलें।",
+      "यह सुनिश्चित करें कि आरक्षित श्रेणियों के प्रमाण पत्र पश्चिम बंगाल के सक्षम प्राधिकारी द्वारा जारी किए गए हों।"
+    ],
+    "not_en": [
+      "Candidates from other states applying under SC/ST/OBC categories will be treated as General candidates and do not get reservation benefits."
+    ],
+    "not_hi": [
+      "एससी/एसटी/ओबीसी श्रेणियों के तहत आवेदन करने वाले अन्य राज्यों के उम्मीदवारों को सामान्य उम्मीदवार माना जाएगा।"
+    ],
+    "notice_date": "2024-12-31",
+    "official_site": "https://psc.wb.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post Name",
+        "label_hi": "पद का नाम",
+        "value_en": "Livestock Development Assistant",
+        "value_hi": "लाइवस्टॉक डेवलपमेंट असिस्टेंट"
+      },
+      {
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "270",
+        "value_hi": "२७०"
+      },
+      {
+        "label_en": "Apply Online Starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "07 Dec 2026",
+        "value_hi": "०७ दिसंबर २०२६"
+      },
+      {
+        "label_en": "Age Limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "18 to 45 years (as on 01.01.2024)",
+        "value_hi": "१८ से ४५ वर्ष (०१.०१.२०२४ के अनुसार)"
+      },
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level – 6 (₹22,700 – ₹58,500)",
+        "value_hi": "लेवल – ६ (₹२२,७०० – ₹५८,५००)"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "23/2024",
+        "value_hi": "२३/२०२४"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level – 6 (₹22,700 – ₹58,500)",
+        "value_hi": "लेवल – ६ (₹२२,७०० – ₹५८,५००)"
+      }
+    ],
+    "selection_en": [
+      "Written Examination",
+      "Interview",
+      "Document Verification"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा",
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2024",
+      "headline_hi": "भर्ती २०२४",
+      "kind": "job",
+      "line_en": "Livestock Development Assistant",
+      "line_hi": "लाइवस्टॉक डेवलपमेंट असिस्टेंट",
+      "posts": 270
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Public Service Commission, West Bengal (WBPSC) has invited online applications for the recruitment of 270 Livestock Development Assistant posts under the Animal Resources Development Department. Eligible candidates can apply online starting from 07 December 2026. Read the notification for complete details on qualifications, age limit, and selection process.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग (डब्लूबीपीएससी) ने पशु संसाधन विकास विभाग के अंतर्गत २७० लाइवस्टॉक डेवलपमेंट असिस्टेंट पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार ०७ दिसंबर २०२६ से ऑनलाइन आवेदन कर सकते हैं। योग्यता, आयु सीमा और चयन प्रक्रिया की पूरी जानकारी के लिए अधिसूचना पढ़ें।",
+    "vacancies": [
+      {
+        "detail_en": "UR 54, SC 52, ST 16, EWS 19, OBC (Non-Creamy Layer) 12, PwBD 2, Ex-SM 24, MSP 10 (Breakup includes respective sub-categories as per notice)",
+        "detail_hi": "",
+        "post_en": "Livestock Development Assistant",
+        "post_hi": "लाइवस्टॉक डेवलपमेंट असिस्टेंट",
+        "total": "270"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates who have passed Madhyamik and the Prani Sampad Bikash Prashikshan certificate course aged between 18 and 45 years."
+    ],
+    "who_hi": [
+      "जिन उम्मीदवारों ने माध्यमिक और प्राणी संपदा विकास प्रशिक्षण प्रमाण पत्र पाठ्यक्रम पास किया है और जिनकी आयु १८ से ४५ वर्ष के बीच है।"
+    ]
+  },
   "pdf": {
     "bytes": 628584,
     "pages": 14,
     "sha256": "e83893a074b9d19dbfa791ead056b0a7393efdbcd5ef349b93fb8d4edd0bd960",
     "text_kind": "text"
   },
+  "published_at": "2026-12-08T09:43:20Z",
+  "qual": [
+    "10th",
+    "12th",
+    "iti"
+  ],
+  "slug": "wbpsc-livestock-development-assistant-recruitment-2024-apply-onl",
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING DEPUTY DIRECTOR OF TECHNICAL EDUC",
   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261130150624_Detailed_Advt_Livestock_Development_Assistant-23_2024.pdf&param2=advertisement"
 }
