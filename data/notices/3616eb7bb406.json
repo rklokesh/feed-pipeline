@@ -1,5 +1,20 @@
 {
   "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "card": {
+    "confidence": "medium",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Sports Trainer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Notice regarding exam postponement/update for an existing advertisement with no PDF text or dates provided",
+    "summary_en": "BSSC has issued an important notice regarding the postponement of the Sports Trainer exam under Adv. No. 08/25. Check the official site for updates.",
+    "summary_hi": "बिहार एसएससी ने विज्ञापन संख्या 08/25 के तहत खेल प्रशिक्षक परीक्षा के स्थगन के संबंध में एक महत्वपूर्ण सूचना जारी की है।",
+    "title_en": "BSSC Sports Trainer Exam Postponed Notice",
+    "title_hi": "बिहार एसएससी खेल प्रशिक्षक परीक्षा स्थगन सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "bssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "08-12-2026 08/25 Important Notice regarding Adv. No.- 08/25, Post- Sports Trainer",
   "url": "https://bssc.bihar.gov.in/Advertisement/5407_08_25_exam_postpone.pdf"
 }
