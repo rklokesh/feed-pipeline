@@ -1,9 +1,10 @@
-# Review queue — 104 pending
+# Review queue — 105 pending
 
-_Updated 2026-12-08T07:11:57+00:00_
+_Updated 2026-12-08T07:44:49+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf) |
 | 2026-12-08 | NTA | admit_card | Release of Admit Card for UGC-NET December 2026-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf) |
 | 2026-12-08 | ESIC | notification | 1 Recruitment Branch Advertisement for Recruitment of Insurance Medical Officers Grade-II  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Details_of_candidates_of_CMSE_2025_of_UPSC_1796709134.pdf) |
 | 2026-12-08 | ESIC | notification | 1 Recruitment Branch Advertisement for Recruitment of Insurance Medical Officers Grade-II  | 2027-02-01 | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf) |

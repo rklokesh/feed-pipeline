@@ -1,0 +1,32 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest:429"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "Grant Road (E) Mumbai–400007. WEBSITE: www.rrc-wr.com Ref: Notification No.RRC/WR/01/2026 (Sports Quota) Dated 27-08-2026. Declaration of Eligibility / Ineligibility List (Pt.-I) NOTICE **********",
+      "source": "rule",
+      "value": "RRC/WR/01/2026 (Sports Quota) Dated 27-08"
+    },
+    "total_vacancies": {
+      "evidence": "eligibility status in the following listsattached.  Level 1 posts:-Annx. A –Eligible, Annx. B - Prov.Eligible, Annx. C - Ineligible candidates. ",
+      "source": "rule",
+      "value": 1
+    }
+  },
+  "first_seen": "2026-12-08T07:39:02+00:00",
+  "id": "e63f68bb1039",
+  "kind": "notification",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 2992378,
+    "pages": 27,
+    "sha256": "a66c1d1a56cb97e4bbe47f932d0714ed6df48fe5d1af23016632253d58ec8791",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "to view/download Eligibility / Ineligibility List (Part.- 1) - Uploaded on 08-12-2026",
+  "url": "https://www.rrc-wr.com/rrwc/Files/d8b5a63d-1f7a-40ef-84c1-df3efe405921.pdf"
+}
