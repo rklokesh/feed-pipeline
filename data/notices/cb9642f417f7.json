@@ -1,5 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Sub-Staff",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Seniority list of existing employees, not a job vacancy or recruitment notice",
+    "summary_en": "Kendriya Vidyalaya Sangathan has released the final all-India common seniority list of sub-staff as on January 1, 2026.",
+    "summary_hi": "केन्द्रीय विद्यालय संगठन ने 1 जनवरी 2026 की स्थिति के अनुसार सब-स्टाफ की अंतिम अखिल भारतीय सामान्य वरिष्ठता सूची जारी कर दी है।",
+    "title_en": "KVS Sub-Staff Final Seniority List 2026",
+    "title_hi": "केन्द्रीय विद्यालय संगठन सब-स्टाफ अंतिम वरिष्ठता सूची",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "सब-स्टाफ पद की अंतिम वरिष्ठता सूची, वर्ष 2026 के संबंध मे । नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112633.pdf"
 }
