@@ -1,6 +1,20 @@
 {
   "board_url": "https://www.indiapost.gov.in/vacancies",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "It is an application security audit report for the website, not a job notice or recruitment update.",
+    "summary_en": "",
+    "summary_hi": "",
+    "title_en": "",
+    "title_hi": "",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "indiapost-vacancies",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Application Security Audit Report (PDF, opens in a new tab)",
   "url": "https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf"
 }
