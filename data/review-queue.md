@@ -1,25 +1,20 @@
-# Review queue — 59 pending
+# Review queue — 50 pending
 
-_Updated 2026-12-09T09:23:43+00:00_
+_Updated 2026-12-09T09:55:29+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | RRB | notification | RRB CEN 05/2026: Para-medical categories | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796806199192Para-medical_categories.pdf/examsDocuments) |
+| 2026-12-09 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=Cur_20260820152649_Ad20251114122448Advertisement2024Final.pdf&param2=advertisement) |
 | 2026-12-09 | RRB | notification | RRB CEN 05/2025: CEN 05-2025 ADV-1 Dated 09-12-2026 (1) | — | — | — | 24 | [open](https://rrb.indianrailways.gov.in/-/image/1796802360849CEN_05-2025_ADV-1_Dated_09-12-2026_(1).pdf/examsDocuments) |
 | 2026-12-09 | NTA | other | Re-opening of Correction Window for Category Correction for Eligible Candidates of Himacha | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf) |
-| 2026-12-09 | CISF | update | 09 Jun Corrigendum dated 09.06.2026 related to Hindi version of Notification for Paramedic | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=VDQW6pYaFfl0cTZGgxQe7SqGwl5QQdQiTU3U9u1dA_NpnUGSFxTYnyAY_-3OYNYr0D8sIQ0wp3JgvqBxE50VMRcOeIbMF1KclL7tK_RSUT4) |
 | 2026-12-09 | CISF | notification | 04 Dec Announcement of tentative date to conduct Written Examination through Computer Base | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=PLQJSKyxE_4H3QwyxBfRFlrAGumgZ_IHj_NE6VYjFzL7vMeuLBkJE0le3eMGzIuCHZ8KFWwMeu9LOePfjHo84Ts8-QdPGAryNGN23V69cew) |
 | 2026-12-09 | ESIC | result | 2 ESIC Medical College and Hospital,Asansol RESULT OF WALK-IN INTERVIEWS FOR RECRUITMENT O | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEWS_FOR_RECRUITMENT_OF_PROFESSOR_ASSOCIATE_PROFESSOR_ASST_PROFESSOR_SENIOR_RESIDENT_AND_JUNIOR_RESIDENT_ON_CONTRACT_BASIS_1796788030.pdf) |
 | 2026-12-09 | ESIC | result | 1 ESIC MEDICAL COLLEGE AND HOSPITAL RAJAJI NAGAR BANGALORE DECLARATION OF RESULT FOR THE P | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_THE_POST_OF_PART_TIME_VISITING_LECTURERS_ON_HOURLY_BASIS_1796792051.pdf) |
 | 2026-12-08 | Supreme Court of India | answer_key | Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Court Mast | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120862.pdf) |
-| 2026-12-08 | UPPSC | admit_card | 2. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rp+wwdWl3whS) |
 | 2026-12-08 | UPPSC | admit_card | 16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR) |
 | 2026-12-08 | UPPSC | admit_card | 3. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RgI+LngGrC7E) |
 | 2026-12-08 | UPPSC | admit_card | 17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3) |
 | 2026-12-08 | UPPSC | admit_card | 1. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Coach (Handball)) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/9714E86B7E354B8BB119A6C0723EFDA7.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Biology) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BC6B93B6F2F44F4EB97BCCDA98142124.pdf) |
-| 2026-12-08 | MPPSC | update | tester Test test data test Test Test Tester Tester Test Tester New Revised Obtained Mark L | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/1796193300_dummy-pdf_2.pdf) |
 | 2026-12-08 | MPPSC | update | tester Test test data test Test Test Tester Tester Test Tester New Revised Obtained Mark L | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/marksheet/dummy-pdf_23.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Drawing) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/1BAF4BD53BE74A84AAB9324FBA0CBD2B.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Hindi) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/5FF22F1D4C4040D3B3B92A86D27F6B8A.pdf) |
@@ -42,10 +37,6 @@ _Updated 2026-12-09T09:23:43+00:00_
 | 2026-12-07 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120743.pdf) |
 | 2026-12-07 | BPSC | notification | Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Con | 2027-01-22 (AI) | 2 (AI) | — | — | [open](https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf) |
 | 2026-12-07 | CRPF | notification | 1 Important Notice: Change of Recruitment Center For Constable (Technical & Tradesmen And  | — | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_CHANGE_OF_RECRUITMENT_CENTRE_for_Constable_Tech_&_Tradesmen_and_Pioneer_Examination_2026-421.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?QFHwbPyQvtqVDzZuyoY09fiOxnQBJoZ1/xE/EKuG1vI=) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?AgwXOOKNwGh7O9F8cEA/REsttaNtr43pPDJr7Doq0/0=) |
-| 2026-12-07 | UKSSSC | other | Accessible Version : View (569 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120343779260.pdf) |
-| 2026-12-07 | India Post | other | Application Security Audit Report (PDF, opens in a new tab) | — | — | — | — | [open](https://www.indiapost.gov.in/documents/Indiapost%20Website%20Security%20Certificate.pdf) |
 | 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=) |
 | 2026-12-07 | RPSC | answer_key | 03/12/2026 Press Note regarding Online Objection on Model Answer Key for Protection Office | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/9DD41185-F82A-4B6A-AF83-AC84FA56470B.pdf) |
 | 2026-12-07 | RPSC | result | 04/12/2026 Result Preamble and Cutoff Marks (Main List) for Agriculture Dept. Exam - 2024  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/29F5AD4106A2422B86572C4ADF2123AB.pdf) |
