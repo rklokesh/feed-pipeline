@@ -1,5 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "This is an office memorandum regarding government holidays for the year 2027, not a job vacancy or recruitment notice.",
+    "summary_en": "This notice contains the list of holidays to be observed in Central Government offices during the year 2027.",
+    "summary_hi": "इस नोटिस में वर्ष 2027 के दौरान केंद्रीय सरकार के कार्यालयों में मनाए जाने वाले अवकाशों की सूची दी गई है।",
+    "title_en": "Central Government Holidays 2027",
+    "title_hi": "কেন্দ্র সরকার ছুটির তালিকা 2027",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "केन्द्रीय सरकार के कार्यालयों में 2027 के अंतर्गत रखी जाने वाली छुट्टियों के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112510.pdf"
 }
