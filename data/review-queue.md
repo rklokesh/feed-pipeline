@@ -1,24 +1,15 @@
-# Review queue — 42 pending
+# Review queue — 33 pending
 
-_Updated 2026-12-09T10:22:51+00:00_
+_Updated 2026-12-09T10:52:15+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | DSSSB | other | REJECTION NOTICE No. 395 for the post of Lab Technician (Group-III) (Cardiology etc.), Lab | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/395.pdf) |
+| 2026-12-09 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 09-12-2026 08-01-2027 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/374670922.pdf) |
 | 2026-12-09 | DSSSB | result | RESULT NOTICE No: 394 For Post code: 814/24, Lab Technician (Group-III) (Cardiology etc.), | — | 55 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_394.pdf) |
 | 2026-12-09 | CISF | notification | 04 Dec Announcement of tentative date to conduct Written Examination through Computer Base | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=PLQJSKyxE_4H3QwyxBfRFlrAGumgZ_IHj_NE6VYjFzL7vMeuLBkJE0le3eMGzIuCHZ8KFWwMeu9LOePfjHo84Ts8-QdPGAryNGN23V69cew) |
 | 2026-12-09 | ESIC | result | 2 ESIC Medical College and Hospital,Asansol RESULT OF WALK-IN INTERVIEWS FOR RECRUITMENT O | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEWS_FOR_RECRUITMENT_OF_PROFESSOR_ASSOCIATE_PROFESSOR_ASST_PROFESSOR_SENIOR_RESIDENT_AND_JUNIOR_RESIDENT_ON_CONTRACT_BASIS_1796788030.pdf) |
 | 2026-12-09 | ESIC | result | 1 ESIC MEDICAL COLLEGE AND HOSPITAL RAJAJI NAGAR BANGALORE DECLARATION OF RESULT FOR THE P | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_THE_POST_OF_PART_TIME_VISITING_LECTURERS_ON_HOURLY_BASIS_1796792051.pdf) |
-| 2026-12-08 | UPPSC | admit_card | 3. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RgI+LngGrC7E) |
 | 2026-12-08 | UPPSC | admit_card | 17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2 | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3) |
-| 2026-12-08 | UPPSC | admit_card | 1. NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (English) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/95BA0A19A3624112B9D2F1B0AA432542.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Economics) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0A10A31C50AB463A9078E662A9DE6A42.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Chemistry) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/CA586B36244C4255BCA8329738A7D50B.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Physics) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/C225AC4D760841CA9723C0DACA17ABBC.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (History) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/6E508EAC914D49ACB7BC3192346941D0.pdf) |
-| 2026-12-08 | RPSC | answer_key | 08/12/2026 Final Answer Key for Lecturer and Coach (School Edu. Dept.) - Comp. Exam-2025 ( | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/A5A2B641-46A4-4AFA-BFEA-9E1544CA86BA.pdf) |
-| 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Geography) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B5C8536F4FF047439D8BE475E9752DB0.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Rajasthani) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/50C61D5E679D484A8498032631C6F2E1.pdf) |
 | 2026-12-08 | RPSC | result | 08/12/2026 Main Merit List for School Lecturer (School Edu.) - 2025 (Sociology) | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/0C4F4C5E676542CE886FD53524B1A823.pdf) |
 | 2026-12-08 | MPPSC | update | New Revised Obtained Mark List - Surgery Specialist 2024, Dated 11/07/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/New_Revised_Obtained_Mark_List_Surgery_Specialist_2024_Dated_11_07_2026.pdf) |
