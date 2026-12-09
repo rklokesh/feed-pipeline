@@ -1,9 +1,10 @@
-# Review queue — 67 pending
+# Review queue — 68 pending
 
-_Updated 2026-12-09T07:15:17+00:00_
+_Updated 2026-12-09T07:53:10+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | RRB | notification | RRB CEN 05/2025: CEN 05-2025 ADV-1 Dated 09-12-2026 (1) | — | — | — | 24 | [open](https://rrb.indianrailways.gov.in/-/image/1796802360849CEN_05-2025_ADV-1_Dated_09-12-2026_(1).pdf/examsDocuments) |
 | 2026-12-09 | NTA | other | Re-opening of Correction Window for Category Correction for Eligible Candidates of Himacha | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf) |
 | 2026-12-09 | CISF | syllabus | 05 Nov Recruitment of Paramedical Staff in CISF: Syllabus for Written Examination: Reg 05  | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=dBPmU9bg-uKZDU0fmGv5tb6kx9j72RyPJnSRKZdbBjnMlLk8X0MTAoo1PQT3u6PJchFjYJWGlRU2reH8KZb_HMeOJBFUM-MHo9ys1E5U8Wk) |
 | 2026-12-09 | CISF | result | 08 Dec WITHHELD CASES CLEARED AFTER VERIFICATION FROM CFSL/CFPB/DISTRICT AUTHORITIES CT/GD | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=flkfLTkQBg5IYB_b_KjL11GGUoPfwN-ziwVndzYnR9Apvah2T5TXY4MZR7BSXK2UsNYRV_pkBv0k5HmMawHPiSprbSn_aGC5kHsRF9r3sq0) |

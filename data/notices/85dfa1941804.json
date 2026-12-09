@@ -1,0 +1,39 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "no-provider"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "led for ADV-1 will get an email and SMS to download their e-call letter from RRB Website. Block date for absentee candidate will be 04.01.2027. Failure to report for document verification tantamount to rejection",
+      "source": "rule",
+      "value": "2027-01-04"
+    },
+    "apply_or_official_url": {
+      "evidence": "and fill up the 2 mark of identifications on the portal of https://oirms-ir.gov.in/rrbdv. For DV, candidate should produce all the original documents along with 2 set of",
+      "source": "rule",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "fee_amounts": {
+      "evidence": "to four days. Candidates have to pay the prescribed medical fee of Rs.24/-. Accordingly, candidates have to come prepared for DV and medical examination. 4.0: The shortlisted candidates are advise to upload their documents, photo and signature and fill up the 2 mark of identifications on the portal of https://oirms-ir.gov.in/rrbdv. For DV",
+      "source": "rule",
+      "value": [
+        24
+      ]
+    }
+  },
+  "first_seen": "2026-12-09T07:50:12+00:00",
+  "id": "85dfa1941804",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 848540,
+    "pages": 2,
+    "sha256": "07d6f4431048f15f1def52a57432c3ab1e0aee40faf9ae7e1bd4f83c743180d6",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 05/2025: CEN 05-2025 ADV-1 Dated 09-12-2026 (1)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1796802360849CEN_05-2025_ADV-1_Dated_09-12-2026_(1).pdf/examsDocuments"
+}
