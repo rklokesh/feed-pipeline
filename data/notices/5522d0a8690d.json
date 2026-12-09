@@ -1,5 +1,20 @@
 {
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "low",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Assistant Director, Assistant Professor",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Dummy test notice",
+    "summary_en": "This is a test notification for MPPSC recruitment. No action is required.",
+    "summary_hi": "यह मध्य प्रदेश लोक सेवा आयोग भर्ती के लिए एक परीक्षण सूचना है।",
+    "title_en": "MPPSC Assistant Director and Assistant Professor Recruitment 2025",
+    "title_hi": "मध्य प्रदेश लोक सेवा आयोग सहायक निदेशक और सहायक प्रोफेसर भर्ती 2025",
+    "type": "Job",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-08T13:09:25+00:00",
   "id": "5522d0a8690d",
@@ -9,7 +24,7 @@
     "error": "HTTPError: 404 Client Error: Not Found for url: https://mppsc.mp.gov.in/uploads/advertisement/dummy-pdf_2.pdf"
   },
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Tester TYest Test Recruitment Advertisement for Assistant Director, Farmer Welfare and Agriculture Development Department (Field and Extension) 2025 (Advt. No. 35/2025), Dated 31/12/2025 Recruitment Advertisement for Assistant Professor (History) Exam 2025 (Higher Education Department - Government o",
   "url": "https://mppsc.mp.gov.in/uploads/advertisement/dummy-pdf_2.pdf"
 }

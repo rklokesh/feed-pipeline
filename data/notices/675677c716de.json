@@ -4,21 +4,21 @@
   "card": {
     "confidence": "medium",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-11-16",
     "list": true,
     "posts": "Upper Division Clerk",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
     "summary_en": "Ministry of Home Affairs invites applications for 4 Upper Division Clerk posts on a deputation basis. Eligible candidates may apply as per the official notification.",
     "summary_hi": "गृह मंत्रालय ने प्रतिनियुक्ति के आधार पर 4 अपर डिवीजन क्लर्क पदों के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक अधिसूचना के अनुसार आवेदन कर सकते हैं।",
-    "title_en": "MHA UDC Recruitment 2026 – Apply Online for 4 Deputation Posts",
+    "title_en": "MHA UDC Recruitment 2026 – Apply Offline for 4 Deputation Posts",
     "title_hi": "गृह मंत्रालय यूडीसी भर्ती 2026 – 4 प्रतिनियुक्ति पदों के लिए आवेदन",
     "type": "Job",
     "vacancies": 4
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
+    "age_max": 56,
     "age_min": null,
     "age_on": null,
     "domicile": null,
@@ -35,110 +35,167 @@
   "issue": 2637,
   "issue_tidy": true,
   "kind": "other",
-  "notice_date": "2026-12-07",
+  "notice_date": "2026-11-16",
   "org": "MHA",
   "page": {
     "after_en": [
-      "Scrutiny of applications and selection of suitable candidates for deputation."
+      "Document verification and issuance of deputation appointment order for selected candidates."
     ],
     "after_hi": [
-      "आवेदन पत्रों की जांच और प्रतिनियुक्ति के लिए उपयुक्त उम्मीदवारों का चयन।"
+      "चयनित उम्मीदवारों के लिए दस्तावेज सत्यापन और प्रतिनियुक्ति नियुक्ति आदेश जारी करना।"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Maximum age limit",
+        "label_hi": "अधिकतम आयु सीमा",
+        "value_en": "56 years as on the closing date",
+        "value_hi": "अंतिम तिथि के अनुसार 56 वर्ष"
+      }
+    ],
     "apply_start": null,
     "apply_url": null,
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria",
-      "Prepare documents",
-      "Submit through proper channel"
+      "Verify Central Government employee status and service length",
+      "Get application forwarded through proper channel",
+      "Ensure submission before 16 November 2026"
     ],
     "checklist_hi": [
-      "पात्रता मानदंड की जांच करें",
-      "दस्तावेज़ तैयार करें",
-      "उचित माध्यम से जमा करें"
+      "केंद्रीय सरकार के कर्मचारी की स्थिति और सेवा अवधि की पुष्टि करें",
+      "उचित माध्यम से आवेदन अग्रषित करवाएं",
+      "16 नवंबर 2026 से पहले जमा करना सुनिश्चित करें"
     ],
-    "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय",
-    "dates": [],
+    "conducted_by_en": "Ministry of Home Affairs (MHA) / Office of the Custodian of Enemy Property for India (CEPI)",
+    "conducted_by_hi": "गृह मंत्रालय / भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय",
+    "dates": [
+      {
+        "label_en": "Last date for submission of applications",
+        "label_hi": "आवेदन जमा करने की अंतिम तिथि",
+        "value_en": "16 Nov 2026 by 5:00 PM",
+        "value_hi": "16 नवम् 2026 शाम 5:00 बजे तक"
+      }
+    ],
     "documents_en": [
-      "Service records",
-      "Bioc-data / Application form",
-      "Vigilance clearance"
+      "Detailed bio-data in prescribed proforma",
+      "Attested copies of ACRs/APARs for the last 5 years",
+      "Vigilance Clearance Certificate",
+      "Integrity Certificate",
+      "Statement of major/minor penalties for the last 10 years",
+      "No Objection Certificate (NOC) / Cadre Clearance"
     ],
     "documents_hi": [
-      "सेवा रिकॉर्ड",
-      "बायो-डाटा / आवेदन पत्र",
-      "सतर्कता निकासी"
+      "निर्धारित प्रोफार्मा में विस्तृत बायोडाटा",
+      "पिछले 5 वर्षों के एसीआर/एपीएआर की सत्यापित प्रतियां",
+      "सतर्कता स्वच्छता प्रमाण पत्र",
+      "सत्यनिष्ठा प्रमाण पत्र",
+      "पिछले 10 वर्षों के लिए प्रमुख/मामूली दंड का विवरण",
+      "अनापत्ति प्रमाण पत्र (एनओसी) / कैडर क्लीयरेंस"
     ],
     "eligibility": [
       {
-        "label_en": "Mode of recruitment",
-        "label_hi": "भर्ती का तरीका",
-        "value_en": "Deputation basis",
-        "value_hi": "प्रतिनियुक्ति के आधार पर"
+        "label_en": "Department",
+        "label_hi": "विभाग",
+        "value_en": "Exclusively for officials currently working under the Central Government on a regular basis.",
+        "value_hi": "विशेष रूप से केंद्रीय सरकार के तहत नियमित आधार पर कार्यरत अधिकारियों के लिए।"
+      },
+      {
+        "label_en": "Service Criteria",
+        "label_hi": "सेवा मानदंड",
+        "value_en": "Holding analogous posts on a regular basis OR 8 years regular service as LDC (Level-02).",
+        "value_hi": "नियमित आधार पर समतुल्य पद धारक या एलडीसी (लेवल-02) के रूप में 8 वर्ष की नियमित सेवा।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "At least 2 years of working experience in handling Administration, Establishment, and Accounts matters.",
+        "value_hi": "प्रशासन, स्थापना और लेखा मामलों को संभालने में कम से कम 2 वर्ष का कार्य अनुभव।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a recruitment process by the Ministry of Home Affairs to fill Upper Division Clerk positions on a deputation basis in the Office of the Custodian of Enemy Property for India at specific branch offices.",
-        "a_hi": "यह भारत शत्रु संपत्ति संरक्षक कार्यालय में विशिष्ट शाखा कार्यालयों में प्रतिनियुक्ति के आधार पर अपर डिवीजन क्लर्क के पदों को भरने के लिए गृह मंत्रालय द्वारा एक भर्ती प्रक्रिया है।",
-        "q_en": "What is MHA UDC Deputation Recruitment?",
-        "q_hi": "गृह मंत्रालय यूडीसी प्रतिनियुक्ति भर्ती क्या है?"
+        "a_en": "It is a deputation recruitment opportunity offered by the Ministry of Home Affairs for eligible regular Central Government employees to work as Upper Division Clerk in the Office of the Custodian of Enemy Property for India.",
+        "a_hi": "यह भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय में अपर डिवीजन क्लर्क के रूप में काम करने के लिए पात्र नियमित केंद्रीय सरकारी कर्मचारियों हेतु गृह मंत्रालय द्वारा दी जाने वाली एक प्रतिनियुक्ति भर्ती अवसर है।",
+        "q_en": "What is MHA UDC Deputation?",
+        "q_hi": "गृह मंत्रालय यूडीसी प्रतिनियुक्ति क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Period of Deputation",
+        "label_hi": "प्रतिनियुक्ति की अवधि",
+        "value_en": "Ordinarily not exceeding 3 years",
+        "value_hi": "आमतौर पर 3 वर्ष से अधिक नहीं"
+      }
+    ],
     "faq": [
       {
-        "a_en": "There are a total of 4 vacancies available.",
-        "a_hi": "कुल 4 रिक्तियां उपलब्ध हैं।",
-        "q_en": "How many vacancies are available for MHA UDC Deputation?",
-        "q_hi": "गृह मंत्रालय यूडीसी प्रतिनियुक्ति के लिए कुल कितनी रिक्तियां उपलब्ध हैं?"
+        "a_en": "A total of 4 vacancies are available across Mumbai, Kolkata, and Lucknow branch offices.",
+        "a_hi": "मुंबई, कोलकाता और लखनऊ शाखा कार्यालयों में कुल 4 वैकेंसी उपलब्ध हैं।",
+        "q_en": "How many vacancies are available for MHA UDC recruitment?",
+        "q_hi": "गृह मंत्रालय यूडीसी भर्ती के लिए कुल कितनी वैकेंसी उपलब्ध हैं?"
       },
       {
-        "a_en": "The appointment is made on a deputation basis.",
-        "a_hi": "नियुक्ति प्रतिनियुक्ति के आधार पर की जाती है।",
-        "q_en": "What is the mode of appointment for MHA UDC posts?",
-        "q_hi": "गृह मंत्रालय यूडीसी पदों के लिए नियुक्ति का तरीका क्या है?"
+        "a_en": "The last date to submit applications through proper channel is 16 November 2026 by 5:00 PM.",
+        "a_hi": "उचित माध्यम से आवेदन जमा करने की अंतिम तिथि 16 नवंबर 2026 शाम 5:00 बजे तक है।",
+        "q_en": "What is the last date to apply for MHA UDC Deputation 2026?",
+        "q_hi": "गृह मंत्रालय यूडीसी प्रतिनियुक्ति 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The branch offices are located in Mumbai, Kolkata, and Lucknow.",
-        "a_hi": "शाखा कार्यालय मुंबई, कोलकाता और लखनऊ में स्थित हैं।",
-        "q_en": "Where are the branch offices located for these posts?",
-        "q_hi": "इन पदों के लिए शाखा कार्यालय कहां स्थित हैं?"
+        "a_en": "Regular Central Government employees holding analogous posts or LDC with 8 years regular service and 2 years experience in administration, establishment, and accounts are eligible.",
+        "a_hi": "समतुल्य पद धारक नियमित केंद्रीय सरकारी कर्मचारी या प्रशासन, स्थापना और लेखा में 2 वर्ष के अनुभव के साथ 8 वर्ष की नियमित सेवा वाले एलडीसी पात्र हैं।",
+        "q_en": "Who is eligible to apply for these UDC posts?",
+        "q_hi": "इन यूडीसी पदों के लिए आवेदन करने के कौन पात्र है?"
+      },
+      {
+        "a_en": "The maximum age limit is 56 years as on the closing date of receipt of applications.",
+        "a_hi": "आवेदन प्राप्त करने की अंतिम तिथि के अनुसार अधिकतम आयु सीमा 56 वर्ष है।",
+        "q_en": "What is the maximum age limit for MHA UDC deputation?",
+        "q_hi": "गृह मंत्रालय यूडीसी प्रतिनियुक्ति के लिए अधिकतम आयु सीमा क्या है?"
       }
     ],
     "fees": [],
-    "h1_en": "MHA UDC Recruitment 2026 – Apply Online for 4 Deputation Posts",
+    "h1_en": "MHA UDC Recruitment 2026 – Apply Offline for 4 Deputation Posts",
     "h1_hi": "गृह मंत्रालय यूडीसी भर्ती 2026 – 4 प्रतिनियुक्ति पदों के लिए आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Read the official notification carefully from the MHA website.",
-      "Check eligibility criteria for the deputation posts.",
-      "Forward the filled application through proper channel to the designated authority."
+      "Check eligibility criteria from the official notification.",
+      "Fill out the application proforma in the prescribed format.",
+      "Attach required documents including attested ACRs/APARs for the last 5 years, vigilance clearance, integrity certificate, and NOC.",
+      "Send a scanned copy via email to dclakra.edu@gov.in and pikram.munda@gov.in, and forward the physical copy through proper channel to The Deputy Secretary (Admin), Office of the Custodian of Enemy Property for India (CEPI), 1st Floor, East Wing, Annexe Building, Shivaji Stadium, Connaught Place, New Delhi - 110001."
     ],
     "how_hi": [
-      "गृह मंत्रालय की वेबसाइट से आधिकारिक अधिसूचना को ध्यान से पढ़ें।",
-      "प्रतिनियुक्ति पदों के लिए पात्रता मापदंडों की जांच करें।",
-      "भरे हुए आवेदन को उचित माध्यम से संबंधित प्राधिकारी को भेजें।"
+      "आधिकारिक अधिसूचना से पात्रता मानदंड की जाँच करें।",
+      "निर्धारित प्रारूप में आवेदन प्रपत्र भरें।",
+      "पिछले 5 वर्षों के सत्यापित एसीआर/एपीएआर, सतर्कता स्वच्छता प्रमाण पत्र, सत्यनिष्ठा प्रमाण पत्र और अनापत्ति प्रमाण पत्र सहित आवश्यक दस्तावेज संलग्न करें।",
+      "ईमेल के माध्यम से स्कैन की गई प्रति dclakra.edu@gov.in और pikram.munda@gov.in पर भेजें, तथा भौतिक प्रति उचित माध्यम से उप सचिव (प्रशासन), भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय (CEPI), प्रथम तल, पूर्वी विंग, एनेक्सी बिल्डिंग, शिवाजी स्टेडियम, कनॉट प्लेस, नई दिल्ली - 110001 पर भेजें।"
     ],
-    "intro_en": "The Ministry of Home Affairs (MHA) has released a notification for filling up 4 posts of Upper Division Clerk (UDC) on a deputation basis in the Office of the Custodian of Enemy Property for India (O/o CEPI) at Mumbai, Kolkata, and Lucknow Branch Offices. Eligible central government employees who meet the required criteria may submit their applications through the proper channel. Interested candidates should review the official notification for complete details regarding eligibility and application submission.",
-    "intro_hi": "गृह मंत्रालय (MHA) ने भारत शत्रु संपत्ति संरक्षक कार्यालय (O/o CEPI) की मुंबई, कोलकाता और लखनऊ शाखा कार्यालयों में प्रतिनियुक्ति के आधार पर अपर डिवीजन क्लर्क (UDC) के 4 पदों को भरने के लिए अधिसूचना जारी की है। आवश्यक मानदंडों को पूरा करने वाले पात्र केंद्रीय सरकारी कर्मचारी उचित माध्यम से अपने आवेदन जमा कर सकते हैं। इच्छुक उम्मीदवारों को पात्रता और आवेदन जमा करने से संबंधित पूरी जानकारी के लिए आधिकारिक अधिसूचना देखनी चाहिए।",
-    "last_date": null,
+    "intro_en": "The Ministry of Home Affairs has released an official notification for filling up four (04) posts of Upper Division Clerk (UDC) on a deputation basis in the Office of the Custodian of Enemy Property for India (O/o CEPI) at Mumbai, Kolkata, and Lucknow branch offices. Regular Central Government employees holding analogous posts or with 8 years of regular service as LDC and 2 years of experience in administration, establishment, and accounts are eligible. Applications through proper channel must reach on or before 16 November 2026.",
+    "intro_hi": "गृह मंत्रालय ने मुंबई, कोलकाता और लखनऊ शाखा कार्यालयों में भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय (CEPI) के तहत प्रतिनियुक्ति के आधार पर अपर डिवीजन क्लर्क (UDC) के चार (04) पदों को भरने के लिए आधिकारिक अधिसूचना जारी की है। नियमित केंद्रीय सरकारी कर्मचारी जो समतुल्य पद पर हैं या एलडीसी के रूप में 8 वर्ष की नियमित सेवा और प्रशासन, स्थापना तथा लेखा मामलों में 2 वर्ष का अनुभव रखते हैं, वे पात्र हैं। उचित माध्यम से आवेदन 16 नवंबर 2026 तक या उससे पहले पहुँच जाने चाहिए।",
+    "last_date": "2026-11-16",
     "mistakes_en": [
-      "Sending applications without proper channel approval."
+      "Sending advance copies without cadre clearance",
+      "Submitting incomplete or unsigned applications",
+      "Applications reaching after the closing date and time"
     ],
     "mistakes_hi": [
-      "उचित माध्यम की मंजूरी के बिना आवेदन भेजना।"
+      "कैडर क्लीयरेंस के बिना अग्रिम प्रतियां भेजना",
+      "अधूरे या बिना हस्ताक्षर के आवेदन जमा करना",
+      "अंतिम तिथि और समय के बाद प्राप्त होने वाले आवेदन"
     ],
     "not_en": [
-      "Candidates not meeting the deputation criteria."
+      "State Government employees",
+      "PSU employees",
+      "Autonomous Body employees",
+      "Private candidates"
     ],
     "not_hi": [
-      "प्रतिनियुक्ति मानदंडों को पूरा न करने वाले उम्मीदवार।"
+      "राज्य सरकार के कर्मचारी",
+      "सार्वजनिक क्षेत्र के उपक्रमों के कर्मचारी",
+      "स्वायत्त निकाय के कर्मचारी",
+      "निजी उम्मीदवार"
     ],
     "notice_date": null,
     "official_site": "https://www.mha.gov.in",
@@ -149,37 +206,52 @@
         "label_en": "Posts",
         "label_hi": "पद",
         "value_en": "Upper Division Clerk (UDC)",
-        "value_hi": "अपर डिवीजन क्लर्क"
+        "value_hi": "अपर डिवीजन क्लर्क (यूडीसी)"
       },
       {
-        "label_en": "Total vacancies",
-        "label_hi": "कुल रिक्तियां",
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल वैकेंसी",
         "value_en": "4",
         "value_hi": "4"
       },
       {
-        "label_en": "Basis of appointment",
-        "label_hi": "नियुक्ति का आधार",
-        "value_en": "Deputation",
-        "value_hi": "प्रतिनियुक्ति"
+        "label_en": "Last Date to Apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "16 Nov 2026 by 5:00 PM",
+        "value_hi": "16 नवम् 2026 शाम 5:00 बजे तक"
       },
       {
-        "label_en": "Work location",
-        "label_hi": "कार्य स्थान",
-        "value_en": "Mumbai, Kolkata, and Lucknow",
-        "value_hi": "मुंबई, कोलकाता और लखनऊ"
+        "label_en": "Age Limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Maximum 56 years",
+        "value_hi": "अधिकतम 56 वर्ष"
+      },
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level-4 (₹25,500 - ₹81,100 approx / Pre-revised PB-1 GP ₹2,400)",
+        "value_hi": "लेवल-4 (₹25,500 - ₹81,100)"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level-4 of 7th CPC Pay Matrix (Pre-revised PB-1 ₹5,200 - ₹20,200 with Grade Pay ₹2,400)",
+        "value_hi": "सातवें वेतन आयोग का वेतन मैट्रिक्स लेवल-4 (पूर्व-संशोधित पीबी-1 ₹5,200 - ₹20,200 ग्रेड पे ₹2,400)"
+      }
+    ],
     "selection_en": [
-      "Deputation through proper channel"
+      "Screening of applications received through proper channel",
+      "Deputation selection based on service records and ACRs/APARs"
     ],
     "selection_hi": [
-      "उचित माध्यम से प्रतिनियुक्ति"
+      "उचित माध्यम से प्राप्त आवेदनों की स्क्रूटनी",
+      "सेवा रिकॉर्ड और एसीआर/एपीएआर के आधार पर प्रतिनियुक्ति चयन"
     ],
     "share_card": {
       "headline_en": "Deputation Vacancy",
-      "headline_hi": "प्रतिनियुक्ति रिक्ति",
+      "headline_hi": "प्रतिनियुक्ति वैकेंसी",
       "kind": "job",
       "line_en": "Upper Division Clerk",
       "line_hi": "अपर डिवीजन क्लर्क",
@@ -187,23 +259,23 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Ministry of Home Affairs invites applications for 4 Upper Division Clerk posts on a deputation basis at Mumbai, Kolkata, and Lucknow. Eligible and willing officers can apply through the proper channel as per the official notification.",
-    "summary_hi": "गृह मंत्रालय ने मुंबई, कोलकाता और लखनऊ में प्रतिनियुक्ति के आधार पर 4 अपर डिवीजन क्लर्क पदों के लिए आवेदन आमंत्रित किए हैं। योग्य और इच्छुक अधिकारी आधिकारिक अधिसूचना के अनुसार उचित माध्यम से आवेदन कर सकते हैं।",
+    "summary_en": "Ministry of Home Affairs invites applications to fill 4 Upper Division Clerk posts on a deputation basis in the Office of the Custodian of Enemy Property for India. Eligible Central Government employees can apply through the proper channel by 16 November 2026.",
+    "summary_hi": "गृह मंत्रालय ने भारत के शत्रु सम्पत्ति अभिरक्षक कार्यालय में प्रतिनियुक्ति के आधार पर 4 अपर डिवीजन क्लर्क पदों को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य केंद्रीय सरकारी कर्मचारी 16 नवंबर 2026 तक उचित माध्यम से आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Deputation basis at Mumbai, Kolkata, and Lucknow Branch Offices",
-        "detail_hi": "मुंबई, कोलकाता और लखनऊ शाखा कार्यालयों में प्रतिनियुक्ति के आधार पर",
+        "detail_en": "Mumbai Branch Office: 1, Kolkata Branch Office: 2, Lucknow Branch Office: 1",
+        "detail_hi": "मुंबई शाखा कार्यालय: 1, कोलकाता शाखा कार्यालय: 2, लखनऊ शाखा कार्यालय: 1",
         "post_en": "Upper Division Clerk (UDC)",
-        "post_hi": "अपर डिवीजन क्लर्क",
+        "post_hi": "अपर डिवीजन क्लर्क (यूडीसी)",
         "total": "4"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible government employees seeking deputation opportunities as UDC."
+      "Central Government employees holding analogous posts or LDC with 8 years regular service"
     ],
     "who_hi": [
-      "यूडीसी के रूप में प्रतिनियुक्ति के अवसर चाहने वाले पात्र सरकारी कर्मचारी।"
+      "समतुल्य पदों पर कार्यरत केंद्रीय सरकारी कर्मचारी या 8 वर्ष की नियमित सेवा वाले एलडीसी"
     ]
   },
   "pdf": {
@@ -213,10 +285,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-07T14:41:09Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mha-udc-recruitment-2026-apply-online-for-4-deputation-posts",
   "source_id": "mha-vacancies",
   "status": "approved",
