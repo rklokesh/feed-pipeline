@@ -1,12 +1,29 @@
 {
+  "auto_published": true,
   "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "क्रीड़ा प्रशिक्षक",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "The BSSC Sports Trainer written exam scheduled for 15.12.2026 has been postponed due to unavoidable circumstances. A new exam date will be announced soon.",
+    "summary_hi": "बिहार कर्मचारी चयन आयोग द्वारा 15.12.2026 को होने वाली क्रीड़ा प्रशिक्षक की लिखित परीक्षा अपरिहार्य कारणों से स्थगित कर दी गई है। नई परीक्षा तिथि जल्द घोषित की जाएगी।",
+    "title_en": "BSSC Sports Trainer Advt 08/25 Exam Postponed",
+    "title_hi": "बिहार कर्मचारी चयन आयोग क्रीड़ा प्रशिक्षक विज्ञापन 08/25 परीक्षा स्थगित",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-08T12:43:05+00:00",
   "id": "3616eb7bb406",
+  "issue": 2765,
+  "issue_tidy": true,
   "kind": "other",
   "org": "BSSC",
   "pdf": {
@@ -15,8 +32,9 @@
     "sha256": "b97617c1849a223f70891de3e6780539c04a299e68622205a19e5a1f05c9ef6d",
     "text_kind": "ocr-legacy-font"
   },
+  "published_at": "2026-12-09T03:42:51Z",
   "source_id": "bssc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "08-12-2026 08/25 Important Notice regarding Adv. No.- 08/25, Post- Sports Trainer",
   "url": "https://bssc.bihar.gov.in/Advertisement/5407_08_25_exam_postpone.pdf"
 }
