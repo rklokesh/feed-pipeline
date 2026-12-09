@@ -1,5 +1,20 @@
 {
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Surgery Specialist",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Test data / dummy notice",
+    "summary_en": "MPPSC has released the revised obtained mark list for Surgery Specialist 2024.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने शल्य चिकित्सा विशेषज्ञ 2024 के लिए संशोधित प्राप्त अंक सूची जारी कर दी है।",
+    "title_en": "MPPSC Surgery Specialist 2024 Revised Obtained Mark List",
+    "title_hi": "मध्य प्रदेश लोक सेवा आयोग शल्य चिकित्सा विशेषज्ञ संशोधित प्राप्त अंक सूची",
+    "type": "Update",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-08T13:09:25+00:00",
   "id": "86be776ae2a1",
@@ -9,7 +24,7 @@
     "error": "HTTPError: 404 Client Error: Not Found for url: https://mppsc.mp.gov.in/uploads/marksheet/dummy-pdf_23.pdf"
   },
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "tester Test test data test Test Test Tester Tester Test Tester New Revised Obtained Mark List - Surgery Specialist 2024, Dated 11/07/2026 Recruitment Advertisement for Assistant Director, Farmer Welfare and Agriculture Development Department (Field and Extension) 2025 (Advt. No. 35/2025), Dated 31/1",
   "url": "https://mppsc.mp.gov.in/uploads/marksheet/dummy-pdf_23.pdf"
 }

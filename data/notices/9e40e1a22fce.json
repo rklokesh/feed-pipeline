@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Eligible Candidates",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Correction window notice for specific eligible candidates, not a new recruitment or major exam schedule",
+    "summary_en": "NTA has re-opened the correction window for category changes for eligible candidates of Himachal Pradesh. Candidates can make necessary corrections if required.",
+    "summary_hi": "एनटीए ने हिमाचल प्रदेश के पात्र उम्मीदवारों के लिए श्रेणी सुधार हेतु करेक्शन विंडो फिर से खोल दी है।",
+    "title_en": "NTA Himachal Pradesh Examination Category Correction Window",
+    "title_hi": "एनटीए हिमाचल प्रदेश परीक्षा श्रेणी सुधार विंडो",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261209113544.pdf"
 }
