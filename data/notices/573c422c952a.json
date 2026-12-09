@@ -1,0 +1,50 @@
+{
+  "board_url": "https://cisfrectt.cisf.gov.in/",
+  "extraction": {
+    "ai": "no-provider"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": ") Age 1. ASI (Pharmacist) 2. ASI (X-Ray Technician) Between 18 to 28 Years 3. ASI (Lab Technician) 2 5.1.1 The crucial cut-off date for determining age li",
+      "source": "rule",
+      "value": {
+        "max": 28,
+        "min": 18
+      }
+    },
+    "apply_last": {
+      "evidence": "CISF – 2026 Start date of online applications : 08/06/2026 Closing date : 07/07/2026 (upto 2359 Hrs) Online Applications are invited from eligible Male and Female Indian citizens for filling up the temporary post",
+      "source": "rule",
+      "value": "2026-07-07"
+    },
+    "apply_or_official_url": {
+      "evidence": "dmit Cards will be provided at the CISF Recruitment website https://cisfrectt.cisf.gov.in. Candidates are advised to regularly visit the website for the updates on examin",
+      "source": "rule",
+      "value": "https://cisfrectt.cisf.gov.in"
+    },
+    "apply_start": {
+      "evidence": "RCE NOTICE RECRUITMENT OF PARA MEDICAL STAFF IN CISF – 2026 Start date of online applications : 08/06/2026 Closing date : 07/07/2026 (upto 2359 Hrs) Online Applications are invited from eligible Male and Female Indian citizens for f",
+      "source": "rule",
+      "value": "2026-06-08"
+    },
+    "total_vacancies": {
+      "evidence": "onality/ Citizenship: Candidate must be a citizen of India. 3 Vacancies: Name of Posts UR EWS OBC SC ST Total ESM ASI (Pharmacist) 10 01 04 02 01 18 02",
+      "source": "rule",
+      "value": 3
+    }
+  },
+  "first_seen": "2026-12-09T06:41:04+00:00",
+  "id": "573c422c952a",
+  "kind": "notification",
+  "org": "CISF",
+  "pdf": {
+    "bytes": 430459,
+    "pages": 24,
+    "sha256": "f8d2b73eacd6d56bf975495060e525be4a6010a19b7de72e41e0076535c0f1cd",
+    "text_kind": "text"
+  },
+  "source_id": "cisf-recruitment",
+  "status": "pending_review",
+  "title": "08 Jun Notification for recruitment of Paramedical Staff in CISF - 2026 (English) 08 Jun 2026 PDF",
+  "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=VeGc-v1aHSHTrUivFjV_4HE5dw1JZiQJYTx11pCzB5y-MV2sShuPJMRXqwVlfOwRfQWCQC1gaV1qTeS81_smtAVHj5_b_Hv7UW063iM1FoY"
+}
