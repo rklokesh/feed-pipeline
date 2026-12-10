@@ -27,12 +27,13 @@ SITE = os.environ.get("SITE_URL", "https://sarkarichart.com")
 API = "https://gate.whapi.cloud"
 STATE = ROOT / "data/whatsapp.json"
 REPORT = ROOT / "reports/whatsapp.txt"
-PER_RUN, PER_DAY, FRESH_H = 5, 15, 48
+PER_RUN, PER_DAY, FRESH_H = 3, 10, 48   # free Sandbox plan: 1,000 API requests a month, so few posts and no extra checks
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 TYPE_HI = {"Job": "नौकरी", "Result": "रिज़ल्ट", "Admit card": "एडमिट कार्ड", "Answer key": "आंसर की", "Update": "अपडेट", "Admission": "प्रवेश"}
 EMOJI = {"Job": "🆕", "Result": "📊", "Admit card": "🎫", "Answer key": "🔑", "Update": "📢", "Admission": "🎓"}
 H = {"Authorization": f"Bearer {TOKEN}", "Accept": "application/json", "Content-Type": "application/json"}
 log: list[str] = []
+LAST = {"code": 0}
 
 
 def call(method, path, **kw):
@@ -81,9 +82,10 @@ def post(chan, n):
     text, _ = caption(n)
     img = f"{SITE}/notice/{n['slug']}/og.png"
     code, j = call("POST", "/messages/image", json={"to": chan, "media": img, "caption": text})
-    if code >= 300 or not (j.get("sent") or j.get("message")):
+    if code not in (401, 402, 403, 404) and (code >= 300 or not (j.get("sent") or j.get("message"))):
         code, j = call("POST", "/messages/text", json={"to": chan, "body": text})
     ok = code < 300 and bool(j.get("sent") or j.get("message"))
+    LAST["code"] = code
     log.append(f"{n['id']} -> {code} {'ok' if ok else 'failed: ' + str(j.get('error') or '')[:120]}")   # never log full replies: they hold the phone number
     return ok
 
@@ -102,16 +104,6 @@ def main():
         names = [(n.get("name") or (n.get("metadata") or {}).get("name") or "?") for n in items]
         log.append(f"channels -> {code2} {names}"[:300])
         return finish(state)
-    if "--test" not in sys.argv:   # is the WhatsApp number still linked? if not, say so once and stop (no slow retries)
-        try:
-            code, j = call("GET", "/health")
-            st = ((j.get("status") or {}) if isinstance(j, dict) else {})
-            txt = str(st.get("text") or st.get("code") or "").upper()
-        except requests.RequestException as e:
-            code, txt = 0, type(e).__name__
-        if code != 200 or not any(k in txt for k in ("AUTH", "CONNECTED", "ONLINE")) or "DISCONNECT" in txt:
-            log.append(f"NOT CONNECTED: Whapi health -> {code} {txt}. Re-link WhatsApp in the Whapi dashboard (scan the QR code) and update the WHAPI_TOKEN secret if it changed.")
-            return finish(state)
     chan = find_channel(state)
     if not chan:
         return finish(state)
@@ -125,6 +117,7 @@ def main():
         fresh = [n for n in jobs if n["id"] not in set(state.get("posted", []))]
         if fresh:   # never repeat something the channel already has
             if post(chan, fresh[0]):
+                state.pop("down_until", None)
                 state["posted"] = sorted(set(state.get("posted", [])) | {fresh[0]["id"]})
         else:       # everything is already posted: send a short check message instead of a repeat
             code, j = call("POST", "/messages/text", json={"to": chan, "body":
@@ -141,6 +134,9 @@ def main():
     today = now.astimezone(IST).date().isoformat()
     if state.get("day") != today:
         state["day"], state["today"] = today, 0
+    if state.get("down_until", "") > now.isoformat():   # channel stopped: wait instead of spending the monthly request allowance
+        log.append(f"waiting: Whapi channel was not connected, next try after {state['down_until'][:16]}Z")
+        return finish(state)
     new = sorted([n for n in live if n["id"] not in done], key=lambda n: n.get("published_at") or "")
     sent = 0
     for n in new:
@@ -154,10 +150,14 @@ def main():
         if sent >= PER_RUN or state["today"] >= PER_DAY:
             break
         if post(chan, n):
+            state.pop("down_until", None)
             done.add(n["id"]); sent += 1; state["today"] += 1
             state["posted"] = sorted(done)
             STATE.write_text(json.dumps(state, indent=1))   # saved after every post: a stopped run can never repeat it
         else:
+            if LAST["code"] in (401, 402, 403, 404):
+                state["down_until"] = (now + dt.timedelta(hours=6)).isoformat()
+                log.append(f"NOT CONNECTED: Whapi answered {LAST['code']}. The Whapi channel has stopped (plan ended or WhatsApp unlinked): open panel.whapi.cloud, reconnect, and update the WHAPI_TOKEN secret if the token changed.")
             break   # one failure: stop, try again next run instead of waiting on every notice
         time.sleep(8)
     state["posted"] = sorted(done)
