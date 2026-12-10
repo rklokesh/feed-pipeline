@@ -1,22 +1,249 @@
 {
+  "auto_published": true,
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-12-21",
+    "last_date": null,
+    "list": true,
+    "posts": "पशुधन प्रसार अधिकारी",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "UPSSSC has announced the main exam fee details for the Livestock Extension Officer recruitment. Shortlisted candidates must pay the required online fee to download their admit cards.",
+    "summary_hi": "यूपीएसएसएससी ने पशुधन प्रसार अधिकारी भर्ती के लिए मुख्य परीक्षा शुल्क विवरण की घोषणा कर दी है। शॉर्टलिस्ट किए गए उम्मीदवारों को अपना प्रवेश पत्र डाउनलोड करने के लिए आवश्यक ऑनलाइन शुल्क का भुगतान करना होगा।",
+    "title_en": "UPSSSC Livestock Extension Officer Main Exam Fee 2026",
+    "title_hi": "यूपीएसएसएससी पशुधन प्रसार अधिकारी मुख्य परीक्षा शुल्क 2026",
+    "type": "Update",
+    "vacancies": 1251
+  },
+  "editor_notes": [],
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-07T07:38:39+00:00",
   "id": "ac8a24953e83",
+  "issue": 2842,
+  "issue_tidy": true,
   "kind": "other",
+  "notice_date": "2026-12-01",
   "org": "UPSSSC",
+  "page": {
+    "after_en": [
+      "Release of Admit Card",
+      "Appearance in Main Examination"
+    ],
+    "after_hi": [
+      "प्रवेश पत्र जारी होना",
+      "मुख्य परीक्षा में सम्मिलित होना"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": "https://upsssc.gov.in/AllNotifications.aspx",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Ensure you are shortlisted for the main exam.",
+      "Pay the correct category-wise fee online before downloading the admit card."
+    ],
+    "checklist_hi": [
+      "सुनिश्चित करें कि आप मुख्य परीक्षा के लिए शॉर्टलिस्ट किए गए हैं।",
+      "प्रवेश पत्र डाउनलोड करने से पहले अपनी श्रेणी के अनुसार सही शुल्क का ऑनलाइन भुगतान करें।"
+    ],
+    "conducted_by_en": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+    "conducted_by_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (यूपीएसएसएससी)",
+    "dates": [
+      {
+        "label_en": "Main Exam Date",
+        "label_hi": "मुख्य परीक्षा तिथि",
+        "value_en": "21 Dec 2026",
+        "value_hi": "21 दिसंबर 2026"
+      }
+    ],
+    "documents_en": [
+      "Fee payment receipt",
+      "Admit card (when released)"
+    ],
+    "documents_hi": [
+      "शुल्क भुगतान रसीद",
+      "प्रवेश पत्र (जारी होने पर)"
+    ],
+    "eligibility": [],
+    "exam_date": "2026-12-21",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is the mandatory online fee that shortlisted candidates must pay to appear in the main examination and download their admit cards.",
+        "a_hi": "यह वह अनिवार्य ऑनलाइन शुल्क है जिसका भुगतान शॉर्टलिस्ट किए गए अभ्यर्थियों को मुख्य परीक्षा में शामिल होने और अपना प्रवेश पत्र डाउनलोड करने के लिए करना होगा।",
+        "q_en": "What is UPSSSC Livestock Extension Officer Main Exam Fee?",
+        "q_hi": "यूपीएसएसएससी पशुधन प्रसार अधिकारी मुख्य परीक्षा शुल्क क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Exam Time",
+        "label_hi": "परीक्षा समय",
+        "value_en": "10:00 AM to 12:00 Noon",
+        "value_hi": "पूर्वाह्न 10:00 बजे से 12:00 बजे तक"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The online fee for General and OBC candidates is ₹200.",
+        "a_hi": "सामान्य और अन्य पिछड़ा वर्ग के अभ्यर्थियों के लिए ऑनलाइन शुल्क 200 रुपये है।",
+        "q_en": "What is the fee for General and OBC candidates?",
+        "q_hi": "सामान्य और अन्य पिछड़ा वर्ग के अभ्यर्थियों के लिए शुल्क कितना है?"
+      },
+      {
+        "a_en": "The online fee for SC and ST candidates is ₹80.",
+        "a_hi": "अनुसूचित जाति और अनुसूचित जनजाति के अभ्यर्थियों के लिए ऑनलाइन शुल्क 80 रुपये है।",
+        "q_en": "What is the fee for SC and ST candidates?",
+        "q_hi": "अनुसूचित जाति और अनुसूचित जनजाति के अभ्यर्थियों के लिए शुल्क कितना है?"
+      },
+      {
+        "a_en": "No fee is required to be paid by Divyang (PWD) candidates.",
+        "a_hi": "दिव्यांग अभ्यर्थियों के लिए कोई शुल्क देय नहीं है।",
+        "q_en": "Is there any fee for Divyang candidates?"
+      },
+      {
+        "a_en": "The main exam is scheduled for 21 December 2026 from 10:00 AM to 12:00 Noon.",
+        "a_hi": "मुख्य परीक्षा 21 दिसंबर 2026 को पूर्वाह्न 10:00 बजे से 12:00 बजे तक आयोजित की जाएगी।",
+        "q_en": "When is the UPSSSC Livestock Extension Officer Main Exam scheduled?",
+        "q_hi": "यूपीएसएसएससी पशुधन प्रसार अधिकारी मुख्य परीक्षा कब आयोजित होगी?"
+      },
+      {
+        "a_en": "You can pay the fee by visiting the official website homepage and selecting the 'Main Examination Fee Deposition' option.",
+        "a_hi": "आप आधिकारिक वेबसाइट के होमपेज पर जाकर 'Main Examination Fee Deposition' विकल्प के माध्यम से शुल्क जमा कर सकते हैं।",
+        "q_en": "How can I pay the main examination fee?",
+        "q_hi": "मैं मुख्य परीक्षा शुल्क का भुगतान कैसे कर सकता हूँ?"
+      },
+      {
+        "a_en": "No, candidates can download their admit cards only after depositing the prescribed main examination fee.",
+        "a_hi": "नहीं, अभ्यर्थी निर्धारित मुख्य परीक्षा शुल्क जमा करने के उपरान्त ही अपना प्रवेश पत्र डाउनलोड कर सकेंगे।",
+        "q_en": "Will I get my admit card without paying the fee?",
+        "q_hi": "क्या बिना शुल्क भुगतान किए मुझे प्रवेश पत्र मिल जाएगा?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹200",
+        "cat_en": "Unreserved / OBC",
+        "cat_hi": "अनारक्षित / अन्य पिछड़ा वर्ग"
+      },
+      {
+        "amount": "₹80",
+        "cat_en": "SC / ST",
+        "cat_hi": "अनुसूचित जाति / अनुसूचित जनजाति"
+      },
+      {
+        "amount": "₹0",
+        "cat_en": "Divyang (PWD)",
+        "cat_hi": "दिव्यांग"
+      }
+    ],
+    "h1_en": "UPSSSC Livestock Extension Officer Main Exam Fee 2026",
+    "h1_hi": "यूपीएसएसएससी पशुधन प्रसार अधिकारी मुख्य परीक्षा शुल्क 2026",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website of UPSSSC.",
+      "Click on the 'Main Examination Fee Deposition' link on the homepage.",
+      "Enter the required details to log in.",
+      "Pay the prescribed online fee based on your category.",
+      "Keep the fee receipt safe for future reference."
+    ],
+    "how_hi": [
+      "यूपीएसएसएससी की आधिकारिक वेबसाइट पर जाएं।",
+      "होमपेज पर उपलब्ध 'Main Examination Fee Deposition' विकल्प पर क्लिक करें।",
+      "वांछित प्रविष्टियां दर्ज करें।",
+      "अपनी श्रेणी के अनुसार निर्धारित ऑनलाइन शुल्क का भुगतान करें।",
+      "शुल्क रसीद को सुरक्षित रखें।"
+    ],
+    "intro_en": "The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC) has released the notification regarding the main examination fee for the Livestock Extension Officer recruitment under Advertisement No. 17-Exam/2026. A total of 1,251 vacancies are to be filled in the Animal Husbandry Department. Shortlisted candidates for the main examination must pay the prescribed online fee to be eligible to download their admit cards. The main examination is scheduled to be held on 21 December 2026.",
+    "intro_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (यूपीएसएसएससी) ने विज्ञापन संख्या-17-परीक्षा/2026 के अंतर्गत पशुधन प्रसार अधिकारी भर्ती की मुख्य परीक्षा के शुल्क के संबंध में आवश्यक सूचना जारी की है। पशुपालन निदेशालय के नियंत्रणाधीन कुल 1251 पदों पर चयन किया जाना है। मुख्य परीक्षा के लिए शॉर्टलिस्ट किए गए अभ्यर्थियों को अपना प्रवेश पत्र डाउनलोड करने के लिए निर्धारित ऑनलाइन शुल्क का भुगतान करना अनिवार्य है। मुख्य परीक्षा 21 दिसंबर 2026 को आयोजित की जाएगी।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to deposit the main exam fee will result in the inability to download the admit card."
+    ],
+    "mistakes_hi": [
+      "मुख्य परीक्षा शुल्क जमा न करने पर अभ्यर्थी अपना प्रवेश पत्र डाउनलोड नहीं कर सकेंगे।"
+    ],
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-01",
+    "official_site": "https://upsssc.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "1,251",
+        "value_hi": "1251"
+      },
+      {
+        "label_en": "Exam Date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "21 Dec 2026",
+        "value_hi": "21 दिसम्‍बर 2026"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "17-Exam/2026",
+        "value_hi": "17-परीक्षा/2026"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Main Examination",
+      "Fee Deposition"
+    ],
+    "selection_hi": [
+      "मुख्य परीक्षा",
+      "शुल्क भुगतान"
+    ],
+    "share_card": {
+      "headline_en": "Main Exam Fee 2026",
+      "headline_hi": "मुख्य परीक्षा शुल्क 2026",
+      "kind": "job",
+      "line_en": "Livestock Ext Officer",
+      "line_hi": "पशुधन प्रसार अधिकारी",
+      "posts": 1251
+    },
+    "status_en": "Main exam fee details released",
+    "status_hi": "मुख्य परीक्षा शुल्क विवरण जारी",
+    "summary_en": "UPSSSC has announced the main exam fee details for the Livestock Extension Officer recruitment. Shortlisted candidates must pay the required online fee to download their admit cards.",
+    "summary_hi": "यूपीएसएसएससी ने पशुधन प्रसार अधिकारी भर्ती के लिए मुख्य परीक्षा शुल्क विवरण की घोषणा कर दी है। शॉर्टलिस्ट किए गए उम्मीदवारों को अपना प्रवेश पत्र डाउनलोड करने के लिए आवश्यक ऑनलाइन शुल्क का भुगतान करना होगा।",
+    "vacancies": [
+      {
+        "detail_en": "Animal Husbandry Department",
+        "detail_hi": "पशुपालन निदेशालय",
+        "post_en": "Livestock Extension Officer",
+        "post_hi": "पशुधन प्रसार अधिकारी",
+        "total": "1251"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates shortlisted for the UPSSSC Livestock Extension Officer Main Examination."
+    ],
+    "who_hi": [
+      "यूपीएसएसएससी पशुधन प्रसार अधिकारी मुख्य परीक्षा के लिए शॉर्टलिस्ट किए गए अभ्यर्थी।"
+    ]
+  },
   "pdf": {
     "bytes": 231720,
     "pages": 1,
     "sha256": "1586443e056f11cbcdfba6a0759e22607d0919295ed6e7493618ce491f4d8ffa",
     "text_kind": "ocr-legacy-font"
   },
+  "published_at": "2026-12-10T05:30:33Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "upsssc-livestock-extension-officer-main-exam-fee-2026",
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8="
 }
