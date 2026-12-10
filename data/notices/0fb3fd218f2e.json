@@ -1,0 +1,85 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "026 F. No. : A-12016/3/2025-ADMN Date - 09 -12-2026 Rolling Advertisement No. 10 of 2026 Walk-in-interview for Recruitment of Teaching Faculty and Senior Residents on c",
+      "source": "rule",
+      "value": "10 of 2026"
+    },
+    "age_limit": {
+      "evidence": "1. Age Limit as on 19/12/2026 : Not Exceeding 69 Years (except Senior Resident)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-12-19",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": "latest by 01.00 PM of 19/12/2026.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-19"
+    },
+    "apply_start": {
+      "evidence": "Publication of vacancy details on the Institute website | 1st to 7th of every month",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-01"
+    },
+    "apply_url": {
+      "evidence": "official website: www.esic.gov.in/recruitments",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in/recruitments"
+    },
+    "exam_date": {
+      "evidence": "Date of interview: 22/12/2026 (9:00 AM onwards)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-22"
+    },
+    "fee_last": {
+      "evidence": "on or before the date of Interview i.e. 21/12/2026.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-21"
+    },
+    "post_names": {
+      "evidence": "Walk-in-interview for Recruitment of Teaching Faculty and Senior Residents",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Teaching Faculty",
+        "Senior Residents",
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor"
+      ]
+    },
+    "qualification": {
+      "evidence": "All Candidates must have up-dated Medical Registration (NMC/ State Medical Council) with all post MBBS/ MD/ MS Qualification(s))",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "post MBBS/ MD/ MS Qualification(s)"
+    }
+  },
+  "first_seen": "2026-12-10T05:00:25+00:00",
+  "id": "0fb3fd218f2e",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 415247,
+    "pages": 10,
+    "sha256": "a431cb38f060aeec981b80f0e8415ce291c284e775bf7bb674cc0c6c1ca6be0e",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College & Hospital, Nanda Nagar, Indore Walk-in-interview for Recruitment of Teaching Faculty and Senior Residents on contract basis at ESIC Medical College & Hospital, Indore (M.P.)- PDF size:(405.51 KB) . 2026-12-10 Interview (2026-12-22) 12835/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf"
+}

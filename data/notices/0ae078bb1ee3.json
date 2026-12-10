@@ -1,0 +1,41 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "s of Part-I and Part-II of the Clerkship Examination, 2023 (Advt. No. 13/2023) conducted by the Commission, arranged in descending order of merit is hereby published for information of t",
+      "source": "rule",
+      "value": "13/2023) conducted by the Commission"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Clerk"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 59147
+    }
+  },
+  "first_seen": "2026-12-10T05:00:25+00:00",
+  "id": "0ae078bb1ee3",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 5744153,
+    "pages": 1209,
+    "sha256": "f971b9cf19ee94da694ac87c688914cdf773c5f9def357e1db3ce5fd2118148f",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT IN CONNECTION WITH CLERKSHIP EXAMINATION (P",
+  "url": "https://psc.wb.gov.in/Download?param1=CLERKSHIP_2023_RESULT_PART-II.pdf&param2=advertisement"
+}
