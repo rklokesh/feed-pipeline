@@ -1,5 +1,27 @@
 {
+  "auto_published": true,
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Clerk",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "West Bengal Public Service Commission has released the provisional merit list of 59,147 candidates qualified in Part-I and Part-II of the Clerkship Examination 2023.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने क्लर्कशिप परीक्षा 2023 के भाग-1 और भाग-2 में सफल 59,147 उम्मीदवारों की अनंतिम मेरिट सूची जारी कर दी है।",
+    "title_en": "WBPSC Clerkship Part I and II Result 2026 – Merit List Out",
+    "title_hi": "पप्रिषद क्लर्कशिप परीक्षा परिणाम 2026 – मेरिट लिस्ट जारी",
+    "type": "Result",
+    "vacancies": 59147
+  },
+  "editor_notes": [],
+  "exam": {
+    "key": "wbpsc-clerkship-examination-2026",
+    "name_en": "WBPSC Clerkship Examination 2026",
+    "name_hi": "डब्ल्यूबीपीएससी क्लर्कशिप परीक्षा 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -26,16 +48,204 @@
   },
   "first_seen": "2026-12-10T05:00:25+00:00",
   "id": "0ae078bb1ee3",
+  "issue": 2829,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-09",
   "org": "WBPSC",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will be called for the Computer Typing Test."
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को कंप्यूटर टाइपिंग टेस्ट के लिए बुलाया जाएगा।"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your roll number in the official PDF",
+      "Note your category and rank order"
+    ],
+    "checklist_hi": [
+      "आधिकारिक पीडीएफ में अपना रोल नंबर जांचें",
+      "अपनी श्रेणी और रैंक क्रम नोट करें"
+    ],
+    "conducted_by_en": "Public Service Commission, West Bengal (WBPSC)",
+    "conducted_by_hi": "लोक सेवा आयोग, पश्चिम बंगाल",
+    "dates": [
+      {
+        "label_en": "Result Notice Date",
+        "label_hi": "परिणाम नोटिस तिथि",
+        "value_en": "09 Dec 2026",
+        "value_hi": "09 दिसं 2026"
+      }
+    ],
+    "documents_en": [
+      "WBPSC Clerkship Admit Card",
+      "Valid photo ID proof"
+    ],
+    "documents_hi": [
+      "पश्चिम बंगाल लोक सेवा आयोग क्लर्कशिप एडमिट कार्ड",
+      "वैध फोटो पहचान पत्र"
+    ],
+    "eligibility": [],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a competitive examination conducted by the Public Service Commission, West Bengal, for recruitment to clerk positions in various state government departments.",
+        "a_hi": "यह विभिन्न राज्य सरकार के विभागों में क्लर्क के पदों पर भर्ती के लिए पश्चिम बंगाल लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
+        "q_en": "What is the WBPSC Clerkship Examination?",
+        "q_hi": "पश्चिम बंगाल लोक सेवा आयोग क्लर्कशिप परीक्षा क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Qualifying marks (UR / EWS)",
+        "label_hi": "अर्हक अंक (अनारक्षित / ईडब्ल्यूएस)",
+        "value_en": "40%",
+        "value_hi": "40%"
+      },
+      {
+        "label_en": "Qualifying marks (OBC)",
+        "label_hi": "अर्हक अंक (अन्य पिछड़ा वर्ग)",
+        "value_en": "38%",
+        "value_hi": "38%"
+      },
+      {
+        "label_en": "Qualifying marks (SC)",
+        "label_hi": "अर्हक अंक (अनुसूचित जाति)",
+        "value_en": "35%",
+        "value_hi": "35%"
+      },
+      {
+        "label_en": "Qualifying marks (ST / PwBD / Ex-Servicemen)",
+        "label_hi": "अर्हक अंक (अनुसूचित जनजाति / दिव्यांग / भूतपूर्व सैनिक)",
+        "value_en": "30%",
+        "value_hi": "30%"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "A total of 59,147 candidates have provisionally qualified.",
+        "a_hi": "कुल 59,147 उम्मीदवार अनंतिम रूप से सफल हुए हैं।",
+        "q_en": "How many candidates have qualified in the WBPSC Clerkship Part-I and Part-II exam?",
+        "q_hi": "पश्चिम बंगाल लोक सेवा आयोग क्लर्कशिप परीक्षा में कुल कितने उम्मीदवार सफल हुए हैं?"
+      },
+      {
+        "a_en": "The advertisement number is Advt. No. 13/2023.",
+        "a_hi": "विज्ञापन संख्या 13/2023 है।",
+        "q_en": "What is the advertisement number for WBPSC Clerkship Examination 2023?",
+        "q_hi": "पश्चिम बंगाल लोक सेवा आयोग क्लर्कशिप परीक्षा 2023 का विज्ञापन नंबर क्या है?"
+      },
+      {
+        "a_en": "The qualifying marks for UR category is 40% aggregate.",
+        "a_hi": "अनारक्षित श्रेणी के लिए कुल अंक 40% हैं।",
+        "q_en": "What are the qualifying marks for UR category?",
+        "q_hi": "अनारक्षित श्रेणी के लिए अर्हक अंक क्या हैं?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "WBPSC Clerkship Part I and II Result 2026 – Merit List Out",
+    "h1_hi": "पप्रिषद क्लर्कशिप परीक्षा परिणाम 2026 – मेरिट लिस्ट जारी",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website of WBPSC",
+      "Click on the Clerkship Examination 2023 result link",
+      "Check your roll number and name in the PDF merit list"
+    ],
+    "how_hi": [
+      "पश्चिम बंगाल लोक सेवा आयोग की आधिकारिक वेबसाइट पर जाएं",
+      "क्लर्कशिप परीक्षा 2023 परिणाम लिंक पर क्लिक करें",
+      "पीडीएफ मेरिट सूची में अपना रोल नंबर और नाम देखें"
+    ],
+    "intro_en": "The Public Service Commission, West Bengal (WBPSC) has published the provisional common merit list for the Clerkship Examination, 2023 (Advt. No. 13/2023). A total of 59,147 candidates have provisionally qualified based on the results of Part-I and Part-II taken together. Shortlisting of candidates for the Computer Typing Test will be made in order of merit subject to the availability of vacancies.",
+    "intro_hi": "लोक सेवा आयोग, पश्चिम बंगाल (WBPSC) ने क्लर्कशिप परीक्षा, 2023 (विज्ञापन संख्या 13/2023) के लिए अनंतिम सामान्य मेरिट सूची जारी कर दी है। भाग-1 और भाग-2 के परिणामों के आधार पर कुल 59,147 उम्मीदवार अन रूप से सफल घोषित किए गए हैं। कंप्यूटर टाइपिंग टेस्ट के लिए उम्मीदवारों की शॉर्टलिस्टिंग रिक्तियों की उपलब्धता के अधीन योग्यता क्रम में की जाएगी।",
+    "last_date": null,
+    "mistakes_en": [],
+    "mistakes_hi": [],
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-09",
+    "official_site": "https://psc.wb.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Clerk",
+        "value_hi": "क्लर्क"
+      },
+      {
+        "label_en": "Total candidates qualified",
+        "label_hi": "कुल सफल उम्मीदवार",
+        "value_en": "59,147",
+        "value_hi": "59,147"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "13/2023",
+        "value_hi": "13/2023"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Part-I Written Examination",
+      "Part-II Written Examination",
+      "Computer Typing Test"
+    ],
+    "selection_hi": [
+      "भाग-I लिखित परीक्षा",
+      "भाग-II लिखित परीक्षा",
+      "कंप्यूटर टाइपिंग टेस्ट"
+    ],
+    "share_card": {
+      "headline_en": "Merit List Out",
+      "headline_hi": "मेरिट लिस्ट जारी",
+      "kind": "result",
+      "line_en": "Clerkship Exam 2023",
+      "line_hi": "क्लर्कशिप परीक्षा 2023",
+      "posts": 59147
+    },
+    "status_en": "Provisional common merit list declared",
+    "status_hi": "अनंतिम सामान्य मेरिट सूची घोषित",
+    "summary_en": "West Bengal Public Service Commission has released the provisional merit list of 59,147 candidates qualified in Part-I and Part-II of the Clerkship Examination 2023. Candidates can check their roll numbers and names in the merit list.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने क्लर्कशिप परीक्षा 2023 के भाग-1 और भाग-2 में सफल 59,147 उम्मीदवारों की अनंतिम मेरिट सूची जारी कर दी है। उम्मीदवार मेरिट लिस्ट में अपना नाम और रोल नंबर देख सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Qualified candidates list based on Part I and Part II",
+        "detail_hi": "भाग I और भाग II के आधार पर सफल उम्मीदवारों की सूची",
+        "post_en": "Clerk",
+        "post_hi": "क्लर्क",
+        "total": "59147"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates who appeared for WBPSC Clerkship Part-I and Part-II Examination 2023"
+    ],
+    "who_hi": [
+      "वे उम्मीदवार जिन्होंने पश्चिम बंगाल लोक सेवा आयोग क्लर्कशिप भाग-I और भाग-II परीक्षा 2023 दी है"
+    ]
+  },
   "pdf": {
     "bytes": 5744153,
     "pages": 1209,
     "sha256": "f971b9cf19ee94da694ac87c688914cdf773c5f9def357e1db3ce5fd2118148f",
     "text_kind": "text"
   },
+  "published_at": "2026-12-10T05:06:17Z",
+  "qual": [
+    "12th"
+  ],
+  "slug": "wbpsc-clerkship-part-i-and-ii-result-2026-merit-list-out",
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT IN CONNECTION WITH CLERKSHIP EXAMINATION (P",
   "url": "https://psc.wb.gov.in/Download?param1=CLERKSHIP_2023_RESULT_PART-II.pdf&param2=advertisement"
 }

@@ -1,6 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Assistant Commissioner, Administrative Officer, Section Officer, Finance Officer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal circular regarding reallocation and rationalization of sanctioned posts",
+    "summary_en": "Internal notification regarding the rationalization and reallocation of sanctioned posts across KVS headquarters, regional offices, and ZIETs.",
+    "summary_hi": "केन्द्रीय विद्यालय संगठन मुख्यालय, क्षेत्रीय कार्यालयों और आंचलिक शिक्षा संस्थानों में स्वीकृत पदों के युक्तिकरण और पुनर्वितरण से संबंधित आंतरिक सूचना।",
+    "title_en": "KVS Sanctioned Posts Rationalization and Reallocation",
+    "title_hi": "केन्द्रीय विद्यालय संगठन स्वीकृत पदों का युक्तिकरण और पुनर्वितरण",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -22,7 +36,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "के. वि. सं.(मुख्यालय), ROs एवं ZIETS में सहायक आयुक्त (शैक्षिक), प्रशासनिक अधिकारियों, अनुभाग अधिकारियों तथा वित्त अधिकारियों के स्वीकृत पदों की संख्या का युक्तिकरण एवं पुनः आवंटन के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120186.pdf"
 }
