@@ -1,19 +1,9 @@
-# Review queue — 36 pending
+# Review queue — 26 pending
 
-_Updated 2026-12-11T17:21:49+00:00_
+_Updated 2026-12-11T17:51:53+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3AD78FD5980544BDB6E356EB6F167BC7.pdf) |
-| 2026-12-11 | MPPSC | answer_key | Final Answer Key - Scientific Officer (Physics, Chemistry, Biology) Exam 2026, Dated 10/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Final_Answer_Key_Scientific_Officer_Physics_Chemistry_Biology_Exam_2026_Dated_10_12_2026.pdf) |
-| 2026-12-11 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-01-2027 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/2004169518.pdf) |
-| 2026-12-11 | RPSC | result | 11/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A127F8594468463D831C5B7A5DDB6918.pdf) |
-| 2026-12-11 | DSSSB | result | REVISED PROVISIONAL RESULT NOTICE NO: 1077 - WELFARE OFFICER/PROBATION OFFICER/PRISON WELF | — | 80 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf) |
-| 2026-12-11 | ESIC | result | 4 ESIC Model and Super Speciality Hospital, Asramam, Kollam, Kerala Result of Walk-in Inte | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_Interview_for_Contractual_Doctors_Held_on_10_12_2026_ndash_ESIC_Model_amp_Super_Speciality_Hospital_Asramam_Kollam_1796972588.pdf) |
-| 2026-12-11 | ESIC | other | 2 ESIC Dental College & Hospital, Kalaburagi, Karnataka Applications are invited for the p | — | — | — | 300 | [open](https://esic.gov.in/attachments/recruitmentfile/H_1796985005.pdf) |
-| 2026-12-11 | DSSSB | result | NOTICE NO. 214 :- Releasing of marks of Tier-Il examination and calling of e-dossiers for  | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_21_0.pdf) |
-| 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/6A5B4C1877E14D73A838A01A96222BB7.pdf) |
-| 2026-12-11 | DSSSB | result | NOTICE NO.:-213 ASSISTANT DIRECTOR (HORTICULTURE) POST CODE-21/24 NEW DELHI MUNICIPAL COUN | — | 4 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_213.pdf) |
 | 2026-12-11 | ESIC | result | 6 ESIC Model Hospital, Rourkela, Odisha RESULT OF WALK- IN- INTERVIEW FOR THE POST OF PART | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEW_FOR_THE_POST_OF_PART_TIME_SPECIALIST_AT_ESIC_MODEL_HOSPITAL_ROURKELA_ODISHA_1796969600.pdf) |
 | 2026-12-11 | UPSSSC | notification | विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?bYRPvUsXI+6NrE5yUvRd71SrX+NRXyWpu3w6sSKDTdc=) |
 | 2026-12-11 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-12-2026 10-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1254355098.pdf) |
