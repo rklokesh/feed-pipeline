@@ -1,6 +1,6 @@
-# Review queue — 62 pending
+# Review queue — 56 pending
 
-_Updated 2026-12-11T16:22:12+00:00_
+_Updated 2026-12-11T16:51:47+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,9 +60,3 @@ _Updated 2026-12-11T16:22:12+00:00_
 | 2026-12-11 | Supreme Court of India | syllabus | Syllabus for the post of Court Assistant (Technical Assistant-cum-Programmer) Accessible V | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121079.pdf) |
 | 2026-12-11 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121136.pdf) |
 | 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/329962127BF84D12A6E6052B68F5C2EA.pdf) |
-| 2026-12-10 | UP Police | notification | LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=) |
-| 2026-12-07 | UPSSSC | notification | विज्ञापन संख्या-13-परीक्षा/2026, गन्ना पर्यवेक्षक मुख्य परीक्षा (प्रा0अ0प0-2025)... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCTa17GE4L+zK8v7sNLD1j6IlygjdtPjjls=) |
-| 2026-12-07 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?APVifkSIbpLnTocGqeeI4kEOXU/XE3awkeAfWdv5x2Q=) |
-| 2026-12-07 | KVS | other | यूबीआई फीस पोर्टल पर द्विकारक प्रमारीकरण (Two-Factor Authentication) लागू किए जाने के संबं | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112766.pdf) |
-| 2026-12-07 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-11-2026 30-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/782030874.pdf) |
