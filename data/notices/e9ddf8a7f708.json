@@ -1,20 +1,6 @@
 {
   "board_url": "https://uppbpb.gov.in/",
-  "card": {
-    "confidence": "low",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": "Constable",
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "Insufficient PDF text and details to process the recruitment notice.",
-    "summary_en": "Notice regarding direct recruitment for Constable and equivalent posts in UP Police 2026.",
-    "summary_hi": "उत्तर प्रदेश पुलिस में आरक्षी एवं समकक्ष पदों पर सीधी भर्ती 2026 के संबंध में सूचना।",
-    "title_en": "UP Police Constable Direct Recruitment 2026",
-    "title_hi": "उत्तर प्रदेश पुलिस आरक्षी सीधी भर्ती 2026",
-    "type": "Job",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 1259965,
     "pages": 34,
     "sha256": "0a144bd48d7a95370c83b527dc1079421743f0a9cf025c5a16f985e540e2e173",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "uppbpb-home",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
 }
