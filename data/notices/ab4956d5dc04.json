@@ -1,0 +1,86 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "I/4736163/2026 No.513-A/12/16(3)/ESICH/TLI Date : .12.2026 Advertisement No.06 of 2026 Rolling advertisement for Recruitment of Full time/ Part Time Specialists, Seni",
+      "source": "rule",
+      "value": "06 of 2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": null,
+        "max": "Not exceeding 67 years on the date of interview (relaxable as per rules)",
+        "min": null
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 67,
+        "min": null
+      }
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "Further details are available in our Website: www.esic.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "Walk-in-Interview will be held on 16.12.2026 ."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-16"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Rolling advertisement for Recruitment of Full time/ Part Time Specialists, Senior Residents (3 Years) & Senior Residents (1 Year- Pay level 10) on contract basis at ESIC Hospital, Tirunelveli."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Full Time Specialist",
+        "Part Time Specialist",
+        "Senior Resident (03 Year)",
+        "Senior Resident (01 Year)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "MBBS with PG Degree or Diploma or Equivalent in concerned specialty from Recognized University With 3 (three) years experience after acquiring PG Degree"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "MBBS with PG Degree or Diploma or Equivalent in concerned specialty from Recognized University"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "Total no. of posts proposed for the engagement of contractual doctors 26"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 26
+    }
+  },
+  "first_seen": "2026-12-11T16:22:12+00:00",
+  "id": "ab4956d5dc04",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 912062,
+    "pages": 9,
+    "sha256": "ec6f7cc0b625c2d7bd018580107f372596dbfb0c407146c1b2b20a8582bde0ba",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Hospital Tirunelveli Walk in Interview for Full Time Specialist - Part Time Specialist - Senior Resident at ESIC Hospital Tirunelveli - PDF size:(890.69 KB) . 2026-12-11 Interview (2026-12-31) 12847/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Full_Time_Specialist_Part_Time_Specialist_Senior_Resident_at_ESIC_Hospital_Tirunelveli_1796985069.pdf"
+}

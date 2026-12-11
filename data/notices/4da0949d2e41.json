@@ -1,0 +1,145 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "rmat at Annexure-A, super-scribing the name of the post and Advt. No. on the envelope/subject line, along with self-attested copies of the following documents, so as to reach the",
+      "source": "rule",
+      "value": "on the envelope/subject line"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "ADVT. No. [01]"
+      }
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 65,
+        "min": null
+      }
+    },
+    "age_limit_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "age_limit": "The candidate must be below 65 years of age as on the date of commencement of the contractual engagement."
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-24"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "reach the undersigned on or before 24/12/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "nd the interview schedule will be displayed on the website [https://rokerala.esic.gov.in]; no separate communication will be sent. Candidates should carry original docu",
+      "source": "rule",
+      "value": "https://rokerala.esic.gov.in"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-11"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "ADVT. No. [01] Dated: [11-12-2026]"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rokerala.esic.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://rokerala.esic.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Junior Engineer (JE) Civil",
+        "Junior Engineer (JE) Electrical"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "1 Junior Engineer (JE) 3 Civil\n2 Junior Engineer (JE) 4 Electrical"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Diploma or Degree in Civil/Electrical engineering from a recognized University or Institute"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Diploma or Degree in Civil engineering from a recognized University\nor Institute\nDiploma or Degree in Electrical engineering from a recognized\nUniversity\nor Institute"
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 7
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "1 Junior Engineer (JE) 3 Civil\n2 Junior Engineer (JE) 4 Electrical"
+      }
+    }
+  },
+  "first_seen": "2026-12-11T16:22:12+00:00",
+  "id": "4da0949d2e41",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 180961,
+    "pages": 5,
+    "sha256": "67210e4afdcf893d5aa2f37e7cbc55875274cdbb1802cbc33e0840bea644db56",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "3 Regional Office, Thrissur, Kerala Advertisement for Engagement of Engineers on Contract Basis- PDF size:(176.72 KB) . 2026-12-11 Last Date (2026-12-24) 12844/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Engagement_of_Engineers_on_Contract_Basis_1796973718.pdf"
+}

@@ -1,0 +1,32 @@
+{
+  "board_url": "https://dsssb.delhi.gov.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "1111212026' as per details given below:- 2. The DSSSB vide advertisement No. 04123 dated 20.11.2023 had advertised total 80 vacancies {43 vacancies (UR-20, EWS-03, OBC-12, SC-05, ST-03 including",
+      "source": "rule",
+      "value": "04123 dated 20.11.2023 had advertised"
+    },
+    "total_vacancies": {
+      "evidence": "vertisement No. 04123 dated 20.11.2023 had advertised total 80 vacancies {43 vacancies (UR-20, EWS-03, OBC-12, SC-05, ST-03 including PwBD- O3(a)-01, (b",
+      "source": "rule",
+      "value": 80
+    }
+  },
+  "first_seen": "2026-12-11T16:22:12+00:00",
+  "id": "748f88337290",
+  "kind": "result",
+  "org": "DSSSB",
+  "pdf": {
+    "bytes": 1920901,
+    "pages": 8,
+    "sha256": "44159bfc7018734350dd58f1e366f71d099d1162666fbf754a56a4808d09188f",
+    "text_kind": "text"
+  },
+  "source_id": "dsssb-home",
+  "status": "pending_review",
+  "title": "REVISED PROVISIONAL RESULT NOTICE NO: 1077 - WELFARE OFFICER/PROBATION OFFICER/PRISON WELFARE OFFICER IN DEPARTMENT OF W&CD AND WELFARE OFFICER/PROBATION OFFICER/PRISON WELFARE OFFICER IN DEPARTMENT OF SOCIAL WELFARE UNDER POST CODE-801/23 Date: 11-12-2026 | 1.83 MB",
+  "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf"
+}

@@ -1,0 +1,34 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": ". 6. The final result will be published on the website i.e. https://www.esic.gov.in/recruitments. Other information for the candidates: 1. Mere submission of application form do",
+      "source": "rule",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "fee_amounts": {
+      "evidence": "2. Walk-in-interview 24.12.2026 11:00 AM onwards Amount of Application Fee for all posts: Sl. No. Category Fee Amount 1. SC/ST/Female candidates Nil 2. All other categories Rs. 300/- If any candidate wishes to appear for more than one post, he/she must appear with separate sets of application forms, documents, photograph and separate dem",
+      "source": "rule",
+      "value": [
+        300
+      ]
+    }
+  },
+  "first_seen": "2026-12-11T16:22:12+00:00",
+  "id": "7fb9a413ab84",
+  "kind": "other",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 1877062,
+    "pages": 13,
+    "sha256": "1f601ed4a4b23e914106fa685b2fa6466a38b62b92342d8f5d4bfd353c9531ef",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Dental College & Hospital, Kalaburagi, Karnataka Applications are invited for the post of Associate Professor and Assistant Professor on Contractual Basis for a period of 1 year extendable another 2 years on the basis of satisfactory performance or till the joining of regular incumbent / facu",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/H_1796985005.pdf"
+}
