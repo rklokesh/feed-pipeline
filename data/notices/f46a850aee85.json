@@ -1,6 +1,20 @@
 {
   "board_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Assistant Conservator of Forest, Logging Officer, Range Forest Officer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal notice regarding individual candidate representations for post preference change",
+    "summary_en": "Notice regarding disposal of candidate representations for post preference changes in the Assistant Conservator of Forest and Range Forest Officer Exam.",
+    "summary_hi": "सहायक वन संरक्षक एवं वनक्षेत्राधिकारी परीक्षा में पद वरीयता परिवर्तन हेतु अभ्यर्थियों के अभ्यावेदन के निस्तारण के संबंध में सूचना।",
+    "title_en": "UKPSC Assistant Conservator of Forest Exam Representations Notice",
+    "title_hi": "उत्तराखंड लोक सेवा आयोग सहायक वन संरक्षक परीक्षा अभ्यावेदन नोटिस",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "ukpsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1 {\"meta_value\":\"Uttarakhand Public Service Commission\"} 30-11-2026 30-12-2026",
   "url": "https://psc.uk.gov.in/public/uploads/recruitment/782030874.pdf"
 }

@@ -1,6 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal administrative circular regarding fee portal two-factor authentication, not a job or recruitment notice.",
+    "summary_en": "Kendriya Vidyalaya Sangathan issued a notice regarding the implementation of Two-Factor Authentication on the UBI fee portal.",
+    "summary_hi": "केन्द्रीय विद्यालय संगठन ने यूबीआई फीस पोर्टल पर द्वि-कारक प्रमाणीकरण लागू करने के संबंध में सूचना जारी की है।",
+    "title_en": "KVS Fee Portal Two-Factor Authentication Notice",
+    "title_hi": "केन्द्रीय विद्यालय संगठन फीस पोर्टल द्वि-कारक प्रमाणीकरण सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "यूबीआई फीस पोर्टल पर द्विकारक प्रमारीकरण (Two-Factor Authentication) लागू किए जाने के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/11/2026112766.pdf"
 }

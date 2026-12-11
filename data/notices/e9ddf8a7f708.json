@@ -1,22 +1,381 @@
 {
+  "auto_published": true,
   "board_url": "https://uppbpb.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-10",
+    "list": true,
+    "posts": "आरक्षी नागरिक पुलिस एवं आरक्षी विशेष सुरक्षा बल",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "UP Police has announced direct recruitment for 2,954 constable and special security force posts. Eligible candidates can apply online from 11-12-2026 to 10-01-2027.",
+    "summary_hi": "उत्तर प्रदेश पुलिस ने 2,954 आरक्षी और विशेष सुरक्षा बल के पदों पर सीधी भर्ती निकाली है। योग्य अभ्यर्थी 11-12-2026 से 10-01-2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "UP Police Constable Recruitment 2026 – Apply Online for 2,954 Posts",
+    "title_hi": "उत्तर प्रदेश पुलिस कांस्टेबल भर्ती 2026 – 2,954 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 2954
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 25,
+    "age_min": 18,
+    "age_on": "2026-07-01",
+    "domicile": null,
+    "qual": "12th",
+    "relax": {}
+  },
+  "exam": {
+    "key": "up-police-constable-2025",
+    "name_en": "UP Police Constable 2025",
+    "name_hi": "यूपी पुलिस कांस्टेबल 2025"
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-10T08:21:56+00:00",
   "id": "e9ddf8a7f708",
+  "issue": 2858,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-10",
   "org": "UP Police",
+  "page": {
+    "after_en": [
+      "Written examination",
+      "Final selection based on merit and order of preference"
+    ],
+    "after_hi": [
+      "लिखित परीक्षा",
+      "मेरिट और वरीयता क्रम के आधार पर अंतिम चयन"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "18 years",
+        "value_hi": "18 वर्ष"
+      },
+      {
+        "label_en": "Maximum age (Male)",
+        "label_hi": "अधिकतम आयु (पुरुष)",
+        "value_en": "22 years (Born between 02 Jul 2004 and 01 Jul 2008)",
+        "value_hi": "22 वर्ष (जन्म 02 जुलाई 2004 से 01 जुलाई 2008 के बीच)"
+      },
+      {
+        "label_en": "Maximum age (Female)",
+        "label_hi": "अधिकतम आयु (महिला)",
+        "value_en": "25 years (Born between 02 Jul 2001 and 01 Jul 2008)",
+        "value_hi": "25 वर्ष (जन्म 02 जुलाई 2001 से 01 जुलाई 2008 के बीच)"
+      }
+    ],
+    "apply_start": "2026-12-11",
+    "apply_url": "https://uppbpb.gov.in/",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your age eligibility before applying",
+      "Complete One Time Registration (OTR)",
+      "Keep 12th mark sheet and documents ready",
+      "Pay the application fee before 10 Jan 2027"
+    ],
+    "checklist_hi": [
+      "आवेदन करने से पहले अपनी आयु की पात्रता की जांच करें",
+      "वन टाइम रजिस्ट्रेशन (OTR) पूरा करें",
+      "12वीं की अंक तालिका और दस्तावेज तैयार रखें",
+      "10 जनवरी 2027 से पहले आवेदन शुल्क का भुगतान करें"
+    ],
+    "conducted_by_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+    "conducted_by_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "10 Dec 2026",
+        "value_hi": "10 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
+        "value_en": "11 Dec 2026",
+        "value_hi": "11 दिसंबर 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "10 Jan 2027",
+        "value_hi": "10 जनवरी 2027"
+      },
+      {
+        "label_en": "Last date for fee payment",
+        "label_hi": "शुल्क भुगतान की अंतिम तिथि",
+        "value_en": "10 Jan 2027",
+        "value_hi": "10 जनवरी 2027"
+      },
+      {
+        "label_en": "Fee adjustment date",
+        "label_hi": "शुल्क समायोजन की तिथि",
+        "value_en": "11 Dec 2026 to 13 Jan 2027",
+        "value_hi": "11 दिसंबर 2026 से 13 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "12th mark sheet and certificate",
+      "Category / caste certificate",
+      "O TR details",
+      "Scanned photograph and signature"
+    ],
+    "documents_hi": [
+      "12वीं की अंक तालिका और प्रमाण पत्र",
+      "श्रेणी / जाति प्रमाण पत्र",
+      "ओटीआर विवरण",
+      "स्कैन की गई फोटो और हस्ताक्षर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Passed 12th class (Intermediate) from a recognized board or equivalent.",
+        "value_hi": "मान्यता प्राप्त बोर्ड से 12वीं कक्षा (इंटरमीडिएट) या समकक्ष उत्तीर्ण।"
+      },
+      {
+        "label_en": "Nationality",
+        "label_hi": "राष्ट्रीयता",
+        "value_en": "Citizen of India, Tibetan refugee, or Indian origin person migrated from Pakistan, Myanmar, Sri Lanka, or African countries with eligibility certificate.",
+        "value_hi": "भारत का नागरिक, तिब्बती शरणार्थी, या पाकिस्तान, म्यांमार, श्रीलंका या अफ्रीकी देशों से आए भारतीय मूल के व्यक्ति पात्रता प्रमाण पत्र के साथ।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment process conducted by UPPRPB to fill 2,954 vacancies for Constables in Civil Police and Special Security Force. Candidates who have passed 12th grade and meet the age requirements can apply online.",
+        "a_hi": "यह यूपीपीआरपीबी द्वारा नागरिक पुलिस और विशेष सुरक्षा बल में कांस्टेबलों के 2,954 रिक्त पदों को भरने के लिए आयोजित एक सीधी भर्ती प्रक्रिया है। 12वीं कक्षा उत्तीर्ण और आयु मानदंडों को पूरा करने वाले अभ्यर्थी ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is UP Police Constable Recruitment 2026?",
+        "q_hi": "उत्तर प्रदेश पुलिस कांस्टेबल भर्ती 2026 क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Pay Band ₹5200–20200, Grade Pay ₹2000 (New Pay Matrix ₹21,700–69,100, Pay Level-3)",
+        "value_hi": "पे बैंड ₹5200–20200, ग्रेड पे ₹2000 (नया वेतन मैट्रिक्स ₹21,700–69,100, पे लेवल-3)"
+      },
+      {
+        "label_en": "Preferential Qualifications",
+        "label_hi": "अधिमानी अर्हताएँ",
+        "value_en": "DOEACC/NIELIT O level computer certificate, 2 years service in Territorial Army, or NCC B certificate.",
+        "value_hi": "डिपार्टमेंट ऑफ इलेक्ट्रॉनिक्स एक्रिडिएशन ऑफ कंप्यूटर कोर्सेस 'ओ' लेवल प्रमाण पत्र, प्रादेशिक सेना में 2 वर्ष की सेवा, या एनसीसी 'बी' प्रमाण पत्र।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 2,954 vacancies, including 2,060 for Civil Police and 894 for Special Security Force.",
+        "a_hi": "कुल 2,954 वैकेंसी हैं, जिनमें नागरिक पुलिस के लिए 2,060 और विशेष सुरक्षा बल के लिए 894 पद शामिल हैं।",
+        "q_en": "What is the total number of vacancies in UP Police Constable Recruitment 2026?",
+        "q_hi": "उत्तर प्रदेश पुलिस कांस्टेबल भर्ती 2026 में कुल कितनी वैकेंसी हैं?"
+      },
+      {
+        "a_en": "Online applications are open from 11 December 2026 to 10 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक खुले हैं।",
+        "q_en": "When can I apply online for UP Police Constable 2026?",
+        "q_hi": "मैं यूपी पुलिस कांस्टेबल 2026 के लिए ऑनलाइन आवेदन कब कर सकता हूँ?"
+      },
+      {
+        "a_en": "The application fee is ₹500 for General, EWS, and OBC candidates, and ₹400 for SC and ST candidates.",
+        "a_hi": "सामान्य, ईडब्ल्यूएस और ओबीसी अभ्यर्थियों के लिए आवेदन शुल्क ₹500 है, और एससी तथा एसटी अभ्यर्थियों के लिए ₹400 है।",
+        "q_en": "What is the application fee for UP Police Constable Recruitment?",
+        "q_hi": "यूपी पुलिस कांस्टेबल भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Candidates must have passed the 12th class (Intermediate) from a recognized board.",
+        "a_hi": "अभ्यर्थियों को किसी मान्यता प्राप्त बोर्ड से 12वीं कक्षा (इंटरमीडिएट) उत्तीर्ण होना चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Male candidates must be between 18 and 22 years of age as of 01 July 2026 (born between 02 July 2004 and 01 July 2008).",
+        "a_hi": "पुरुष अभ्यर्थियों की आयु 01 जुलाई 2026 को 18 से 22 वर्ष के बीच होनी चाहिए (जन्म 02 जुलाई 2004 से 01 जुलाई 2008 के बीच)।",
+        "q_en": "What is the age limit for male candidates?",
+        "q_hi": "पुरुष अभ्यर्थियों के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Female candidates must be between 18 and 25 years of age as of 01 July 2026 (born between 02 July 2001 and 01 July 2008).",
+        "a_hi": "महिला अभ्यर्थियों की आयु 01 जुलाई 2026 को 18 से 25 वर्ष के बीच होनी चाहिए (जन्म 02 जुलाई 2001 से 01 जुलाई 2008 के बीच)।",
+        "q_en": "What is the age limit for female candidates?",
+        "q_hi": "महिला अभ्यर्थियों के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Yes, completing One Time Registration (OTR) is mandatory before filling out the application form.",
+        "a_hi": "हाँ, आवेदन फॉर्म भरने से पहले वन टाइम रजिस्ट्रेशन (OTR) पूरा करना अनिवार्य है।",
+        "q_en": "Is OTR mandatory before applying?",
+        "q_hi": "क्या आवेदन करने से पहले OTR अनिवार्य है?"
+      },
+      {
+        "a_en": "Candidates can apply through the official UPPRPB website at https://uppbpb.gov.in.",
+        "a_hi": "अभ्यर्थी आधिकारिक यूपीपीआरपीबी वेबसाइट https://uppbpb.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹500",
+        "cat_en": "General / EWS / OBC",
+        "cat_hi": "सामान्य / ईडब्ल्यूएस / अन्य पिछड़ा वर्ग"
+      },
+      {
+        "amount": "₹400",
+        "cat_en": "SC / ST",
+        "cat_hi": "अनुसूचित जाति / अनुसूचित जनजाति"
+      }
+    ],
+    "h1_en": "UP Police Constable Recruitment 2026 – Apply Online for 2,954 Posts",
+    "h1_hi": "उत्तर प्रदेश पुलिस कांस्टेबल भर्ती 2026 – 2,954 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Complete One Time Registration (OTR) on the official website.",
+      "Fill out the online application form with accurate details.",
+      "Upload required educational and reservation certificates.",
+      "Pay the required application fee and submit the form."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट पर वन टाइम रजिस्ट्रेशन (OTR) पूरा करें।",
+      "सटीक विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
+      "आवश्यक शैक्षिक और आरक्षण प्रमाण पत्र अपलोड करें।",
+      "निर्धारित आवेदन शुल्क का भुगतान करें और फॉर्म जमा करें।"
+    ],
+    "intro_en": "The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) has released a notification for direct recruitment to 2,954 posts of Constable in Civil Police and Special Security Force. Eligible candidates who have passed the 12th standard can apply online through the official website from 11 December 2026 to 10 January 2027. Applicants must complete One Time Registration (OTR) before filling out the application form. Selection will be based on the merit-cum-preference of marks obtained in the written exam.",
+    "intro_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB) ने आरक्षी नागरिक पुलिस एवं विशेष सुरक्षा बल के 2,954 पदों पर सीधी भर्ती के लिए अधिसूचना जारी की है। 12वीं कक्षा पास योग्य अभ्यर्थी 11 दिसंबर 2026 से 10 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं। आवेदकों को आवेदन फॉर्म भरने से पहले वन टाइम रजिस्ट्रेशन (OTR) करना अनिवार्य होगा। चयन लिखित परीक्षा में प्राप्त अंकों की मेरिट और वरीयता के आधार पर किया जाएगा।",
+    "last_date": "2027-01-10",
+    "mistakes_en": [
+      "Do not fill incorrect details in the application form as entries cannot be changed later and candidate will be responsible.",
+      "Do not forget to complete OTR before applying.",
+      "Do not upload certificates from unauthorized sources; only certificates uploaded directly will be accepted."
+    ],
+    "mistakes_hi": [
+      "आवेदन पत्र में गलत विवरण न भरें क्योंकि बाद में प्रविष्टियों को बदला नहीं जा सकता और अभ्यर्थी स्वयं जिम्मेदार होगा।",
+      "आवेदन करने से पहले ओटीएस (OTR) पूरा करना न भूलें।",
+      "अदालत या अन्य अनधिकृत माध्यमों से प्राप्त प्रमाण पत्र अपलोड न करें, केवल सीधे अपलोड किए गए प्रमाण पत्र स्वीकार किए जाएंगे।"
+    ],
+    "not_en": [
+      "Candidates who are appearing in the qualifying 12th exam or do not possess the pass certificate at the time of application."
+    ],
+    "not_hi": [
+      "वे अभ्यर्थी जो योग्यता परीक्षा (12वीं) में शामिल हो रहे हैं या आवेदन के समय जिनके पास उत्तीर्ण प्रमाण पत्र नहीं है।"
+    ],
+    "notice_date": "2026-12-10",
+    "official_site": "https://uppbpb.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Constable Civil Police & Special Security Force",
+        "value_hi": "आरक्षी नागरिक पुलिस एवं विशेष सुरक्षा बल"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "2,954",
+        "value_hi": "2,954"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "11 Dec 2026 to 10 Jan 2027",
+        "value_hi": "11 दिसं 2026 से 10 जन 2027"
+      },
+      {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क भुगतान की अंतिम तिथि",
+        "value_en": "10 Jan 2027",
+        "value_hi": "10 जनवरी 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षिक योग्यता",
+        "value_en": "12th pass (Intermediate)",
+        "value_hi": "12वीं पास (इंटरमीडिएट)"
+      },
+      {
+        "label_en": "Age limit (as on 01 Jul 2026)",
+        "label_hi": "आयु सीमा (01 जुला 2026 को)",
+        "value_en": "18-22 years (Male), 18-25 years (Female)",
+        "value_hi": "18-22 वर्ष (पुरुष), 18-25 वर्ष (महिला)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "PRPB-B (Constable Cadre)-18 / 2026",
+        "value_hi": "पीआरपीबी-बी (आरक्षी संवर्ग)-18 / 2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay Level",
+        "label_hi": "वेतन स्तर",
+        "value_en": "Pay Level 3 (₹21,700–69,100)",
+        "value_hi": "पे लेवल 3 (₹21,700–69,100)"
+      }
+    ],
+    "selection_en": [
+      "Written Examination",
+      "Merit cum order of preference"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा",
+      "मेरिट और वरीयता क्रम"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Constable & Special Security",
+      "line_hi": "आरक्षी एवं विशेष सुरक्षा बल",
+      "posts": 2954
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "UP Police has announced direct recruitment for 2,954 constable and special security force posts. Eligible candidates can apply online from 11-12-2026 to 10-01-2027.",
+    "summary_hi": "उत्तर प्रदेश पुलिस ने 2,954 आरक्षी और विशेष सुरक्षा बल के पदों पर सीधी भर्ती निकाली है। योग्य अभ्यर्थी 11-12-2026 से 10-01-2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "UR 825, SC 432, ST 41, OBC 556, EWS 206",
+        "detail_hi": "अनारक्षित 825, एससी 432, एसटी 41, ओबीसी 556, ईडब्ल्यूएस 206",
+        "post_en": "Constable Civil Police (Male / Female)",
+        "post_hi": "आरक्षी नागरिक पुलिस (पुरुष / महिला)",
+        "total": "2060"
+      },
+      {
+        "detail_en": "UR 360, SC 187, ST 17, OBC 241, EWS 89",
+        "detail_hi": "अनारक्षित 360, एससी 187, एसटी 17, ओबीसी 241, ईडब्ल्यूएस 89",
+        "post_en": "Constable Special Security Force (Male only)",
+        "post_hi": "आरक्षी विशेष सुरक्षा बल (केवल पुरुष)",
+        "total": "894"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "12th pass candidates aged 18-22 (Male) or 18-25 (Female) looking for a police job in UP."
+    ],
+    "who_hi": [
+      "12वीं पास 18-22 वर्ष (पुरुष) या 18-25 वर्ष (महिला) आयु के अभ्यर्थी जो उत्तर प्रदेश में पुलिस की नौकरी चाहते हैं।"
+    ]
+  },
   "pdf": {
     "bytes": 1259965,
     "pages": 34,
     "sha256": "0a144bd48d7a95370c83b527dc1079421743f0a9cf025c5a16f985e540e2e173",
     "text_kind": "ocr-legacy-font"
   },
+  "published_at": "2026-12-11T16:23:16Z",
+  "slug": "up-police-constable-recruitment-2026-apply-online-for-2-954-post",
   "source_id": "uppbpb-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
 }
