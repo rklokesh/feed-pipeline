@@ -1,29 +1,9 @@
-# Review queue — 56 pending
+# Review queue — 36 pending
 
-_Updated 2026-12-11T16:51:47+00:00_
+_Updated 2026-12-11T17:21:49+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | RPSC | answer_key | 10/12/2026 Final Answer Key for Assistant Agriculture Engineer (Agri. Deptt.) Exam- 2025 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/5E5D728E-CF01-4EC1-B2CD-90BB089CA685.pdf) |
-| 2026-12-11 | UKSSSC | other | Accessible Version : View (9 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612112040994247.pdf) |
-| 2026-12-11 | RSSB Rajasthan | result | 10-12-2026 - UPPER PRIMARY SCHOOL TEACHER 2025 : Final Recommendation and Cut Off Marks (E | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796900720.pdf) |
-| 2026-12-11 | RPSC | result | 11/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/AA9ABBAD8B6B4A83ACB161E0A85E290C.pdf) |
-| 2026-12-11 | NABARD | other | Information on AIIB’s PPM | — | — | — | — | [open](https://www.nabard.org/auth/writereaddata/File/Information on AIIB's PPM.pdf) |
-| 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble (In compliance of Court Order) for Asst. Prof. (College Educati | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/2722B496EE8A4B47B247398B969750FD.pdf) |
-| 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A6F27821BE0F4DC9B3B66DE1EC2D5525.pdf) |
-| 2026-12-11 | RPSC | result | 11/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/36D0E1FCBE0042B8AC07F31C5B4D8632.pdf) |
-| 2026-12-11 | RSSB Rajasthan | other | 10-12-2026 - LDC Grade II / Junior Assistant 2026 : Typing Test Instructions & Schedule Fo | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf) |
-| 2026-12-11 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?UJG/+vNmHKrtnjvQxEQJdKDBnprvc9jzdZ7zKRzo3G8=) |
-| 2026-12-11 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?UJG/+vNmHKrrXJoG9bkrIT+DZX3/KMaiK8tgVklaezM=) |
-| 2026-12-11 | NABARD | other | Environment and Social Policy of NABARD | — | — | — | — | [open](https://www.nabard.org/auth/writereaddata/File/Environment%20and%20Social%20Policy%20of%20NABARD.pdf) |
-| 2026-12-11 | RRB | other | RRB CEN 06/2026: Notice regarding city intimation slip &amp; helpdesk link for CBT-1 under | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1796988633780Notice_regarding_city_intimation_slip_&amp;_helpdesk_link_for_CBT-1_under_CEN-06_2026_(English).pdf/examsDocuments) |
-| 2026-12-11 | RPSC | update | 11/12/2026 Press Note Regarding Corrigendum No. 18/2026-27 for Junior Legal Officer (JDA)- | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/5145EC8D-80A1-4C50-BE72-93BED617C853.pdf) |
-| 2026-12-11 | RPSC | result | 10/12/2026 Main Merit List for Assistant Agriculture Engineer - 2025 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/ED163D5FEE7C49D8866167D1C00CE0C0.pdf) |
-| 2026-12-11 | UKPSC | result | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-12-2026 10-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1840956685.pdf) |
-| 2026-12-11 | MPPSC | answer_key | Final Answer Key - Assistant Director Farmer Welfare and Agriculture Development Departmen | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Final_Ans_Key_AD_Farmer_Welfare_Agri_Dev_Dept__Field_Ext_Exam_2025_10_12_2026.pdf) |
-| 2026-12-11 | ESIC | notification | 3 Regional Office, Thrissur, Kerala Advertisement for Engagement of Engineers on Contract  | 2026-12-24 (AI) | 7 (AI) | None–65 (AI) | — | [open](https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Engagement_of_Engineers_on_Contract_Basis_1796973718.pdf) |
-| 2026-12-11 | KVS | other | TGT (P&HE, WE, AE), Librarian, H.M. तथा PRT Music पद की अंतिम (FINAL) अखिल भारतीय वरिष्ठता | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121037.pdf) |
-| 2026-12-11 | UKPSC | other | 2 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/2111217874.pdf) |
 | 2026-12-11 | RPSC | result | 10/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3AD78FD5980544BDB6E356EB6F167BC7.pdf) |
 | 2026-12-11 | MPPSC | answer_key | Final Answer Key - Scientific Officer (Physics, Chemistry, Biology) Exam 2026, Dated 10/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Final_Answer_Key_Scientific_Officer_Physics_Chemistry_Biology_Exam_2026_Dated_10_12_2026.pdf) |
 | 2026-12-11 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-01-2027 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/recruitment/2004169518.pdf) |
