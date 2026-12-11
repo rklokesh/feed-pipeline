@@ -23,7 +23,7 @@ permissions:
   models: read      # free GitHub Models AI fallback for extraction
 
 concurrency:
-  group: watch-data   # shared with watch-india.yml
+  group: watch-data   # GitHub-reachable boards; the Mac's India watcher has its own queue
   cancel-in-progress: false
 
 jobs:

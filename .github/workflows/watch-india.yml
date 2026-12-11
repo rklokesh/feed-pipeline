@@ -2,7 +2,7 @@ name: Watch India-only sources
 
 # Same as "Watch official sources", but for boards that block foreign servers (UPSC, RRB, defence,
 # paramilitary, Employment News, state commissions). Runs on the owner's Mac mini (self-hosted runner,
-# label `india`), so it costs no GitHub minutes. If the Mac is off, the run simply waits in the queue.
+# label `india`), so it costs no GitHub minutes. If the Mac is off, the run waits in its own queue; everything else keeps publishing.
 # A timer on the Mac (Sarkari Chart/setup-timer.sh) starts this every 30 minutes; the cron below is the backup.
 on:
   schedule:
@@ -18,8 +18,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: watch-data   # shared with watch.yml: never two watchers writing data at once
-  cancel-in-progress: false
+  group: watch-india   # its own queue: when the Mac is off this run waits alone and never blocks the GitHub watcher
+  cancel-in-progress: true   # a newer run replaces one still waiting for the Mac
 
 jobs:
   watch:
@@ -45,8 +45,7 @@ jobs:
         run: |
           # The Mac checks EVERY board (India-only ones and the ones GitHub can also reach): it is free and reliable.
           ONLY=""; if [ -n "${{ inputs.only }}" ]; then ONLY="--only ${{ inputs.only }}"; fi
-          python scripts/watch.py --runner india $ONLY
-          python scripts/watch.py --runner github $ONLY
+          python scripts/watch.py --runner india $ONLY   # the other boards are checked by watch.yml on GitHub
       - name: Save data
         run: |
           git config user.name "github-actions[bot]"
