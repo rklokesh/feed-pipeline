@@ -1,19 +1,9 @@
-# Review queue — 26 pending
+# Review queue — 16 pending
 
-_Updated 2026-12-11T17:51:53+00:00_
+_Updated 2026-12-11T18:21:53+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-11 | ESIC | result | 6 ESIC Model Hospital, Rourkela, Odisha RESULT OF WALK- IN- INTERVIEW FOR THE POST OF PART | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEW_FOR_THE_POST_OF_PART_TIME_SPECIALIST_AT_ESIC_MODEL_HOSPITAL_ROURKELA_ODISHA_1796969600.pdf) |
-| 2026-12-11 | UPSSSC | notification | विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?bYRPvUsXI+6NrE5yUvRd71SrX+NRXyWpu3w6sSKDTdc=) |
-| 2026-12-11 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-12-2026 10-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1254355098.pdf) |
-| 2026-12-11 | ESIC | other | 9 ESIC HOSPITAL TIRUPPUR Walk-in Interview for Engagement of Full-Time Specialists and Sen | — | — | — | 300 | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Engagement_of_Full_Time_Specialists_and_Senior_Residents_on_Contract_Basis_1796895823.pdf) |
-| 2026-12-11 | ESIC | notification | 1 ESIC Hospital Tirunelveli Walk in Interview for Full Time Specialist - Part Time Special | — | 26 (AI) | None–67 (AI) | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_for_Full_Time_Specialist_Part_Time_Specialist_Senior_Resident_at_ESIC_Hospital_Tirunelveli_1796985069.pdf) |
-| 2026-12-11 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?UJG/+vNmHKpRfP3IdOsTeREJPlnJX4H+d72O85czOjU=) |
-| 2026-12-11 | MPPSC | other | सहायक प्राध्‍यापक (संस्कृत) परीक्षा - 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए आवेदकों से प | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Sanskrit_Exam_2025_Dated_10_12_20265.pdf) |
-| 2026-12-11 | ESIC | result | 7 ESIC Medical College & Hospital, Surat RESULT OF WALK -IN INTERVIEWS FOR RECURITMENT OF  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEWS_FOR_RECURITMENT_OF_TEACHING_FACULTY_ON_CONTRACTUAL_BASIS_1796969072.pdf) |
-| 2026-12-11 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 10-12-2026 10-12-2026 10-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1164801757.pdf) |
-| 2026-12-11 | ESIC | result | 5 ESIC Model Hospital, Rourkela, Odisha RESULT OF WALK-IN- INTERVIEW FOR THE POST OF SENIO | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_WALK_IN_INTERVIEW_FOR_THE_POST_OF_SENIOR_RESIDENT_AT_ESIC_MODEL_HOSPITAL_ROURKELA_ODISHA_1796969674.pdf) |
 | 2026-12-11 | RPSC | result | 11/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Asst. Prof. (College Educat | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B7F161389426440D863EDB47071B87EB.pdf) |
 | 2026-12-11 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121130.pdf) |
 | 2026-12-11 | RPSC | result | 11/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BB0AD164DA1E4C9C85345457F3AA553D.pdf) |
