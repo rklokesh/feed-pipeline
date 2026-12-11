@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal disclosure notice regarding AIIB project-affected people mechanism, not a job vacancy or recruitment event",
+    "summary_en": "NABARD has released information regarding the Asian Infrastructure Investment Bank's Project-Affected People's Mechanism for climate mitigation projects.",
+    "summary_hi": "नाबार्ड ने जलवायु अनुकूली परियोजनाओं के लिए एशियाई बुनियादी ढांचा निवेश बैंक के परियोजना प्रभावित लोग तंत्र के संबंध में जानकारी जारी की है।",
+    "title_en": "NABARD Disclosure on AIIB Project-Affected People Mechanism",
+    "title_hi": "नाबार्ड एआईआईबी परियोजना प्रभावित लोग तंत्र प्रकटीकरण",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "nabard-careers",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Information on AIIB’s PPM",
   "url": "https://www.nabard.org/auth/writereaddata/File/Information on AIIB's PPM.pdf"
 }
