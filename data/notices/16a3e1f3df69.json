@@ -1,0 +1,27 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "ir Admit Card for the said Examination from the NTA website https://csirnet.nta.nic.in/ using their Application Number and Password. The Candidates are advised to not",
+      "source": "rule",
+      "value": "https://csirnet.nta.nic.in/"
+    }
+  },
+  "first_seen": "2026-12-11T20:43:05+00:00",
+  "id": "16a3e1f3df69",
+  "kind": "admit_card",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 473498,
+    "pages": 1,
+    "sha256": "9376758f72db07f101b3e815ae61bfc512d6f79067aaf801aa2414e238286190",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf"
+}
