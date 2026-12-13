@@ -1,0 +1,71 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN NO. 06/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN NO. 06/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": ", MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARDS Website: https://rrb.indianrailways.gov.in RECRUITMENT OF VARIOUS POSTS OF NON-TECHNICAL POPULAR CATEGORIES (GRADUATE) UND",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "Website: https://rrb.indianrailways.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "VARIOUS POSTS OF NON-TECHNICAL POPULAR CATEGORIES (GRADUATE)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "RECRUITMENT OF VARIOUS POSTS OF NON-TECHNICAL POPULAR CATEGORIES (GRADUATE) UNDER CEN NO. 06/2026"
+      }
+    }
+  },
+  "first_seen": "2026-12-13T05:29:12+00:00",
+  "id": "c89dcb88bd04",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 149392,
+    "pages": 1,
+    "sha256": "b661a3da64d337d6d063b25263e9a77c65bb622c01ad5bbfbae97834ed844eae",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 06/2026: Notice regarding MOCK test under CEN 06 2026",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1797056786682Notice_regarding_MOCK_test_under_CEN_06_2026.pdf/examsDocuments"
+}
