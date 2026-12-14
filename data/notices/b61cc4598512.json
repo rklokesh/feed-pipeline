@@ -1,0 +1,93 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": {
+        "as_on": "Age will be calculated as on the last date of submission of the application.",
+        "max": "Upper Age Limit (In years) ... 40"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-12-24",
+        "max": 40,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "latest by 24/12/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-24"
+    },
+    "apply_or_official_url": {
+      "evidence": "ence). 2. All applicants must fill the google form via link https://forms.gle/WTzmCDR9kU27KcuH8 . 3. The application form in the said format is to be neatly written/typed & si",
+      "source": "rule",
+      "value": "https://forms.gle/WTzmCDR9kU27KcuH8"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://forms.gle/WTzmCDR9kU27KcuH8"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": null,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "1. Research Scientist-II (Scientist‘C’) 1\n2. Research Scientist-I (Scientist‘B’) 1\n3. Laboratory Technician 2\n4. Lab Assistant Cum DEO(Grade‘A’) 1"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Research Scientist-II (Scientist‘C’)",
+        "Research Scientist-I (Scientist‘B’)",
+        "Laboratory Technician",
+        "Lab Assistant Cum DEO(Grade‘A’)"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "MBBS, Ph.D, M.Sc, DMLT, B.Sc or 12th pass depending on the post."
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "1 + 1 + 2 + 1 = 5"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 5
+    }
+  },
+  "first_seen": "2026-12-14T10:25:37+00:00",
+  "id": "b61cc4598512",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 447645,
+    "pages": 6,
+    "sha256": "0cb8d4afc5ba183c0969fec4ff18a3f2be932eba3dc49511a27e7e22f09f32b8",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Medical College & Hospital Faridabad STAFF RECRUITMENT FOR MULTIDISCIPLINARY RESEARCH UNIT (MRU), ESIC MEDICAL COLLEGE AND HOSPITAL, FARIDABAD- PDF size:(437.15 KB) . 2026-12-14 Interview (2026-12-24) 12850/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/STAFF_RECRUITMENT_FOR_MULTIDISCIPLINARY_RESEARCH_UNIT_MRU_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_FARIDABAD_1797242732.pdf"
+}

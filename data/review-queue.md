@@ -1,8 +1,8 @@
 # Review queue — 2 pending
 
-_Updated 2026-12-14T09:55:52+00:00_
+_Updated 2026-12-14T10:25:37+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | MPPSC | other | सहायक प्राध्‍यापक (संस्‍कृत) परीक्षा - 2025 के पद हेतु साक्षात्‍कार आयोजन संबंधी सूचना, दि | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Sanskrit_Exam_2025_Dated_14_12_2026.pdf) |
-| 2026-12-14 | MPPSC | other | सहायक प्राध्‍यापक (हिन्‍दी) परीक्षा 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने संबंधी सू | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Candidature_Rejection_Assistant_Professor_Hindi_Exam_2025_Dated_14_10_2026.pdf) |
+| 2026-12-14 | KVS | other | श्री अखिलेश कुमार श्रीवास्तव के केंद्रीय विद्यालय संगठन (मुख्या.) में प्रत्यावर्तन (repatr | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121468.pdf) |
+| 2026-12-14 | ESIC | notification | 1 ESIC Medical College & Hospital Faridabad STAFF RECRUITMENT FOR MULTIDISCIPLINARY RESEAR | 2026-12-24 (AI) | 5 (AI) | None–40 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/STAFF_RECRUITMENT_FOR_MULTIDISCIPLINARY_RESEARCH_UNIT_MRU_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_FARIDABAD_1797242732.pdf) |
