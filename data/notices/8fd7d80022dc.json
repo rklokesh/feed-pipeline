@@ -22,7 +22,7 @@
     "age_min": null,
     "age_on": null,
     "domicile": null,
-    "qual": null,
+    "qual": "postgraduate",
     "relax": {}
   },
   "exam": {},
@@ -165,23 +165,21 @@
   "org": "ESIC",
   "page": {
     "after_en": [
-      "Document verification and personal interview on scheduled dates",
-      "Release of final results on the official website",
-      "Issuance of provisional offer of appointment and medical examination",
-      "Joining and submission of caution deposit"
+      "Publication of final results on the official website.",
+      "Medical examination and verification of original certificates upon receiving the provisional offer of appointment.",
+      "Joining the institution within the specified date."
     ],
     "after_hi": [
-      "निर्धारित तिथियों पर दस्तावेज सत्यापन और व्यक्तिगत साक्षात्कार",
-      "आधिकारिक वेबसाइट पर अंतिम परिणामों की घोषणा",
-      "अनंतिम नियुक्ति प्रस्ताव जारी करना और चिकित्सा परीक्षण",
-      "कार्यभार ग्रहण करना और कॉशन डिपॉजिट जमा करना"
+      "आधिकारिक वेबसाइट पर अंतिम परिणामों का प्रकाशन।",
+      "अनंतिम नियुक्ति पत्र प्राप्त होने पर चिकित्सा परीक्षण और मूल प्रमाण पत्र का सत्यापन।",
+      "निर्धारित तिथि के भीतर संस्थान में ज्वाइन करना।"
     ],
     "age": [
       {
         "label_en": "Maximum age",
         "label_hi": "अधिकतम आयु",
         "value_en": "Less than 69 years (including all category relaxations)",
-        "value_hi": "69 वर्ष से कम (सभी श्रेणी की छूट सहित)"
+        "value_hi": "69 वर्ष से कम (सभी श्रेणी में छूट सहित)"
       }
     ],
     "apply_start": null,
@@ -189,131 +187,131 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify your eligibility according to NMC norms",
-      "Fill out the application form from the notification PDF",
-      "Keep all original documents and 1 set of self-attested photocopies ready",
-      "Ensure you report to the venue by 09:00 AM on 22 December 2026"
+      "Verify your eligibility according to NMC norms.",
+      "Fill out the application form provided in the notification.",
+      "Keep all original certificates and self-attested photocopies ready.",
+      "Attend the document verification and interview on the scheduled dates."
     ],
     "checklist_hi": [
-      "एनएमसी मानदंडों के अनुसार अपनी पात्रता सत्यापित करें",
-      "अधिसूचना पीडीएफ से आवेदन पत्र भरें",
-      "सभी मूल दस्तावेज और स्व-सत्यापित फोटोकॉपी का 1 सेट तैयार रखें",
-      "सुनिश्चित करें कि आप 22 दिसंबर 2026 को सुबह 09:00 बजे तक स्थल पर रिपोर्ट करें"
+      "एनएमसी मानदंडों के अनुसार अपनी पात्रता सत्यापित करें।",
+      "अधिसूचना में दिए गए आवेदन पत्र को भरें।",
+      "सभी मूल प्रमाण पत्र और स्व-सत्यापित फोटोकॉपी तैयार रखें।",
+      "निर्धारित तिथियों पर दस्तावेज़ सत्यापन और साक्षात्कार में शामिल हों।"
     ],
-    "conducted_by_en": "Employees' State Insurance Corporation (ESIC)",
-    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी)",
+    "conducted_by_en": "Employees' State Insurance Corporation Medical College and Hospital, Kalaburagi (ESIC Kalaburagi)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम मेडिकल कॉलेज और अस्पताल, कलबुर्गी (ईएसआईसी कलबुर्गी)",
     "dates": [
       {
-        "label_en": "Notification date",
+        "label_en": "Notification Date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "12 Dec 2026",
-        "value_hi": "12 दिस 2026"
+        "value_hi": "12 दिसंबर 2026"
       },
       {
-        "label_en": "Document Verification & Registration",
-        "label_hi": "दस्तावेज़ सत्यापन और पंजीकरण",
+        "label_en": "Walk-in & Registration for Document Verification",
+        "label_hi": "दस्तावेज़ सत्यापन के लिए वॉक-इन और पंजीकरण",
         "value_en": "22 Dec 2026 (09:00 AM to 11:00 AM)",
-        "value_hi": "22 दिस 2026 (सुबह 09:00 से 11:00 बजे)"
+        "value_hi": "22 दिसंबर 2026 (सुबह 09:00 से सुबह 11:00 बजे तक)"
       },
       {
-        "label_en": "Interview date",
+        "label_en": "Interview Date",
         "label_hi": "साक्षात्कार तिथि",
         "value_en": "23 Dec 2026",
-        "value_hi": "23 दिस 2026"
+        "value_hi": "23 दिसंबर 2026"
       }
     ],
     "documents_en": [
       "SSC/10th Standard Certificate as proof of age",
-      "MBBS Certificate",
+      "M.B.B.S Certificate",
       "PG Degree Certificate",
       "Registration with Karnataka State Medical Council (KMC) / NMC",
-      "Caste Certificate issued by the Competent Authority (if applicable)",
+      "Caste Certificate issued by Competent Authority, if applicable",
       "Experience Certificate",
       "Relieving Certificate from Previous Institution",
       "Proof of ID (Aadhar Card and PAN Card)",
-      "02 passport size photographs",
+      "02 Passport size photographs",
       "Other documents / Publications as per NMC criteria"
     ],
     "documents_hi": [
-      "आयु के प्रमाण के रूप में एसएससी/10वीं कक्षा का प्रमाण पत्र",
-      "एमबीबीएस प्रमाण पत्र",
+      "आयु के प्रमाण के रूप में एसएससी / 10वीं कक्षा का प्रमाण पत्र",
+      "एम.बी.बी.एस. प्रमाण पत्र",
       "पीजी डिग्री प्रमाण पत्र",
-      "कर्नाटक राज्य मेडिकल काउंसिल (KMC) / NMC के साथ पंजीकरण",
+      "कर्नाटक राज्य मेडिकल काउंसिल (केएमसी) / एनएमसी के साथ पंजीकरण",
       "सक्षम प्राधिकारी द्वारा जारी जाति प्रमाण पत्र (यदि लागू हो)",
       "अनुभव प्रमाण पत्र",
-      "पिछले संस्थान से कार्यमुक्त प्रमाण पत्र",
-      "आईडी का प्रमाण (आधार कार्ड और पैन कार्ड)",
+      "पिछले संस्थान से रिलीविंग प्रमाण पत्र",
+      "पहचान प्रमाण (आधार कार्ड और पैन कार्ड)",
       "02 पासपोर्ट साइज फोटोग्राफ",
-      "एनएमसी मानदंडों के अनुसार अन्य दस्तावेज / प्रकाशन"
+      "एनएमसी मानदंडों के अनुसार अन्य दस्तावेज़ / प्रकाशन"
     ],
     "eligibility": [
       {
-        "label_en": "Education & Experience",
-        "label_hi": "शिक्षा और अनुभव",
-        "value_en": "As per NMC norms for faculty appointment",
-        "value_hi": "संकाय नियुक्ति के लिए एनएमसी मानदंडों के अनुसार"
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "As per NMC norms",
+        "value_hi": "एनएमसी मानदंडों के अनुसार"
       }
     ],
     "exam_date": "2026-12-23",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a direct walk-in recruitment process conducted by ESIC Medical College and Hospital, Kalaburagi to engage medical professionals as Professor, Associate Professor, and Assistant Professor on a contractual basis for one year.",
-        "a_hi": "यह ईएसआईसी मेडिकल कॉलेज और अस्पताल, कलबुर्गी द्वारा एक वर्ष के लिए अनुबंध के आधार पर प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के रूप में चिकित्सा पेशेवरों को नियुक्त करने के लिए आयोजित एक सीधी वॉक-इन भर्ती प्रक्रिया है।",
-        "q_en": "What is the ESIC Kalaburagi Faculty Walk-In Interview?",
+        "a_en": "It is a direct recruitment process through walk-in interviews for engaging medical teaching faculty on a contractual basis at ESIC Medical College and Hospital, Kalaburagi.",
+        "a_hi": "यह ईएसआईसी मेडिकल कॉलेज और अस्पताल, कलबुर्गी में अनुबंध के आधार पर चिकित्सा शिक्षण संकाय को नियुक्त करने के लिए वॉक-इन इंटरव्यू के माध्यम से एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is ESIC Kalaburagi Faculty Walk-In Interview?",
         "q_hi": "ईएसआईसी कलबुर्गी फैकल्टी वॉक-इन इंटरव्यू क्या है?"
       }
     ],
     "extra": [
       {
         "label_en": "Venue of Interview",
-        "label_hi": "साक्षात्कार का स्थान",
+        "label_hi": "साक्षात्कार का स्थल",
         "value_en": "Office of the Dean, ESIC Medical College, Kalaburagi",
-        "value_hi": "डीन का कार्यालय, ईएसआईसी मेडिकल कॉलेज, कलबुर्गी"
-      },
-      {
-        "label_en": "Caution Deposit",
-        "label_hi": "कॉशन डिपॉजिट",
-        "value_en": "Professor: ₹2,55,000, Associate Professor: ₹1,70,000, Assistant Professor: ₹1,45,000",
-        "value_hi": "प्रोफेसर: ₹2,55,000, एसोसिएट प्रोफेसर: ₹1,70,000, सहायक प्रोफेसर: ₹1,45,000"
+        "value_hi": "कार्यालय डीन, ईएसआईसी मेडिकल कॉलेज, कलबुर्गी"
       }
     ],
     "faq": [
       {
-        "a_en": "Document verification will be held on 22 December 2026 (09:00 AM to 11:00 AM) and the interview will be conducted on 23 December 2026.",
-        "a_hi": "दस्तावेज़ सत्यापन 22 दिसंबर 2026 (सुबह 09:00 से 11:00 बजे) को होगा और साक्षात्कार 23 दिसंबर 2026 को आयोजित किया जाएगा।",
-        "q_en": "What are the dates for document verification and interview?",
-        "q_hi": "दस्तावेज़ सत्यापन और साक्षात्कार की तिथियां क्या हैं?"
+        "a_en": "There are a total of 28 vacancies for Professor, Associate Professor, and Assistant Professor posts.",
+        "a_hi": "प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों के लिए कुल 28 वैकेंसी हैं।",
+        "q_en": "What is the total number of vacancies in ESIC Kalaburagi Recruitment?",
+        "q_hi": "ईएसआईसी कलबुर्गी भर्ती में कुल कितनी वैकेंसी हैं?"
       },
       {
-        "a_en": "The interview will be conducted at the Office of the Dean, ESIC Medical College, Kalaburagi.",
-        "a_hi": "साक्षात्कार डीन कार्यालय, ईएसआईसी मेडिकल कॉलेज, कलबुर्गी में आयोजित किया जाएगा।",
+        "a_en": "Document verification and registration will take place on 22 Dec 2026 from 09:00 AM to 11:00 AM.",
+        "a_hi": "दस्तावेज़ सत्यापन और पंजीकरण 22 दिसंबर 2026 को सुबह 09:00 से 11:00 बजे तक होगा।",
+        "q_en": "What is the date for document verification?",
+        "q_hi": "दस्तावेज़ सत्यापन की तिथि क्या है?"
+      },
+      {
+        "a_en": "The interview will be conducted on 23 Dec 2026.",
+        "a_hi": "साक्षात्कार 23 दिसंबर 2026 को आयोजित किया जाएगा।",
+        "q_en": "When is the interview conducted?",
+        "q_hi": "साक्षात्कार कब आयोजित किया जाएगा?"
+      },
+      {
+        "a_en": "The interview will be held at the Office of the Dean, ESIC Medical College, Kalaburagi.",
+        "a_hi": "साक्षात्कार कार्यालय डीन, ईएसआईसी मेडिकल कॉलेज, कलबुर्गी में आयोजित किया जाएगा।",
         "q_en": "What is the venue for the walk-in interview?",
         "q_hi": "वॉक-इन इंटरव्यू का स्थल क्या है?"
       },
       {
-        "a_en": "There are a total of 28 vacancies available for Professor, Associate Professor, and Assistant Professor posts.",
-        "a_hi": "प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों के लिए कुल 28 रिक्तियां उपलब्ध हैं।",
-        "q_en": "What is the total number of vacancies?",
-        "q_hi": "कुल रिक्तियों की संख्या कितनी है?"
+        "a_en": "The candidates must be less than 69 years of age.",
+        "a_hi": "उम्मीदवारों की आयु 69 वर्ष से कम होनी चाहिए।",
+        "q_en": "What is the upper age limit for these posts?",
+        "q_hi": "इन पदों के लिए ऊपरी आयु सीमा क्या है?"
       },
       {
-        "a_en": "Candidates must be less than 69 years of age including all category relaxations.",
-        "a_hi": "सभी श्रेणी की छूट सहित उम्मीदवारों की आयु 69 वर्ष से कम होनी चाहिए।",
-        "q_en": "What is the age limit to apply?",
-        "q_hi": "आवेदन करने के لیے आयु सीमा क्या है?"
+        "a_en": "The monthly remuneration for a Professor is ₹2,53,116 (plus TA & DA on TA).",
+        "a_hi": "प्रोफेसर का मासिक वेतन ₹2,53,116 (टीए और टीए पर डीए के साथ) है।",
+        "q_en": "What is the monthly remuneration for a Professor?",
+        "q_hi": "प्रोफेसर का मासिक वेतन कितना है?"
       },
       {
-        "a_en": "The monthly remuneration for Professor is ₹2,53,116/- plus TA and DA on TA.",
-        "a_hi": "प्रोफेसर के लिए मासिक पारिश्रमिक ₹2,53,116/- प्रति माह है जिसमें टीए और टीए पर डीए शामिल है।",
-        "q_en": "What is the monthly remuneration for Professor?",
-        "q_hi": "प्रोफेसर के लिए मासिक पारिश्रमिक कितना है?"
-      },
-      {
-        "a_en": "The appointment is made purely on a contractual basis for a period of one year, extendable up to three years.",
-        "a_hi": "नियुक्ति पूरी तरह से एक वर्ष की अवधि के लिए अनुबंध के आधार पर की जाती है, जिसे तीन वर्ष तक बढ़ाया जा सकता है।",
-        "q_en": "What is the duration of the contract?",
-        "q_hi": "अनुबंध की अवधि क्या है?"
+        "a_en": "The final result will be published on the official website https://www.esic.gov.in/recruitments.",
+        "a_hi": "अंतिम परिणाम आधिकारिक वेबसाइट https://www.esic.gov.in/recruitments पर प्रकाशित किया जाएगा।",
+        "q_en": "Where will the final result be published?",
+        "q_hi": "अंतिम परिणाम कहाँ प्रकाशित किया जाएगा?"
       }
     ],
     "fees": [],
@@ -321,33 +319,35 @@
     "h1_hi": "ईएसआईसी कलबुर्गी फैकल्टी वॉक-इन इंटरव्यू 2026 – 28 पद",
     "hindi_notice_url": null,
     "how_en": [
-      "Check eligibility criteria as per NMC norms.",
-      "Fill out the application form enclosed with the official advertisement.",
-      "Report for walk-in registration and document verification at the Office of the Dean, ESIC Medical College, Kalaburagi on 22 December 2026 between 09:00 AM and 11:00 AM.",
-      "Bring all original certificates, self-attested photocopies (1 set), and 2 passport-size photographs."
+      "Download the application form enclosed with the official advertisement.",
+      "Fill out the application form completely before the registration process.",
+      "Report for walk-in and register for document verification from 09:00 AM to 11:00 AM on 22 Dec 2026 at the venue.",
+      "Bring all original documents along with self-attested photocopies and passport-size photographs."
     ],
     "how_hi": [
-      "एनएमसी मानदंडों के अनुसार पात्रता की जांच करें।",
-      "आधिकारिक विज्ञापन के साथ संलग्न आवेदन पत्र भरें।",
-      "22 दिसंबर 2026 को सुबह 09:00 से 11:00 बजे के बीच डीन कार्यालय, ईएसआईसी मेडिकल कॉलेज, कलबुर्गी में वॉक-इन पंजीकरण और दस्तावेज सत्यापन के लिए रिपोर्ट करें।",
-      "सभी मूल प्रमाण पत्र, स्व-सत्यापित फोटोकॉपी (1 सेट), और 2 पासपोर्ट साइज फोटोग्राफ साथ लाएं।"
+      "आधिकारिक विज्ञापन के साथ संलग्न आवेदन पत्र डाउनलोड करें।",
+      "पंजीकरण प्रक्रिया से पहले आवेदन पत्र पूरी तरह से भरें।",
+      "22 दिसंबर 2026 को सुबह 09:00 से 11:00 बजे के बीच वॉक-इन के लिए रिपोर्ट करें और दस्तावेज़ सत्यापन के लिए पंजीकरण करें।",
+      "सभी मूल दस्तावेज़, स्व-सत्यापित फोटोकॉपी और पासपोर्ट साइज फोटोग्राफ साथ लाएं।"
     ],
-    "intro_en": "ESIC Medical College and Hospital, Kalaburagi has released a notification for the recruitment of Professor, Associate Professor, and Assistant Professor on a contract basis for a period of one year. There are a total of 28 vacancies available across various broad specialty departments. Interested and eligible candidates must report for walk-in registration and document verification on 22 December 2026 between 09:00 AM and 11:00 AM, followed by an interview on 23 December 2026. Candidates should check their eligibility according to NMC norms before attending the interview at the Office of the Dean, ESIC Medical College, Kalaburagi.",
-    "intro_hi": "ईएसआईसी मेडिकल कॉलेज और अस्पताल, कलबुर्गी ने एक वर्ष की अवधि के लिए अनुबंध के आधार पर प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों पर भर्ती के लिए अधिसूचना जारी की है। विभिन्न ब्रॉड स्पेशलिटी विभागों में कुल 28 रिक्तियां उपलब्ध हैं। इच्छुक और योग्य उम्मीदवारों को 22 दिसंबर 2026 को सुबह 09:00 से 11:00 बजे के बीच वॉक-इन पंजीकरण और दस्तावेज सत्यापन के लिए रिपोर्ट करना होगा, जिसके बाद 23 दिसंबर 2026 को साक्षात्कार होगा। उम्मीदवारों को ईएसआईसी मेडिकल कॉलेज, कलबुर्गी के डीन कार्यालय में साक्षात्कार में शामिल होने से पहले एनएमसी मानदंडों के अनुसार अपनी पात्रता की जांच करनी चाहिए।",
+    "intro_en": "ESIC Medical College and Hospital, Kalaburagi has released a notification for a walk-in interview to fill 28 vacancies for Professor, Associate Professor, and Assistant Professor on a contract basis for broad specialty departments. The engagement is for a period of one year, extendable up to three years. Eligible candidates can walk in for document verification on 22 Dec 2026 followed by an interview on 23 Dec 2026. Interested candidates must read the official notification thoroughly to ensure they meet the NMC norms and carry all necessary documents.",
+    "intro_hi": "ईएसआईसी मेडिकल कॉलेज और अस्पताल, कलबुर्गी ने ब्रॉड स्पेशलिटी विभाग में अनुबंध के आधार पर प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के 28 पदों को भरने के लिए वॉक-इन इंटरव्यू का नोटिफिकेशन जारी किया है। यह अनुबंध एक वर्ष के लिए है, जिसे तीन वर्ष तक बढ़ाया जा सकता है। योग्य उम्मीदवार 22 दिसंबर 2026 को दस्तावेज़ सत्यापन और 23 दिसंबर 2026 को साक्षात्कार के लिए उपस्थित हो सकते हैं।",
     "last_date": "2026-12-22",
     "mistakes_en": [
-      "Reporting after the scheduled registration time of 11:00 AM on the walk-in date.",
-      "Failing to bring self-attested photocopies of certificates (office will not arrange photocopies)."
+      "Failing to bring original certificates along with self-attested photocopies.",
+      "Reporting after the specified registration window (09:00 AM to 11:00 AM on 22 Dec 2026)."
     ],
     "mistakes_hi": [
-      "वॉक-इन तिथि को सुबह 11:00 बजे के निर्धारित पंजीकरण समय के बाद रिपोर्ट करना।",
-      "प्रमाण पत्रों की स्व-सत्यापित फोटोकॉपी लाना भूल जाना (कार्यालय फोटोकॉपी की व्यवस्था नहीं करेगा)।"
+      "स्व-सत्यापित फोटोकॉपी के साथ मूल प्रमाण पत्र लाने में विफल रहना।",
+      "निर्धारित पंजीकरण समय (22 दिसंबर 2026 को सुबह 09:00 से 11:00 बजे) के बाद रिपोर्ट करना।"
     ],
     "not_en": [
-      "Candidates failing to produce required original certificates, valid category certificates, or reporting after the scheduled time."
+      "Candidates who do not possess valid certificates issued by competent authorities for reserved categories before the date of document verification.",
+      "Candidates reporting after the scheduled registration time."
     ],
     "not_hi": [
-      "आवश्यक मूल प्रमाण पत्र, वैध श्रेणी प्रमाण पत्र प्रस्तुत करने में विफल रहने वाले या निर्धारित समय के बाद रिपोर्ट करने वाले उम्मीदवार।"
+      "वे उम्मीदवार जिनके पास दस्तावेज़ सत्यापन की तिथि से पहले सक्षम प्राधिकारियों द्वारा जारी वैध प्रमाण पत्र नहीं हैं।",
+      "निर्धारित पंजीकरण समय के बाद रिपोर्ट करने वाले उम्मीदवार।"
     ],
     "notice_date": "2026-12-12",
     "official_site": "https://www.esic.gov.in",
@@ -367,16 +367,16 @@
         "value_hi": "28"
       },
       {
-        "label_en": "Walk-in & Document Verification",
-        "label_hi": "वॉक-इन और दस्तावेज सत्यापन",
-        "value_en": "22 Dec 2026 (09:00 AM to 11:00 AM)",
-        "value_hi": "22 दिस 2026 (सुबह 09:00 से 11:00 बजे)"
+        "label_en": "Walk-in Date (Document Verification)",
+        "label_hi": "वॉक-इन तिथि (दस्तावेज़ सत्यापन)",
+        "value_en": "22 Dec 2026",
+        "value_hi": "22 दिसंबर 2026"
       },
       {
-        "label_en": "Interview date",
-        "label_hi": "साक्षात्कार तिथि",
+        "label_en": "Walk-in Date (Interview)",
+        "label_hi": "वॉक-इन तिथि (साक्षात्कार)",
         "value_en": "23 Dec 2026",
-        "value_hi": "23 दिस 2026"
+        "value_hi": "23 दिसंबर 2026"
       },
       {
         "label_en": "Educational qualification",
@@ -393,60 +393,60 @@
       {
         "label_en": "Selection process",
         "label_hi": "चयन प्रक्रिया",
-        "value_en": "Walk-in interview and document verification",
-        "value_hi": "वॉक-इन इंटरव्यू और दस्तावेज सत्यापन"
+        "value_en": "Walk-in Interview and Document Verification",
+        "value_hi": "वॉक-इन इंटरव्यू और दस्तावेज़ सत्यापन"
       },
       {
         "label_en": "Advertisement number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "No. 532/GLBMC/A/12/12/RCT-SR/2025",
-        "value_hi": "सं. 532/GLBMC/A/12/12/RCT-SR/2025"
+        "value_hi": "No. 532/GLBMC/A/12/12/RCT-SR/2025"
       }
     ],
     "salary": [
       {
         "label_en": "Professor",
         "label_hi": "प्रोफेसर",
-        "value_en": "₹2,53,116/- per month (Plus TA & DA on TA)",
-        "value_hi": "₹2,53,116/- प्रति माह (टीए और टीए पर डीए सहित)"
+        "value_en": "₹2,53,116 per month (plus TA & DA on TA)",
+        "value_hi": "₹2,53,116 प्रति माह (टीए और टीए पर डीए के साथ)"
       },
       {
         "label_en": "Associate Professor",
         "label_hi": "एसोसिएट प्रोफेसर",
-        "value_en": "₹1,68,317/- per month (Plus TA & DA on TA)",
-        "value_hi": "₹1,68,317/- प्रति माह (टीए और टीए पर डीए सहित)"
+        "value_en": "₹1,68,317 per month (plus TA & DA on TA)",
+        "value_hi": "₹1,68,317 प्रति माह (टीए और टीए पर डीए के साथ)"
       },
       {
         "label_en": "Assistant Professor",
         "label_hi": "सहायक प्रोफेसर",
-        "value_en": "₹1,44,607/- per month (Plus TA & DA on TA)",
-        "value_hi": "₹1,44,607/- प्रति माह (टीए और टीए पर डीए सहित)"
+        "value_en": "₹1,44,607 per month (plus TA & DA on TA)",
+        "value_hi": "₹1,44,607 प्रति माह (टीए और टीए पर डीए के साथ)"
       }
     ],
     "selection_en": [
-      "Scrutiny of applications and documents submitted on the day of walk-in interview",
+      "Document verification and registration on the scheduled date",
+      "Scrutiny of applications by the scrutiny committee",
       "Screening test (if the number of applicants is large)",
-      "Personal interview by the selection committee",
-      "Medical examination and verification of original certificates"
+      "Personal interview by the selection board"
     ],
     "selection_hi": [
-      "वॉक-इन इंटरव्यू के दिन जमा किए गए आवेदन और दस्तावेजों की जांच",
+      "निर्धारित तिथि पर दस्तावेज़ सत्यापन और पंजीकरण",
+      "स्क्रूटनी कमेटी द्वारा आवेदनों की जांच",
       "स्क्रीनिंग टेस्ट (यदि आवेदकों की संख्या अधिक हो)",
-      "चयन समिति द्वारा व्यक्तिगत साक्षात्कार",
-      "चिकित्सा परीक्षण और मूल प्रमाण पत्रों का सत्यापन"
+      "चयन बोर्ड द्वारा व्यक्तिगत साक्षात्कार"
     ],
     "share_card": {
       "headline_en": "Walk-In Interview 2026",
       "headline_hi": "वॉक-इन इंटरव्यू 2026",
       "kind": "job",
-      "line_en": "Faculty Walk-In Interview",
-      "line_hi": "फैकल्टी वॉक-इन इंटरव्यू",
+      "line_en": "Kalaburagi Faculty Posts",
+      "line_hi": "कलबुर्गी फैकल्टी पद",
       "posts": 28
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "ESIC Medical College and Hospital Kalaburagi is conducting a walk-in interview for Professor, Associate Professor, and Assistant Professor posts on a contract basis. Eligible candidates may attend document verification on 22 December 2026 and interview on 23 December 2026.",
-    "summary_hi": "ईएसआईसी मेडिकल कॉलेज और अस्पताल कलबुर्गी अनुबंध के आधार पर प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों के लिए वॉक-इन इंटरव्यू आयोजित कर रहा है। योग्य उम्मीदवार 22 दिसंबर 2026 को दस्तावेज सत्यापन और 23 दिसंबर 2026 को साक्षात्कार में शामिल हो सकते हैं।",
+    "summary_en": "ESIC Medical College and Hospital Kalaburagi is conducting a walk-in interview for Professor, Associate Professor, and Assistant Professor posts on a contract basis. Eligible candidates may attend document verification and interview on the specified dates.",
+    "summary_hi": "ईएसआईसी मेडिकल कॉलेज और अस्पताल कलबुर्गी अनुबंध के आधार पर प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों के लिए वॉक-इन इंटरव्यू आयोजित कर रहा है। योग्य उम्मीदवार निर्धारित तिथियों पर दस्तावेज़ सत्यापन और साक्षात्कार में शामिल हो सकते हैं।",
     "vacancies": [
       {
         "detail_en": "Chest 1, Dermatology 1, Forensic Medicine 1, ICU 1, Psychiatry 1, Radiology 1",
@@ -457,7 +457,7 @@
       },
       {
         "detail_en": "Anaesthesiology 2, Accident & Emergency 1, Anatomy 2, Biochemistry 1, Dermatology 1, Eye 1, Microbiology 1, Pharmacology 1, Physiology 1, Psychiatry 1, Radiology 1, Surgery 1",
-        "detail_hi": "एनास्थिसियोलॉजी 2, एक्सीडेंट एंड इमरजेंसी 1, एनाटॉमी 2, बायोकेमिस्ट्री 1, डर्मेटोलॉजी 1, आई 1, माइक्रोबायोलॉजी 1, फार्माकोलॉजी 1, फिजियोलॉजी 1, साइकियाट्री 1, रेडियोलॉजी 1, सर्जरी 1",
+        "detail_hi": "एनास्थेसियोलॉजी 2, एक्सीडेंट एंड इमरजेंसी 1, एनाटॉमी 2, बायोकेमिस्ट्री 1, डर्मेटोलॉजी 1, आई 1, माइक्रोबायोलॉजी 1, फार्माकोलॉजी 1, फिजियोलॉजी 1, साइकियाट्री 1, रेडियोलॉजी 1, सर्जरी 1",
         "post_en": "Associate Professor",
         "post_hi": "एसोसिएट प्रोफेसर",
         "total": "14"
@@ -472,10 +472,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Medical professionals holding qualifications as per NMC norms seeking contractual faculty roles at ESIC Kalaburagi."
+      "Medical professionals fulfilling NMC norms for Professor, Associate Professor, and Assistant Professor positions who wish to work on a contract basis at ESIC Kalaburagi."
     ],
     "who_hi": [
-      "ईएसआईसी कलबुर्गी में संविदात्मक संकाय भूमिकाओं की तलाश करने वाले एनएमसी मानदंडों के अनुसार योग्यता रखने वाले चिकित्सा पेशेवर।"
+      "ईएसआईसी कलबुर्गी में अनुबंध के आधार पर काम करने के इच्छुक प्रोफेसर, एसोसिएट प्रोफेसर और सहायक प्रोफेसर के पदों के लिए एनएमसी मानदंडों को पूरा करने वाले चिकित्सा पेशेवर।"
     ]
   },
   "pdf": {
@@ -485,10 +485,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-14T08:16:54Z",
-  "qual": [
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "esic-kalaburagi-faculty-walk-in-interview-2026-28-posts",
   "source_id": "esic-recruitment",
   "status": "approved",
