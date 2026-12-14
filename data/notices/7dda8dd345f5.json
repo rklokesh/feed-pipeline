@@ -1,5 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Assistant Commissioner (Finance)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal circular regarding officer joining/repatriation",
+    "summary_en": "Internal circular regarding joining of officer on repatriation as Assistant Commissioner (Finance) at KVS.",
+    "summary_hi": "केन्द्रीय विद्यालय संगठन में सहायक आयुक्त (वित्त) के पद पर अधिकारी के कार्यभार ग्रहण करने से संबंधित आंतरिक परिपत्र।",
+    "title_en": "KVS Assistant Commissioner Finance Joining Notice",
+    "title_hi": "केन्द्रीय विद्यालय संगठन सहायक आयुक्त वित्त कार्यभार ग्रहण सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "text"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "श्री अखिलेश कुमार श्रीवास्तव के केंद्रीय विद्यालय संगठन (मुख्या.) में प्रत्यावर्तन (repatriation) पर सहायक आयुक्त (वित्त) के पद पर कार्यभार ग्रहण करने के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121468.pdf"
 }
