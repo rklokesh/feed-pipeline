@@ -1,5 +1,26 @@
 {
+  "auto_published": true,
   "board_url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-12-01",
+    "last_date": null,
+    "list": true,
+    "posts": "Stenographer / Steno Typist Grade-III",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "BSSC has released the answer key and objection portal for the Stenographer and Steno Typist Grade-III exam 2025. Candidates can check answers and submit objections online from 14-12-2026 to 18-12-2026.",
+    "summary_hi": "बिहार कर्मचारी चयन आयोग ने आशुलिपिक और आशुटंकक पद की परीक्षा के लिए उत्तर कुंजी और आपत्ति पोर्टल जारी कर दिया है। अभ्यर्थी 14-12-2026 से 18-12-2026 तक ऑनलाइन आपत्ति दर्ज कर सकते हैं।",
+    "title_en": "BSSC Stenographer Steno Typist Grade III Answer Key 2025",
+    "title_hi": "बिहार कर्मचारी चयन आयोग आशुलिपिक आशुटंकक उत्तर कुंजी",
+    "type": "Answer key",
+    "vacancies": null
+  },
+  "exam": {
+    "key": "bpsc-stenographer-2026",
+    "name_en": "BPSC Stenographer 2026",
+    "name_hi": "बीपीएससी आशुलिपिक 2026"
+  },
   "extraction": {
     "ai": null
   },
@@ -12,6 +33,8 @@
   },
   "first_seen": "2026-12-14T13:56:29+00:00",
   "id": "f4543e73631f",
+  "issue": 2946,
+  "issue_tidy": true,
   "kind": "answer_key",
   "org": "BSSC",
   "pdf": {
@@ -20,8 +43,12 @@
     "sha256": "2a84788900de47ca45944a607e85dd03455fd89644e56b317c2500779260c153",
     "text_kind": "ocr"
   },
+  "published_at": "2026-12-14T13:58:37Z",
+  "qual": [
+    "12th"
+  ],
   "source_id": "bssc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "14-12-2026 07/25 Important Notice regarding Adv. No.-07/25, Post-Stenographer/Steno Typist Grade-III Click Here For Objection Portal",
   "url": "https://bssc.bihar.gov.in/Advertisement/5513_07_25_objection_notice.pdf"
 }

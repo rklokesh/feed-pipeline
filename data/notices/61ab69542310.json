@@ -1,5 +1,26 @@
 {
+  "auto_published": true,
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "UG/PG Programmes",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "NTA has re-opened the correction window for NIFTEE 2027 to allow eligible ST candidates from Himachal Pradesh to update their category.",
+    "summary_hi": "राष्ट्रीय परीक्षा एजेंसी ने हिमाचल प्रदेश के पात्र अनुसूचित जनजाति के उम्मीदवारों के लिए अपनी श्रेणी अपडेट करने हेतुफ्टी 2027 सुधार विंडो फिर से खोल दी है।",
+    "title_en": "NIFTEE 2027 Category Correction Window",
+    "title_hi": "निफ्टी 2027 श्रेणी सुधार विंडो",
+    "type": "Admission",
+    "vacancies": null
+  },
+  "exam": {
+    "key": "nta-nift-niftee-2027",
+    "name_en": "NTA NIFT NIFTEE 2027",
+    "name_hi": "एनटीए निफ्ट निफ्टी 2027"
+  },
   "extraction": {
     "ai": null
   },
@@ -12,6 +33,8 @@
   },
   "first_seen": "2026-12-14T13:56:29+00:00",
   "id": "61ab69542310",
+  "issue": 2945,
+  "issue_tidy": true,
   "kind": "other",
   "org": "NTA",
   "pdf": {
@@ -20,8 +43,13 @@
     "sha256": "7994650090e2b1d59e2bfbb597f20c9efd57ffae23b924b1ece190872dff2ad7",
     "text_kind": "text"
   },
+  "published_at": "2026-12-14T13:58:30Z",
+  "qual": [
+    "12th",
+    "graduate"
+  ],
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf"
 }
