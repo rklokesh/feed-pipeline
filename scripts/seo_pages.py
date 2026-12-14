@@ -20,6 +20,9 @@ TPL = (ROOT / "templates/notice.html").read_text(encoding="utf-8")
 SITE_URL = os.environ.get("SITE_URL", "https://sarkarichart.com")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 YEAR = dt.datetime.now(IST).year
+# From October people already search next year's exam ("SSC GD 2027"), so evergreen exam pages name both years.
+_NOW = dt.datetime.now(IST)
+YL = f"{YEAR}-{(YEAR + 1) % 100:02d}" if _NOW.month >= 10 else str(YEAR)
 
 # slug, (name EN, HI), match(item) -> bool, (intro EN, HI), [(q EN, a EN, q HI, a HI)]
 def rx(p):
@@ -304,12 +307,12 @@ def profile_pages(all_items):
         recent = [i for i in mine if i.get("posted", "") >= (today - dt.timedelta(days=365)).isoformat()]
         open_jobs = [i for i in mine if i["type"] == "Job" and i.get("last") and dt.date.fromisoformat(i["last"]) >= today]
         ne, nh = pf["name_en"], pf["name_hi"]
-        en = {"h1": f"{ne} {YEAR}", "lead": f"{ne} {YEAR}: notification, eligibility, fee, exam dates, admit card, answer key and result, from official notices, with the official link for each.",
+        en = {"h1": f"{ne} {YL}", "lead": f"{ne} {YL}: notification, eligibility, fee, exam dates, admit card, answer key and result, from official notices, with the official link for each.",
               "factsH": "Key facts", "basis": pf["basis_en"] + ". The new notice may change these; we update this page when it is out.",
               "alertT": f"Get the {ne} notification, admit card and result the moment they are out, free.",
               "wa": "Alerts on WhatsApp", "tg": "Telegram", "updH": f"All {ne} updates", "noneU": "No updates yet for this cycle.",
               "offL": "Official website", "srcL": "Source of these facts", "lastL": "Last date"}
-        hi = {"h1": f"{nh} {YEAR}", "lead": f"{nh} {YEAR}: अधिसूचना, पात्रता, शुल्क, परीक्षा तिथि, एडमिट कार्ड, आंसर की और रिज़ल्ट, आधिकारिक सूचनाओं से, हर एक के आधिकारिक लिंक के साथ।",
+        hi = {"h1": f"{nh} {YL}", "lead": f"{nh} {YL}: अधिसूचना, पात्रता, शुल्क, परीक्षा तिथि, एडमिट कार्ड, आंसर की और रिज़ल्ट, आधिकारिक सूचनाओं से, हर एक के आधिकारिक लिंक के साथ।",
               "factsH": "मुख्य जानकारी", "basis": pf["basis_hi"] + "। नई सूचना में ये बदल सकते हैं; सूचना आते ही हम यह पेज अपडेट करते हैं।",
               "alertT": f"{nh} की अधिसूचना, एडमिट कार्ड और रिज़ल्ट आते ही पाएँ, मुफ़्त।",
               "wa": "व्हाट्सऐप पर अलर्ट", "tg": "टेलीग्राम", "updH": f"{nh} के सभी अपडेट", "noneU": "इस चक्र का अभी कोई अपडेट नहीं।",
@@ -373,10 +376,10 @@ def profile_pages(all_items):
                 '    </article>\n'
                 '    <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
                 '    <span id="state" hidden></span><span id="left" hidden></span><span id="views" hidden></span><a id="dlPdf" hidden></a>')
-        title_en = f"{ne} {YEAR}: Notification, Eligibility, Exam Date, Admit Card, Result | SarkariChart"
-        title_hi = f"{nh} {YEAR}: अधिसूचना, पात्रता, परीक्षा तिथि, एडमिट कार्ड, रिज़ल्ट | सरकारी चार्ट"
+        title_en = f"{ne} {YL}: Notification, Eligibility, Exam Date, Result | SarkariChart"
+        title_hi = f"{nh} {YL}: अधिसूचना, पात्रता, परीक्षा तिथि, एडमिट कार्ड, रिज़ल्ट | सरकारी चार्ट"
         en["title"], hi["title"] = title_en, title_hi
-        desc = f"{ne} {YEAR}: {en['st']} Eligibility, fee and selection process, with every official update."[:158]
+        desc = f"{ne} {YL}: {en['st']} Eligibility, fee and selection process, with every official update."[:158]
         js = lambda v: json.dumps(v, ensure_ascii=False)
         out = (TPL.replace("{{TITLE}}", esc(title_en)).replace("{{DESC}}", esc(desc)).replace("{{MAIN}}", main)
                .replace("{{T_EN}}", "\n".join(f"      {k}: {js(v)}," for k, v in en.items()))
