@@ -1,7 +1,7 @@
 # Review queue — 1 pending
 
-_Updated 2026-12-14T17:58:47+00:00_
+_Updated 2026-12-14T19:36:26+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-14 | CRPF | update | 1 Corrigendum for Recruitment Sub Inspector LDCE Examination 2026 in CAPFs 08-Dec-2026 (14 | 2027-01-15 | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/Corrigendum_for_Sub_Inspector_LDCE_Examination_2026_in_CAPFs-703.pdf) |
+| 2026-12-14 | KVS | other | स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf) |
