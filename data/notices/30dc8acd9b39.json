@@ -11,18 +11,18 @@
     "skip_reason": "",
     "summary_en": "The Ministry of Home Affairs has invited applications for filling up one post of Assistant Advisor (Information Technology) on a deputation basis in NDMA. Eligible candidates may apply through proper channels.",
     "summary_hi": "गृह मंत्रालय ने एनडीएमए में प्रतिनियुक्ति के आधार पर सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार उचित माध्यम से आवेदन कर सकते हैं।",
-    "title_en": "MHA NDMA Assistant Advisor IT Recruitment 2026 – Apply Online",
-    "title_hi": "गृह मंत्रालय एनडीएमए सहायक सलाहकार आईटी भर्ती 2026 – ऑनलाइन आवेदन",
+    "title_en": "MHA NDMA Assistant Advisor IT Recruitment 2026 – Apply for 1 Post",
+    "title_hi": "गृह मंत्रालय एनडीएमए सहायक सलाहकार आईटी भर्ती 2026 – 1 पद के लिए आवेदन",
     "type": "Job",
     "vacancies": 1
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
+    "age_max": 56,
     "age_min": null,
     "age_on": null,
     "domicile": null,
-    "qual": null,
+    "qual": "graduate",
     "relax": {}
   },
   "exam": {},
@@ -35,120 +35,164 @@
   "issue": 2926,
   "issue_tidy": true,
   "kind": "notification",
-  "notice_date": "2026-12-14",
+  "notice_date": "2026-12-10",
   "org": "MHA",
   "page": {
     "after_en": [
-      "Shortlisting of candidates",
-      "Deputation appointment"
+      "Screening of applications by NDMA",
+      "Appointment on deputation basis for selected candidate"
     ],
     "after_hi": [
-      "उम्मीदवारों की शॉर्टलिस्टिंग",
-      "प्रतिनियुक्ति नियुक्ति"
+      "एनडीएमए द्वारा आवेदनों की जांच",
+      "चयनित उम्मीदवार के लिए प्रतिनियुक्ति के आधार पर नियुक्ति"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "56 years",
+        "value_hi": "56 वर्ष"
+      }
+    ],
     "apply_start": null,
-    "apply_url": null,
+    "apply_url": "https://ndma.gov.in/en/careers.html",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify eligibility criteria",
-      "Prepare application through proper channel",
-      "Attach all necessary certificates"
+      "Check eligibility criteria and age limit",
+      "Prepare documents establishing qualification and experience",
+      "Submit application through proper channel"
     ],
     "checklist_hi": [
-      "पात्रता मानदंडों की जांच करें",
-      "उचित माध्यम से आवेदन तैयार करें",
-      "सभी आवश्यक प्रमाण पत्र संलग्न करें"
+      "पात्रता मापदंड और आयु सीमा की जांच करें",
+      "योग्यता और अनुभव स्थापित करने वाले दस्तावेज तैयार करें",
+      "उचित माध्यम से आवेदन जमा करें"
     ],
-    "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय (एमएचए)",
-    "dates": [],
+    "conducted_by_en": "National Disaster Management Authority (NDMA) / Ministry of Home Affairs (MHA)",
+    "conducted_by_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण (एनडीएमए) / गृह मंत्रालय",
+    "dates": [
+      {
+        "label_en": "Notice date",
+        "label_hi": "नोटिस की तिथि",
+        "value_en": "10 Dec 2026",
+        "value_hi": "10 दिसंबर 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "Within 60 days of advertisement in Employment News",
+        "value_hi": "रोजगार समाचार में विज्ञापन के 60 दिनों के भीतर"
+      }
+    ],
     "documents_en": [
-      "Bio-data / Curriculum Vitae",
-      "Educational certificates",
+      "Prescribed application proforma",
+      "Educational qualification certificates",
       "Experience certificates",
-      "Through proper channel endorsement"
+      "Grade pay / pay level certificates"
     ],
     "documents_hi": [
-      "बायो-डाटा / पाठ्यक्रम जीवन",
-      "शैक्षणिक प्रमाण पत्र",
+      "निर्धारित आवेदन प्रोफार्मा",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
       "अनुभव प्रमाण पत्र",
-      "उचित माध्यम से पृष्ठांकन"
+      "ग्रेड पे / वेतन स्तर प्रमाण पत्र"
     ],
     "eligibility": [
       {
-        "label_en": "Basis",
-        "label_hi": "आधार",
-        "value_en": "Deputation basis",
-        "value_hi": "प्रतिनियुक्ति के आधार पर"
+        "label_en": "Service requirement",
+        "label_hi": "सेवा आवश्यकता",
+        "value_en": "Holding analogous post on regular basis in parent cadre/department OR with 5 years service in level 9 or equivalent Group A post.",
+        "value_hi": "मूल काडर या विभाग में नियमित आधार पर समकक्ष पद धारण करना या लेवल 9 में 5 वर्ष की सेवा।"
+      },
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Bachelor’s Degree in Computer Science or Computer Engineering or Information Technology or Telecommunications from a recognized university/institute.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय/संस्थान से कंप्यूटर साइंस या कंप्यूटर इंजीनियरिंग या इंफॉर्मेशन टेक्नोलॉजी या टेलीकम्युनिकेशंस में स्नातक की डिग्री।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "5 years experience in handling of Information Technology Networks.",
+        "value_hi": "सूचना प्रौद्योगिकी नेटवर्क को संभालने में 5 वर्ष का अनुभव।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "This is a deputation-based recruitment opportunity offered by the Ministry of Home Affairs to fill one post of Assistant Advisor (Information Technology) in the National Disaster Management Authority.",
-        "a_hi": "यह गृह मंत्रालय द्वारा राष्ट्रीय आपदा प्रबंधन प्राधिकरण में सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए दी जाने वाली प्रतिनियुक्ति-आधारित भर्ती है।",
-        "q_en": "What is the MHA NDMA Assistant Advisor IT recruitment?",
-        "q_hi": "गृह मंत्रालय एनडीएमए सहायक सलाहकार आईटी भर्ती क्या है?"
+        "a_en": "It is a deputation-level Group A post at the National Disaster Management Authority responsible for handling IT networks and related technical tasks.",
+        "a_hi": "यह राष्ट्रीय आपदा प्रबंधन प्राधिकरण में आईटी नेटवर्क और संबंधित तकनीकी कार्यों को संभालने के लिए प्रतिनियुक्ति स्तर का ग्रुप ए पद है।",
+        "q_en": "What is the Assistant Advisor (IT) post in NDMA?",
+        "q_hi": "एनडीएमए में सहायक सलाहकार (आईटी) पद क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Organisation",
-        "label_hi": "संगठन",
-        "value_en": "National Disaster Management Authority (NDMA) / Ministry of Home Affairs",
-        "value_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण (एनडीएमए) / गृह मंत्रालय"
+        "label_en": "Deputation terms governed by",
+        "label_hi": "प्रतिनियुक्ति शर्तें",
+        "value_en": "DoPT OM No. 6/8/2009-Estt (Pay.II) dated 17/06/2010",
+        "value_hi": "कार्मिक और प्रशिक्षण विभाग का कार्यालय ज्ञापन दिनांक 17/06/2010"
       }
     ],
     "faq": [
       {
-        "a_en": "A total of 1 vacancy is announced.",
-        "a_hi": "कुल 1 वैकेंसी की घोषणा की गई है।",
-        "q_en": "How many vacancies are announced for Assistant Advisor IT in MHA NDMA?",
-        "q_hi": "गृह मंत्रालय एनडीएमए में सहायक सलाहकार आईटी के लिए कुल कितनी वैकेंसी हैं?"
+        "a_en": "There is 1 vacancy available for the post.",
+        "a_hi": "इस पद के लिए 1 वैकेंसी उपलब्ध है।",
+        "q_en": "How many vacancies are available for Assistant Advisor IT in NDMA?",
+        "q_hi": "एनडीएमए में सहायक सलाहकार आईटी के लिए कितनी वैकेंसी उपलब्ध हैं?"
       },
       {
-        "a_en": "The recruitment is on a deputation basis.",
-        "a_hi": "भर्ती प्रतिनियुक्ति के आधार पर है।",
-        "q_en": "What is the mode of recruitment?",
-        "q_hi": "भर्ती का तरीका क्या है?"
+        "a_en": "The maximum age limit for applicants is 56 years.",
+        "a_hi": "आवेदकों के लिए अधिकतम आयु सीमा 56 वर्ष है।",
+        "q_en": "What is the age limit for NDMA Assistant Advisor IT recruitment?",
+        "q_hi": "एनडीएमए सहायक सलाहकार आईटी भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The post carries Pay Level 11 in the 7th CPC pay matrix (₹67,700–2,08,700).",
+        "a_hi": "इस पद पर 7वें सीपीसी वेतन मैट्रिक्स में वेतन स्तर 11 (₹67,700–2,08,700) मिलता है।",
+        "q_en": "What is the pay scale for this position?",
+        "q_hi": "इस पद के लिए वेतनमान क्या है?"
+      },
+      {
+        "a_en": "Applications must reach within 60 days from the date of publication of the advertisement in Employment News.",
+        "a_hi": "रोजगार समाचार में विज्ञापन प्रकाशित होने की तिथि से 60 दिनों के भीतर आवेदन पहुंच जाने चाहिए।",
+        "q_en": "What is the last date to apply?",
+        "q_hi": "आवेदन करने की अंतिम तिथि क्या है?"
       }
     ],
     "fees": [],
-    "h1_en": "MHA NDMA Assistant Advisor IT Recruitment 2026 – Apply Online",
-    "h1_hi": "गृह मंत्रालय एनडीएमए सहायक सलाहकार आईटी भर्ती 2026 – ऑनलाइन आवेदन",
+    "h1_en": "MHA NDMA Assistant Advisor IT Recruitment 2026 – Apply for 1 Post",
+    "h1_hi": "गृह मंत्रालय एनडीएमए सहायक सलाहकार आईटी भर्ती 2026 – 1 पद के लिए आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Check eligibility criteria in the official notification",
-      "Prepare the application through proper channel with required documents",
-      "Submit the application to the designated address as per MHA instructions"
+      "Visit the official NDMA website to check detailed terms and conditions.",
+      "Download the prescribed proforma for application.",
+      "Send the application along with certificates through proper channel to Under Secretary (Admn.), National Disaster Management Authority, A-1, Safdarjung Enclave, New Delhi-110029."
     ],
     "how_hi": [
-      "आधिकारिक अधिसूचना में पात्रता मानदंड की जांच करें",
-      "आवश्यक दस्तावेजों के साथ उचित माध्यम से आवेदन तैयार करें",
-      "एमएचए के निर्देशों के अनुसार निर्दिष्ट पते पर आवेदन जमा करें"
+      "विस्तृत नियम और शर्तें देखने के लिए आधिकारिक एनडीएमए वेबसाइट पर जाएं।",
+      "आवेदन के लिए निर्धारित प्रोफार्मा डाउनलोड करें।",
+      "प्रमाणपत्रों के साथ आवेदन को उचित माध्यम से अवर सचिव (प्रशासन), राष्ट्रीय आपदा प्रबंधन प्राधिकरण, ए-1, सफदरजंग एन्क्लेव, नई दिल्ली-110029 पर भेजें।"
     ],
-    "intro_en": "The Ministry of Home Affairs (MHA) has released an official notification for filling up one post of Assistant Advisor (Information Technology) on a deputation basis in the National Disaster Management Authority (NDMA). Interested and eligible officers who meet the required criteria can submit their applications through proper channels. Candidates should check the official notification for complete details regarding eligibility, required documents, and submission procedures.",
-    "intro_hi": "गृह मंत्रालय (एमएचए) ने राष्ट्रीय आपदा प्रबंधन प्राधिकरण (एनडीएमए) में प्रतिनियुक्ति के आधार पर सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए आधिकारिक अधिसूचना जारी की है। आवश्यक मानदंडों को पूरा करने वाले इच्छुक और योग्य अधिकारी उचित माध्यम से अपने आवेदन जमा कर सकते हैं। उम्मीदवार पात्रता, आवश्यक दस्तावेजों और जमा करने की प्रक्रिया से संबंधित पूरी जानकारी के लिए आधिकारिक अधिसूचना देख सकते हैं।",
+    "intro_en": "The National Disaster Management Authority (NDMA) under the Ministry of Home Affairs has released a notification to fill one post of Assistant Advisor (Information Technology) on a deputation basis. Eligible officers of the Central Government, Defence Forces, Central Police Organizations, Police, State Governments, or Union Territories can apply. Candidates must check the official website for detailed terms and submit their applications through proper channels.",
+    "intro_hi": "गृह मंत्रालय के अधीन राष्ट्रीय आपदा प्रबंधन प्राधिकरण (एनडीएमए) ने प्रतिनियुक्ति के आधार पर सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए अधिसूचना जारी की है। केंद्र सरकार, रक्षा बलों, केंद्रीय पुलिस संगठनों, पुलिस, राज्य सरकारों या केंद्र शासित प्रदेशों के योग्य अधिकारी आवेदन कर सकते हैं। उम्मीदवार विस्तृत शर्तों के लिए आधिकारिक वेबसाइट देखें और उचित माध्यम से अपने आवेदन जमा करें।",
     "last_date": null,
     "mistakes_en": [
-      "Do not submit applications without proper channel approval",
-      "Ensure all required documents are attached"
+      "Do not apply without routing through proper channel",
+      "Ensure application reaches before the 60-day deadline"
     ],
     "mistakes_hi": [
-      "उचित माध्यम की मंजूरी के बिना आवेदन न भेजें",
-      "सुनिश्चित करें कि सभी आवश्यक दस्तावेज संलग्न हैं"
+      "उचित माध्यम से भेजे बिना आवेदन न करें",
+      "सुनिश्चित करें कि आवेदन 60 दिन की समय सीमा से पहले पहुंचे"
     ],
     "not_en": [
-      "Candidates not meeting the deputation criteria"
+      "Candidates lacking required service years, educational qualifications, or IT network experience"
     ],
     "not_hi": [
-      ""
+      "आवश्यक सेवा वर्ष, शैक्षिक योग्यता या आईटी नेटवर्क अनुभव की कमी वाले उम्मीदवार"
     ],
-    "notice_date": null,
-    "official_site": "https://www.mha.gov.in",
+    "notice_date": "2026-12-10",
+    "official_site": "https://ndma.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
@@ -165,24 +209,47 @@
         "value_hi": "1"
       },
       {
+        "label_en": "Last date",
+        "label_hi": "अंतिम तिथि",
+        "value_en": "Within 60 days of Employment News publication",
+        "value_hi": "रोजगार समाचार में प्रकाशन के 60 दिनों के भीतर"
+      },
+      {
         "label_en": "Mode of application",
         "label_hi": "आवेदन का तरीका",
-        "value_en": "Deputation basis through proper channel",
-        "value_hi": "उचित माध्यम से प्रतिनियुक्ति के आधार पर"
+        "value_en": "Through proper channel",
+        "value_hi": "उचित माध्यम से"
+      },
+      {
+        "label_en": "Pay level",
+        "label_hi": "वेतन स्तर",
+        "value_en": "Pay Level 11 (₹67,700–2,08,700)",
+        "value_hi": "वेतन स्तर 11 (₹67,700–2,08,700)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "F. No. 01-22/2026-Admn(E-File: 118883)",
+        "value_hi": "F. No. 01-22/2026-Admn(E-File: 118883)"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Pay level",
+        "label_hi": "वेतन स्तर",
+        "value_en": "Pay Level 11 (₹67,700–2,08,700)",
+        "value_hi": "वेतन स्तर 11 (₹67,700–2,08,700)"
+      }
+    ],
     "selection_en": [
-      "Review of applications",
-      "Scrutiny of documents and eligibility through proper channel"
+      "Deputation selection based on qualifications, experience, and service records through proper channel"
     ],
     "selection_hi": [
-      "आवेदन की समीक्षा",
-      "उचित माध्यम से दस्तावेजों और पात्रता की जांच"
+      "उचित माध्यम से योग्यता, अनुभव और सेवा रिकॉर्ड के आधार पर प्रतिनियुक्ति चयन"
     ],
     "share_card": {
       "headline_en": "Deputation Vacancy",
-      "headline_hi": "प्रतिनियुक्ति वैकेंसी",
+      "headline_hi": "प्रतिनियुक्ति रिक्ति",
       "kind": "job",
       "line_en": "Assistant Advisor (IT)",
       "line_hi": "सहायक सलाहकार (आईटी)",
@@ -190,12 +257,12 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "The Ministry of Home Affairs has invited applications for filling up one post of Assistant Advisor (Information Technology) on a deputation basis in the National Disaster Management Authority (NDMA). Eligible candidates may apply through proper channels.",
-    "summary_hi": "गृह मंत्रालय ने राष्ट्रीय आपदा प्रबंधन प्राधिकरण में प्रतिनियुक्ति के आधार पर सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार उचित माध्यम से आवेदन कर सकते हैं।",
+    "summary_en": "The Ministry of Home Affairs has invited applications for filling up one post of Assistant Advisor (Information Technology) on a deputation basis in NDMA. Eligible government officers may apply through proper channels within 60 days of publication in Employment News.",
+    "summary_hi": "गृह मंत्रालय ने एनडीएमए में प्रतिनियुक्ति के आधार पर सहायक सलाहकार (सूचना प्रौद्योगिकी) के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य सरकारी अधिकारी रोजगार समाचार में प्रकाशन के 60 दिनों के भीतर उचित माध्यम से आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Deputation basis in NDMA",
-        "detail_hi": "एनडीएमए में प्रतिनियुक्ति के आधार पर",
+        "detail_en": "On deputation basis",
+        "detail_hi": "प्रतिनियुक्ति के आधार पर",
         "post_en": "Assistant Advisor (Information Technology)",
         "post_hi": "सहायक सलाहकार (सूचना प्रौद्योगिकी)",
         "total": "1"
@@ -203,10 +270,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Eligible officers seeking deputation opportunities in MHA/NDMA"
+      "Eligible government officers, defence personnel, or employees of central police organizations and state governments with IT background"
     ],
     "who_hi": [
-      ""
+      "आईटी पृष्ठभूमि वाले योग्य सरकारी अधिकारी, रक्षा कर्मी, या केंद्रीय पुलिस संगठनों और राज्य सरकारों के कर्मचारी"
     ]
   },
   "pdf": {
@@ -216,10 +283,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-14T08:16:33Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mha-ndma-assistant-advisor-it-recruitment-2026-apply-online",
   "source_id": "mha-vacancies",
   "status": "approved",

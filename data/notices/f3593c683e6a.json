@@ -18,11 +18,11 @@
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
+    "age_max": 56,
     "age_min": null,
     "age_on": null,
     "domicile": null,
-    "qual": null,
+    "qual": "graduate",
     "relax": {}
   },
   "exam": {},
@@ -35,82 +35,121 @@
   "issue": 2933,
   "issue_tidy": true,
   "kind": "notification",
-  "notice_date": "2026-12-09",
+  "notice_date": "2026-12-04",
   "org": "MHA",
   "page": {
     "after_en": [
-      "Scrutiny of applications by MHA and NDMA",
-      "Appointment on deputation basis"
+      "Scrutiny of applications and forwarding of selected candidates by NDMA."
     ],
     "after_hi": [
-      "गृह मंत्रालय और एनडीएमए द्वारा आवेदनों की जांच",
-      "प्रतिनियुक्ति के आधार पर नियुक्ति"
+      "एनडीएमए द्वारा आवेदनों की जांच और चयनित उम्मीदवारों की नियुक्ति।"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Maximum age limit",
+        "label_hi": "अधिकतम आयु सीमा",
+        "value_en": "56 years as on the closing date",
+        "value_hi": "अंतिम तिथि पर 56 वर्ष"
+      }
+    ],
     "apply_start": null,
-    "apply_url": null,
+    "apply_url": "https://www.ndma.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Ensure eligibility for deputation",
-      "Route application through proper channel",
-      "Attach required service documents"
+      "Verify age limit is under 56 years.",
+      "Ensure all 5 years ACRs and vigilance certificates are attached.",
+      "Route application through proper channel."
     ],
     "checklist_hi": [
-      "प्रतिनियुक्ति के लिए पात्रता सुनिश्चित करें",
-      "उचित माध्यम से आवेदन भेजें",
-      "आवश्यक सेवा दस्तावेज संलग्न करें"
+      "सत्यापित करें कि आयु सीमा 56 वर्ष से कम है।",
+      "सुनिश्चित करें कि सभी 5 वर्षों की एसीआर और सतर्कता प्रमाण पत्र संलग्न हैं।",
+      "उचित माध्यम से आवेदन भेजें।"
     ],
-    "conducted_by_en": "Ministry of Home Affairs (MHA)",
-    "conducted_by_hi": "गृह मंत्रालय",
-    "dates": [],
+    "conducted_by_en": "National Disaster Management Authority (NDMA)",
+    "conducted_by_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "04 Dec 2026",
+        "value_hi": "04 दिसं 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "60 days from Employment News publication",
+        "value_hi": "रोजगार समाचार प्रकाशन से 60 दिन"
+      }
+    ],
     "documents_en": [
-      "Biodata / Application form",
-      "Service particulars",
-      "APARs (Annual Performance Assessment Reports)"
+      "Complete ACR dossier/attested copies of ACRs for the last five years",
+      "Integrity certificate",
+      "Vigilance clearance",
+      "Major/minor penalty certificate for the last 10 years"
     ],
     "documents_hi": [
-      "बायोडाटा / आवेदन पत्र",
-      "सेवा विवरण",
-      "वार्षिक प्रदर्शन मूल्यांकन रिपोर्ट"
+      "पिछले पाँच वर्षों के एसीआर की सत्यापित प्रतियां",
+      "अखंडता प्रमाण पत्र",
+      "सतर्कता निकासी",
+      "पिछले 10 वर्षों के लिए प्रमुख/मामूली दंड प्रमाण पत्र"
     ],
     "eligibility": [
       {
-        "label_en": "Method of Recruitment",
-        "label_hi": "भर्ती का तरीका",
-        "value_en": "Deputation basis",
-        "value_hi": "प्रतिनियुक्ति के आधार पर"
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Bachelor’s Degree in Science, Economics, Statistics, Defence Studies, Commerce, Business Administration, or Degree in Engineering/Technology.",
+        "value_hi": "विज्ञान, अर्थशास्त्र, सांख्यिकी, रक्षा अध्ययन, वाणिज्य, व्यवसाय प्रशासन में स्नातक या इंजीनियरिंग/प्रौद्योगिकी में डिग्री।"
+      },
+      {
+        "label_en": "Experience",
+        "label_hi": "अनुभव",
+        "value_en": "5 years experience in administration and operational areas in Defence Forces, Central Police Organizations, Police, or Telecommunications.",
+        "value_hi": "रक्षा बलों, केंद्रीय पुलिस संगठनों, पुलिस या दूरसंचार में प्रशासन और परिचालन क्षेत्रों में 5 वर्ष का अनुभव।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a deputation position in the National Disaster Management Authority under the Ministry of Home Affairs to handle operations centre responsibilities.",
-        "a_hi": "यह ऑपरेशंस सेंटर की जिम्मेदारियों को संभालने के लिए गृह मंत्रालय के तहत राष्ट्रीय आपदा प्रबंधन प्राधिकरण में एक प्रतिनियुक्ति पद है।",
-        "q_en": "What is the Duty Officer post in NDMA?",
-        "q_hi": "एनडीएमए में ड्यूटी ऑफिसर का पद क्या है?"
+        "a_en": "It is a deputation-level post in the National Disaster Management Authority responsible for operations and administrative tasks. Eligible government and defense personnel can apply through the proper channel.",
+        "a_hi": "यह राष्ट्रीय आपदा प्रबंधन प्राधिकरण में प्रतिनियुक्ति के आधार पर एक पद है जो संचालन और प्रशासनिक कार्यों के लिए जिम्मेदार है। पात्र सरकारी और रक्षा कर्मी उचित माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the Duty Officer (Operations Centre) post in NDMA?",
+        "q_hi": "एनडीएमए में ड्यूटी ऑफिसर (ऑपरेशंस सेंटर) का पद क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Deputation Period",
+        "label_hi": "प्रतिनियुक्ति की अवधि",
+        "value_en": "Shall not exceed five years",
+        "value_hi": "पाँच वर्ष से अधिक नहीं होगी"
+      }
+    ],
     "faq": [
       {
-        "a_en": "There is 1 vacancy available for the Duty Officer (Operations Centre) post.",
-        "a_hi": "ड्यूटी ऑफिसर (ऑपरेशंस सेंटर) पद के लिए 1 वैकेंसी उपलब्ध है।",
-        "q_en": "How many vacancies are available for Duty Officer?",
-        "q_hi": "ड्यूटी ऑफिसर के लिए कितनी वैकेंसी उपलब्ध हैं?"
+        "a_en": "There is a total of 1 vacancy for the post of Duty Officer (Operations Centre).",
+        "a_hi": "ड्यूटी ऑफिसर (ऑपरेशंस सेंटर) के पद के लिए कुल 1 रिक्ति है।",
+        "q_en": "What is the total number of vacancies for NDMA Duty Officer?",
+        "q_hi": "एनडीएमए ड्यूटी ऑफिसर के लिए कुल रिक्तियां कितनी हैं?"
       },
       {
-        "a_en": "The recruitment is conducted on a deputation basis.",
-        "a_hi": "भर्ती प्रतिनियुक्ति के आधार पर की जाती है।",
-        "q_en": "What is the mode of recruitment for this post?",
-        "q_hi": "इस पद के लिए भर्ती का तरीका क्या है?"
+        "a_en": "The maximum age limit for appointment by deputation shall not exceed 56 years as on the closing date.",
+        "a_hi": "प्रतिनियुक्ति द्वारा नियुक्ति के लिए अधिकतम आयु सीमा अंतिम तिथि के अनुसार 56 वर्ष से अधिक नहीं होनी चाहिए।",
+        "q_en": "What is the age limit for NDMA Duty Officer Recruitment?",
+        "q_hi": "एनडीएमए ड्यूटी ऑफिसर भर्ती के लिए आयु सीमा क्या है?"
       },
       {
-        "a_en": "The National Disaster Management Authority (NDMA) under the Ministry of Home Affairs is hiring for this post.",
-        "a_hi": "गृह मंत्रालय के तहत राष्ट्रीय आपदा प्रबंधन प्राधिकरण इस पद के लिए भर्ती कर रहा है।",
-        "q_en": "Which organization is hiring for this position?",
-        "q_hi": "इस पद के लिए कौन सा संगठन भर्ती कर रहा है?"
+        "a_en": "Selected candidates will be placed in Level-11 of the pay matrix (₹67,700–2,08,700).",
+        "a_hi": "चयनित उम्मीदवारों को वेतन मैट्रिक्स के लेवल-11 (₹67,700–2,08,700) में रखा जाएगा।",
+        "q_en": "What is the pay scale for this post?",
+        "q_hi": "इस पद के लिए वेतनमान क्या है?"
+      },
+      {
+        "a_en": "The last date is 60 days from the date of publication of the advertisement in Employment News.",
+        "a_hi": "रोजगार समाचार में विज्ञापन प्रकाशित होने की तिथि से 60 दिन अंतिम तिथि है।",
+        "q_en": "What is the last date to apply?",
+        "q_hi": "आवेदन करने की अंतिम तिथि क्या है?"
       }
     ],
     "fees": [],
@@ -118,32 +157,30 @@
     "h1_hi": "गृह मंत्रालय ड्यूटी ऑफिसर भर्ती 2026 – 1 एनडीएमए पद के लिए आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Check the official notification for eligibility and application format",
-      "Prepare the application through proper channel with necessary documents",
-      "Send the application to the designated address as per MHA/NDMA guidelines"
+      "Download the application format from the official website.",
+      "Fill out the application form carefully.",
+      "Attach attested copies of ACRs for the last 5 years, integrity certificate, vigilance clearance, and penalty details.",
+      "Send the application through proper channel to Under Secretary (Admn.), NDMA Bhawan, A-1, Safdarjung Enclave, New Delhi-110029."
     ],
     "how_hi": [
-      "पात्रता और आवेदन पत्र के लिए आधिकारिक अधिसूचना देखें",
-      "आवश्यक दस्तावेजों के साथ उचित माध्यम से आवेदन तैयार करें",
-      "गृह मंत्रालय के दिशा-निर्देशों के अनुसार निर्धारित पते पर आवेदन भेजें"
+      "आधिकारिक वेबसाइट से आवेदन पत्र डाउनलोड करें।",
+      "आवेदन फॉर्म को सावधानीपूर्वक भरें।",
+      "पिछले 5 वर्षों की एसीआर, अखंडता प्रमाण पत्र, सतर्कता निकासी और दंड विवरण की सत्यापित प्रतियां संलग्न करें।",
+      "उचित माध्यम से आवेदन अंडर सेक्रेटरी (प्रशासन), एनडीएमए भवन, ए-1, सफदरजंग एन्क्लेव, नई दिल्ली-110029 पर भेजें।"
     ],
-    "intro_en": "The Ministry of Home Affairs (MHA) has released a recruitment notification for filling up 1 post of Duty Officer (Operations Centre) on a deputation basis in the National Disaster Management Authority (NDMA). Eligible candidates working in central or state governments or organizations can apply through the proper channel. Interested applicants should review the official notification for complete details regarding eligibility criteria, required documents, and submission procedures.",
-    "intro_hi": "गृह मंत्रालय ने राष्ट्रीय आपदा प्रबंधन प्राधिकरण में प्रतिनियुक्ति के आधार पर ड्यूटी ऑफिसर (ऑपरेशंस सेंटर) के 1 पद को भरने के लिए भर्ती अधिसूचना जारी की है। केंद्र या राज्य सरकारों या संगठनों में कार्यरत योग्य उम्मीदवार उचित माध्यम से आवेदन कर सकते हैं। इच्छुक आवेदक पात्रता मापदंड, आवश्यक दस्तावेजों और जमा करने की प्रक्रिया के पूर्ण विवरण के लिए आधिकारिक अधिसूचना देख सकते हैं।",
+    "intro_en": "The Ministry of Home Affairs has released an advertisement for filling up one post of Duty Officer (Operations Centre) on a deputation basis in the National Disaster Management Authority (NDMA). Officers from the Central Government, Defence Forces, Central Police Organizations, Police, State Governments, or Union Territories who meet the eligibility criteria can apply. Applications must be sent through the proper channel within 60 days from the date of publication of the advertisement in Employment News. Selected candidates will be appointed in Level-11 of the pay matrix.",
+    "intro_hi": "गृह मंत्रालय ने राष्ट्रीय आपदा प्रबंधन प्राधिकरण (एनडीएमए) में प्रतिनियुक्ति के आधार पर ड्यूटी ऑफिसर (ऑपरेशंस सेंटर) के एक पद को भरने के लिए विज्ञापन जारी किया है। केंद्र सरकार, रक्षा बलों, केंद्रीय पुलिस संगठनों, पुलिस, राज्य सरकारों या केंद्र शासित प्रदेशों के पात्र अधिकारी आवेदन कर सकते हैं। आवेदन रोजगार समाचार में विज्ञापन प्रकाशित होने की तिथि से 60 दिनों के भीतर उचित माध्यम से भेजे जाने चाहिए।",
     "last_date": null,
     "mistakes_en": [
-      "Sending applications without proper channel approval"
+      "Do not send applications directly without routing through proper channel."
     ],
     "mistakes_hi": [
-      "उचित माध्यम की मंजूरी के बिना आवेदन भेजना"
+      "उचित माध्यम से रूट किए बिना सीधे आवेदन न भेजें।"
     ],
-    "not_en": [
-      "Candidates who do not meet the deputation criteria"
-    ],
-    "not_hi": [
-      "जो उम्मीदवार प्रतिनियुक्ति मानदंडों को पूरा नहीं करते हैं"
-    ],
-    "notice_date": "2026-12-09",
-    "official_site": "https://www.mha.gov.in",
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-04",
+    "official_site": "https://www.ndma.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
@@ -160,41 +197,60 @@
         "value_hi": "1"
       },
       {
-        "label_en": "Mode of application",
-        "label_hi": "आवेदन का माध्यम",
-        "value_en": "Deputation basis through proper channel",
-        "value_hi": "उचित माध्यम से प्रतिनियुक्ति के आधार पर"
+        "label_en": "Last date",
+        "label_hi": "अंतिम तिथि",
+        "value_en": "60 days from publication in Employment News",
+        "value_hi": "रोजगार समाचार में प्रकाशन से 60 दिन"
       },
       {
-        "label_en": "Organisation",
-        "label_hi": "संगठन",
-        "value_en": "National Disaster Management Authority (NDMA)",
-        "value_hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण"
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Max 56 years",
+        "value_hi": "अधिकतम 56 वर्ष"
+      },
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level-11 (₹67,700–2,08,700)",
+        "value_hi": "लेवल-11 (₹67,700–2,08,700)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "F.No. 01-07/2026-Admn",
+        "value_hi": "F.No. 01-07/2026-Admn"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level-11 (₹67,700–2,08,700)",
+        "value_hi": "लेवल-11 (₹67,700–2,08,700)"
+      }
+    ],
     "selection_en": [
-      "Deputation selection process through proper channel"
+      "Deputation selection based on service records, ACRs, and Vigilance clearance"
     ],
     "selection_hi": [
-      "उचित माध्यम से प्रतिनियुक्ति चयन प्रक्रिया"
+      "सेवा रिकॉर्ड, एसीआर और सतर्कता निकासी के आधार पर प्रतिनियुक्ति चयन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2026",
       "headline_hi": "भर्ती 2026",
       "kind": "job",
-      "line_en": "Duty Officer (NDMA)",
-      "line_hi": "ड्यूटी ऑफिसर (एनडीएमए)",
+      "line_en": "Duty Officer",
+      "line_hi": "ड्यूटी ऑफिसर",
       "posts": 1
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Ministry of Home Affairs invites applications for filling up one post of Duty Officer (Operations Centre) on deputation basis in the National Disaster Management Authority (NDMA). Eligible and willing officers through proper channel should apply. Read the notice for complete eligibility and application details.",
-    "summary_hi": "गृह मंत्रालय ने राष्ट्रीय आपदा प्रबंधन प्राधिकरण में प्रतिनियुक्ति के आधार पर ड्यूटी ऑफिसर के एक पद को भरने के लिए आवेदन आमंत्रित किए हैं। योग्य और इच्छुक अधिकारी उचित माध्यम से आवेदन करें।",
+    "summary_en": "Ministry of Home Affairs invites applications for one post of Duty Officer on deputation basis in NDMA. Eligible candidates should submit their applications through proper channel.",
+    "summary_hi": "गृह मंत्रालय ने एनडीएमए में प्रतिनियुक्ति के आधार पर ड्यूटी ऑफिसर के एक पद के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार उचित माध्यम से आवेदन भेजें।",
     "vacancies": [
       {
-        "detail_en": "1 post on deputation basis in NDMA",
-        "detail_hi": "एनडीएमए में प्रतिनियुक्ति के आधार पर 1 पद",
+        "detail_en": "Deputation basis",
+        "detail_hi": "प्रतिनियुक्ति के आधार पर",
         "post_en": "Duty Officer (Operations Centre)",
         "post_hi": "ड्यूटी ऑफिसर (ऑपरेशंस सेंटर)",
         "total": "1"
@@ -202,10 +258,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Eligible government officers seeking deputation in NDMA"
+      "Eligible officers working in Central Government, Defence Forces, Central Police Organizations, Police, State Governments, or UTs."
     ],
     "who_hi": [
-      "एनडीएमए में प्रतिनियुक्ति चाहने वाले योग्य सरकारी अधिकारी"
+      "केंद्र सरकार, रक्षा बलों, केंद्रीय पुलिस संगठनों, पुलिस, राज्य सरकारों या केंद्र शासित प्रदेशों में कार्यरत पात्र अधिकारी।"
     ]
   },
   "pdf": {
@@ -215,10 +271,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-14T08:17:38Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mha-duty-officer-recruitment-2026-apply-for-1-ndma-post",
   "source_id": "mha-vacancies",
   "status": "approved",
