@@ -1,0 +1,123 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "No. 532/GLBMC/A/12/12/RCT-SR/2025"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "No. 532/GLBMC/A/12/12/RCT-SR/2025"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": "All candidates below 44 years of age for all categories as on date of interview.",
+        "max": "All candidates below 44 years of age for all categories as on date of interview."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-12-22",
+        "max": 44,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "Candidate can walk-in and register for document verification from 09:00AM to 11:00 AM on 21-12-2026."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-21"
+    },
+    "apply_or_official_url": {
+      "evidence": "y. • The final result will be published on the website i.e. https://www.esic.gov.in/recruitments. General Instructions: (i) Mere submission of application does not confer any ri",
+      "source": "rule",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "The final result will be published on the website i.e. https://www.esic.gov.in/recruitments."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "Personal interview 22-12-2026 9:00AM onwards"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-22"
+    },
+    "fee": {
+      "evidence": {
+        "female": "SC/ST/Female candidates Nil",
+        "general": "All other categories Rs. 300/-",
+        "obc": "All other categories Rs. 300/-",
+        "sc_st": "SC/ST/Female candidates Nil"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 300,
+        "obc": 300,
+        "pwd": null,
+        "sc_st": 0
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "Candidate can walk-in and register for document verification from 09:00AM to 11:00 AM on 21-12-2026."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-21"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "WALK-IN-INTERVIEW FOR THE POST OF SENIOR RESIDENT"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Senior Resident"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Candidates with PG Degree (MD/MS/DNB) in the concerned subject."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Candidates with PG Degree (MD/MS/DNB) in the concerned subject."
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "Total 21"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 21
+    }
+  },
+  "first_seen": "2026-12-14T08:12:08+00:00",
+  "id": "4d175df2a103",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 361834,
+    "pages": 7,
+    "sha256": "206ebd01e634271cb10975ea81ff42498079214381685cb1b9db83236d51a564",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical college and Hospital & PGIMSR, Kalaburagi, Karnataka WALK-IN-INTERVIEW FOR THE POST OF SENIOR RESIDENT- PDF size:(353.35 KB) . WALK-IN-INTERVIEW FOR THE POST OF PROFESSOR, ASSOCIATE PROFESSOR & ASSISTANT PROFESSOR ON CONTRACT BASIS (BROAD SPECIALTY DEPARTMENT)- PDF size:(397.43 KB) . ",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_SENIOR_RESIDENT_1797231996.pdf"
+}
