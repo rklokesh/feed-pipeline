@@ -35,10 +35,12 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Candidates with rejected candidatures can submit representations or use the late fee option as specified in the notice before the interview stage."
+      "Issuance of interview call letters for eligible candidates.",
+      "Conduct of interviews."
     ],
     "after_hi": [
-      "जिन उम्मीदवारों की उम्मीदवारी निरस्त कर दी गई है, वे साक्षात्कार चरण से पहले सूचना में निर्दिष्ट अनुसार अभ्यावेदन प्रस्तुत कर सकते हैं या विलंब शुल्क विकल्प का उपयोग कर सकते हैं।"
+      "पात्र उम्मीदवारों के लिए साक्षात्कार आमंत्रण पत्र जारी करना।",
+      "साक्षात्कार का आयोजन।"
     ],
     "age": [],
     "apply_start": null,
@@ -46,77 +48,77 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check the rejection list PDF for your roll number.",
-      "Submit representations within 7 days if rejected due to qualification.",
-      "Pay late fee of ₹25,000 if eligible and wishing to submit documents late."
+      "Check the official list to see if your roll number is mentioned.",
+      "If rejected for non-submission, prepare documents and ₹25,000 late fee for in-person submission before interview letters are issued.",
+      "If rejected for qualifications, file an objection within 7 days if applicable."
     ],
     "checklist_hi": [
-      "अपने अनुक्रमांक के लिए निरस्तीकरण सूची पीडीएफ जांचें।",
-      "योग्यता के कारण निरस्त होने पर 7 दिनों के भीतर अभ्यावेदन प्रस्तुत करें।",
-      "यदि पात्र हैं और दस्तावेज देर से जमा करना चाहते हैं तो ₹25,000 का विलंब शुल्क भुगतान करें।"
+      "आधिकारिक सूची में देखें कि आपका अनुक्रमांक है या नहीं।",
+      "यदि दस्तावेज जमा न करने के कारण निरस्त किया गया है, तो साक्षात्कार पत्र जारी होने से पहले स्वयं जमा करने के लिए दस्तावेज और ₹25,000 विलंब शुल्क तैयार रखें।",
+      "यदि योग्यता के कारण निरस्त किया गया है, तो लागू होने पर 7 दिन के भीतर आपत्ति दर्ज करें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे)",
+    "conducted_by_hi": "मध्यप्रदेश लोक सेवा आयोग (मप्रलोसे)",
     "dates": [
       {
         "label_en": "Written exam result date",
-        "label_hi": "लिखित परीक्षा परिणाम दिनांक",
+        "label_hi": "लिखित परीक्षा परिणाम तिथि",
         "value_en": "22 Sep 2026",
         "value_hi": "22 सितंबर 2026"
       },
       {
-        "label_en": "Last date to submit documents",
-        "label_hi": "दस्तावेज़ प्रस्तुत करने की अंतिम तिथि",
+        "label_en": "Original document submission last date",
+        "label_hi": "मूल दस्तावेज प्रस्तुत करने की अंतिम तिथि",
         "value_en": "13 Oct 2026",
         "value_hi": "13 अक्टूबर 2026"
       },
       {
-        "label_en": "Last date with late fee",
-        "label_hi": "विलंब शुल्क के साथ अंतिम तिथि",
+        "label_en": "Document submission with late fee last date",
+        "label_hi": "विलंब शुल्क सहित दस्तावेज प्रस्तुत करने की अंतिम तिथि",
         "value_en": "21 Oct 2026",
         "value_hi": "21 अक्टूबर 2026"
       },
       {
-        "label_en": "Notice publication date",
-        "label_hi": "सूचना प्रकाशन दिनांक",
+        "label_en": "Notice issuance date",
+        "label_hi": "सूचना जारी होने की तिथि",
         "value_en": "14 Dec 2026",
         "value_hi": "14 दिसंबर 2026"
+      },
+      {
+        "label_en": "Objection last date for qualification rejection",
+        "label_hi": "योग्यता निरस्तीकरण हेतु आपत्ति की अंतिम तिथि",
+        "value_en": "7 days from notice date",
+        "value_hi": "सूचना तिथि से 7 दिन"
       }
     ],
     "documents_en": [
-      "Postgraduate degree certificates",
-      "NET/SLET/SET or Ph.D. documents",
-      "Category certificates",
-      "Application form and educational transcripts"
+      "All required educational and category documents in serial order with self-attested copies."
     ],
     "documents_hi": [
-      "स्नातकोत्तर डिग्री प्रमाण पत्र",
-      "नेट/स्लेट/सेट या पीएच.डी. दस्तावेज",
-      "श्रेणी प्रमाण पत्र",
-      "आवेदन पत्र और शैक्षणिक अंकसूची"
+      "क्रमानुसार स्वप्रमाणित प्रतियों के साथ सभी आवश्यक शैक्षणिक और श्रेणी दस्तावेज।"
     ],
     "eligibility": [
       {
-        "label_en": "Educational qualification",
+        "label_en": "Educational Qualification",
         "label_hi": "शैक्षणिक अर्हता",
-        "value_en": "Postgraduate degree in the relevant subject with 55% marks along with NET/SLET/SET or Ph.D. as per rules.",
-        "value_hi": "संबंधित विषय में 55 प्रतिशत अंक के साथ स्नातकोत्तर उपाधि और नेट/स्लेट/सेट या नियमानुसार पीएच.डी।"
+        "value_en": "Postgraduate degree in the concerned/relevant/allied subject with 55% marks + NET/SLET/SET or Ph.D. as per UGC regulations.",
+        "value_hi": "संबंधित/संगत/संबद्ध विषय में 55 प्रतिशत अंकों के साथ स्नातकोत्तर उपाधि + नेट/स्लेट/सेट या यूजीसी विनियमों के अनुसार पीएचडी।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "This notice announces the rejection of candidature for several applicants in the Assistant Professor Hindi Exam 2025 due to non-submission of documents or lack of prescribed educational qualifications.",
-        "a_hi": "यह सूचना दस्तावेज प्रस्तुत न करने या निर्धारित शैक्षणिक अर्हता न होने के कारण सहायक प्राध्यापक हिन्दी परीक्षा 2025 के कई आवेदकों की उम्मीदवारी निरस्त किए जाने की घोषणा करती है।",
-        "q_en": "What is this MPPSC notice about?",
-        "q_hi": "यह मप्रलोसे सूचना किस बारे में है?"
+        "a_en": "Candidatures were rejected either because candidates failed to submit their documents within the stipulated deadline or because they did not possess the specific educational qualifications required by the advertisement.",
+        "a_hi": "उम्मीदवारी या तो इसलिए निरस्त की गई क्योंकि उम्मीदवारों ने निर्धारित समय सीमा के भीतर अपने दस्तावेज प्रस्तुत नहीं किए या क्योंकि वे विज्ञापन द्वारा अपेक्षित विशिष्ट शैक्षणिक अर्हता नहीं रखते थे।",
+        "q_en": "Why was the candidature rejected?",
+        "q_hi": "उम्मीदवारी क्यों निरस्त की गई?"
       }
     ],
     "extra": [
       {
         "label_en": "Late fee for document submission",
-        "label_hi": "दस्तावेज़ जमा करने हेतु विलंब शुल्क",
+        "label_hi": "दस्तावेज जमा करने हेतु विलंब शुल्क",
         "value_en": "₹25,000",
         "value_hi": "₹25,000"
       }
@@ -125,26 +127,38 @@
       {
         "a_en": "The notice was issued on 14 December 2026.",
         "a_hi": "यह सूचना 14 दिसंबर 2026 को जारी की गई थी।",
-        "q_en": "When was the MPPSC Assistant Professor Hindi Exam 2025 rejection notice issued?",
-        "q_hi": "मप्रलोसे सहायक प्राध्यापक हिन्दी परीक्षा 2025 निरस्तीकरण सूचना कब जारी की गई थी?"
+        "q_en": "What is the date of the MPPSC Assistant Professor Hindi Exam rejection notice?",
+        "q_hi": "मप्रलोसे सहायक प्राध्यापक हिन्दी परीक्षा निरस्तीकरण सूचना की तिथि क्या है?"
       },
       {
-        "a_en": "Candidatures were rejected either due to non-submission of required documents by the last date or for not possessing the prescribed educational qualifications.",
-        "a_hi": "अंतिम तिथि तक आवश्यक दस्तावेज प्रस्तुत न करने या निर्धारित शैक्षणिक अर्हता न होने के कारण उम्मीदवारी निरस्त कर दी गई।",
-        "q_en": "Why was the candidature rejected for some candidates?",
-        "q_hi": "कुछ उम्मीदवारों की उम्मीदवारी क्यों निरस्त की गई?"
+        "a_en": "A total of 6 candidates' candidatures were rejected for failing to submit documents.",
+        "a_hi": "दस्तावेज जमा न करने के कारण कुल 6 उम्मीदवारों की उम्मीदवारी निरस्त की गई।",
+        "q_en": "How many candidates' candidatures were rejected for non-submission of documents?",
+        "q_hi": "दस्तावेज जमा न करने के कारण कितने उम्मीदवारों की उम्मीदवारी निरस्त की गई?"
+      },
+      {
+        "a_en": "A total of 2 candidates' candidatures were rejected for not possessing the required educational qualifications.",
+        "a_hi": "आवश्यक शैक्षणिक अर्हता न होने के कारण कुल 2 उम्मीदवारों की उम्मीदवारी निरस्त की गई।",
+        "q_en": "How many candidates' candidatures were rejected due to lack of qualifications?",
+        "q_hi": "योग्यता की कमी के कारण कितने उम्मीदवारों की उम्मीदवारी निरस्त की गई?"
+      },
+      {
+        "a_en": "Yes, they can submit documents in person before the interview call letter is issued by paying a late fee of ₹25,000.",
+        "a_hi": "हाँ, वे साक्षात्कार आमंत्रण पत्र जारी होने से पूर्व स्वयं उपस्थित होकर ₹25,000 का विलंब शुल्क देकर दस्तावेज जमा कर सकते हैं।",
+        "q_en": "Can candidates whose documents were not submitted still submit them?",
+        "q_hi": "क्या जिन उम्मीदवारों के दस्तावेज जमा नहीं हुए थे, वे अभी भी जमा कर सकते हैं?"
       },
       {
         "a_en": "The late fee amount is ₹25,000.",
-        "a_hi": "विलंब शुल्क की राशि ₹25,000 है।",
-        "q_en": "What is the late fee amount to submit documents for candidates whose candidature was rejected for non-submission?",
-        "q_hi": "दस्तावेज जमा न करने के कारण निरस्त उम्मीदवारों के लिए दस्तावेज जमा करने का विलंब शुल्क कितना है?"
+        "a_hi": "विलंब शुल्क राशि ₹25,000 है।",
+        "q_en": "What is the late fee amount for submitting documents?",
+        "q_hi": "दस्तावेज जमा करने के लिए विलंब शुल्क राशि क्या है?"
       },
       {
-        "a_en": "Candidates can submit an objection representation within 07 days from the date of the notice.",
-        "a_hi": "उम्मीदवार सूचना की तिथि से 07 दिनों के भीतर आपत्ति अभ्यावेदन प्रस्तुत कर सकते हैं।",
-        "q_en": "How many days do candidates have to submit an objection representation for educational qualification rejection?",
-        "q_hi": "शैक्षणिक अर्हता निरस्तीकरण के लिए उम्मीदवारों के पास आपत्ति अभ्यावेदन प्रस्तुत करने के कितने दिन हैं?"
+        "a_en": "Objections must be submitted within 7 days from the date of the notification.",
+        "a_hi": "अधिसूचना जारी होने की तिथि से 7 दिनों के भीतर आपत्तियां प्रस्तुत की जानी चाहिए।",
+        "q_en": "What is the deadline to submit objections for qualification-based rejection?",
+        "q_hi": "योग्यता-आधारित निरस्तीकरण के लिए आपत्ति प्रस्तुत करने की अंतिम तिथि क्या है?"
       }
     ],
     "fees": [],
@@ -152,31 +166,35 @@
     "h1_hi": "मप्रलोसे सहायक प्राध्यापक हिन्दी परीक्षा 2025 उम्मीदवारी निरस्तीकरण सूचना",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website.",
-      "Check the notice section for Assistant Professor Hindi Exam 2025 candidature rejection list.",
-      "Download the PDF and check your roll number and name."
+      "Candidates rejected for non-submission can visit the MPPSC office in person before the interview call letter issuance date.",
+      "Pay the late fee of ₹25,000 via MPTC 6 to the accounts branch.",
+      "Submit an undertaking along with all required documents.",
+      "Candidates rejected due to qualifications can submit representations within 7 days to the commission."
     ],
     "how_hi": [
-      "आधिकारिक मप्रलोसे वेबसाइट पर जाएं।",
-      "सहायक प्राध्यापक हिन्दी परीक्षा 2025 उम्मीदवारी निरस्तीकरण सूची के लिए सूचना अनुभाग देखें।",
-      "पीडीएफ डाउनलोड करें और अपना अनुक्रमांक तथा नाम जांचें।"
+      "दस्तावेज़ जमा न करने के कारण निरस्त उम्मीदवार साक्षात्कार आमंत्रण पत्र जारी होने की तिथि से पहले स्वयं आयोग कार्यालय में उपस्थित हों।",
+      "लेखा शाखा में एम.पी.टी.सी. 6 के माध्यम से ₹25,000 की नगद विलंब शुल्क राशि जमा करें।",
+      "सभी आवश्यक दस्तावेजों के साथ अभिवचन-पत्र प्रस्तुत करें।",
+      "योग्यता के कारण निरस्त उम्मीदवार 7 दिन के भीतर आयोग के समक्ष अभ्यावेदन प्रस्तुत करें।"
     ],
-    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has issued a notice regarding the rejection of candidature for the Assistant Professor (Hindi) Exam 2025. The notice lists candidates whose candidatures were cancelled due to non-submission of documents by the due date or for not possessing the required educational qualifications. Candidates whose candidature was rejected for late document submission are provided an option to submit documents with a late fee of ₹25,000 before the interview call letter issue date. Those whose candidature was rejected due to educational qualification can submit representations within 07 days.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने सहायक प्राध्यापक (हिन्दी) परीक्षा 2025 के लिए उम्मीदवारी निरस्त किए जाने के संबंध में सूचना जारी की है। इस सूचना में उन उम्मीदवारों के नाम हैं जिनकी उम्मीदवारी निर्धारित तिथि तक दस्तावेज प्रस्तुत न करने या आवश्यक शैक्षणिक अर्हता न होने के कारण निरस्त कर दी गई है। जिन उम्मीदवारों की उम्मीदवारी दस्तावेज विलंब से जमा करने के कारण निरस्त हुई है, उन्हें साक्षात्कार बुलावा पत्र जारी होने की तिथि से 01 दिन पूर्व तक ₹25,000 के विलंब शुल्क के साथ दस्तावेज जमा करने का विकल्प दिया गया है। शैक्षणिक अर्हता के कारण निरस्त उम्मीदवार 07 दिनों के भीतर अभ्यावेदन प्रस्तुत कर सकते हैं।",
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has published a notification regarding the rejection of candidature for the Assistant Professor (Hindi) Exam 2025. A total of 8 candidates face rejection: 6 candidates failed to submit their required documents by the final dates (13.10.2026 or with late fee by 21.10.2026), and 2 candidates do not possess the required educational qualifications. Candidates rejected for non-submission of documents are given a final opportunity to submit documents along with a late fee of ₹25,000 before the interview call letter is issued. Candidates rejected due to qualifications can submit objections within 7 days of the notice.",
+    "intro_hi": "मध्यप्रदेश लोक सेवा आयोग (मप्रलोसे) ने सहायक प्राध्यापक (हिन्दी) परीक्षा 2025 के लिए उम्मीदवारी निरस्त किए जाने के संबंध में सूचना जारी की है। कुल 8 उम्मीदवारों की उम्मीदवारी निरस्त की गई है: 6 उम्मीदवारों ने निर्धारित अंतिम तिथियों (13.10.2026 या विलंब शुल्क सहित 21.10.2026) तक दस्तावेज प्रस्तुत नहीं किए, और 2 उम्मीदवार आवश्यक शैक्षणिक अर्हता नहीं रखते हैं। दस्तावेज जमा न करने के कारण निरस्त उम्मीदवारों को साक्षात्कार आमंत्रण पत्र जारी होने से पूर्व ₹25,000 के विलंब शुल्क के साथ दस्तावेज जमा करने का अंतिम अवसर दिया गया है। योग्यता के कारण निरस्त उम्मीदवार 7 दिन के भीतर आपत्ति अभ्यावेदन प्रस्तुत कर सकते हैं।",
     "last_date": null,
     "mistakes_en": [
-      "Failing to submit required documents within the stipulated time.",
-      "Submitting incorrect educational qualifications not matching the notification."
+      "Do not send documents by post or other mediums if submitting with a late fee, as they must be submitted in person.",
+      "Ensure all qualifications strictly match the advertisement criteria before submitting with a late fee."
     ],
     "mistakes_hi": [
-      "निर्धारित समय के भीतर आवश्यक दस्तावेज प्रस्तुत करने में विफल रहना।",
-      "अधिसूचना से मेल न खाने वाली गलत शैक्षणिक अर्हता प्रस्तुत करना।"
+      "विलंब शुल्क के साथ दस्तावेज जमा करते समय डाक या अन्य माध्यम से न भेजें, इन्हें स्वयं उपस्थित होकर जमा करना होगा।",
+      "विलंब शुल्क के साथ दस्तावेज जमा करने से पहले यह सुनिश्चित कर लें कि आप विज्ञापन की शर्तें पूरी करते हैं।"
     ],
     "not_en": [
-      "Candidates who failed to submit documents by the due date or do not possess the required educational qualifications."
+      "Candidates who failed to submit documents by the due dates.",
+      "Candidates who do not possess the required educational qualification in the relevant subject."
     ],
     "not_hi": [
-      "जो उम्मीदवार निर्धारित तिथि तक दस्तावेज प्रस्तुत करने में विफल रहे या जिनके पास आवश्यक शैक्षणिक अर्हता नहीं है।"
+      "वे उम्मीदवार जिन्होंने निर्धारित तिथियों तक दस्तावेज प्रस्तुत नहीं किए।",
+      "वे उम्मीदवार जो संबंधित विषय में आवश्यक शैक्षणिक अर्हता नहीं रखते हैं।"
     ],
     "notice_date": "2026-12-14",
     "official_site": "https://mppsc.mp.gov.in/",
@@ -184,27 +202,33 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post name",
-        "label_hi": "पद का नाम",
-        "value_en": "Assistant Professor (Hindi)",
-        "value_hi": "सहायक प्राध्यापक (हिन्दी)"
+        "label_en": "Exam Name",
+        "label_hi": "परीक्षा का नाम",
+        "value_en": "Assistant Professor (Hindi) Exam 2025",
+        "value_hi": "सहायक प्राध्यापक (हिन्दी) परीक्षा 2025"
       },
       {
-        "label_en": "Advertisement number",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन क्रमांक",
         "value_en": "10/2025",
         "value_hi": "10/2025"
       },
       {
-        "label_en": "Notice date",
+        "label_en": "Written Exam Result Date",
+        "label_hi": "लिखित परीक्षा परिणाम तिथि",
+        "value_en": "22 Sep 2026",
+        "value_hi": "22 सितम्वर 2026"
+      },
+      {
+        "label_en": "Notice Date",
         "label_hi": "सूचना दिनांक",
         "value_en": "14 Dec 2026",
-        "value_hi": "14 दिसंबर 2026"
+        "value_hi": "14 दिसम्बर 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Exam",
+      "Written Examination",
       "Document Verification",
       "Interview"
     ],
@@ -215,31 +239,31 @@
     ],
     "share_card": {
       "headline_en": "Candidature Rejection",
-      "headline_hi": "उम्मीदवारी निरस्तीकरण",
+      "headline_hi": "उम्मीदवारी निरस्त",
       "kind": "corr",
       "line_en": "Assistant Professor Hindi",
       "line_hi": "सहायक प्राध्यापक हिन्दी",
       "posts": null
     },
-    "status_en": "Candidature rejection notice released",
-    "status_hi": "उम्मीदवारी निरस्तीकरण सूचना जारी",
-    "summary_en": "MPPSC has released the list of candidates whose candidature has been rejected for the Assistant Professor Hindi Exam 2025. Candidates can check the official notification for details on the rejected candidates and the option to submit documents with a late fee.",
-    "summary_hi": "मप्रलोसे ने सहायक प्राध्यापक हिन्दी परीक्षा 2025 के लिए उम्मीदवारी निरस्त किए जाने वाले उम्मीदवारों की सूची जारी कर दी है। उम्मीदवार निरस्त उम्मीदवारों के विवरण और विलंब शुल्क के साथ दस्तावेज जमा करने के विकल्प के लिए आधिकारिक अधिसूचना देख सकते हैं।",
+    "status_en": "Candidature rejection list released for 8 candidates",
+    "status_hi": "8 उम्मीदवारों की उम्मीदवारी निरस्तीकरण सूची जारी",
+    "summary_en": "MPPSC has released a notice regarding the rejection of candidature for the Assistant Professor Hindi Exam 2025 due to non-submission of documents or not possessing required educational qualifications. Candidates whose candidature was rejected for non-submission can submit documents with a late fee of ₹25,000 before the interview invitation letter is issued. Candidates whose candidature was rejected due to qualifications can submit representations within 7 days.",
+    "summary_hi": "मप्रलोसे ने सहायक प्राध्यापक हिन्दी परीक्षा 2025 के लिए दस्तावेज जमा न करने या आवश्यक शैक्षणिक अर्हता न होने के कारण उम्मीदवारी निरस्त किए जाने के संबंध में सूचना जारी की है। जिन उम्मीदवारों की उम्मीदवारी दस्तावेज जमा न करने के कारण निरस्त हुई है, वे साक्षात्कार आमंत्रण पत्र जारी होने से 1 दिन पूर्व तक ₹25,000 विलंब शुल्क के साथ दस्तावेज जमा कर सकते हैं। योग्यता के कारण निरस्त उम्मीदवार 7 दिन के भीतर अभ्यावेदन प्रस्तुत कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Candidature rejection list for Assistant Professor Hindi Exam 2025",
-        "detail_hi": "सहायक प्राध्यापक हिन्दी परीक्षा 2025 हेतु उम्मीदवारी निरस्तीकरण सूची",
+        "detail_en": "Candidature rejected for 8 candidates",
+        "detail_hi": "8 उम्मीदवारों की उम्मीदवारी निरस्त",
         "post_en": "Assistant Professor (Hindi)",
         "post_hi": "सहायक प्राध्यापक (हिन्दी)",
-        "total": ""
+        "total": null
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the MPPSC Assistant Professor Hindi Exam 2025."
+      "Candidates who appeared for the MPPSC Assistant Professor Hindi Exam 2025 and whose candidature is mentioned in the rejection list."
     ],
     "who_hi": [
-      "मप्रलोसे सहायक प्राध्यापक हिन्दी परीक्षा 2025 में शामिल होने वाले उम्मीदवार।"
+      "मप्रलोसे सहायक प्राध्यापक हिन्दी परीक्षा 2025 में शामिल उम्मीदवार जिनका नाम निरस्तीकरण सूची में है।"
     ]
   },
   "pdf": {
@@ -249,7 +273,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-14T10:01:34Z",
-  "rewrite": true,
   "slug": "mppsc-assistant-professor-hindi-exam-2025-candidature-rejection",
   "source_id": "mppsc-home",
   "status": "approved",
@@ -257,8 +280,9 @@
   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Candidature_Rejection_Assistant_Professor_Hindi_Exam_2025_Dated_14_10_2026.pdf",
   "verify": {
     "at": "2026-12-14",
+    "held": false,
     "missing": [
-      "Last date with late fee: 2026-10-21"
+      "Document submission with late fee last date: 2026-10-21"
     ],
     "tries": 1
   }
