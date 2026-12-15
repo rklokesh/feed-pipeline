@@ -1,7 +1,8 @@
-# Review queue — 1 pending
+# Review queue — 2 pending
 
-_Updated 2026-12-15T11:06:26+00:00_
+_Updated 2026-12-15T11:41:27+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-15 | ESIC | other | 1 Regional Office Mumbai WALK IN INTERVIEW FOR POST OF SPECIALIST, PGMO & SENIOR RESIDENT  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_POST_OF_SPECIALIST_PGMO_amp_SENIOR_RESIDENT_on_Contractual_Basis_1797332203.pdf) |
+| 2026-12-15 | ESIC | notification | 1 ESIC Medical College & Hospital, Faridabad Walk in Interview on 17.12.2026 for teaching  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_17_12_2026_for_recruitment_of_Senior_Resident_Super_Specialty_Departments_on_contract_basis_at_ESIC_Medical_College_and_Hospital_Faridabad_1797333237.pdf) |
+| 2026-12-15 | ESIC | notification | 1 ESIC Medical College & Hospital, Faridabad Walk in Interview on 17.12.2026 for teaching  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_17_12_2026_for_teaching_faculty_Broad_and_Super_Specialty_Departments_on_contract_basis_at_ESIC_Medical_College_and_Hospital_Faridabad_1797333237.pdf) |
