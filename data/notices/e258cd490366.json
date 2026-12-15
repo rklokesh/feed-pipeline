@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.joinindiannavy.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-11",
+    "list": true,
+    "posts": "Cadet (Mechanical & Electronics & Communication Engineering)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Indian Navy invites online applications for the 10+2 B.Tech Cadet Entry Scheme (Permanent Commission) Course commencing in July 2027. Eligible unmarried male and female candidates can apply online from 18 December 2026 to 11 January 2027.",
+    "summary_hi": "भारतीय नौसेना ने जुलाई 2027 से शुरू होने वाले 10+2 बी.टेक कैडेट एंट्री स्कीम के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य अविवाहित पुरुष और महिला उम्मीदवार 18 दिसंबर 2026 से 11 जनवरी 2027 तक आवेदन कर सकते हैं।",
+    "title_en": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2027 – Apply Online",
+    "title_hi": "भारतीय नौसेना 10+2 बीटेक कैडेट एंट्री भर्ती 2027 – ऑनलाइन आवेदन करें",
+    "type": "Job",
+    "vacancies": 60
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 19,
+    "age_min": 16,
+    "age_on": null,
+    "domicile": null,
+    "qual": "12th",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -128,16 +154,341 @@
   },
   "first_seen": "2026-12-15T07:22:04+00:00",
   "id": "e258cd490366",
+  "issue": 2961,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-15",
   "org": "Indian Navy",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will be called for SSB interviews",
+      "Recommended candidates will undergo a medical examination",
+      "Final merit list will be prepared based on SSB marks and medical fitness"
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को एसएसबी इंटरव्यू के लिए बुलाया जाएगा",
+      "अनुशंसित उम्मीदवारों की मेडिकल परीक्षा होगी",
+      "एसएसबी अंकों और मेडिकल फिटनेस के आधार पर अंतिम मेरिट सूची तैयार की जाएगी"
+    ],
+    "age": [
+      {
+        "label_en": "Age limits",
+        "label_hi": "आयु सीमा",
+        "value_en": "Born between 02 Jan 2008 and 01 Jul 2010 (both dates inclusive)",
+        "value_hi": "जन्म 02 जनवरी 2008 और 01 जुलाई 2010 के बीच (दोनों तिथियां शामिल)"
+      }
+    ],
+    "apply_start": "2026-12-18",
+    "apply_url": "https://www.joinindiannavy.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check educational eligibility and JEE Main 2026 score",
+      "Keep 10th and 12th mark sheets ready",
+      "Submit online application before 11 January 2027"
+    ],
+    "checklist_hi": [
+      "शैक्षणिक योग्यता और जे-ई-ई मेन 2026 स्कोर की जांच करें",
+      "10वीं और 12वीं की अंक तालिकाएं तैयार रखें",
+      "11 जनवरी 2027 से पहले ऑनलाइन आवेदन जमा करें"
+    ],
+    "conducted_by_en": "Indian Navy",
+    "conducted_by_hi": "भारतीय नौसेना",
+    "dates": [
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "18 Dec 2026",
+        "value_hi": "18 दिसंबर 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "value_en": "11 Jan 2027",
+        "value_hi": "11 जनवरी 2027"
+      },
+      {
+        "label_en": "SSB interviews",
+        "label_hi": "एसएसबी इंटरव्यू",
+        "value_en": "Mar 2027 onwards",
+        "value_hi": "मार्च 2027 से"
+      }
+    ],
+    "documents_en": [
+      "Matriculation (10th) certificate for date of birth",
+      "10th and 12th class mark sheets and certificates",
+      "JEE (Main) 2026 scorecard",
+      "Recent passport size colour photograph",
+      "Bank passbook/cheque leaf for rail fare claim"
+    ],
+    "documents_hi": [
+      "जन्म तिथि के लिए मैट्रिक (10वीं) प्रमाण पत्र",
+      "10वीं और 12वीं कक्षा की अंक तालिका और प्रमाण पत्र",
+      "जे-ई-ई मेन 2026 स्कोरकार्ड",
+      "हाल ही में पासपोर्ट साइज रंगीन फोटोग्राफ",
+      "रेल किराए के दावे के लिए बैंक पासबुक या चेक पत्ता"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Passed Senior Secondary Examination (10+2) with at least 70% aggregate marks in PCM and at least 50% marks in English (in Class X or XII).",
+        "value_hi": "पीसीएम में कम से कम 70% अंकों और अंग्रेजी में 50% अंकों के साथ 10+2 उत्तीर्ण।"
+      },
+      {
+        "label_en": "Entrance Exam",
+        "label_hi": "प्रवेश परीक्षा",
+        "value_en": "Candidates must have appeared for JEE (Main) 2026 exam.",
+        "value_hi": "उम्मीदवारों ने जे-ई-ई मेन 2026 परीक्षा दी होनी चाहिए।"
+      },
+      {
+        "label_en": "Marital Status",
+        "label_hi": "विवाहित स्थिति",
+        "value_en": "Only unmarried male and female candidates are eligible.",
+        "value_hi": "केवल अविवाहित पुरुष और महिला उम्मीदवार पात्र हैं।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a permanent commission entry scheme for unmarried men and women to undergo a four-year B.Tech course at the Indian Naval Academy, Ezhimala, and join as officers in the technical branches of the Indian Navy.",
+        "a_hi": "यह अविवाहित पुरुष और महिलाओं के लिए भारतीय नौसेना अकादमी, एझिमाला में चार साल का बी.टेक पाठ्यक्रम पूरा करने और भारतीय नौसेना की तकनीकी शाखाओं में अधिकारी के रूप में शामिल होने के लिए एक स्थायी कमीशन प्रवेश योजना है।",
+        "q_en": "What is the Indian Navy 10+2 B.Tech Cadet Entry Scheme?",
+        "q_hi": "भारतीय नौसेना 10+2 बी.टेक कैडेट एंट्री स्कीम क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Training Academy",
+        "label_hi": "प्रशिक्षण अकादमी",
+        "value_en": "Indian Naval Academy, Ezhimala",
+        "value_hi": "भारतीय नौसेना अकादमी, एझिमाला"
+      },
+      {
+        "label_en": "Degree Awarded",
+        "label_hi": "प्रदत्त डिग्री",
+        "value_en": "B.Tech Degree by Jawaharlal Nehru University (JNU)",
+        "value_hi": "जवाहरलाल नेहरू विश्वविद्यालय द्वारा बी.टेक डिग्री"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to submit online applications is 11 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 11 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply for Indian Navy 10+2 B.Tech Cadet Entry Jul 2027?",
+        "q_hi": "भारतीय नौसेना 10+2 बी.टेक कैडेट एंट्री जुलाई 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The online application window opens on 18 December 2026.",
+        "a_hi": "ऑनलाइन आवेदन विंडो 18 दिसंबर 2026 को खुलती है।",
+        "q_en": "When does the online application window open?",
+        "q_hi": "ऑनलाइन आवेदन विंडो कब खुलती है?"
+      },
+      {
+        "a_en": "There are a total of 60 vacancies for the course.",
+        "a_hi": "पाठ्यक्रम के लिए कुल 60 रिक्तियां हैं।",
+        "q_en": "What is the total number of vacancies?",
+        "q_hi": "कुल रिक्तियों की संख्या क्या है?"
+      },
+      {
+        "a_en": "Candidates must have passed 10+2 with at least 70% aggregate marks in PCM and 50% marks in English, and appeared for JEE Main 2026.",
+        "a_hi": "उम्मीदवारों ने पीसीएम में कम से कम 70% अंकों और अंग्रेजी में 50% अंकों के साथ 10+2 उत्तीर्ण किया हो और जे-ई-ई मेन 2026 परीक्षा दी हो।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Candidates must have been born between 02 January 2008 and 01 July 2010.",
+        "a_hi": "उम्मीदवारों का जन्म 02 जनवरी 2008 और 01 जुलाई 2010 के बीच हुआ होना चाहिए।",
+        "q_en": "What is the age limit for this entry?",
+        "q_hi": "इस प्रविष्टि के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "No, there is no application fee for the Indian Navy cadet entry.",
+        "a_hi": "नहीं, भारतीय नौसेना कैडेट एंट्री के लिए कोई आवेदन शुल्क नहीं है।",
+        "q_en": "Is there any application fee?",
+        "q_hi": "क्या कोई आवेदन शुल्क है?"
+      },
+      {
+        "a_en": "SSB interviews will be scheduled at Bengaluru, Bhopal, Kolkata, and Visakhapatnam.",
+        "a_hi": "एसएसबी इंटरव्यू बेंगलुरु, भोपाल, कोलकाता और विशाखापत्तनम में आयोजित किए जाएंगे।",
+        "q_en": "Where will the SSB interviews be held?",
+        "q_hi": "एसएसबी इंटरव्यू कहाँ आयोजित किए जाएंगे?"
+      },
+      {
+        "a_en": "Eligible candidates can apply on the official website www.joinindiannavy.gov.in.",
+        "a_hi": "योग्य उम्मीदवार आधिकारिक वेबसाइट www.joinindiannavy.gov.in पर आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0",
+        "cat_en": "All Categories",
+        "cat_hi": "सभी श्रेणियां"
+      }
+    ],
+    "h1_en": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2027 – Apply Online",
+    "h1_hi": "भारतीय नौसेना 10+2 बीटेक कैडेट एंट्री भर्ती 2027 – ऑनलाइन आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Go to the official recruitment website joinindiannavy.gov.in",
+      "Register and fill out the online application form with correct details",
+      "Upload scanned copies of required documents including 10th and 12th certificates",
+      "Submit the application and take a printout for future reference"
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट joinindiannavy.gov.in पर जाएं",
+      "पंजीकरण करें और सही विवरण के साथ ऑनलाइन आवेदन पत्र भरें",
+      "10वीं और 12वीं के प्रमाण पत्र सहित आवश्यक दस्तावेजों की स्कैन की गई प्रतियां अपलोड करें",
+      "आवेदन जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें"
+    ],
+    "intro_en": "The Indian Navy has released the official notification for the 10+2 (B.Tech) Cadet Entry Scheme Permanent Commission course commencing in July 2027 at the Indian Naval Academy, Ezhimala. There are a total of 60 vacancies available for Mechanical Engineering and Electronics & Communication Engineering branches. Eligible unmarried men and women can submit their applications online from 18 December 2026 to 11 January 2027. Selection of candidates will be based on their JEE (Main) 2026 All India Common Rank List followed by SSB interviews.",
+    "intro_hi": "भारतीय नौसेना ने भारतीय नौसेना अकादमी, एझिमाला में जुलाई 2027 से शुरू होने वाले 10+2 (बी.टेक) कैडेट एंट्री स्कीम स्थायी कमीशन पाठ्यक्रम के लिए आधिकारिक अधिसूचना जारी कर दी है। मैकेनिकल इंजीनियरिंग और इलेक्ट्रॉनिक्स एंड कम्युनिकेशन इंजीनियरिंग शाखाओं के लिए कुल 60 रिक्तियां उपलब्ध हैं। योग्य अविवाहित पुरुष और महिला उम्मीदवार 18 दिसंबर 2026 से 11 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं। उम्मीदवारों का चयन जे-ई-ई मेन 2026 रैंक सूची और उसके बाद एसएसबी इंटरव्यू के आधार पर किया जाएगा।",
+    "last_date": "2027-01-11",
+    "mistakes_en": [
+      "Filling multiple applications which will lead to cancellation of candidature",
+      "Providing incorrect email or mobile number during registration",
+      "Uploading illegible scanned documents"
+    ],
+    "mistakes_hi": [
+      "कई आवेदन भरना जिससे उम्मीदवारी रद्द हो जाएगी",
+      "पंजीकरण के दौरान गलत ईमेल या मोबाइल नंबर देना",
+      "अपठनीय स्कैन किए गए दस्तावेज़ अपलोड करना"
+    ],
+    "not_en": [
+      "Married candidates or those who marry during training",
+      "Candidates who do not meet the 70% aggregate marks criteria in PCM"
+    ],
+    "not_hi": [
+      "विवाहित उम्मीदवार या प्रशिक्षण के दौरान विवाह करने वाले",
+      "वे उम्मीदवार जो पीसीएम में 70% अंकों के मानदंड को पूरा नहीं करते हैं"
+    ],
+    "notice_date": null,
+    "official_site": "https://www.joinindiannavy.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Cadet (Mechanical & Electronics & Communication Engineering)",
+        "value_hi": "कैडेट (मैकेनिकल और इलेक्ट्रॉनिक्स एंड कम्युनिकेशन इंजीनियरिंग)"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "60",
+        "value_hi": "60"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "18 Dec 2026 to 11 Jan 2027",
+        "value_hi": "18 दिसंबर 2026 से 11 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "SSB Interviews from Mar 2027 onwards",
+        "value_hi": "एसएसबी इंटरव्यू मार्च 2027 से"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "10+2 with 70% in PCM and 50% in English, plus JEE Main 2026",
+        "value_hi": "पीसीएम में 70% और अंग्रेजी में 50% अंकों के साथ 10+2, साथ ही जे-ई-ई मेन 2026"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Born between 02 Jan 2008 and 01 Jul 2010",
+        "value_hi": "जन्म 02 जनवरी 2008 और 01 जुलाई 2010 के बीच"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Shortlisting based on JEE Main CRL, SSB Interview, and Medical Examination",
+        "value_hi": "जे-ई-ई मेन रैंक के आधार पर शॉर्टलिस्टिंग, एसएसबी इंटरव्यू और मेडिकल परीक्षा"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "Course Commencing - Jul 2027",
+        "value_hi": "पाठ्यक्रम प्रारंभ - जुलाई 2027"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Shortlisting of applications based on JEE (Main) 2026 Common Rank List (CRL)",
+      "SSB Interview at Bengaluru, Bhopal, Kolkata, or Visakhapatnam",
+      "Medical Examination",
+      "Merit List preparation based on SSB marks and medical fitness"
+    ],
+    "selection_hi": [
+      "जे-ई-ई मेन 2026 रैंक सूची के आधार पर शॉर्टलिस्टिंग",
+      "बेंगलुरु, भोपाल, कोलकाता या विशाखापत्तनम में एसएसबी इंटरव्यू",
+      "मेडिकल परीक्षा",
+      "एसएसबी अंकों और मेडिकल फिटनेस के आधार पर मेरिट सूची तैयार करना"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "10+2 B.Tech Cadet Entry",
+      "line_hi": "10+2 बीटेक कैडेट एंट्री",
+      "posts": 60
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Indian Navy invites online applications for the 10+2 B.Tech Cadet Entry Scheme (Permanent Commission) Course commencing in July 2027. Unmarried male and female candidates who appeared for JEE (Main) 2026 can apply online from 18 December 2026 to 11 January 2027.",
+    "summary_hi": "भारतीय नौसेना ने जुलाई 2027 से शुरू होने वाले 10+2 बी.टेक कैडेट एंट्री स्कीम के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। जे-ई-ई मेन 2026 में शामिल होने वाले योग्य अविवाहित पुरुष और महिला उम्मीदवार 18 दिसंबर 2026 से 11 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Men and Women (Maximum of 08 vacancies for women, 04 each for 2010)",
+        "detail_hi": "पुरुष और महिलाएं (महिलाओं के लिए अधिकतम 08 रिक्तियां)",
+        "post_en": "Mechanical Engineering (ME)",
+        "post_hi": "मैकेनिकल इंजीनियरिंग",
+        "total": "30"
+      },
+      {
+        "detail_en": "Men and Women",
+        "detail_hi": "पुरुष और महिलाएं",
+        "post_en": "Electronics & Communication Engineering (ECE)",
+        "post_hi": "इलेक्ट्रॉनिक्स एंड कम्युनिकेशन इंजीनियरिंग",
+        "total": "30"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Unmarried male and female candidates who have passed 10+2 with PCM and appeared for JEE Main 2026"
+    ],
+    "who_hi": [
+      "अविवाहित पुरुष और महिला उम्मीदवार जिन्होंने पीसीएम के साथ 10+2 पास किया है और जे-ई-ई मेन 2026 दिया है"
+    ]
+  },
   "pdf": {
     "bytes": 443054,
     "pages": 1,
     "sha256": "c05ab753442fa47db866cc3a470825c79c77b7170889ace84921e911fd336620",
     "text_kind": "text"
   },
+  "published_at": "2026-12-15T07:27:28Z",
+  "qual": [
+    "12th"
+  ],
+  "rewrite": true,
+  "slug": "indian-navy-10-2-b-tech-cadet-entry-recruitment-2027-apply-onlin",
   "source_id": "navy-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Online application window for 10+2 (B.TECH) Cadet entry Jul 27 Course will be live from 18 Dec 26 - 11 Jan 27. Download Advertisement.",
-  "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
+  "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+  "verify": {
+    "at": "2026-12-15",
+    "missing": [
+      "Total vacancies: 60"
+    ],
+    "tries": 1
+  }
 }

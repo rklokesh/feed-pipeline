@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "medium",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Project Research Scientist and Project Technical Support",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal request for institutional support and administrative approval, not a direct public recruitment notice.",
+    "summary_en": "Applications invited for project research scientist and technical support positions at ESIC Medical College, Gulbarga.",
+    "summary_hi": "ईएसआई़सी मेडिकल कॉलेज, गुलबर्गा में प्रोजेक्ट रिसर्च साइंटिस्ट और तकनीकी सहायता पदों के लिए आवेदन आमंत्रित किए गए हैं।",
+    "title_en": "ESIC Medical College Gulbarga Project Research Scientist",
+    "title_hi": "ईएसआई़सी मेडिकल कॉलेज गुलबर्गा प्रोजेक्ट रिसर्च साइंटिस्ट",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1 ​ESIC Medical College,Gulbarga Applications Invited for Project Research Scientist (Non-Medical) and Project Technical Support Positions at ESIC Medical College and Hospital, Gulbarg- PDF size:(267.50 KB) . Request for Institutional Support and Administrative Approval for Recruitment of Project Ma",
   "url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Institutional_Support_and_Administrative_Approval_for_Recruitment_of_Project_Manpower_under_ICMR_Small_Grant_ndash_ANVESHAN_1797319448.pdf"
 }
