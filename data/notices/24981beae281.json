@@ -1,0 +1,84 @@
+{
+  "board_url": "https://hssc.gov.in/publicNotice",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "tes 14.12.2026 Forest Guard 04/2026 12 17.12.2026 As per to Admit Card 16.12.2026 Note: Reporting time for PMT shall be 08:00 A.M. and No Entry after 09:30 A.M. shall be allowed. 1. The absentee candidates are",
+      "source": "rule",
+      "value": "2026-12-16"
+    },
+    "advt_no": {
+      "evidence": ") FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 In continuation to Commission’s public notice dated 11.12.2026 regarding conduc",
+      "source": "rule",
+      "value": "04/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "Advt. No. 04/2026"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.hssc.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "(Website: www.hssc.gov.in)"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-17"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "17.12.2026"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Forest Guard"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Forest Guard"
+      }
+    }
+  },
+  "first_seen": "2026-12-15T12:11:30+00:00",
+  "id": "24981beae281",
+  "kind": "notification",
+  "org": "HSSC",
+  "pdf": {
+    "bytes": 315698,
+    "pages": 1,
+    "sha256": "94caf66d8fc36aebf08e66a936d4e5f9e6d2b34d9ce1abd58e531e8988b3dbd8",
+    "text_kind": "text"
+  },
+  "source_id": "hssc-notices",
+  "status": "pending_review",
+  "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 04/2026 12 2026-12-15",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice"
+}
