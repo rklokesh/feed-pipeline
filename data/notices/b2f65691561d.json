@@ -1,21 +1,291 @@
 {
+  "auto_published": true,
   "board_url": "https://dsssb.delhi.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Investigator",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "DSSSB has released a notice calling for E-Dossier submission for the Investigator post (Post Code 42/24). Shortlisted candidates must upload documents between 16.12.2026 and 30.12.2026.",
+    "summary_hi": "DSSSB ने इन्वेस्टिगेटर पद (पोस्ट कोड 42/24) के लिए ई-डोसियर जमा करने का नोटिस जारी किया है। शॉर्टलिस्ट किए गए उम्मीदवार 16.12.2026 से 30.12.2026 के बीच दस्तावेज अपलोड करें।",
+    "title_en": "DSSSB Investigator Post Code 42/24 E-Dossier Notice 2026",
+    "title_hi": "DSSSB इन्वेस्टिगेटर पोस्ट कोड 42/24 ई-डोसियर नोटिस 2026",
+    "type": "Update",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "exam": {},
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-15T10:06:24+00:00",
   "id": "b2f65691561d",
+  "issue": 2965,
+  "issue_tidy": true,
   "kind": "result",
+  "notice_date": "2026-12-15",
   "org": "DSSSB",
+  "page": {
+    "after_en": [
+      "Document verification of the uploaded E-Dossier by the board",
+      "Final selection based on merit against notified vacancies"
+    ],
+    "after_hi": [
+      "बोर्ड द्वारा अपलोड किए गए ई-डोसियर का दस्तावेज सत्यापन",
+      "अधिसूचित रिक्तियों के खिलाफ मेरिट के आधार पर अंतिम चयन"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": "https://dsssb.delhi.gov.in/",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Keep all scanned educational certificates and mark sheets ready",
+      "Ensure caste or disability certificates are valid and ready",
+      "Log in to OARS module before the last date 30 Dec 2026"
+    ],
+    "checklist_hi": [
+      "सभी स्कैन किए गए शैक्षणिक प्रमाण पत्र और अंक पत्र तैयार रखें",
+      "सुनिश्चित करें कि जाति या विकलांगता प्रमाण पत्र वैध और तैयार हैं",
+      "अंतिम तिथि 30 दिसंबर 2026 से पहले ओएआरएस मॉड्यूल में लॉगिन करें"
+    ],
+    "conducted_by_en": "Delhi Subordinate Services Selection Board (DSSSB)",
+    "conducted_by_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)",
+    "dates": [
+      {
+        "label_en": "Previous notice date",
+        "label_hi": "पिछला नोटिस दिनांक",
+        "value_en": "06 Nov 2026",
+        "value_hi": "06 नवंबर 2026"
+      },
+      {
+        "label_en": "Notice date",
+        "label_hi": "नोटिस दिनांक",
+        "value_en": "15 Dec 2026",
+        "value_hi": "15 दिसंबर 2026"
+      },
+      {
+        "label_en": "E-Dossier upload start date",
+        "label_hi": "ई-डोसियर अपलोड शुरू होने की तिथि",
+        "value_en": "16 Dec 2026",
+        "value_hi": "16 दिसंबर 2026"
+      },
+      {
+        "label_en": "E-Dossier upload last date",
+        "label_hi": "ई-डोसियर अपलोड करने की अंतिम तिथि",
+        "value_en": "30 Dec 2026",
+        "value_hi": "30 दिसंबर 2026"
+      },
+      {
+        "label_en": "Cutoff date for eligibility",
+        "label_hi": "पात्रता के लिए कटऑफ तिथि",
+        "value_en": "17 Apr 2024",
+        "value_hi": "17 अप्रैल 2024"
+      }
+    ],
+    "documents_en": [
+      "Educational Certificates",
+      "Professional Certificates",
+      "Degrees and Mark sheets",
+      "Caste Certificate",
+      "Disability certificate",
+      "Proof of Govt. Servant / Ex-Servicemen",
+      "Admit Cards"
+    ],
+    "documents_hi": [
+      "शैक्षणिक प्रमाण पत्र",
+      "पेशेवर प्रमाण पत्र",
+      "डिग्री और अंक पत्र",
+      "जाति प्रमाण पत्र",
+      "विकलांगता प्रमाण पत्र",
+      "सरकारी सेवक / भूतपूर्व सैनिक का प्रमाण",
+      "प्रवेश पत्र"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Eligibility cutoff date",
+        "label_hi": "पात्रता कटऑफ तिथि",
+        "value_en": "17 Apr 2024",
+        "value_hi": "17 अप्रैल 2024"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "An E-Dossier is an online module where shortlisted candidates must upload their educational, category, and identity documents to verify their eligibility before final selection.",
+        "a_hi": "ई-डोसियर एक ऑनलाइन मॉड्यूल है जहाँ शॉर्टलिस्ट किए गए उम्मीदवारों को अंतिम चयन से पहले अपनी पात्रता सत्यापित करने के लिए अपने शैक्षणिक, श्रेणी और पहचान दस्तावेज अपलोड करने होते हैं।",
+        "q_en": "What is a DSSSB E-Dossier?",
+        "q_hi": "DSSSB ई-डोसियर क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "The post code for the Investigator post is 42/24.",
+        "a_hi": "इन्वेस्टिगेटर पद के लिए पोस्ट कोड 42/24 है।",
+        "q_en": "What is the post code for the Investigator post in this notice?",
+        "q_hi": "इस नोटिस में इन्वेस्टिगेटर पद के लिए पोस्ट कोड क्या है?"
+      },
+      {
+        "a_en": "The E-Dossier has been called for the candidate with Roll No. 1117000027.",
+        "a_hi": "रोल नंबर 1117000027 वाले उम्मीदवार का ई-डोसियर मंगाया गया है।",
+        "q_en": "Which roll number candidate's E-Dossier has been called?",
+        "q_hi": "किस रोल नंबर के उम्मीदवार का ई-डोसियर मंगाया गया है?"
+      },
+      {
+        "a_en": "The E-Dossier upload link is open from 16.12.2026 to 30.12.2026.",
+        "a_hi": "ई-डोसियर अपलोड करने का लिंक 16.12.2026 से 30.12.2026 तक खुला है।",
+        "q_en": "What are the dates for uploading the E-Dossier?",
+        "q_hi": "ई-डोसियर अपलोड करने की तिथियां क्या हैं?"
+      },
+      {
+        "a_en": "It should be uploaded in the E-Dossier module under the OARS link in the candidate's individual account on the DSSSB website.",
+        "a_hi": "इसे डीएसएसएसबी वेबसाइट पर उम्मीदवार के व्यक्तिगत खाते में ओएआरएस लिंक के तहत ई-डोसियर मॉड्यूल में अपलोड किया जाना चाहिए।",
+        "q_en": "Where should the E-Dossier be uploaded?",
+        "q_hi": "ई-डोसियर कहाँ अपलोड किया जाना चाहिए?"
+      },
+      {
+        "a_en": "The cutoff date for eligibility is 17.04.2024.",
+        "a_hi": "पात्रता के लिए कटऑफ तिथि 17.04.2024 है।",
+        "q_en": "What is the cutoff date for determining eligibility?",
+        "q_hi": "पात्रता निर्धारित करने के लिए कटऑफ तिथि क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "DSSSB Investigator Post Code 42/24 E-Dossier Notice 2026",
+    "h1_hi": "DSSSB इन्वेस्टिगेटर पोस्ट कोड 42/24 ई-डोसियर नोटिस 2026",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Log in to your individual account in the OARS module on the official DSSSB website.",
+      "Go to the E-Dossier module link.",
+      "Upload all required Educational and Professional Certificates, Degrees, Mark sheets, Caste Certificate, Disability certificate, and other applicable proofs.",
+      "Ensure submission is completed between 16.12.2026 and 30.12.2026."
+    ],
+    "how_hi": [
+      "आधिकारिक डीएसएसएसबी वेबसाइट पर ओएआरएस मॉड्यूल में अपने व्यक्तिगत खाते में लॉगिन करें।",
+      "ई-डोसियर मॉड्यूल लिंक पर जाएं।",
+      "सभी आवश्यक शैक्षणिक और पेशेवर प्रमाण पत्र, डिग्री, अंक पत्र, जाति प्रमाण पत्र, विकलांगता प्रमाण पत्र और अन्य लागू प्रमाण अपलोड करें।",
+      "सुनिश्चित करें कि सबमिशन 16.12.2026 से 30.12.2026 के बीच पूरा हो गया है।"
+    ],
+    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has issued a notice in continuation of the earlier notice dated 06.11.2026 for the post of Investigator under Post Code 42/24. The E-Dossier of the candidate with Roll No. 1117000027 has been called. The shortlisted candidate must upload all necessary educational, professional, and category certificates through the OARS module. The upload link remains active from 16.12.2026 to 30.12.2026.",
+    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने इन्वेस्टिगेटर पद (पोस्ट कोड 42/24) के लिए 06.11.2026 के पहले के नोटिस के क्रम में एक नोटिस जारी किया है। रोल नंबर 1117000027 वाले उम्मीदवार का ई-डोसियर मंगाया गया है। शॉर्टलिस्ट किए गए उम्मीदवार को ओएआरएस मॉड्यूल के माध्यम से सभी आवश्यक शैक्षणिक, पेशेवर और श्रेणी प्रमाण पत्र अपलोड करने होंगे। अपलोड लिंक 16.12.2026 से 30.12.2026 तक सक्रिय रहेगा।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to upload documents within the window of 16.12.2026 to 30.12.2026",
+      "Uploading incomplete or incorrect documents not meeting the eligibility criteria as on 17.04.2024"
+    ],
+    "mistakes_hi": [
+      "16.12.2026 से 30.12.2026 की अवधि के भीतर दस्तावेज अपलोड करने में विफल रहना",
+      "17.04.2024 के अनुसार पात्रता मापदंडों को पूरा न करने वाले अधूरे या गलत दस्तावेज अपलोड करना"
+    ],
+    "not_en": [
+      "Candidates who fail to upload the E-Dossier within the stipulated timeline will have their candidature rejected."
+    ],
+    "not_hi": [
+      "जो उम्मीदवार निर्धारित समय सीमा के भीतर ई-डोसियर अपलोड करने में विफल रहते हैं, उनकी उम्मीदवारी रद्द कर दी जाएगी।"
+    ],
+    "notice_date": "2026-12-15",
+    "official_site": "https://dsssb.delhi.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post Name",
+        "label_hi": "पद का नाम",
+        "value_en": "Investigator",
+        "value_hi": "इन्वेस्टिगेटर"
+      },
+      {
+        "label_en": "Post Code",
+        "label_hi": "पोस्ट कोड",
+        "value_en": "42/24",
+        "value_hi": "42/24"
+      },
+      {
+        "label_en": "E-Dossier Upload Dates",
+        "label_hi": "ई-डोसियर अपलोड करने की तिथियां",
+        "value_en": "16 Dec 2026 to 30 Dec 2026",
+        "value_hi": "16 दिसंबर 2026 से 30 दिसंबर 2026"
+      },
+      {
+        "label_en": "Roll Number Called",
+        "label_hi": "बुलाए गए रोल नंबर",
+        "value_en": "1117000027",
+        "value_hi": "1117000027"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "No. (395)/Result/Investigator/DSSSB/CC-III/2025-26/-1018",
+        "value_hi": "No. (395)/Result/Investigator/DSSSB/CC-III/2025-26/-1018"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Written examination / Shortlisting",
+      "E-Dossier document verification",
+      "Final merit based selection"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा / शॉर्टलिस्टिंग",
+      "ई-डोसियर दस्तावेज सत्यापन",
+      "अंतिम मेरिट आधारित चयन"
+    ],
+    "share_card": {
+      "headline_en": "E-Dossier Notice",
+      "headline_hi": "ई-डोसियर नोटिस",
+      "kind": "sched",
+      "line_en": "Investigator 42/24",
+      "line_hi": "इन्वेस्टिगेटर 42/24",
+      "posts": null
+    },
+    "status_en": "E-dossier upload dates announced for shortlisted candidate",
+    "status_hi": "शॉर्टलिस्ट किए गए उम्मीदवार के लिए ई-डोसियर अपलोड करने की तिथियां घोषित",
+    "summary_en": "DSSSB has released a notice calling for E-Dossier submission for the Investigator post (Post Code 42/24). Shortlisted candidates must upload documents between 16.12.2026 and 30.12.2026.",
+    "summary_hi": "DSSSB ने इन्वेस्टिगेटर पद (पोस्ट कोड 42/24) के लिए ई-डोसियर जमा करने का नोटिस जारी किया है। शॉर्टलिस्ट किए गए उम्मीदवार 16.12.2026 से 30.12.2026 के बीच दस्तावेज अपलोड करें।",
+    "vacancies": [
+      {
+        "detail_en": "E-dossier called for shortlisted candidate with Roll No. 1117000027",
+        "detail_hi": "शॉर्टलिस्ट किए गए उम्मीदवार रोल नंबर 1117000027 के लिए ई-डोसियर मंगाया गया",
+        "post_en": "Investigator (Post Code 42/24)",
+        "post_hi": "इन्वेस्टिगेटर (पोस्ट कोड 42/24)",
+        "total": null
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidate with Roll No. 1117000027 shortlisted for the Investigator post code 42/24"
+    ],
+    "who_hi": [
+      "इन्वेस्टिगेटर पोस्ट कोड 42/24 के लिए शॉर्टलिस्ट किए गए रोल नंबर 1117000027 के उम्मीदवार"
+    ]
+  },
   "pdf": {
     "bytes": 360759,
     "pages": 2,
     "sha256": "51ed6dd65a4e997544859036a5598033aa7c73082095d96c12753bd640863a7d",
     "text_kind": "text"
   },
+  "published_at": "2026-12-15T10:11:19Z",
+  "qual": [
+    "graduate"
+  ],
+  "rewrite": true,
+  "slug": "dsssb-investigator-post-code-42-24-e-dossier-notice-2026",
   "source_id": "dsssb-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "NOTICE in continuation of earlier notice dated 06.11.2026 for the post of Investigator, post code - 42/24. Date: 15-12-2026 | 352.3 KB",
-  "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf"
+  "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf",
+  "verify": {
+    "at": "2026-12-15",
+    "missing": [
+      "Cutoff date for eligibility: 2024-04-17"
+    ],
+    "tries": 1
+  }
 }
