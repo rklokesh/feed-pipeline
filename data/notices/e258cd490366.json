@@ -1,0 +1,143 @@
+{
+  "board_url": "https://www.joinindiannavy.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": null,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": "COURSE COMMENCING - JUL 2027 Date of Opening - 18 Dec 2026 Last Date for Online Application - 11 Jan 2027 1. Applications are invited from unmarried men and women candidates (fulfilling the conditions of nationality as laid down by",
+      "source": "rule",
+      "value": "2027-01-11"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "Last Date for Online Application - 11 Jan 2027"
+      }
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-18"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "Date of Opening - 18 Dec 2026"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.joinindiannavy.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "Candidates are to register and submit their application on the recruitment website www.joinindiannavy.gov.in."
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Mar 2027 onwards"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "SSB interviews for shortlisted candidates will be scheduled at Bengaluru/ Bhopal/ Kolkata/ Visakhapatnam from Mar 2027 onwards."
+      }
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": null,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Mechanical Engineering (ME)",
+        "Electronics & Communication Engineering (ECE)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Technical Branch* Vacancy Gender Age\nMechanical Engineering (ME) Men and Women Born between 02 Jan 2008 and 01 Jul\n30\n(Maximum of 08 vacancies for women, 04 each for 2010 (both dates inclusive)\nElectronics & Communication Engineering (ECE) 30"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Passed Senior Secondary Examination (10+2 Pattern) or its equivalent examination from any recognised Board with at least 70% aggregate marks in Physics, Chemistry and Mathematics (PCM) and at least 50% marks in English (either in Class X or Class XII). Candidates who have appeared for JEE (Main) - 2026 exam (for B.E/ B. Tech)."
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Passed Senior Secondary Examination (10+2 Pattern) or its equivalent examination from any recognised Board with at least 70% aggregate marks in Physics, Chemistry and Mathematics (PCM) and at least 50% marks in English (either in Class X or Class XII)."
+      }
+    },
+    "total_vacancies": {
+      "evidence": "nd Women Born between 02 Jan 2008 and 01 Jul 30 (Maximum of 08 vacancies for women, 04 each for 2010 (both dates inclusive) Electronics & Communication",
+      "source": "rule",
+      "value": 8
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "Mechanical Engineering (ME) Men and Women Born between 02 Jan 2008 and 01 Jul \n30 \n(Maximum of 08 vacancies for women, 04 each for 2010 (both dates inclusive)\nElectronics & Communication Engineering (ECE) 30"
+      }
+    }
+  },
+  "first_seen": "2026-12-15T07:22:04+00:00",
+  "id": "e258cd490366",
+  "kind": "notification",
+  "org": "Indian Navy",
+  "pdf": {
+    "bytes": 443054,
+    "pages": 1,
+    "sha256": "c05ab753442fa47db866cc3a470825c79c77b7170889ace84921e911fd336620",
+    "text_kind": "text"
+  },
+  "source_id": "navy-home",
+  "status": "pending_review",
+  "title": "Online application window for 10+2 (B.TECH) Cadet entry Jul 27 Course will be live from 18 Dec 26 - 11 Jan 27. Download Advertisement.",
+  "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
+}

@@ -1,0 +1,70 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": {
+        "age_limit": "Age limit 40 years"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 40,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "on or before 19/12/2026, 5:00 PM."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-19"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "1 Project Research Scientist-II (Non-Medical) 01 ₹67,000 + HRA\n2 Project Research Scientist-I (Non-Medical) 01 ₹56,000 + HRA\n3 Project Technical Support-III 02 ₹28,000 + HRA"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Project Research Scientist-II (Non-Medical)",
+        "Project Research Scientist-I (Non-Medical)",
+        "Project Technical Support-III"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Postgraduate degree, including integrated postgraduate degrees, in Life Sciences, Social science, Public Health and Epidemiology"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Postgraduate degree or three-year graduate degree in relevant discipline with experience"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "1 Project Research Scientist-II (Non-Medical) 01 ₹67,000 + HRA\n2 Project Research Scientist-I (Non-Medical) 01 ₹56,000 + HRA\n3 Project Technical Support-III 02 ₹28,000 + HRA"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 4
+    }
+  },
+  "first_seen": "2026-12-15T07:22:04+00:00",
+  "id": "c33b121394eb",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 273917,
+    "pages": 6,
+    "sha256": "c8ba312d4baf2c9d712d5c3e1332fed44e8dcf065a37f5ded637ec50097121c9",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ​ESIC Medical College,Gulbarga Applications Invited for Project Research Scientist (Non-Medical) and Project Technical Support Positions at ESIC Medical College and Hospital, Gulbarg- PDF size:(267.50 KB) . Request for Institutional Support and Administrative Approval for Recruitment of Project Ma",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Applications_Invited_for_Project_Research_Scientist_Non_Medical_and_Project_Technical_Support_Positions_at_ESIC_Medical_College_and_Hospital_Gulbarg_1797319448.pdf"
+}

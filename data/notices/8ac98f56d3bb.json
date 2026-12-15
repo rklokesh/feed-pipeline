@@ -1,0 +1,57 @@
+{
+  "board_url": "https://cisfrectt.cisf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "(CBE) by visiting the official CISF recruitment website at https://cisfrectt.cisf.gov.in. A dedicated tab titled “City Details for Computer Based Examination (CBE) for R",
+      "source": "rule",
+      "value": "https://cisfrectt.cisf.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://cisfrectt.cisf.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://cisfrectt.cisf.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Paramedical Staff"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "RECRUITMENTOF PARAMEDICAL STAFF IN CISF –2026"
+      }
+    }
+  },
+  "first_seen": "2026-12-15T07:22:04+00:00",
+  "id": "8ac98f56d3bb",
+  "kind": "notification",
+  "org": "CISF",
+  "pdf": {
+    "bytes": 526145,
+    "pages": 2,
+    "sha256": "21ec637215ae0899e5d4b8abe1ca8d074fe3bf2f79870453ffecd381102a9b43",
+    "text_kind": "text"
+  },
+  "source_id": "cisf-recruitment",
+  "status": "pending_review",
+  "title": "15 Dec City details for Computer Based Examination (CBE) for Recruitment of Paramedical Staff in CISF - 2026 NEW 15 Dec 2026 PDF",
+  "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=Ry3_qChmxoktavjkxLugf1wdesdZyKQamfMfucLy_VTydCNfVTwtpSLuIsGy3lTjEp3aQylpLYZZtdVXGOcBYuQdjOxGGgmHLkuAEvG7PMM"
+}

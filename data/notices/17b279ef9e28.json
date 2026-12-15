@@ -1,0 +1,71 @@
+{
+  "board_url": "https://ppsc.gov.in/index.aspx",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "d 14/08/2026 w.r.t. Peon (Group-D) Competitive Examination (Advertisement No. 20242) scheduled to be held on 20/12/2026 and Public Notice dated 09/10/2026 w.r.t. Se",
+      "source": "rule",
+      "value": "20242)"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "Peon (Group-D) Competitive Examination (Advertisement No. 20242)"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": ", PATIALA-147001 Tel. No. 0175-5014832-33 (Office) WEBSITE: https://ppsc.gov.in PUBLIC NOTICE Reference: Public Notice dated 14/08/2026 w.r.t. Peon (Group-D) C",
+      "source": "rule",
+      "value": "https://ppsc.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://ppsc.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "WEBSITE: https://ppsc.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Peon (Group-D)",
+        "Senior Assistant"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Competitive Examinations for the posts of Peon (Group-D) and Senior Assistants are hereby postponed"
+      }
+    }
+  },
+  "first_seen": "2026-12-15T07:22:04+00:00",
+  "id": "17b279ef9e28",
+  "kind": "notification",
+  "org": "PPSC",
+  "pdf": {
+    "bytes": 8283,
+    "pages": 1,
+    "sha256": "6ea86a24e7e0617497310cd4aae16419dadcbde8fab1d1a35e9be1ba44c560f9",
+    "text_kind": "text"
+  },
+  "source_id": "ppsc-notices",
+  "status": "pending_review",
+  "title": "PUBLIC NOTICE REGARDING POSTPONEMENT OF COMPETITIVE EXAMINATION FOR THE POSTS OF PEON GROUP-D IN THE DEPARTMENT OF PUNJAB PUBLIC SERVICE COMMISSION AND JOINT COMPETITIVE EXAM FOR THE POSTS OF SENIOR ASSISTANT IN VARIOUS DEPARTMENTS UPLOADED ON 15-12-2026",
+  "url": "https://ppsc.gov.in/index.aspx?page=2811&tabid=10&tablinkid=6850"
+}
