@@ -1,5 +1,20 @@
 {
   "board_url": "https://uppsc.up.nic.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal circular regarding official email ID update, not a job notice or recruitment update.",
+    "summary_en": "Uttar Pradesh Public Service Commission has released a new official email ID for correspondence alongside the existing one.",
+    "summary_hi": "उत्तर प्रदेश लोक सेवा आयोग ने पत्राचार के लिए पुरानी ईमेल आईडी के साथ एक नई आधिकारिक ईमेल आईडी जारी की है।",
+    "title_en": "UPPSC Official Email ID Notice",
+    "title_hi": "उत्तर प्रदेश लोक सेवा आयोग आधिकारिक ई-मेल आईडी सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "uppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1. NOTICE REGARDING EMAIL-ID OF UPPSC... Visible upto : 15/01/2027",
   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK"
 }
