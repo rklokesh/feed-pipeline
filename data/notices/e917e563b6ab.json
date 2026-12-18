@@ -1,5 +1,20 @@
 {
   "board_url": "https://uppsc.up.nic.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "exam calendar",
+    "summary_en": "UPPSC has released the examination calendar for the year 2026 listing dates for various exams.",
+    "summary_hi": "उत्तर प्रदेश लोक सेवा आयोग ने वर्ष 2026 के लिए परीक्षा कैलेंडर जारी किया है जिसमें विभिन्न परीक्षाओं की तिथियां दी गई हैं।",
+    "title_en": "UPPSC Examination Calendar 2026",
+    "title_hi": "उत्तर प्रदेश लोक सेवा आयोग परीक्षा कैलेंडर 2026",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "uppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt"
 }
