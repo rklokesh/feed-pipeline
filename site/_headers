@@ -18,3 +18,7 @@
   Cache-Control: public, max-age=86400
 /notice/*/remind.ics
   Content-Type: text/calendar; charset=utf-8
+
+# PDFs (official notice copies and printable copies of our pages) stay downloadable but out of Google's index
+/*.pdf
+  X-Robots-Tag: noindex

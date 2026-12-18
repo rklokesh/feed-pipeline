@@ -12,8 +12,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: watch-data
-  cancel-in-progress: false
+  group: reextract-india   # runs on the Mac: its own queue, so a Mac that is off never blocks the GitHub watcher
+  cancel-in-progress: true   # a newer run replaces one still waiting for the Mac
 
 jobs:
   fetch:

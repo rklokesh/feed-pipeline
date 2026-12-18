@@ -39,6 +39,7 @@ def sitemap(items):
     today = dt.datetime.now(IST).date().isoformat()
     urls = [(f"{SITE_URL}/", today, "hourly", "1.0")]
     urls += [(f"{SITE_URL}/{p}/", "2026-10-28", "monthly", "0.3") for p in ("about", "contact", "privacy", "terms", "press")]
+    items = [i for i in items if i["type"] != "Update"]   # minor updates are noindex: keep them out of the sitemap too
     urls += [(f"{SITE_URL}/notice/{i['slug']}/", i["lastmod"], "weekly", "0.8") for i in items]
     urls += [(f"{SITE_URL}/hi/notice/{i['slug']}/", i["lastmod"], "weekly", "0.8") for i in items
              if (SITE / "hi" / "notice" / i["slug"] / "index.html").exists()]
