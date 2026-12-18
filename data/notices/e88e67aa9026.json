@@ -1,0 +1,27 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "y visit the NTA _ official website (https: / /nta.ac.in and https://nta.gov.in/exams/cuetpg) for latest updates. A tor, NTA BC_——SSOSOSOCSCS:*CN toa Testing Agen (TA, 8",
+      "source": "rule",
+      "value": "https://nta.gov.in/exams/cuetpg"
+    }
+  },
+  "first_seen": "2026-12-18T08:42:31+00:00",
+  "id": "e88e67aa9026",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 433158,
+    "pages": 1,
+    "sha256": "f68d31e98d8f1a8ce7e9c8ab3f7273fd3f35c9a7fb45fde3eabc4677d56923b0",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf"
+}
