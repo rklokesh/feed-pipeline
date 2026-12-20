@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2026-12-23",
+    "list": true,
+    "posts": "Management Programmes",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "The National Testing Agency has extended the last date for submitting online applications for CMAT 2027. Candidates can now apply online up to 23 December 2026.",
+    "summary_hi": "राष्ट्रीय परीक्षा एजेंसी ने सीएमएटी 2027 के लिए ऑनलाइन आवेदन जमा करने की अंतिम तिथि बढ़ा दी है। उम्मीदवार अब 23 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "CMAT 2027 Last Date Extended – Apply Online Form till 23 Dec",
+    "title_hi": "सीएमएटी 2027 अंतिम तिथि बढ़ी – 23 दिसंबर तक ऑनलाइन फॉर्म भरें",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -19,16 +45,260 @@
   },
   "first_seen": "2026-12-20T12:01:11+00:00",
   "id": "ffe56207c949",
+  "issue": 2984,
+  "issue_tidy": true,
   "kind": "update",
+  "notice_date": "2026-12-20",
   "org": "NTA",
+  "page": {
+    "after_en": [
+      "Application correction window",
+      "Release of admit card",
+      "Conduct of examination"
+    ],
+    "after_hi": [
+      "आवेदन सुधार विंडो",
+      "प्रवेश पत्र जारी करना",
+      "परीक्षा का आयोजन"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": "https://cmat.nta.nic.in/",
+    "changes": [
+      {
+        "new_en": "23 December 2026",
+        "new_hi": "23 दिसंबर 2026",
+        "old_en": "Not specified",
+        "old_hi": "निर्दिष्ट नहीं",
+        "what_en": "Online submission of Application Form last date",
+        "what_hi": "ऑनलाइन आवेदन पत्र जमा करने की अंतिम तिथि"
+      }
+    ],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Ensure eligibility criteria are met",
+      "Complete application and fee transaction before the revised deadline"
+    ],
+    "checklist_hi": [
+      "सुनिश्चित करें कि पात्रता मापदंड पूरे होते हैं",
+      "संशोधित अंतिम तिथि से पहले आवेदन और शुल्क लेनदेन पूरा करें"
+    ],
+    "conducted_by_en": "National Testing Agency (NTA)",
+    "conducted_by_hi": "राष्ट्रीय परीक्षा एजेंसी (एनटीए)",
+    "dates": [
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "23 Nov 2026",
+        "value_hi": "23 नवंबर 2026"
+      },
+      {
+        "label_en": "Online application last date (Revised)",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि (संशोधित)",
+        "value_en": "23 Dec 2026 (up to 11:50 PM)",
+        "value_hi": "23 दिसंबर 2026 (रात 11:50 बजे तक)"
+      },
+      {
+        "label_en": "Successful final transaction of fees",
+        "label_hi": "शुल्क का सफल अंतिम लेनदेन",
+        "value_en": "24 Dec 2026 (up to 11:50 PM)",
+        "value_hi": "24 दिसंबर 2026 (रात 11:50 बजे तक)"
+      },
+      {
+        "label_en": "Late submission with late fee (₹500)",
+        "label_hi": "विलंब शुल्क (₹500) के साथ आवेदन",
+        "value_en": "25 to 28 Dec 2026 (up to 11:50 PM)",
+        "value_hi": "25 से 28 दिसंबर 2026 (रात 11:50 बजे तक)"
+      },
+      {
+        "label_en": "Correction in particulars",
+        "label_hi": "विवरण में सुधार",
+        "value_en": "29 to 31 Dec 2026 (up to 11:50 PM)",
+        "value_hi": "29 से 31 दिसंबर 2026 (रात 11:50 बजे तक)"
+      }
+    ],
+    "documents_en": [
+      "Scanned photograph and signature",
+      "Educational qualification certificates",
+      "Valid ID proof"
+    ],
+    "documents_hi": [
+      "स्कैन की गई फोटोग्राफ और हस्ताक्षर",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "वैध पहचान प्रमाण"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Graduate candidates",
+        "value_hi": "स्नातक उम्मीदवार"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "The Common Management Admission Test (CMAT) is a National Level Entrance Examination conducted by the National Testing Agency (NTA) for admission to management programmes in AICTE-affiliated and participating institutions across the country.",
+        "a_hi": "कॉमन मैनेजमेंट एडमिशन टेस्ट (सीएमएटी) देश भर के एआईसीटीई-संबद्ध और भाग लेने वाले संस्थानों में प्रबंधन कार्यक्रमों में प्रवेश के लिए राष्ट्रीय परीक्षा एजेंसी (एनटीए) द्वारा आयोजित एक राष्ट्रीय स्तर की प्रवेश परीक्षा है।",
+        "q_en": "What is CMAT-2027?",
+        "q_hi": "सीएमएटी-2027 क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Late Fee",
+        "label_hi": "विलंब शुल्क",
+        "value_en": "₹500 (uniform additional late fee over category-wise fee for submissions between 25-28 Dec 2026)",
+        "value_hi": "₹500 (25-28 दिसंबर 2026 के बीच आवेदन के लिए श्रेणी-वार शुल्क के अलावा एक समान अतिरिक्त विलंब शुल्क)"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The extended last date to submit online applications for CMAT 2027 is 23 December 2026 up to 11:50 PM.",
+        "a_hi": "सीएमएटी 2027 के लिए ऑनलाइन आवेदन जमा करने की विस्तारित अंतिम तिथि 23 दिसंबर 2026 रात 11:50 बजे तक है।",
+        "q_en": "What is the extended last date to apply for CMAT 2027?",
+        "q_hi": "सीएमएटी 2027 के लिए आवेदन करने की विस्तारित अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Successful final transaction of fees can be done up to 24 December 2026 (up to 11:50 PM).",
+        "a_hi": "शुल्क का सफल अंतिम लेनदेन 24 दिसंबर 2026 (रात 11:50 बजे तक) किया जा सकता है।",
+        "q_en": "Can I pay the application fee after the last date?",
+        "q_hi": "क्या मैं अंतिम तिथि के बाद आवेदन शुल्क का भुगतान कर सकता हूँ?"
+      },
+      {
+        "a_en": "Yes, late submission of the online application form with a late fee of ₹500 is allowed from 25 to 28 December 2026.",
+        "a_hi": "हाँ, 25 से 28 दिसंबर 2026 तक ₹500 के विलंब शुल्क के साथ ऑनलाइन आवेदन पत्र देर से जमा करने की अनुमति है।",
+        "q_en": "Is there a late fee for submitting the application form after 23 December 2026?",
+        "q_hi": "क्या 23 दिसंबर 2026 के बाद आवेदन पत्र जमा करने पर विलंब शुल्क है?"
+      },
+      {
+        "a_en": "The correction in particulars for CMAT 2027 can be done from 29 to 31 December 2026 up to 11:50 PM.",
+        "a_hi": "सीएमएटी 2027 के विवरण में सुधार 29 से 31 दिसंबर 2026 को रात 11:50 बजे तक किया जा सकता है।",
+        "q_en": "When is the correction window open for CMAT 2027?",
+        "q_hi": "सीएमएटी 2027 के लिए सुधार विंडो कब खुली है?"
+      },
+      {
+        "a_en": "Candidates can apply online at https://cmat.nta.nic.in/",
+        "a_hi": "उम्मीदवार https://cmat.nta.nic.in/ पर ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply for CMAT 2027?",
+        "q_hi": "सीएमएटी 2027 के लिए आवेदन करने की आधिकारिक वेबसाइट क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "CMAT 2027 Last Date Extended – Apply Online Form till 23 Dec",
+    "h1_hi": "सीएमएटी 2027 अंतिम तिथि बढ़ी – 23 दिसंबर तक ऑनलाइन फॉर्म भरें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website at https://cmat.nta.nic.in/",
+      "Register and fill out the online application form",
+      "Pay the applicable examination fee and late fee if applicable",
+      "Download and print the confirmation page for future reference"
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट https://cmat.nta.nic.in/ पर जाएं",
+      "पंजीकरण करें और ऑनलाइन आवेदन पत्र भरें",
+      "लागू परीक्षा शुल्क और यदि लागू हो तो विलंब शुल्क का भुगतान करें",
+      "भविष्य के संदर्भ के लिए पुष्टिकरण पृष्ठ को डाउनलोड और प्रिंट करें"
+    ],
+    "intro_en": "The National Testing Agency (NTA) has issued a public notice regarding the extension of the last date for submission of online applications for the Common Management Admission Test (CMAT) 2027. Aspiring candidates who have not yet completed their application process can now submit their forms up to 23 December 2026. The test facilitates AICTE-affiliated and participating institutions to select suitable graduate candidates for admission to management courses. Candidates should review the revised schedule, including fee transaction deadlines and correction window dates, to complete their applications without delay.",
+    "intro_hi": "राष्ट्रीय परीक्षा एजेंसी (एनटीए) ने कॉमन मैनेजमेंट एडमिशन टेस्ट (सीएमएटी) 2027 के लिए ऑनलाइन आवेदन जमा करने की अंतिम तिथि बढ़ाने के संबंध में एक सार्वजनिक सूचना जारी की है। जो इच्छुक उम्मीदवार अभी तक अपनी आवेदन प्रक्रिया पूरी नहीं कर पाए हैं, वे अब 23 दिसंबर 2026 तक अपने फॉर्म जमा कर सकते हैं। यह परीक्षा एआईसीटीई-संबद्ध और भाग लेने वाले संस्थानों को प्रबंधन पाठ्यक्रमों में प्रवेश के लिए उपयुक्त स्नातक उम्मीदवारों का चयन करने में मदद करती है। उम्मीदवारों को बिना किसी देरी के अपने आवेदन पूरा करने के लिए शुल्क लेनदेन की समय सीमा और सुधार विंडो की तारीखों सहित संशोधित कार्यक्रम की समीक्षा करनी चाहिए।",
+    "last_date": "2026-12-23",
+    "mistakes_en": [
+      "Waiting until the last minute to complete the application process to avoid technical difficulties"
+    ],
+    "mistakes_hi": [
+      "तकनीकी कठिनाइयों से बचने के लिए आवेदन प्रक्रिया पूरी करने के लिए अंतिम समय तक इंतजार करना"
+    ],
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-20",
+    "official_site": "https://nta.ac.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Management Programmes (CMAT-2027)",
+        "value_hi": "प्रबंधन कार्यक्रम (सीएमएटी-2027)"
+      },
+      {
+        "label_en": "Apply online (Revised)",
+        "label_hi": "ऑनलाइन आवेदन (संशोधित)",
+        "value_en": "23 Nov 2026 to 23 Dec 2026",
+        "value_hi": "23 नवंबर 2026 से 23 दिसंबर 2026"
+      },
+      {
+        "label_en": "Fee transaction last date",
+        "label_hi": "शुल्क लेनदेन की अंतिम तिथि",
+        "value_en": "24 Dec 2026",
+        "value_hi": "24 दिसंबर 2026"
+      },
+      {
+        "label_en": "Correction window",
+        "label_hi": "सुधार विंडो",
+        "value_en": "29 to 31 Dec 2026",
+        "value_hi": "29 से 31 दिसंबर 2026"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "CMAT-2027",
+        "value_hi": "सीएमएटी-2027"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Common Management Admission Test (CMAT-2027)",
+      "Admission to Management Courses in affiliated institutions"
+    ],
+    "selection_hi": [
+      "कॉमन मैनेजमेंट एडमिशन टेस्ट (सीएमएटी-2027)",
+      "संबद्ध संस्थानों में प्रबंधन पाठ्यक्रमों में प्रवेश"
+    ],
+    "share_card": {
+      "headline_en": "Last Date Extended",
+      "headline_hi": "अंतिम तिथि बढ़ी",
+      "kind": "corr",
+      "line_en": "CMAT 2027",
+      "line_hi": "सीएमएटी 2027",
+      "posts": null
+    },
+    "status_en": "Last date extended",
+    "status_hi": "अंतिम तिथि बढ़ाई गई",
+    "summary_en": "The National Testing Agency has extended the last date for submitting online applications for CMAT 2027. Eligible candidates can now apply online up to 23 December 2026. Check revised dates, fee payment, and correction window details inside.",
+    "summary_hi": "राष्ट्रीय परीक्षा एजेंसी ने सीएमएटी 2027 के लिए ऑनलाइन आवेदन जमा करने की अंतिम तिथि बढ़ा दी है। योग्य उम्मीदवार अब 23 दिसंबर 2026 तक ऑनलाइन आवेदन कर सकते हैं। संशोधित तिथियां, शुल्क भुगतान और सुधार विंडो की जानकारी यहाँ देखें।",
+    "vacancies": [
+      {
+        "detail_en": "Admission to AICTE-affiliated / participating institutions",
+        "detail_hi": "एआईसीटीई-संबद्ध / भाग लेने वाले संस्थानों में प्रवेश",
+        "post_en": "Management Programmes (CMAT-2027)",
+        "post_hi": "प्रबंधन कार्यक्रम (सीएमएटी-2027)",
+        "total": null
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Graduate candidates seeking admission to management programmes in AICTE-affiliated institutions"
+    ],
+    "who_hi": [
+      "एआईसीटीई-संबद्ध संस्थानों में प्रबंधन कार्यक्रमों में प्रवेश पाने के इच्छुक स्नातक उम्मीदवार"
+    ]
+  },
   "pdf": {
     "bytes": 927610,
     "pages": 1,
     "sha256": "a2fb20b24df9480baa87c800329a502281594b9b445369961fdbcd5b04bd9b0e",
     "text_kind": "ocr"
   },
+  "published_at": "2026-12-20T12:08:18Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "cmat-2027-last-date-extended-apply-online-form-till-23-dec",
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf"
 }
