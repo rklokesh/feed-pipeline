@@ -1,0 +1,32 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "llotment of Examination City has been hosted on the website https://exams.nta.nic.in/niftee/. The candidates are required to check/download their Examination City Intimation",
+      "source": "rule",
+      "value": "https://exams.nta.nic.in/niftee/"
+    },
+    "exam_date": {
+      "evidence": "ode for Academic Session 2027-28 as per following details: Examination Date and Shift of Examination Mode of Examination 10 January 2027 T T TEE 7 a 4. Ae है Computer Based Test (CBT) / NIFTEE - 202 Shift 1: 09:00",
+      "source": "rule",
+      "value": "2027-01-10"
+    }
+  },
+  "first_seen": "2026-12-21T14:59:35+00:00",
+  "id": "cb8d04b13748",
+  "kind": "info",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 522598,
+    "pages": 1,
+    "sha256": "e4f013ff6d43cdc0732c0eec4af55f342b6c56aaf77de9ba4c21ae3b44703561",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Advance Intimation for Allotment of Examination City and Facility for PwBD/PwD candidates to submit scribe details for NIFTEE-2027 - reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261221170648.pdf"
+}
