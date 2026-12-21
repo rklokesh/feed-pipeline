@@ -585,6 +585,14 @@ def render(n: dict, slug: str, related: list | None = None, exam_groups: dict | 
         main.append(AD("notice-mid"))   # before the FAQ
         main.append(f'    <section class="kv faq" id="faq" data-t-aria="faqH">\n      <div class="h" data-t="faqH">Frequently asked questions</div>\n{body}    </section>')
     sec_list("chkH", "Final checklist", "अंतिम चेकलिस्ट", pg.get("checklist_en"), pg.get("checklist_hi"), ordered=False)
+    # End of the article, when the reader has what they came for: the one moment to invite them to the channel
+    en["jbH"], hi["jbH"] = (f"Never miss the next {_ne} update", f"{_nh} का अगला अपडेट कभी न छूटे") if _ne else ("Never miss the next govt job update", "अगली सरकारी नौकरी की सूचना कभी न छूटे")
+    en["jbP"], hi["jbP"] = "New notices, admit cards and results the moment they are out. Free, no spam.", "नई सूचनाएँ, एडमिट कार्ड और रिज़ल्ट आते ही। मुफ़्त, कोई स्पैम नहीं।"
+    en["jbW"], hi["jbW"] = "Join on WhatsApp", "व्हाट्सऐप पर जुड़ें"
+    en["jbT"], hi["jbT"] = "Telegram", "टेलीग्राम"
+    main.append(f'    <section class="joinbox"><h2 data-t="jbH">{esc(en["jbH"])}</h2><p data-t="jbP">{esc(en["jbP"])}</p>'
+                f'<p class="jbb"><a class="jw" href="https://whatsapp.com/channel/0029Vb9M2x930LKIvmiBrY2s" target="_blank" rel="noopener">{wa}<span data-t="jbW">{esc(en["jbW"])}</span></a>'
+                f'<a class="jt" href="https://t.me/sarkarichart" target="_blank" rel="noopener"><span data-t="jbT">{esc(en["jbT"])}</span></a></p></section>')
     if len(toc) >= 4:
         en["tocH"], hi["tocH"] = "On this page", "इस पेज पर"
         items = "".join(f'<li><a href="#{a_}" data-t="{k_}">{esc(en[k_])}</a></li>' for a_, k_ in toc)
