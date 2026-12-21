@@ -653,6 +653,15 @@ a:not(.btn):not(.sg-chip):not(.logo):not(.house):hover, .list li.lr:hover .t, .l
 html.nb .browsep .h { font-size: 1.2rem; font-weight: 700; }
 @media print { .browsep { display: none; } }
 
+/* end-of-article invite to the alert channels */
+.joinbox { border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: grid; gap: 8px; background: var(--soft); }
+.joinbox h2 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.joinbox p { margin: 0; color: var(--grey); }
+.joinbox .jbb { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.joinbox .jbb a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+.joinbox .jw { background: #1a7f45; color: #fff; }
+.joinbox .jt { border: 1px solid var(--line); color: var(--ink); background: var(--page); }
+@media print { .joinbox { display: none !important; } }
 /* ===== v3: calm editorial notice page ===== */
 html.v3 { --serif: Georgia, "Times New Roman", "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
 html.v3 .strip { display: none !important; }
@@ -804,6 +813,7 @@ if(v==="b")h.classList.add("nb");if(!f)window.SC_ABN=v})()</script>
       <h2 class="h" data-t="chkH">Final checklist</h2>
       <ul class="steps dots"><li data-t="chkH0">Download and fill Prapatra-1 and Prapatra XVIII B</li><li data-t="chkH1">Organize original certificates and three sets of self-attested photocopies</li><li data-t="chkH2">Save scanned PDFs of documents in a pendrive in a folder named with your roll number</li><li data-t="chkH3">Reach the commission office 1 hour before the shift timing on 27 Oct 2026</li></ul>
     </section>
+    <section class="joinbox"><h2 data-t="jbH">Never miss the next BSSC update</h2><p data-t="jbP">New notices, admit cards and results the moment they are out. Free, no spam.</p><p class="jbb"><a class="jw" href="https://whatsapp.com/channel/0029Vb9M2x930LKIvmiBrY2s" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00E676" d="M12 .9a11 11 0 0 0-9.6 16.4L.9 23.1l6-1.6A11 11 0 1 0 12 .9z"/><path fill="#F5FFF9" transform="translate(12 11.6) scale(1.32) translate(-12 -12)" d="M16.6 13.9c-.3-.1-1.6-.8-1.8-.9-.2-.1-.4-.1-.6.1-.2.3-.7.9-.8 1.1-.2.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.5-1.8-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.2.9 2.6.7 3.1.7.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg><span data-t="jbW">Join on WhatsApp</span></a><a class="jt" href="https://t.me/sarkarichart" target="_blank" rel="noopener"><span data-t="jbT">Telegram</span></a></p></section>
     <section class="kv rel" data-t-aria="relH">
       <h2 class="h" data-t="relH">More notices</h2>
       <a class="r" href="/notice/bssc-statistical-officer-vacancy-increase-2026-734-posts/"><span data-t="rel0">BSSC Statistical Officer Vacancy Increase 2026 – 734 Posts</span><span class="v g num">18 Dec 2026</span></a>
@@ -945,6 +955,10 @@ if(v==="b")h.classList.add("nb");if(!f)window.SC_ABN=v})()</script>
       chkH1: "Organize original certificates and three sets of self-attested photocopies",
       chkH2: "Save scanned PDFs of documents in a pendrive in a folder named with your roll number",
       chkH3: "Reach the commission office 1 hour before the shift timing on 27 Oct 2026",
+      jbH: "Never miss the next BSSC update",
+      jbP: "New notices, admit cards and results the moment they are out. Free, no spam.",
+      jbW: "Join on WhatsApp",
+      jbT: "Telegram",
       tocH: "On this page",
       relH: "More notices",
       rel0: "BSSC Statistical Officer Vacancy Increase 2026 – 734 Posts",
@@ -1068,6 +1082,10 @@ if(v==="b")h.classList.add("nb");if(!f)window.SC_ABN=v})()</script>
       chkH1: "मूल प्रमाण पत्र और स्वअभिप्रमाणित छायाप्रतियों के तीन सेट व्यवस्थित करें",
       chkH2: "अपने रोल नाम से फोल्डर बनाकर पेनड्राइव में दस्तावेजों की स्कैन की गई पीडीएफ सेव करें",
       chkH3: "दिनांक २७.१०.२०२६ को पाली के समय से १ घंटा पूर्व आयोग कार्यालय पहुंचें",
+      jbH: "BSSC का अगला अपडेट कभी न छूटे",
+      jbP: "नई सूचनाएँ, एडमिट कार्ड और रिज़ल्ट आते ही। मुफ़्त, कोई स्पैम नहीं।",
+      jbW: "व्हाट्सऐप पर जुड़ें",
+      jbT: "टेलीग्राम",
       tocH: "इस पेज पर",
       relH: "और सूचनाएँ",
       rel0: "बिहार कर्मचारी चयन आयोग सांख्यिकी पदाधिकारी रिक्ति वृद्धि 2026 – 734 पद",

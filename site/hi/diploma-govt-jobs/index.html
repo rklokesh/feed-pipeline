@@ -652,6 +652,15 @@ a:not(.btn):not(.sg-chip):not(.logo):not(.house):hover, .list li.lr:hover .t, .l
 html.nb .browsep .h { font-size: 1.2rem; font-weight: 700; }
 @media print { .browsep { display: none; } }
 
+/* end-of-article invite to the alert channels */
+.joinbox { border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: grid; gap: 8px; background: var(--soft); }
+.joinbox h2 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+.joinbox p { margin: 0; color: var(--grey); }
+.joinbox .jbb { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.joinbox .jbb a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+.joinbox .jw { background: #1a7f45; color: #fff; }
+.joinbox .jt { border: 1px solid var(--line); color: var(--ink); background: var(--page); }
+@media print { .joinbox { display: none !important; } }
 /* ===== v3: calm editorial notice page ===== */
 html.v3 { --serif: Georgia, "Times New Roman", "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
 html.v3 .strip { display: none !important; }
