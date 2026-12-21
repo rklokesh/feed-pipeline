@@ -1,0 +1,91 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "cities of exam centres 10 February 2027 Downloading of the e-Admit Card from the NTA 23 February 2027 website Date of Examination 2nd March 2027 onwards Duration of Examination 90 minutes Each Paper Exam Ce",
+      "source": "rule",
+      "value": "2027-02-23"
+    },
+    "apply_last": {
+      "evidence": "on 21 December 2026 to 11 January Form 2027(up to 11:50 PM) Last Date for successful transaction of application 11 January 2027(up to 11:50 PM) fee (through Credit /Debit Card/Net Banking/UPI) Late submission of on",
+      "source": "rule",
+      "value": "2027-01-11"
+    },
+    "apply_or_official_url": {
+      "evidence": "f Result on the NTA website To be notified later Website(s) https://nta.gov.in/ & https://nta.gov.in/exams/cuet-pg/ Email ID cuet-pg@nta.ac.in Helpline Number",
+      "source": "rule",
+      "value": "https://nta.gov.in/"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "21 December 2026 to 11 January"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-21"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "https://nta.gov.in/exams/cuet-pg"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://nta.gov.in/exams/cuet-pg"
+    },
+    "exam_date": {
+      "evidence": "g of the e-Admit Card from the NTA 23 February 2027 website Date of Examination 2nd March 2027 onwards Duration of Examination 90 minutes Each Paper Exam Centre, Date and Shift Will be indicated on the e-Admit Card Disp",
+      "source": "rule",
+      "value": "2027-03-02"
+    },
+    "fee_amounts": {
+      "evidence": "transaction of application 11 January 2027(up to 11:50 PM) fee (through Credit /Debit Card/Net Banking/UPI) Late submission of online application form with late fee of Rs. 500/- Submission of online application Form with Late 12-15 January 2027(up to 11:50 PM) Fee Correction in the Particulars in the online 16-18 January 2027(up to 11:50",
+      "source": "rule",
+      "value": [
+        500
+      ]
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "11 January 2027(up to 11:50 PM)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-11"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Common University Entrance Test [CUET (PG] - 2027 for Admission to Postgraduate Programmes"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Postgraduate Programmes"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Candidates must carefully refer to the eligibility requirements of the programmes offered"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Postgraduate Programmes eligibility requirements"
+    }
+  },
+  "first_seen": "2026-12-21T18:51:38+00:00",
+  "id": "b4bc692d51cf",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 658530,
+    "pages": 3,
+    "sha256": "d49c151bda49142e16e86e05ae640fab764339b3609515bbf9b6c6367d59838b",
+    "text_kind": "text"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
+}
