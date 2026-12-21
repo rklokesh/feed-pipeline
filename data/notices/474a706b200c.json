@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-04",
+    "last_date": null,
+    "list": true,
+    "posts": "ACC 10+2 and ACC Graduate",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "NTA has released the advance information of examination city for the Army Cadet College entrance exam. Applicants should check their allotted city using their application number and password.",
+    "summary_hi": "एनटीए ने सेना कैडेट कॉलेज प्रवेश परीक्षा के लिए परीक्षा शहर की अग्रिम जानकारी जारी कर दिया है। आवेदक अपने आवेदन नंबर और पासवर्ड का उपयोग करके आवंटित शहर की जाँच करें।",
+    "title_en": "Army Cadet College ACC Exam City Intimation Slip 2027",
+    "title_hi": "सेना कैडेट कॉलेज परीक्षा शहर आवंटन पर्ची 2027",
+    "type": "Admission",
+    "vacancies": null
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -12,6 +29,8 @@
   },
   "first_seen": "2026-12-21T14:59:35+00:00",
   "id": "474a706b200c",
+  "issue": 2985,
+  "issue_tidy": true,
   "kind": "other",
   "org": "NTA",
   "pdf": {
@@ -20,8 +39,13 @@
     "sha256": "4d4bb25652bab1dc79293f16bb45670846fb80194acda95263dfcedc2e7b0afd",
     "text_kind": "ocr"
   },
+  "published_at": "2026-12-21T15:02:43Z",
+  "qual": [
+    "12th",
+    "graduate"
+  ],
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Advance Information of Examination City Allotted to the applicants of the Common Entrance Examination for Army Cadet College (ACC) (10+2) / ACC (Graduate) – January 2027 - reg Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261221181802.pdf"
 }
