@@ -1,5 +1,27 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-12",
+    "last_date": null,
+    "list": true,
+    "posts": "Various posts of Isolated Categories",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRB has announced the tentative Computer Based Test (CBT) dates for CEN 09/2026 isolated categories posts. The exams are scheduled for 11th and 12th January 2027.",
+    "summary_hi": "आरआरबी ने सीईएन 09/2026 पृथक श्रेणी पदों के लिए संभावित कंप्यूटर आधारित परीक्षा तिथियों की घोषणा कर दी है। परीक्षा 11 और 12 जनवरी 2027 को निर्धारित है।",
+    "title_en": "RRB CEN 09/2026 Exam Date Notice 2027 – CBT Schedule Out",
+    "title_hi": "आरआरबी सीईएन 09/2026 परीक्षा तिथि नोटिस 2027 – सीबीटी शेड्यूल जारी",
+    "type": "Update",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "exam": {
+    "key": "rrb-cen-09-2026-isolated-categories",
+    "name_en": "RRB Isolated Categories (CEN 09/2026)",
+    "name_hi": "आरआरबी आइसोलेटेड कैटेगरीज (CEN 09/2026)"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -69,16 +91,246 @@
   },
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "11b05e19e0ad",
+  "issue": 3002,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-16",
   "org": "RRB",
+  "page": {
+    "after_en": [
+      "Appear for the Computer Based Test on the scheduled date.",
+      "Check for subsequent results, shortlisting for further stages, and document verification updates."
+    ],
+    "after_hi": [
+      "निर्धारित तिथि पर कंप्यूटर आधारित परीक्षा में शामिल हों।",
+      "बाद के परिणामों, आगे के चरणों के लिए शॉर्टलिस्टिंग और दस्तावेज़ सत्यापन अपडेट की जांच करें।"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": "https://rrb.indianrailways.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify Aadhaar details and keep it unlocked in the UIDAI system.",
+      "Note down the exam date and city from the official link.",
+      "Download the E-Call letter 4 days prior to the exam.",
+      "Carry original Aadhaar and call letter to the exam centre."
+    ],
+    "checklist_hi": [
+      "आधार विवरण सत्यापित करें और यूआईडीएआई प्रणाली में इसे अनलॉक रखें।",
+      "आधिकारिक लिंक से परीक्षा की तारीख और शहर नोट करें।",
+      "परीक्षा से 4 दिन पहले ई-कॉल लेटर डाउनलोड करें।",
+      "परीक्षा केंद्र पर मूल आधार और कॉल लेटर ले जाएं।"
+    ],
+    "conducted_by_en": "Railway Recruitment Board (RRB)",
+    "conducted_by_hi": "रेलवे भर्ती बोर्ड (आरआरबी)",
+    "dates": [
+      {
+        "label_en": "Notice issue date",
+        "label_hi": "नोटिस जारी होने की तिथि",
+        "value_en": "16 Dec 2026",
+        "value_hi": "16 दिसंबर 2026"
+      },
+      {
+        "label_en": "Exam City & Date link active",
+        "label_hi": "परीक्षा शहर और तिथि लिंक सक्रिय",
+        "value_en": "Approx. 10 days prior to exam",
+        "value_hi": "परीक्षा से लगभग 10 दिन पहले"
+      },
+      {
+        "label_en": "E-Call Letter download",
+        "label_hi": "ई-कॉल लेटर डाउनलोड",
+        "value_en": "4 days prior to exam date",
+        "value_hi": "परीक्षा तिथि से 4 दिन पहले"
+      },
+      {
+        "label_en": "Exam Date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "11 & 12 Jan 2027",
+        "value_hi": "11 और 12 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Original Aadhaar Card or printout of e-verified Aadhaar",
+      "E-Call Letter",
+      "Valid photo ID proof as required"
+    ],
+    "documents_hi": [
+      "मूल आधार कार्ड या ई-सत्यापित आधार का प्रिंटआउट",
+      "ई-कॉल लेटर",
+      "आवश्यकतानुसार वैध फोटो आईडी प्रमाण"
+    ],
+    "eligibility": [],
+    "exam_date": "2027-01-12",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is the Computer Based Test conducted by the Railway Recruitment Board for various posts under Isolated Categories notified in CEN 09/2026.",
+        "a_hi": "यह रेलवे भर्ती बोर्ड द्वारा सीईएन 09/2026 में अधिसूचित पृथक श्रेणी के विभिन्न पदों के लिए आयोजित कंप्यूटर आधारित परीक्षा है।",
+        "q_en": "What is RRB CEN 09/2026 CBT?",
+        "q_hi": "आरआरबी सीईएन 09/2026 सीबीटी क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Biometric Authentication",
+        "label_hi": "बायोमेट्रिक प्रमाणीकरण",
+        "value_en": "Aadhaar linked biometric authentication will be done at the exam centre.",
+        "value_hi": "परीक्षा केंद्र पर आधार लिंक्ड बायोमेट्रिक प्रमाणीकरण किया जाएगा।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The CBT is scheduled for 11th and 12th January 2027.",
+        "a_hi": "सीबीटी 11 और 12 जनवरी 2027 को निर्धारित है।",
+        "q_en": "When is the RRB CEN 09/2026 CBT exam scheduled?",
+        "q_hi": "आरआरबी सीईएन 09/2026 सीबीटी परीक्षा कब निर्धारित है?"
+      },
+      {
+        "a_en": "The Exam City and Date link will be live around 10 days prior to the exam date on the official RRB website.",
+        "a_hi": "परीक्षा शहर और तिथि का लिंक आधिकारिक आरआरबी वेबसाइट पर परीक्षा तिथि से लगभग 10 दिन पहले लाइव होगा।",
+        "q_en": "When can I download the Exam City & Date intimation link?",
+        "q_hi": "मैं परीक्षा शहर और तिथि की जानकारी का लिंक कब डाउनलोड कर सकता हूँ?"
+      },
+      {
+        "a_en": "Downloading of E-Call letters will start around 4 days prior to the exam date mentioned in the Exam City and Date intimation link.",
+        "a_hi": "परीक्षा शहर और तिथि सूचना लिंक में उल्लिखित परीक्षा तिथि से लगभग 4 दिन पहले ई-कॉल लेटर डाउनलोड होना शुरू हो जाएगा।",
+        "q_en": "When will the E-Call letters be available?",
+        "q_hi": "ई-कॉल लेटर कब उपलब्ध होंगे?"
+      },
+      {
+        "a_en": "Candidates are required to bring their original Aadhaar card or printout of e-verified Aadhaar for biometric authentication.",
+        "a_hi": "उम्मीदवारों को बायोमेट्रिक प्रमाणीकरण के लिए अपना मूल आधार कार्ड या ई-सत्यापित आधार का प्रिंटआउट लाना आवश्यक है।",
+        "q_en": "What ID is required for entry into the exam hall?",
+        "q_hi": "परीक्षा हॉल में प्रवेश के लिए कौन सी आईडी आवश्यक है?"
+      },
+      {
+        "a_en": "You can check updates on the unified official RRB website at https://rrb.indianrailways.gov.in.",
+        "a_hi": "आप https://rrb.indianrailways.gov.in पर एकीकृत आधिकारिक आरआरबी वेबसाइट पर अपडेट देख सकते हैं।",
+        "q_en": "Where can I check official updates for RRB CEN 09/2026?",
+        "q_hi": "मैं आरआरबी सीईएन 09/2026 के लिए आधिकारिक अपडेट कहां देख सकता हूं?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "RRB CEN 09/2026 Exam Date Notice 2027 – CBT Schedule Out",
+    "h1_hi": "आरआरबी सीईएन 09/2026 परीक्षा तिथि नोटिस 2027 – सीबीटी शेड्यूल जारी",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official RRB website at rrb.indianrailways.gov.in.",
+      "Click on the link for viewing Exam City & Date intimation when live.",
+      "Log in using your credentials to check exam details and download travel authority if applicable.",
+      "Download your E-Call letter 4 days prior to your exam date.",
+      "Ensure Aadhaar linking and biometric authentication preparations are completed before the exam day."
+    ],
+    "how_hi": [
+      "आधिकारिक आरआरबी वेबसाइट rrb.indianrailways.gov.in पर जाएं।",
+      "लाइव होने पर परीक्षा शहर और तिथि की जानकारी देखने के लिए लिंक पर क्लिक करें।",
+      "परीक्षा विवरण की जांच करने और यदि लागू हो तो यात्रा प्राधिकार डाउनलोड करने के लिए अपने विवरण का उपयोग करके लॉगिन करें।",
+      "अपनी परीक्षा तिथि से 4 दिन पहले अपना ई-कॉल लेटर डाउनलोड करें।",
+      "परीक्षा के दिन से पहले आधार लिंकिंग और बायोमेट्रिक प्रमाणीकरण की तैयारियां पूरी कर लें।"
+    ],
+    "intro_en": "The Railway Recruitment Board (RRB) has published a notice announcing the tentative schedule for the Computer Based Test (CBT) under CEN No. 09/2026 for various posts of Isolated Categories. The exams will be conducted on 11th and 12th January 2027. Candidates who applied for these posts should check their exam dates, city intimation links, and download travel authorities when available around 10 days prior to the examination. E-call letters will be available for download 4 days before the respective exam date.",
+    "intro_hi": "रेलवे भर्ती बोर्ड (आरआरबी) ने सीईएन संख्या 09/2026 के तहत पृथक श्रेणी के विभिन्न पदों के लिए कंप्यूटर आधारित परीक्षा (सीबीटी) के संभावित शेड्यूल की घोषणा करते हुए एक नोटिस जारी किया है। परीक्षाएं 11 और 12 जनवरी 2027 को आयोजित की जाएंगी। इन पदों के लिए आवेदन करने वाले उम्मीदवारों को परीक्षा से लगभग 10 दिन पहले उपलब्ध होने वाले परीक्षा तिथियों, शहर की जानकारी के लिंक और यात्रा प्राधिकार की जांच करनी चाहिए। ई-कॉल लेटर संबंधित परीक्षा तिथि से 4 दिन पहले डाउनलोड के लिए उपलब्ध होंगे।",
+    "last_date": null,
+    "mistakes_en": [
+      "Do not keep Aadhaar locked in the UIDAI system before the exam day.",
+      "Ensure Aadhaar has correct name, date of birth as per 10th certificate, latest photo, address, and father's name.",
+      "Do not rely on unauthenticated sources for recruitment updates."
+    ],
+    "mistakes_hi": [
+      "परीक्षा के दिन से पहले यूआईडीएआई प्रणाली में आधार को लॉक न रखें।",
+      "सुनिश्चित करें कि आधार में 10वीं के प्रमाण पत्र के अनुसार सही नाम, जन्म तिथि, नवीनतम फोटो, पता और पिता का नाम हो।",
+      "भर्ती अपडेट के लिए अप्रमाणित स्रोतों पर भरोसा न करें।"
+    ],
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-16",
+    "official_site": "https://rrb.indianrailways.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post name",
+        "label_hi": "पद का नाम",
+        "value_en": "Various posts of Isolated Categories",
+        "value_hi": "पृथक श्रेणी के विभिन्न पद"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "CEN No. 09/2026",
+        "value_hi": "सीईएन संख्या 09/2026"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "11th & 12th January 2027",
+        "value_hi": "11 और 12 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam city & date link",
+        "label_hi": "परीक्षा शहर और तिथि लिंक",
+        "value_en": "Live around 10 days prior to exam",
+        "value_hi": "परीक्षा से लगभग 10 दिन पहले लाइव होगा"
+      },
+      {
+        "label_en": "Admit card download",
+        "label_hi": "एडमिट कार्ड डाउनलोड",
+        "value_en": "4 days prior to exam date",
+        "value_hi": "परीक्षा तिथि से 4 दिन पहले"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Computer Based Test (CBT)",
+      "Document Verification and Medical Examination"
+    ],
+    "selection_hi": [
+      "कंप्यूटर आधारित परीक्षा (सीबीटी)",
+      "दस्तावेज़ सत्यापन और चिकित्सा परीक्षा"
+    ],
+    "share_card": {
+      "headline_en": "Exam Date Notice",
+      "headline_hi": "परीक्षा तिथि सूचना",
+      "kind": "exam",
+      "line_en": "Isolated Categories CBT",
+      "line_hi": "पृथक श्रेणी सीबीटी",
+      "posts": null
+    },
+    "status_en": "Exam dates announced, CBT scheduled for 11-12 Jan 2027",
+    "status_hi": "परीक्षा तिथियों की घोषणा, सीबीटी 11-12 जनवरी 2027 के लिए निर्धारित",
+    "summary_en": "Railway Recruitment Board (RRB) has released the tentative CBT exam dates for CEN 09/2026 Isolated Categories posts. The Computer Based Test is scheduled for 11th and 12th January 2027. Candidates can check the official website for exam city, date links, and admit card updates.",
+    "summary_hi": "रेलवे भर्ती बोर्ड (आरआरबी) ने सीईएन 09/2026 पृथक श्रेणी पदों के लिए संभावित सीबीटी परीक्षा तिथियां जारी कर दी हैं। कंप्यूटर आधारित परीक्षा 11 और 12 जनवरी 2027 को निर्धारित है। उम्मीदवार परीक्षा शहर, तिथि लिंक और एडमिट कार्ड अपडेट के लिए आधिकारिक वेबसाइट देख सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "CEN No. 09/2026",
+        "detail_hi": "सीईएन संख्या 09/2026",
+        "post_en": "Various posts of Isolated Categories",
+        "post_hi": "पृथक श्रेणी के विभिन्न पद",
+        "total": null
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates who applied for RRB CEN 09/2026 Isolated Categories posts."
+    ],
+    "who_hi": [
+      "आरआरबी सीईएन 09/2026 पृथक श्रेणी के पदों के लिए आवेदन करने वाले उम्मीदवार।"
+    ]
+  },
   "pdf": {
     "bytes": 230909,
     "pages": 1,
     "sha256": "582864ecad6a1255dd7137cd2ace3f357cf73e9b34560d31b087a7b96015b1ed",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T09:34:54Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "rrb-cen-09-2026-exam-date-notice-2027-cbt-schedule-out",
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 09/2026: RRB Guwahati CEN 09-2026 CBT Notice English",
   "url": "https://rrb.indianrailways.gov.in/-/image/1797578741293RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments"
 }
