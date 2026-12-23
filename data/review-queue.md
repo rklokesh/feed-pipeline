@@ -1,22 +1,16 @@
-# Review queue — 82 pending
+# Review queue — 75 pending
 
-_Updated 2026-12-23T11:55:44+00:00_
+_Updated 2026-12-23T12:25:48+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | RRB | info | RRB CEN 03/2026: FAQs RDSO ENG NOTICE CEN 03 2026 SC | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798028404378FAQs_RDSO_ENG_NOTICE__CEN_03_2026_SC.pdf/examsDocuments) |
+| 2026-12-23 | DSSSB | result | Notice for release of marks and calling of e-dossiers for the post of Programmer under Pos | 2025-09-06 | 2 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf) |
+| 2026-12-23 | RRB | notification | RRB CEN 03/2026: ENG NOTICE 03 2026 23.12.2026 | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798028176971ENG_NOTICE_03_2026_23.12.2026.pdf/examsDocuments) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | UP Police | notification | LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | UKSSSC | other | Accessible Version : View (3 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf) |
-| 2026-12-23 | RPSC | result | 17/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/FCAFBE277BC142FCB41E71D5D184AAFE.pdf) |
-| 2026-12-23 | RPSC | result | 21/12/2026 List of Disqualified Candidates for Raj. State And Sub. Services Comb. Comp Exa | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A9E524514DE74491876675207E7EB902.pdf) |
-| 2026-12-23 | NABARD | syllabus | Syllabus for Assistant Manager (Protocol & Security) - Grade A - 2026 - Online Examination | — | — | — | — | [open](https://www.nabard.org/auth/writereaddata/CareerNotices/1994612817Syllabus for Assistant Manager (Protocol & Security) - Grade A - 2026 - Online Examination.pdf) |
-| 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Deputy Commandant - 2025 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/CEEF8747238449CDBACE06086C1FAF17.pdf) |
-| 2026-12-23 | NABARD | syllabus | Recruitment to the Post of Assistant Manager in Grade 'A' (RDBS)/(Rajbhasha)/(Protocol & S | — | 150 | — | — | [open](https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final Advertisement Grade A - 2026.pdf) |
-| 2026-12-23 | DSSSB | result | RESULT NOTICE NO.- 216 POST NAME-TRANSLATOR (HINDI) POST CODE-07/24 DEPARTMENT: LEGISLATIV | — | 2 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/216.pdf) |
-| 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122241.pdf) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Vice Principal / Superintenden | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/EFE544CF90E443DDAE361C42CA955B05.pdf) |
 | 2026-12-23 | ESIC | result | 8 ESIC Medical College & Hospital, Faridabad RESULT FOR RECRUITMENT OF FACULTY SUPER SPECI | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_FOR_RECRUITMENT_OF_FACULTY_SUPER_SPECIALTY_ON_CONTRACTUAL_BASIS_FOR_ESIC_MEDICAL_COLLEGE_HOSPITAL_NH_3_NIT_FARIDABAD_1797833756.pdf) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-02-परीक्षा/2025, लेखपाल मुख्य परीक्षा (प्रा०अ०प०-2025)/01 का अंत... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?VhtpomIDgByWC47UUrRc+1WdaXeFT0UZngdaHVxaiW8=) |
@@ -85,4 +79,3 @@ _Updated 2026-12-23T11:55:44+00:00_
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFFnpwoF7ROwSmQehHsbhV0A0h6vxboodY=) |
 | 2026-12-15 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFec35/EkVZFQG9p8xCZsiBgp9PE5x7vdU=) |
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQGzgDv5JoMZrY3N+sw9daPL523388CI3Iw=) |
-| 2026-12-14 | KVS | other | स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf) |

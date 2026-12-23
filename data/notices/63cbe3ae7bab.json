@@ -1,0 +1,65 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 03/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN 03/2026"
+      }
+    },
+    "exam_date": {
+      "evidence": "2026 (SECTION CONTROLLER) is as under. Sl. No CEN POST CBAT Exam Date 1 CEN 03/2026 SECTION CONTROLLER 27.01.2027 2. The LINK for viewing the Exam City & Date and downloading of Travel Authority for SC/ST cand",
+      "source": "rule",
+      "value": "2027-01-27"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "27.01.2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "SECTION CONTROLLER"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "CEN 03/2026 (SECTION CONTROLLER)"
+      }
+    }
+  },
+  "first_seen": "2026-12-23T12:25:48+00:00",
+  "id": "63cbe3ae7bab",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 369013,
+    "pages": 1,
+    "sha256": "f9d15e571a4a8d112f5f4fa0ce59d236766e1df76d31468a0038dd09ab0324e6",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 03/2026: ENG NOTICE 03 2026 23.12.2026",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798028176971ENG_NOTICE_03_2026_23.12.2026.pdf/examsDocuments"
+}
