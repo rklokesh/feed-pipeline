@@ -1,11 +1,29 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "JE, DMS and CMA",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRB has released the CBT-II cut-off marks for JE, DMS and CMA posts under CEN 04/2026. Candidates can check the category-wise cut-off marks.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने CEN 04/2026 के तहत JE, DMS और CMA पदों के लिए CBT-II कट-ऑफ अंक जारी कर दिए हैं। उम्मीदवार श्रेणी-वार कट-ऑफ अंक देख सकते हैं।",
+    "title_en": "RRB JE, DMS and CMA CEN 04/2026 CBT-II Cut-Off Marks",
+    "title_hi": "RRB JE, DMS and CMA CEN 04/2026 CBT-II कट-ऑफ अंक",
+    "type": "Result",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "24b5024f5189",
+  "issue": 3013,
+  "issue_tidy": true,
   "kind": "result",
   "org": "RRB",
   "pdf": {
@@ -14,8 +32,13 @@
     "sha256": "35778ac8617b47515ed402ac8ca888faf455f8fdaa5e73c56d3d85df945f75b5",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T10:01:06Z",
+  "qual": [
+    "diploma",
+    "graduate"
+  ],
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 04/2026: cut off",
   "url": "https://rrb.indianrailways.gov.in/-/image/1797853297604cut_off.pdf/examsDocuments"
 }
