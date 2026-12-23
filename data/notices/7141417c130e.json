@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "low",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Lekhpal",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Incomplete or missing PDF text for a valid recruitment notice",
+    "summary_en": "This notice pertains to the UPSSSC Lekhpal Main Exam 2025. Please check the official site for complete details.",
+    "summary_hi": "यह सूचना उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग लेखपाल मुख्य परीक्षा 2025 से संबंधित है। कृपया पूरी जानकारी के लिए आधिकारिक वेबसाइट देखें।",
+    "title_en": "UPSSSC Lekhpal Main Exam 2025 Notice",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग लेखपाल मुख्य परीक्षा 2025 सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "failed"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-02-परीक्षा/2025, लेखपाल मुख्य परीक्षा (प्रा०अ०प०-2025)/01 का अंत...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?VhtpomIDgByWC47UUrRc+1WdaXeFT0UZngdaHVxaiW8="
 }

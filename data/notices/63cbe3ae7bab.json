@@ -1,5 +1,27 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-27",
+    "last_date": null,
+    "list": true,
+    "posts": "Section Controller",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRB has announced the tentative exam schedule for the Computer Based Aptitude Test (CBAT) for Section Controller under CEN 03/2026. Check your exam date and download instructions.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने सीईएन 03/2026 के तहत सेक्शन कंट्रोलर पद के लिए कंप्यूटर आधारित एप्टीट्यूड टेस्ट की संभावित परीक्षा तिथि की घोषणा कर दी है।",
+    "title_en": "RRB Section Controller Exam Date 2027 – CBAT Schedule Notice",
+    "title_hi": "रेलवे भर्ती बोर्ड सेक्शन कंट्रोलर परीक्षा तिथि 2027 – सीबीएटी शेड्यूल नोटिस",
+    "type": "Update",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "exam": {
+    "key": "rrb-section-controller-2026",
+    "name_en": "RRB Section Controller 2026",
+    "name_hi": "आरआरबी सेक्शन कंट्रोलर 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -50,16 +72,249 @@
   },
   "first_seen": "2026-12-23T12:25:48+00:00",
   "id": "63cbe3ae7bab",
+  "issue": 3055,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-23",
   "org": "RRB",
+  "page": {
+    "after_en": [
+      "Appear for the CBAT examination on the scheduled date.",
+      "Further stages of recruitment as per CEN 03/2026 guidelines."
+    ],
+    "after_hi": [
+      "निर्धारित तिथि पर सीबीएटी परीक्षा में शामिल हों।",
+      "सीईएन 03/2026 दिशानिर्देशों के अनुसार भर्ती के अगले चरण।"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check exam city and date 10 days prior",
+      "Download e-call letter 4 days prior",
+      "Ensure Aadhaar is unlocked",
+      "Keep original vision certificate ready"
+    ],
+    "checklist_hi": [
+      "10 दिन पहले परीक्षा शहर और तिथि की जांच करें",
+      "4 दिन पहले ई-कॉल लेटर डाउनलोड करें",
+      "सुनिश्चित करें कि आधार अनलॉक है",
+      "मूल दृष्टि प्रमाण पत्र तैयार रखें"
+    ],
+    "conducted_by_en": "Railway Recruitment Board (RRB)",
+    "conducted_by_hi": "रेलवे भर्ती बोर्ड (आरआरबी)",
+    "dates": [
+      {
+        "label_en": "Notice Date",
+        "label_hi": "नोटिस तिथि",
+        "value_en": "23 Dec 2026",
+        "value_hi": "23 दिसंबर 2026"
+      },
+      {
+        "label_en": "CBAT Exam Date",
+        "label_hi": "सीबीएटी परीक्षा तिथि",
+        "value_en": "27 Jan 2027",
+        "value_hi": "27 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam City & Date Intimation",
+        "label_hi": "परीक्षा शहर और तिथि सूचना",
+        "value_en": "10 days prior to exam",
+        "value_hi": "परीक्षा से 10 दिन पहले"
+      },
+      {
+        "label_en": "E-Call Letter Download",
+        "label_hi": "ई-कॉल लेटर डाउनलोड",
+        "value_en": "4 days prior to exam",
+        "value_hi": "परीक्षा से 4 दिन पहले"
+      }
+    ],
+    "documents_en": [
+      "Original Photo Identity Document",
+      "Original Vision Certificate (as per Annexure VI / VIA)",
+      "E-Call Letter"
+    ],
+    "documents_hi": [
+      "मूल फोटो पहचान दस्तावेज",
+      "मूल दृष्टि प्रमाण पत्र (परिशिष्ट VI / VIA के अनुसार)",
+      "ई-कॉल लेटर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Vision Certificate",
+        "label_hi": "दृष्टि प्रमाण पत्र",
+        "value_en": "Original vision certificate issued within 3 months prior to CBAT exam date by an Eye Specialist.",
+        "value_hi": "नेत्र विशेषज्ञ द्वारा सीबीएटी परीक्षा तिथि से 3 महीने पहले जारी मूल दृष्टि प्रमाण पत्र।"
+      }
+    ],
+    "exam_date": "2027-01-27",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "The Computer Based Aptitude Test (CBAT) is a selection stage for candidates who applied for the Section Controller post under RRB CEN 03/2026, testing their aptitude as per railway standards.",
+        "a_hi": "कंप्यूटर आधारित एप्टीट्यूड टेस्ट (सीबीएटी) आरआरबी सीईएन 03/2026 के तहत सेक्शन कंट्रोलर पद के लिए आवेदन करने वाले उम्मीदवारों के लिए एक चयन चरण है।",
+        "q_en": "What is RRB Section Controller CBAT?",
+        "q_hi": "आरआरबी सेक्शन कंट्रोलर सीबीएटी क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Aadhaar Status",
+        "label_hi": "आधार स्थिति",
+        "value_en": "Must remain in UNLOCKED condition in UIDAI system before coming to exam centre.",
+        "value_hi": "परीक्षा केंद्र पर आने से पहले यूआईडीएआई प्रणाली में अनलॉक स्थिति में होना चाहिए।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The CBAT exam is scheduled for 27 January 2027.",
+        "a_hi": "सीबीएटी परीक्षा 27 जनवरी 2027 को निर्धारित है।",
+        "q_en": "When is the RRB Section Controller CBAT exam scheduled?",
+        "q_hi": "आरआरबी सेक्शन कंट्रोलर सीबीएटी परीक्षा कब है?"
+      },
+      {
+        "a_en": "The exam city and date intimation link will be live 10 days prior to the exam date.",
+        "a_hi": "परीक्षा शहर और तिथि सूचना लिंक परीक्षा तिथि से 10 दिन पहले लाइव होगा।",
+        "q_en": "When can I download the exam city intimation link?",
+        "q_hi": "मैं परीक्षा शहर की सूचना लिंक कब डाउनलोड कर सकता हूं?"
+      },
+      {
+        "a_en": "E-call letters can be downloaded about 4 days prior to the exam date.",
+        "a_hi": "ई-कॉल लेटर परीक्षा तिथि से लगभग 4 दिन पहले डाउनलोड किए जा सकते हैं।",
+        "q_en": "When will the E-call letters be available?",
+        "q_hi": "ई-कॉल लेटर कब उपलब्ध होंगे?"
+      },
+      {
+        "a_en": "Candidates must bring an original Photo ID and an original vision certificate issued within three months prior to the exam date.",
+        "a_hi": "उम्मीदवारों को मूल फोटो आईडी और परीक्षा तिथि से तीन महीने पहले जारी मूल दृष्टि प्रमाण पत्र लाना होगा।",
+        "q_en": "What documents are mandatory for the CBAT exam?",
+        "q_hi": "सीबीएटी परीक्षा के लिए कौन से दस्तावेज अनिवार्य हैं?"
+      },
+      {
+        "a_en": "The advertisement number is CEN 03/2026.",
+        "a_hi": "विज्ञापन संख्या सीईएन 03/2026 है।",
+        "q_en": "What is the advertisement number for this recruitment?",
+        "q_hi": "इस भर्ती के लिए विज्ञापन संख्या क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "RRB Section Controller Exam Date 2027 – CBAT Schedule Notice",
+    "h1_hi": "रेलवे भर्ती बोर्ड सेक्शन कंट्रोलर परीक्षा तिथि 2027 – सीबीएटी शेड्यूल नोटिस",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official RRB websites.",
+      "Click on the link for viewing Exam City & Date.",
+      "Download the e-call letter 4 days prior to the exam date."
+    ],
+    "how_hi": [
+      "आधिकारिक आरआरबी वेबसाइट पर जाएं।",
+      "परीक्षा शहर और तिथि देखने के लिए लिंक पर क्लिक करें।",
+      "परीक्षा तिथि से 4 दिन पहले ई-कॉल लेटर डाउनलोड करें।"
+    ],
+    "intro_en": "The Railway Recruitment Board (RRB) has released the tentative schedule for the Computer Based Aptitude Test (CBAT) for the post of Section Controller under CEN 03/2026. According to the official notice dated 23 December 2026, the exam will be held on 27 January 2027. Registered candidates who qualified for this stage should check the official RRB websites for exam city intimation and admit card download updates. Candidates must bring their original photo ID and original vision certificate to the exam centre.",
+    "intro_hi": "रेलवे भर्ती बोर्ड (आरआरबी) ने सीईएन 03/2026 के तहत सेक्शन कंट्रोलर पद के लिए कंप्यूटर आधारित एप्टीट्यूड टेस्ट (सीबीएटी) का संभावित शेड्यूल जारी कर दिया है। 23 दिसंबर 2026 के आधिकारिक नोटिस के अनुसार, परीक्षा 27 जनवरी 2027 को आयोजित की जाएगी। इस चरण के लिए योग्य उम्मीदवार परीक्षा शहर की जानकारी और एडमिट कार्ड डाउनलोड अपडेट के लिए आधिकारिक वेबसाइट देख सकते हैं।",
+    "last_date": null,
+    "mistakes_en": [
+      "Do not forget to keep your Aadhaar unlocked in the UIDAI system before the exam day.",
+      "Do not arrive without the original vision certificate issued within 3 months."
+    ],
+    "mistakes_hi": [
+      "परीक्षा के दिन से पहले अपने आधार को यूआईडीएआई प्रणाली में अनलॉक रखना न भूलें।",
+      "3 महीने के भीतर जारी मूल दृष्टि प्रमाण पत्र के बिना न आएं।"
+    ],
+    "not_en": [
+      "Candidates failing to produce original photo ID and original vision certificate at the exam centre."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जो परीक्षा केंद्र पर मूल फोटो आईडी और मूल दृष्टि प्रमाण पत्र प्रस्तुत करने में विफल रहते हैं।"
+    ],
+    "notice_date": "2026-12-23",
+    "official_site": "https://rrb.indianrailways.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Exam Name",
+        "label_hi": "परीक्षा का नाम",
+        "value_en": "CBAT for Section Controller",
+        "value_hi": "सेक्शन कंट्रोलर के लिए सीबीएटी"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "CEN 03/2026",
+        "value_hi": "सीईएन 03/2026"
+      },
+      {
+        "label_en": "CBAT Exam Date",
+        "label_hi": "सीबीएटी परीक्षा तिथि",
+        "value_en": "27 Jan 2027",
+        "value_hi": "27 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam City & Date Link",
+        "label_hi": "परीक्षा शहर और तिथि लिंक",
+        "value_en": "10 days prior to exam date",
+        "value_hi": "परीक्षा तिथि से 10 दिन पहले"
+      },
+      {
+        "label_en": "Admit Card Download",
+        "label_hi": "एडमिट कार्ड डाउनलोड",
+        "value_en": "4 days prior to exam date",
+        "value_hi": "परीक्षा तिथि से 4 दिन पहले"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Computer Based Aptitude Test (CBAT)"
+    ],
+    "selection_hi": [
+      "कंप्यूटर आधारित एप्टीट्यूड टेस्ट (सीबीएटी)"
+    ],
+    "share_card": {
+      "headline_en": "Exam Date 2027",
+      "headline_hi": "परीक्षा तिथि 2027",
+      "kind": "job",
+      "line_en": "Section Controller",
+      "line_hi": "सेक्शन कंट्रोलर",
+      "posts": null
+    },
+    "status_en": "CBAT exam date announced, scheduled for 27 Jan 2027",
+    "status_hi": "सीबीएटी परीक्षा तिथि घोषित, 27 जनवरी 2027 को आयोजित होगी",
+    "summary_en": "Railway Recruitment Board has announced the tentative Computer Based Aptitude Test (CBAT) date for Section Controller under CEN 03/2026. The exam is scheduled for 27 January 2027. Candidates must check their exam city link and carry the original vision certificate.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने सीईएन 03/2026 के तहत सेक्शन कंट्रोलर पद के लिए कंप्यूटर आधारित एप्टीट्यूड टेस्ट की संभावित तिथि की घोषणा कर दी है। परीक्षा 27 जनवरी 2027 को आयोजित होगी।",
+    "vacancies": [
+      {
+        "detail_en": "Under CEN 03/2026",
+        "detail_hi": "सीईएन 03/2026 के अंतर्गत",
+        "post_en": "Section Controller",
+        "post_hi": "सेक्शन कंट्रोलर",
+        "total": "Not Specified"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates who applied for Section Controller under CEN 03/2026 and qualified for CBAT."
+    ],
+    "who_hi": [
+      "वे उम्मीदवार जिन्होंने सीईएन 03/2026 के तहत सेक्शन कंट्रोलर के लिए आवेदन किया है और सीबीएटी के लिए योग्य हैं।"
+    ]
+  },
   "pdf": {
     "bytes": 369013,
     "pages": 1,
     "sha256": "f9d15e571a4a8d112f5f4fa0ce59d236766e1df76d31468a0038dd09ab0324e6",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T12:31:02Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "rrb-section-controller-exam-date-2027-cbat-schedule-notice",
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 03/2026: ENG NOTICE 03 2026 23.12.2026",
   "url": "https://rrb.indianrailways.gov.in/-/image/1798028176971ENG_NOTICE_03_2026_23.12.2026.pdf/examsDocuments"
 }
