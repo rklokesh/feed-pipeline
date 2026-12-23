@@ -1,9 +1,11 @@
-# Review queue — 61 pending
+# Review queue — 63 pending
 
-_Updated 2026-12-23T17:52:08+00:00_
+_Updated 2026-12-23T18:21:56+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
+| 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Branch Officer/Estate Manager Examination 2021 Provisi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Branch_Officer_Estate_Manager_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANrQY4YdCS9+D6y9T6X3jtJrNwtdOWaFQM=) |
