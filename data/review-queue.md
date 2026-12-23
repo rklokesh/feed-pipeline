@@ -1,6 +1,6 @@
-# Review queue — 111 pending
+# Review queue — 91 pending
 
-_Updated 2026-12-23T10:55:40+00:00_
+_Updated 2026-12-23T11:25:50+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,25 +9,6 @@ _Updated 2026-12-23T10:55:40+00:00_
 | 2026-12-23 | UP Police | notification | LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261216145401_Edit_Window_Miscellaneous.pdf&param2=advertisement) |
-| 2026-12-23 | CISF | notification | 23 Dec Recruitment for the posts of Constable (Driver & DCPO) in CISF - 2024 : Revision of | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=_QlnFCIoYHBLEgHWem7Tc5PewBMA-Sj-47mNc3f7DRaK9lvb8Pc3ZPbxQf1Rig_OMbYopL8uJWe76njVOItKdiLlm5dYRljji9G4IPmdAks) |
-| 2026-12-23 | RSSB Rajasthan | result | 21-12-2026 - Driver 2024 : Office Order Regarding the Schedule for Document Verification o | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797837669.pdf) |
-| 2026-12-23 | ESIC | other | 1 Regional Office Mumbai UDC Appointment Order O.O. 360 A of 2026- PDF size:(260.98 KB) .  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/UDC_Appointment_Order_O_O_360_A_of_2026_1798007736.pdf) |
-| 2026-12-23 | RSSB Rajasthan | other | 22-12-2026 - Forester 2026 : Schedule and Instructions Regarding Document Verification for | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797933496.pdf) |
-| 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261216115207_ans_22_2024.pdf&param2=advertisement) |
-| 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Reserve List) for Vice Principal / Superinten | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A83FC41D203B46B386A249C9AADC0A88.pdf) |
-| 2026-12-23 | CISF | admit_card | 23 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of E-Admit Card for Compu | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=XF0MNi5NfX8TfIxTzsrxpuEaWUrjN-h4WaLE5-8hkXNs2p2-KS5SpAiEihehyIjnl1UmuFPvEwRCGoohyp3T6ciDDhXciX1vZFUwy-__H6Y) |
-| 2026-12-23 | Supreme Court of India | notification | Link to view Score Card of Written Test for the posts of Assistant Director (Ex-cadre), Su | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739.pdf) |
-| 2026-12-23 | DSSSB | other | Order wrt representation of Ms. Anshu Kumari in compliance of the Hon'ble CAT order dated  | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/cr.pdf) |
-| 2026-12-23 | CRPF | other | 1 Nominal roll of candidates shortlisted for next selection phase of examination (PET, Ski | 2025-02-25 | — | — | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/Nominal-Roll_361122026-998.pdf) |
-| 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122177.pdf) |
-| 2026-12-23 | ESIC | result | 7 Recruitment Branch Result for Recruitment to the post of Professor in ESIC- PDF size:(24 | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_Recruitment_to_the_post_of_Professor_in_ESIC_1797836745.pdf) |
-| 2026-12-23 | MPPSC | other | सहायक संचालक मत्‍स्‍योद्योग - 2026 के पद हेतु साक्षात्‍कार आयोजन संबंधी सूचना, दिनांक 16/1 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Director_Fisheries_2026_Dated_16_12_2026.pdf) |
-| 2026-12-23 | BSF | notification | 1 Deputy Commandant (Pilot) DC(pilot)/2026 DC(pilot)/2026 Opened 19 Dec 2026 Last date 17  | — | — | — | — | [open](https://rectt.bsf.gov.in/static/pdf/c7fb8ecb-20ca-4112-bb26-ca903e51d4ed.pdf?rel=2026-12-19) |
-| 2026-12-23 | ESIC | notification | 4 Regional Office Mumbai Walk-in Interview Notification. Appointment of Senior Resident an | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_Notification_Appointment_of_Senior_Resident_and_Part_Time_Specialist_on_a_Contract_Basis_at_ESIS_Hospital_Mulund_1797934529.pdf) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Assistant District Public Prosecution Officer Exa | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf) |
-| 2026-12-23 | KVS | notification | केन्द्रीय विद्यालय संगठन में सीधी भर्ती के माध्यम से उपायुक्त पद के लिए साक्षात्कार के लिए | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122253.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?VhtpomIDgBwZfNDZu/KnnYCM+x80J3uLUs1kgzdXxtA=) |
 | 2026-12-23 | MPESB | other | Website Data Retention Policy | — | — | — | — | [open](https://esb.mp.gov.in/Website_Data_Removing_Order_20032025.pdf) |
 | 2026-12-23 | MPPSC | other | ग्रंथपाल परीक्षा - 2024 के पद हेतु उम्‍मीदवारी निरस्‍त किए आवेदकों से प्राप्‍त आपत्ति अभ्‍ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Librarian_Exam_2024_Dated_16_12_2026.pdf) |
 | 2026-12-23 | ESIC | result | 3 ESIC Hospital Tirunelveli Result of Interview for the post of Full time / Part Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Interview_for_the_post_of_Full_time_Part_Time_Specialist_Senior_Resident_Resident_at_ESIC_Hospital_Tirunelveli_1797935355.pdf) |
@@ -110,7 +91,6 @@ _Updated 2026-12-23T10:55:40+00:00_
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D35AF7D7B9124DEF98E106274BCF38E2.pdf) |
 | 2026-12-23 | ESIC | update | 9 ESIC HOSPITAL TIRUPPUR Corrigendum to Walk-in Interview for Engagement of Full-Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Corrigendum_to_Walk_in_Interview_for_Engagement_of_Full_Time_Specialists_and_Senior_Residents_on_Contract_Basis_1797830622.pdf) |
-| 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQG+WVuZM+unMUP9hC5nzlKHhOWSYzg9cLc=) |
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFFnpwoF7ROwSmQehHsbhV0A0h6vxboodY=) |
 | 2026-12-15 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFec35/EkVZFQG9p8xCZsiBgp9PE5x7vdU=) |
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQGzgDv5JoMZrY3N+sw9daPL523388CI3Iw=) |
