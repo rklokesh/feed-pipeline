@@ -1,0 +1,88 @@
+{
+  "board_url": "https://rect.crpf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "(WINDOW ADVERTISEMENT NOTICE) RECRUITMENT OF PARA MEDICAL STAFF IN CENTRAL RESERVE POLICE FORCE Help line No.",
+      "source": "rule",
+      "value": "TICE)"
+    },
+    "age_limit": {
+      "evidence": ") Intermediate or 10+2 with Science as a subject or Between 20 to 25 years.) Inspector equivalent from a recognized Board or University. as on 01/01/ 2027",
+      "source": "rule",
+      "value": {
+        "max": 25,
+        "min": 20
+      }
+    },
+    "apply_last": {
+      "evidence": "ine No.011-26160255 Opening date of application: 01/01/2027 Closing date of application: 30/01/2027 : Central Reserve Police Force is conducting recruitment for the various posts of Para Medical Staff. Applications are invited",
+      "source": "rule",
+      "value": "2027-01-30"
+    },
+    "apply_start": {
+      "evidence": "F IN CENTRAL RESERVE POLICE FORCE Help line No.011-26160255 Opening date of application: 01/01/2027 Closing date of application: 30/01/2027 : Central Reserve Police Force is conducting recruitment for the various posts of Para",
+      "source": "rule",
+      "value": "2027-01-01"
+    },
+    "apply_url": {
+      "evidence": "Website : www.rect.crpf.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.rect.crpf.gov.in"
+    },
+    "post_names": {
+      "evidence": "18. Inspector (Dietician) ... 18 Constable (Ward Boy/Ward Girl)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Inspector (Dietician)",
+        "Sub-Inspector (Staff Nurse)",
+        "Sub-Inspector (Radiographer)",
+        "Assistant Sub-Inspector (Physiotherapist)",
+        "Assistant Sub-Inspector OT (Operation Theatre Technician)",
+        "Assistant Sub-Inspector (Dental Technician)",
+        "Assistant Sub-Inspector (Laboratory Technician)",
+        "Head Constable (X-ray Assistant)",
+        "Head Constable (Radiographer) (Vet)",
+        "Head Constable (Veterinary)",
+        "Head Constable (Laboratory Assistant)",
+        "Head Constable (Electrician)",
+        "Head Constable (Steward)",
+        "Head Constable (Physiotherapy Assistant)",
+        "Constable (Safai Karamchari)",
+        "Constable (Dhobi/Washerman)",
+        "Constable (Kitchen Service)(H)",
+        "Constable (Ward Boy/Ward Girl)"
+      ]
+    },
+    "qualification": {
+      "evidence": "Educational , experience, technical qualification/Age.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Varies by post, ranging from Matriculation, 10+2, to Graduation/B.Sc. and relevant diplomas/certificates in technical/medical disciplines."
+    },
+    "total_vacancies": {
+      "evidence": "Total 79 38 140 37 208 502",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 502
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "96f6e4344e64",
+  "kind": "notification",
+  "org": "CRPF",
+  "pdf": {
+    "bytes": 660241,
+    "pages": 36,
+    "sha256": "d62eb822fb12e8f62bcffccfc422578c00b47e0f65beb7db99546e0e9b59395f",
+    "text_kind": "text"
+  },
+  "source_id": "crpf-recruitment",
+  "status": "pending_review",
+  "title": "1 ADVERTISEMENT NOTICE 21-Dec-2026 (644 KB)",
+  "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
+}

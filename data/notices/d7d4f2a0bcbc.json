@@ -1,0 +1,71 @@
+{
+  "board_url": "https://rssb.rajasthan.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "foKkiu la[;k 04/2025",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "04/2025"
+    },
+    "apply_last": {
+      "evidence": "fnukad 09-08-2025",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-08-09"
+    },
+    "apply_or_official_url": {
+      "evidence": "rd Agriculture Campus, Durgapura, Jaipur, Rajasthan, 302018 https://rssb.rajasthan.gov.in secyrsmssb@rajasthan.gov.in +91-141-2722520 Øekad% i-14¼150½RSSB@vFkZuk@tu-Lok-",
+      "source": "rule",
+      "value": "https://rssb.rajasthan.gov.in"
+    },
+    "apply_start": {
+      "evidence": "fnukad 11-07-2025",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-07-11"
+    },
+    "apply_url": {
+      "evidence": "https://rssb.rajasthan.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rssb.rajasthan.gov.in"
+    },
+    "exam_date": {
+      "evidence": "fnukad 25-01-2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-25"
+    },
+    "post_names": {
+      "evidence": "प्रयोगशाला परिचारक के कुल 54",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "प्रयोगशाला परिचारक"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "प्रयोगशाला परिचारक के कुल 54",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 54
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "d7d4f2a0bcbc",
+  "kind": "notification",
+  "org": "RSSB Rajasthan",
+  "pdf": {
+    "bytes": 106379,
+    "pages": 1,
+    "sha256": "7130b17730d611a1148e131266bd57b9402aa9a5935c0d218ea7de10b30c0168",
+    "text_kind": "text"
+  },
+  "source_id": "rssb-home",
+  "status": "pending_review",
+  "title": "16-12-2026 - Lab Attendant 2025 : Press Note Regarding Withdrawal of Online Application Form",
+  "url": "https://rssb.rajasthan.gov.in/storage/news_item/1797443264.pdf"
+}

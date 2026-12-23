@@ -1,0 +1,84 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "17th Januarv,2O27 in Kolkata. Candidates may download their e-Admit Cards for the said examination from the website of the commission at https:/lpsc.wb.gov.in from 7th Januarv, 2027. There will be no arrange",
+      "source": "rule",
+      "value": "2027-01-07"
+    },
+    "advt_no": {
+      "evidence": "(BASIC GRADE) IN SCHEDULE A&B RECRUITMENT EXAMINATION, 2025 ADVT. NO.- 041202s IMPORTANT ANNOUNCEMENT The English Stenographer (Basic Grade edule A&B Examinat",
+      "source": "rule",
+      "value": "041202s"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "ADVT. NO.- 041202s"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https:/lpsc.wb.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-17"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "held on 17th Januarv,2O27"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "ENGLISH STENOGRAPHER (BASIC GRADE) IN SCHEDULE A&B"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "ENGLISH STENOGRAPHER (BASIC GRADE) IN SCHEDULE A&B"
+      }
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "5d8ba9f51099",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 460225,
+    "pages": 1,
+    "sha256": "b223e2f1626e94cf71721bfff44142f87faf323591ac1bf0634cc68a5441187f",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 INDICATIVE ADVERTISEMENT FOR THE RECRUITMENT TO THE POST OF WEST B",
+  "url": "https://psc.wb.gov.in/Download?param1=An_20261216114455_IMP_ANNOUNCEMENT-ENGLISH_STENO.pdf&param2=advertisement"
+}

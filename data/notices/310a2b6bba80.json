@@ -1,0 +1,32 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "GDCE 01/2021 : Junior Engineer (TMC) Link For download the Call letter for DOCUMENT VERIFICATION Ref. -: Notice dated 11-12-2026. - - : 0 : - - In continuation of the notice dated 11.12.2026, regarding the cond",
+      "source": "rule",
+      "value": "2026-12-11"
+    },
+    "apply_or_official_url": {
+      "evidence": "A link for downloading the DV Call Letter is given below : https://cdn.digialm.com//EForms/configuredHtml/1287/102173/login.html Date : 22/12/2026 CHAIRMAN (RRC)",
+      "source": "rule",
+      "value": "https://cdn.digialm.com//EForms/configuredHtml/1287/102173/login.html"
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "310a2b6bba80",
+  "kind": "admit_card",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 403335,
+    "pages": 1,
+    "sha256": "bd4244416cb61beab3c77985145b7f5cbe2bd108fed985962d50e966875a8d5b",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "to view /download Notice containing linkk to download the Call letter for Document Verification",
+  "url": "https://www.rrc-wr.com/rrwc/Files/1a389cd2-1025-41f9-a114-44db756aa106.pdf"
+}

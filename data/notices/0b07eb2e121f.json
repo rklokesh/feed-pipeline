@@ -1,0 +1,78 @@
+{
+  "board_url": "https://rssb.rajasthan.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "foLr`r foKkiu la[;k 06@2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "06/2026"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "foKkiu fnukad 30-04-2026 dks tkjh dj HkrhZ gsrq v‚uykbZu vkosnu vkeaf=r fd;s x;s gSA"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-04-30"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "fnukad 17-11-2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-11-17"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "fu/kkZfjr :- 300@&dk 'kqYd"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 300,
+        "general": 300,
+        "obc": 300,
+        "pwd": 300,
+        "sc_st": 300
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "jktLFkku dkWyst ,stqds'ku lkslkbVh ¼ Raj-CES ½ Vhfpax ,lksfl;sV ¼lafonk vk/kkfjr½ lh/kh HkrhZ&2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Vhfpax ,lksfl;sV (lafonk vk/kkfjr)"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "3540 inksa gsrq foKkiu fnukad 30-04-2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 3540
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "0b07eb2e121f",
+  "kind": "notification",
+  "org": "RSSB Rajasthan",
+  "pdf": {
+    "bytes": 121974,
+    "pages": 1,
+    "sha256": "87fc1b083f870348d862c9aa9fa09e64b7d8d66657d14a5ae08a94b96f6fada9",
+    "text_kind": "text"
+  },
+  "source_id": "rssb-home",
+  "status": "pending_review",
+  "title": "22-12-2026 - Contractual Teaching Associate (Raj-CES) 2026 : Last Chance of Editing for online application form",
+  "url": "https://rssb.rajasthan.gov.in/storage/news_item/1797939237.pdf"
+}

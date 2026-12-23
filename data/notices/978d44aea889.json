@@ -1,0 +1,34 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "ए लगातार आरआरबी क(cid:551) आ(cid:876)धका(cid:464)रक वेबसाइट https://rrb.indianrailways.gov.in को देख(cid:581)। Page 1 of 2 1. Based on the performance of candidates in the 2",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "fee_amounts": {
+      "evidence": "/Health Unit. Candidates have to pay the prescribed medical fee of Rs 24/- only. There are no other charges to be paid to the Hospitals/Health Unit for the medical examination. In rare cases, where the investigation like CT scan, Ultra Sound, tests to rule out refractive eye surgery etc., have to be carried out for which necessary facilit",
+      "source": "rule",
+      "value": [
+        24
+      ]
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "978d44aea889",
+  "kind": "result",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 910235,
+    "pages": 2,
+    "sha256": "4205d2748aa08cd3bc763eca893c90ec312b5c41a88309db95197cb82ef95f45",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 06/2025: Result CEN 06-2025 for DV",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1797936100154Result_CEN_06-2025_for_DV.pdf/examsDocuments"
+}

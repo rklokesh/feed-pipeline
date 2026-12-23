@@ -1,0 +1,53 @@
+{
+  "board_url": "https://kvs.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "GATHAN (KVS) THROUGH DIRECT RECRUITMENT AGAINST RECRUITMENT NOTIFICATION NO.01/2025 UR CATEGORY HORIZONTAL RESERVATION Sr. Roll Number (Tier-2) Name of Candidate N",
+      "source": "rule",
+      "value": "01/2025"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "RECRUITMENT NOTIFICATION NO.01/2025"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "TGT (PHE)",
+        "TGT (PE-MALE)",
+        "TGT (PE-FEMALE)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "SELECT PANEL FOR THE POST OF TGT (PHE) IN KENDRIYA VIDYALAYA SANGATHAN (KVS) THROUGH DIRECT RECRUITMENT"
+      }
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "092e498f3e59",
+  "kind": "notification",
+  "org": "KVS",
+  "pdf": {
+    "bytes": 838513,
+    "pages": 11,
+    "sha256": "cc508b577a4253ecc6522624af1925fa8d7f33451ca97f0c07f06c9d4d775ce5",
+    "text_kind": "text"
+  },
+  "source_id": "kvs-home",
+  "status": "pending_review",
+  "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत KVS में TGT (शारीरिक एवं स्वास्थ्य शिक्षा) तथा NVS में TGT (शारीरिक शिक्षा – महिला एवं पुरुष) पदों हेतु चयन पैनल। नई",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf"
+}

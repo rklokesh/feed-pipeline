@@ -1,0 +1,94 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "RRC/WR/01/2026/SPORTS QUOTA 2026-27"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "RRC/WR/01/2026/SPORTS QUOTA 2026-27"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.rrc-wr.com"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "WEBSITE :www.rrc-wr.com"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "03rd January, 2027 to 29th January, 2027"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "Kho-Kho (Men) 03th January, 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Sports Quota"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "RRC/WR/01/2026/SPORTS QUOTA 2026-27"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Std-10th or equivalent / Higher education with Sports Achievement Certificates"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "Std-10th or equivalent certificate or mark sheet/birth certificate as proof of date of birth. (iv) All educational qualification certificates (including higher education). (v) Sports Achievement Certificates."
+      }
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "0c5b1c6d642e",
+  "kind": "notification",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 688335,
+    "pages": 1,
+    "sha256": "4f958291e907457585681728b5bca81142d3e960d5b7313f29503f17a697bdb6",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "to view/download tentative schedule for Document Verification and Trial",
+  "url": "https://www.rrc-wr.com/rrwc/Files/4df15803-575d-4aa2-b3be-d7fceabadc03.pdf"
+}

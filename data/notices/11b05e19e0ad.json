@@ -1,0 +1,84 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN NO. 09/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN NO. 09/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "A, MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARD Website: https://rrb.indianrailways.gov.in NOTICE REGARDING TENTATIVE SCHEDULE OF COMPUTER BASED TEST (CBT) FOR VARIOUS PO",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://rrb.indianrailways.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "e Exam Schedule for the above CEN is as under: Sl. CEN EXAM Exam Dates No 1 CEN 09/2026 Various posts of Isolated Categories 11th & 12th January, 2027 (Computer Based Test) 2) The LINK for viewing the Exam Cit",
+      "source": "rule",
+      "value": "2027-01-12"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "11th & 12th January, 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Various posts of Isolated Categories"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Various posts of Isolated Categories"
+      }
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "11b05e19e0ad",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 230909,
+    "pages": 1,
+    "sha256": "582864ecad6a1255dd7137cd2ace3f357cf73e9b34560d31b087a7b96015b1ed",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 09/2026: RRB Guwahati CEN 09-2026 CBT Notice English",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1797578741293RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments"
+}

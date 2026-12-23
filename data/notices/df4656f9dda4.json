@@ -1,0 +1,42 @@
+{
+  "board_url": "https://www.joinindiannavy.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_url": {
+      "evidence": "www.joinindiannavy.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.joinindiannavy.gov.in"
+    },
+    "post_names": {
+      "evidence": "10+2 B.TECH CADET ENTRY",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "10+2 B.Tech Cadet Entry"
+      ]
+    },
+    "qualification": {
+      "evidence": "10+2",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "10+2"
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "df4656f9dda4",
+  "kind": "notification",
+  "org": "Indian Navy",
+  "pdf": {
+    "bytes": 1753574,
+    "pages": 7,
+    "sha256": "fe35eff6f9520a53e2c66072144b8602f5540e2239735eaedf3fcb8abbfb6942",
+    "text_kind": "text"
+  },
+  "source_id": "navy-home",
+  "status": "pending_review",
+  "title": "to download 10+2 B.Tech Cadet entry application procedure.",
+  "url": "https://www.joinindiannavy.gov.in/files/Procedure_10+2_B.Tech_cadet_entry_application.pdf"
+}

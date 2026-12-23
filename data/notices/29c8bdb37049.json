@@ -1,0 +1,86 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "04/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN No. 04/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "ेलवे भती बोर्ड /RAILWAY RECRUITMENT BOARDS वेबसाइट/Website: https://rrb.indianrailways.gov.in CEN No. 04/2026 (Various posts of Junior Engineer, Depot Material Superintenden",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://rrb.indianrailways.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "t (CBT-II) for the above CEN is as under: S.N. CEN No. Post Date of CBT-II Various posts of Junior Engineer, Depot Material 19th January 2027 1. 04/2026 Superintendent and Chemical & Metallurgical Assistant (Ten",
+      "source": "rule",
+      "value": "2027-01-19"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "19th January 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Junior Engineer",
+        "Depot Material Superintendent",
+        "Chemical & Metallurgical Assistant"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "(Various posts of Junior Engineer, Depot Material Superintendent and Chemical & Metallurgical Assistant)"
+      }
+    }
+  },
+  "first_seen": "2026-12-23T08:59:53+00:00",
+  "id": "29c8bdb37049",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 763682,
+    "pages": 1,
+    "sha256": "a86f6816ddac5f1a8fc2bd3a6551d159038519c0d502cf795202374547248e16",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 04/2026: Schedule of CBT-II CEN-04-2026 JE 21.12.2026",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1797926741988Schedule_of_CBT-II_CEN-04-2026_JE_21.12.2026.pdf/examsDocuments"
+}
