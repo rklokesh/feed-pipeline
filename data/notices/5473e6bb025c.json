@@ -1,5 +1,20 @@
 {
   "board_url": "https://esb.mp.gov.in/e_default.html",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Website data retention policy document, not a recruitment or job notice",
+    "summary_en": "This notice contains the website data retention and removal policy of the board.",
+    "summary_hi": "यह सूचना मंडल की वेबसाइट डेटा प्रतिधारण और निष्कासन नीति से संबंधित है।",
+    "title_en": "MPESB Website Data Retention Policy",
+    "title_hi": "मध्य प्रदेश कर्मचारी चयन मंडल वेबसाइट डेटा प्रतिधारण नीति",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "mpesb-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Website Data Retention Policy",
   "url": "https://esb.mp.gov.in/Website_Data_Removing_Order_20032025.pdf"
 }
