@@ -1,5 +1,20 @@
 {
   "board_url": "https://dsssb.delhi.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal court case disposal order for a specific individual representation",
+    "summary_en": "Internal administrative order regarding an individual candidate representation for TGT posts.",
+    "summary_hi": "Internal administrative order regarding an individual candidate representation for TGT posts.",
+    "title_en": "DSSSB Order on Representation for TGT Examination",
+    "title_hi": "DSSSB Order on Representation for TGT Examination",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "dsssb-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Order wrt representation of Ms. Anshu Kumari in compliance of the Hon'ble CAT order dated 02.11.2026 in O. A. No. 4349/2026 titled \"Anshu Kumari Vs. Govt of NCT of Delhi & Anr\". Date: 22-12-2026 | 530.78 KB",
   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/cr.pdf"
 }
