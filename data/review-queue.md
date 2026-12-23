@@ -1,19 +1,13 @@
-# Review queue — 116 pending
+# Review queue — 110 pending
 
-_Updated 2026-12-23T09:55:37+00:00_
+_Updated 2026-12-23T10:25:39+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | HPSC | notification | Announcement dated 16.12.2026 regarding Final Rejection for the Posts of Assistant Distric | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_final_Rej_ADA_16_12_2026.pdf) |
-| 2026-12-23 | RPSC | result | 18/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B92F15D3C79542E898BF562B9C32DCC8.pdf) |
-| 2026-12-23 | RPSC | result | 18/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/41B4464CBD0A405DBABADED80B0AAC0F.pdf) |
-| 2026-12-23 | RRB | result | RRB CEN 04/2026: cut off | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797853297604cut_off.pdf/examsDocuments) |
-| 2026-12-23 | HPSC | result | Result-II dated 18.12.2026 (In continuation of result dated 11.05.2026) for the posts of P | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_II_PGT_English_18_12_2026.pdf) |
-| 2026-12-23 | RRB | notification | RRB CEN 04/2026: Schedule of CBT-II CEN-04-2026 JE 21.12.2026 | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797926741988Schedule_of_CBT-II_CEN-04-2026_JE_21.12.2026.pdf/examsDocuments) |
-| 2026-12-23 | RSSB Rajasthan | other | 16-12-2026 - Basic and Senior Computer Instructor 2026 : Last chance of Document Verificat | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797422080.pdf) |
-| 2026-12-23 | RSSB Rajasthan | notification | 16-12-2026 - Common Eligibility Test(Graduation Level) 2026 : Advertisement regarding Exam | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797489616.pdf) |
-| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-16(4)/2016 के अंतर्गत अनुदेशक मशीनिष्ट के पद हेतु साक्षात्कार पत... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?MDU0wk1bqaoX7q9X1ptAlugR++SBudayAMDf5Wu66NY=) |
-| 2026-12-23 | RRC Western Railway | admit_card | to view /download Notice containing linkk to download the Call letter for Document Verific | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/1a389cd2-1025-41f9-a114-44db756aa106.pdf) |
+| 2026-12-23 | MPPSC | other | सहायक प्राध्‍यापक (अर्थशास्‍त्र) परीक्षा - 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने सं | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Economics_Exam_2025_Dated_23_12_2026.pdf) |
+| 2026-12-23 | UP Police | notification | LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf) |
+| 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
+| 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
 | 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261216145401_Edit_Window_Miscellaneous.pdf&param2=advertisement) |
 | 2026-12-23 | CISF | notification | 23 Dec Recruitment for the posts of Constable (Driver & DCPO) in CISF - 2024 : Revision of | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=_QlnFCIoYHBLEgHWem7Tc5PewBMA-Sj-47mNc3f7DRaK9lvb8Pc3ZPbxQf1Rig_OMbYopL8uJWe76njVOItKdiLlm5dYRljji9G4IPmdAks) |
 | 2026-12-23 | RSSB Rajasthan | result | 21-12-2026 - Driver 2024 : Office Order Regarding the Schedule for Document Verification o | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797837669.pdf) |
