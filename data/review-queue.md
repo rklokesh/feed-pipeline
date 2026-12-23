@@ -1,23 +1,18 @@
-# Review queue — 75 pending
+# Review queue — 70 pending
 
-_Updated 2026-12-23T12:25:48+00:00_
+_Updated 2026-12-23T12:56:04+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | RRB | info | RRB CEN 03/2026: FAQs RDSO ENG NOTICE CEN 03 2026 SC | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798028404378FAQs_RDSO_ENG_NOTICE__CEN_03_2026_SC.pdf/examsDocuments) |
-| 2026-12-23 | DSSSB | result | Notice for release of marks and calling of e-dossiers for the post of Programmer under Pos | 2025-09-06 | 2 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf) |
-| 2026-12-23 | RRB | notification | RRB CEN 03/2026: ENG NOTICE 03 2026 23.12.2026 | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798028176971ENG_NOTICE_03_2026_23.12.2026.pdf/examsDocuments) |
+| 2026-12-23 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261223167081369.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?GBP0QZUxTbYpgzPjh6AKj/VfmGuC7M1GKF/jVX6DGhc=) |
+| 2026-12-23 | RPSC | result | 23/12/2026 Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) fo | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/C19AD7FB7D4948DC831142A3FC3D531A.pdf) |
+| 2026-12-23 | RPSC | result | 23/12/2026 Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) fo | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A139B87B6B664B0DB6BC23677D2E4B93.pdf) |
+| 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Vice Principal / Superintenden | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/EFE544CF90E443DDAE361C42CA955B05.pdf) |
-| 2026-12-23 | ESIC | result | 8 ESIC Medical College & Hospital, Faridabad RESULT FOR RECRUITMENT OF FACULTY SUPER SPECI | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_FOR_RECRUITMENT_OF_FACULTY_SUPER_SPECIALTY_ON_CONTRACTUAL_BASIS_FOR_ESIC_MEDICAL_COLLEGE_HOSPITAL_NH_3_NIT_FARIDABAD_1797833756.pdf) |
-| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-02-परीक्षा/2025, लेखपाल मुख्य परीक्षा (प्रा०अ०प०-2025)/01 का अंत... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?VhtpomIDgByWC47UUrRc+1WdaXeFT0UZngdaHVxaiW8=) |
-| 2026-12-23 | ESIC | notification | 6 ESIC Medical College & Hospital, Ludhiana List of Eligible/Non-eligible Candidates for I | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/List_of_Eligible_Non_eligible_Candidates_for_Interviews_for_recruitment_of_Teaching_Faculty_Tutors_and_Senior_Residents_on_a_contractual_basis_1797851024.pdf) |
-| 2026-12-23 | Supreme Court of India | admit_card | Link to download Admit Card for the post of Junior Court Attendant Examination Accessible  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf) |
-| 2026-12-23 | DSSSB | result | NOTICE No. 1680 :- Release of One Tier (General) Exam marks and shortlisting of candidates | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0001_3.pdf) |
-| 2026-12-23 | Supreme Court of India | notification | Link to view Score Card of Written Test for the post of Assistant Librarian held on 28.10. | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122166.pdf) |
 | 2026-12-23 | ESIC | result | 10 ESIC Medical College & Hospital Bibvewadi Pune Walk-in Interview Results held from 14-1 | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_Results_held_from_14_12_2026_to_16_12_2026_1797828040.pdf) |
 | 2026-12-23 | MHA | other | Appointment to the Post of Member (Planning & Development) of the Land Ports Authority of  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Appointment-to-the-Post.pdf) |
 | 2026-12-23 | HPSC | result | Result-V dated 18.12.2026 (In continuation of result dated 20.12.2024, 28.10.2024, 11.03.2 | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_V_PGT_Pol_Sci_18_12_2026.pdf) |
