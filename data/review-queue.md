@@ -1,23 +1,16 @@
-# Review queue — 70 pending
+# Review queue — 63 pending
 
-_Updated 2026-12-23T12:56:04+00:00_
+_Updated 2026-12-23T13:20:11+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261223167081369.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?GBP0QZUxTbYpgzPjh6AKj/VfmGuC7M1GKF/jVX6DGhc=) |
-| 2026-12-23 | RPSC | result | 23/12/2026 Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) fo | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/C19AD7FB7D4948DC831142A3FC3D531A.pdf) |
-| 2026-12-23 | RPSC | result | 23/12/2026 Result Preamble and Cutoff Marks (Provisional List for Eligibility Checking) fo | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A139B87B6B664B0DB6BC23677D2E4B93.pdf) |
+| 2026-12-23 | KVS | notification | वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थिय | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf) |
+| 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf) |
+| 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | ESIC | result | 10 ESIC Medical College & Hospital Bibvewadi Pune Walk-in Interview Results held from 14-1 | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_Results_held_from_14_12_2026_to_16_12_2026_1797828040.pdf) |
-| 2026-12-23 | MHA | other | Appointment to the Post of Member (Planning & Development) of the Land Ports Authority of  | — | — | — | — | [open](https://www.mha.gov.in/files/vacancies_documents/Appointment-to-the-Post.pdf) |
-| 2026-12-23 | HPSC | result | Result-V dated 18.12.2026 (In continuation of result dated 20.12.2024, 28.10.2024, 11.03.2 | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_V_PGT_Pol_Sci_18_12_2026.pdf) |
-| 2026-12-23 | KVS | other | दिनांक 18.12.2026 को परिसंचरण द्वारा (By Circulation) सम्पन्न केन्द्रीय विद्यालय संगठन के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf) |
-| 2026-12-23 | ESIC | notification | 5 Regional Office, Telangana Engagement of Retired Engineers on Contractual basis for the  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Engagement_of_Retired_Engineers_on_Contractual_basis_for_the_post_of_Assistant_Engineer_Electrical_Junior_Engineer_Electrical_amp_Junior_Engineer_Civil_in_Telangana_Region_1797913382.pdf) |
 | 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | 2025-09-21 | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261222214813_schedule_PT_WBJSE23.pdf&param2=advertisement) |
 | 2026-12-23 | RSSB Rajasthan | other | 16-12-2026 - Lab Attendant 2025 : District List for Exam | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797443394.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=) |

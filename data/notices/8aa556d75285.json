@@ -1,0 +1,47 @@
+{
+  "board_url": "https://www.ibps.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "CRP CSA - XVI",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CRP CSA - XVI"
+    },
+    "apply_or_official_url": {
+      "evidence": "ww.ibps.in In case of queries / complaints please log in to https://cgrs.ibps.in CORRIGENDUM Important Notice Detailed Notification dated 01.08.2026 with indica",
+      "source": "rule",
+      "value": "https://cgrs.ibps.in"
+    },
+    "apply_url": {
+      "evidence": "Official Website: www.ibps.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.ibps.in"
+    },
+    "post_names": {
+      "evidence": "RECRUITMENT OF CUSTOMER SERVICE ASSOCIATES (CSA)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Customer Service Associate (CSA)"
+      ]
+    }
+  },
+  "first_seen": "2026-12-23T13:20:11+00:00",
+  "id": "8aa556d75285",
+  "kind": "notification",
+  "org": "IBPS",
+  "pdf": {
+    "bytes": 234832,
+    "pages": 1,
+    "sha256": "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d",
+    "text_kind": "text"
+  },
+  "source_id": "ibps-home",
+  "status": "pending_review",
+  "title": "CRP-CSA-XVI Posted on 23 Dec, 2026",
+  "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+}
