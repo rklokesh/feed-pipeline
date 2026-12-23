@@ -1,10 +1,9 @@
-# Review queue — 63 pending
+# Review queue — 61 pending
 
-_Updated 2026-12-23T15:54:06+00:00_
+_Updated 2026-12-23T17:52:08+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | MPPSC | result | Selection List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 per -  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_Branch_Officer_Estate_Manager_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Branch Officer/Estate Manager Examination 2021 Provisi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Branch_Officer_Estate_Manager_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANrQY4YdCS9+D6y9T6X3jtJrNwtdOWaFQM=) |
@@ -21,7 +20,6 @@ _Updated 2026-12-23T15:54:06+00:00_
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
-| 2026-12-23 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261223167081369.pdf) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
