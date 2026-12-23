@@ -1,23 +1,14 @@
-# Review queue — 91 pending
+# Review queue — 82 pending
 
-_Updated 2026-12-23T11:25:50+00:00_
+_Updated 2026-12-23T11:55:44+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | MPPSC | other | सहायक प्राध्‍यापक (अर्थशास्‍त्र) परीक्षा - 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने सं | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Economics_Exam_2025_Dated_23_12_2026.pdf) |
 | 2026-12-23 | UP Police | notification | LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं  | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | MPESB | other | Website Data Retention Policy | — | — | — | — | [open](https://esb.mp.gov.in/Website_Data_Removing_Order_20032025.pdf) |
-| 2026-12-23 | MPPSC | other | ग्रंथपाल परीक्षा - 2024 के पद हेतु उम्‍मीदवारी निरस्‍त किए आवेदकों से प्राप्‍त आपत्ति अभ्‍ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Librarian_Exam_2024_Dated_16_12_2026.pdf) |
-| 2026-12-23 | ESIC | result | 3 ESIC Hospital Tirunelveli Result of Interview for the post of Full time / Part Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Interview_for_the_post_of_Full_time_Part_Time_Specialist_Senior_Resident_Resident_at_ESIC_Hospital_Tirunelveli_1797935355.pdf) |
-| 2026-12-23 | RPSC | answer_key | 21/12/2026 Model Answer Key for LECTURER - SPECIAL EDUCATION Comp. Exam - 2026 (Sec. Edu.  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/80378719-9758-4342-A087-30F8E409D1DD.pdf) |
-| 2026-12-23 | RPSC | answer_key | 21/12/2026 Press Note regarding Online Objection on Model Answer Key for LECTURER - SPECIA | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/DEC5261C-40DD-47B5-A3B3-03317967802F.pdf) |
-| 2026-12-23 | RPSC | update | 18/12/2026 Corrigendum No. 19/2026-27 for Raj. State And Sub. Services Comb. Comp Exam - 2 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/RecruitmentAdvertisements/59D54B80D19B449EAD18C33CB0C74A29.pdf) |
-| 2026-12-23 | RPSC | answer_key | 21/12/2026 Model Answer Key for LECTURER - SPECIAL EDUCATION Comp. Exam - 2026 (Sec. Edu.  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/3C856C9B-3C2A-47CE-853D-D42CAF796688.pdf) |
-| 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261216114455_IMP_ANNOUNCEMENT-ENGLISH_STENO.pdf&param2=advertisement) |
-| 2026-12-23 | RRB | result | RRB CEN 03/2026: Cut-off CBT CEN 03-2026 (2) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797589750866Cut-off_CBT_CEN_03-2026_(2).pdf/examsDocuments) |
 | 2026-12-23 | UKSSSC | other | Accessible Version : View (3 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf) |
 | 2026-12-23 | RPSC | result | 17/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/FCAFBE277BC142FCB41E71D5D184AAFE.pdf) |
 | 2026-12-23 | RPSC | result | 21/12/2026 List of Disqualified Candidates for Raj. State And Sub. Services Comb. Comp Exa | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A9E524514DE74491876675207E7EB902.pdf) |
