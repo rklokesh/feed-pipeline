@@ -1,19 +1,9 @@
-# Review queue — 126 pending
+# Review queue — 116 pending
 
-_Updated 2026-12-23T09:25:36+00:00_
+_Updated 2026-12-23T09:55:37+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | RRB | notification | RRB CEN 09/2026: RRB Guwahati CEN 09-2026 CBT Notice English | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797578741293RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments) |
-| 2026-12-23 | ESIC | other | 1 Regional Office Mumbai UDC Appointment Order O.O. 360 A of 2026- PDF size:(260.98 KB) .  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Lapse_of_offer_of_appointment_to_the_post_of_Upper_Division_Clerk_UDC_in_Maharashtra_Region_of_Employees_rsquo_State_Insurance_Corporation_1798007736.pdf) |
-| 2026-12-23 | HPSC | result | Roll wise marks of selected candidates for the posts of Veterinary Surgeon (Advt. No. 7(IV | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Marks_Sel_Veter_Sur_Advt_7_IV_1995_18_12_2026.pdf) |
-| 2026-12-23 | HPSC | notification | Announcement dated 21.12.2026 regarding Combined Subject Knowledge Test for the posts of C | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Sch_Comb_SKT_Cur_NO_AD_21_12_2026.pdf) |
-| 2026-12-23 | Supreme Court of India | notification | Link to view Score Card for the posts of Junior Court Assistant-cum-Junior Programmer and  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739-1.pdf) |
-| 2026-12-23 | ESIC | other | 1 Regional Office Mumbai UDC Appointment Order O.O. 360 A of 2026- PDF size:(260.98 KB) .  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Lapse_of_offer_of_appointment_to_the_post_of_Stenographer_in_Maharashtra_Region_of_Employees_rsquo_State_Insurance_Corporation_1798007736.pdf) |
-| 2026-12-23 | HPSC | notification | Announcement dated 17.12.2026 regarding Final Rejection for the Posts of Senior Scientific | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_final_Rej_SSO_Toxi_17_12_2026.pdf) |
-| 2026-12-23 | CISF | notification | 23 Dec Recruitment of Constable/Tradesman in CISF - 2024 : Revision of vacancies - Reg NEW | — | 1972 | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=D5XK7vn2UWsBiKvQOXe1KwrR3eRLw2DYhTGwkiJlevTJlYW46RkV1cOPCFVDSm33EV4IVtZyS9v-zK52qlvGdwmLsPFt8sOSeUBQFdjL-LI) |
-| 2026-12-23 | Supreme Court of India | admit_card | Link to download Admit Card for the post of Court Assistant (Technical Assistant-cum-Progr | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf) |
-| 2026-12-23 | MPPSC | other | सहायक प्राध्‍यापक (हिन्‍दी) परीक्षा - 2025 के पद हेतु साक्षात्‍कार आयोजन संबंधी सूचना, दिन | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Hindi_Exam_2025_Dated_16_12_2026.pdf) |
 | 2026-12-23 | HPSC | notification | Announcement dated 16.12.2026 regarding Final Rejection for the Posts of Assistant Distric | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_final_Rej_ADA_16_12_2026.pdf) |
 | 2026-12-23 | RPSC | result | 18/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B92F15D3C79542E898BF562B9C32DCC8.pdf) |
 | 2026-12-23 | RPSC | result | 18/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/41B4464CBD0A405DBABADED80B0AAC0F.pdf) |
