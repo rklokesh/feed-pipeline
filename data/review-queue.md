@@ -1,9 +1,11 @@
-# Review queue — 55 pending
+# Review queue — 57 pending
 
-_Updated 2026-12-23T13:38:15+00:00_
+_Updated 2026-12-23T13:48:24+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | RRC Western Railway | notification | to view / download Notification (English) - Uploaded on 23/12/2026 | 2027-01-23 | 1 | 15–24 (AI) | 100 | [open](https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf) |
+| 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
 | 2026-12-23 | UPPSC | update | 08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. J | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R) |
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |

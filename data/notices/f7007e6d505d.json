@@ -1,0 +1,82 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "RRC/WR/02/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "RRC/WR/02/2026"
+    },
+    "age_limit": {
+      "evidence": "अभ्यर्थी की आयु 23/01/2027 को न्यूनतम 15 वर्ष तथा अधिकतम 24 वर्ष से कम होनी चाहिए।",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-23",
+        "max": 24,
+        "min": 15
+      }
+    },
+    "apply_last": {
+      "evidence": "ऑनलाइन आवेदन समाप्त होने की तिथि एवं समय 23/01/2027 @ 17.00 hrs.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-23"
+    },
+    "apply_or_official_url": {
+      "evidence": "PREMJI ROAD, GRANT ROAD (EAST), MUMBAI – 400 007. Website : https://www.rrc-wr.com (cid:292)(cid:871)श(cid:162)ुओं क(cid:551) (cid:467)नयुि(cid:200)त अ(cid:876)धस",
+      "source": "rule",
+      "value": "https://www.rrc-wr.com"
+    },
+    "apply_start": {
+      "evidence": "ऑनलाइन आवेदन प्रारंभ होने की तिथि एवं समय 24/12/2026 @ 11.00 hrs.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-24"
+    },
+    "apply_url": {
+      "evidence": "https://www.rrc-wr.com",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.rrc-wr.com"
+    },
+    "post_names": {
+      "evidence": "अधिसूचना संख्या : RRC/WR/02/2026 Apprentice",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Apprentice",
+        "Act Apprentice"
+      ]
+    },
+    "qualification": {
+      "evidence": "मैट्रिक्लेशन (10वीं कक्षा) न्यूनतम 50% समेकित अंकों के साथ उत्तीर्ण होना चाहिए। आवेदकस के पास संबंधित ट्रेड में NCVT/SCVT से संबंध आईटीआई (ITI) प्रमाण पत्र होना चाहिए",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "मैट्रिक्लेशन (10वीं कक्षा) न्यूनतम 50% समेकित अंकों के साथ तथा संबंधित ट्रेड में NCVT/SCVT से संबंधित आईटीआई (ITI) प्रमाण पत्र"
+    },
+    "total_vacancies": {
+      "evidence": "6,473 रिक्तियों",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 6473
+    }
+  },
+  "first_seen": "2026-12-23T13:48:24+00:00",
+  "id": "f7007e6d505d",
+  "kind": "notification",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 1457196,
+    "pages": 15,
+    "sha256": "ee38246014414f391fe4c9da5833f1ecf18cb20a2946a44f55230fe78a63bdf0",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "to view / download Notification (Hindi) - Uploaded on 23/12/2026",
+  "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
+}

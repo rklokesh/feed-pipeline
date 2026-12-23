@@ -1,0 +1,122 @@
+{
+  "board_url": "https://www.rrc-wr.com/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "Website : https://www.rrc-wr.com ENGAGEMENT OF APPRENTICES Notification No.RRC/WR/02/2026 Apprentice Dated 23/12/2026 Opening Date and Time 24/12/2026 @ 11.00 hrs. Closing Date and Time 23/01/2027",
+      "source": "rule",
+      "value": "RRC/WR/02/2026 Apprentice Dated 23/12/202"
+    },
+    "age_limit": {
+      "evidence": "Applicants must have completed 15 years of age and must not have attained 24 years of age as on 23/01/2027.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-23",
+        "max": 24,
+        "min": 15
+      }
+    },
+    "apply_last": {
+      "evidence": "ed 23/12/2026 Opening Date and Time 24/12/2026 @ 11.00 hrs. Closing Date and Time 23/01/2027 @ 17.00 hrs.  IMPORTANT:-  Please read all the instructions in this notification carefully and ensure that you meet th",
+      "source": "rule",
+      "value": "2027-01-23"
+    },
+    "apply_or_official_url": {
+      "evidence": "PREMJI ROAD, GRANT ROAD (EAST), MUMBAI – 400 007. Website : https://www.rrc-wr.com ENGAGEMENT OF APPRENTICES Notification No.RRC/WR/02/2026 Apprentice Dated 23/12",
+      "source": "rule",
+      "value": "https://www.rrc-wr.com"
+    },
+    "apply_start": {
+      "evidence": "Opening Date and Time 24/12/2026 @ 11.00 hrs.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-24"
+    },
+    "apply_url": {
+      "evidence": "Website : https://www.rrc-wr.com",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.rrc-wr.com"
+    },
+    "fee": {
+      "evidence": "The application fee (non-refundable) is ₹100/-.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 100,
+        "obc": 100,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "fee_amounts": {
+      "evidence": "idature will be treated as General (UR) only. 3. PAYMENT OF FEES:- 3.1 The application fee (non-refundable) is ₹100/-. 3.2 No fee is required to be paid by SC/ST/PwBD/Women applicants. 3.3 The payment of the application fee must be made online only, through the payment gateway integrated with the online application process, as detailed be",
+      "source": "rule",
+      "value": [
+        100
+      ]
+    },
+    "fee_last": {
+      "evidence": "Closing Date and Time 23/01/2027 @ 17.00 hrs.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-23"
+    },
+    "post_names": {
+      "evidence": "Western Railway invites ONLINE applications from interested candidates for engagement as Act Apprentices against 6,473 slots",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Act Apprentice",
+        "Fitter",
+        "Welder",
+        "Turner",
+        "Machinist",
+        "Carpenter",
+        "Painter (General)",
+        "Diesel Mechanic",
+        "Mechanic (Motor Vehicle)",
+        "Programming and Systems Administration Assistant",
+        "Mechanic Auto Electrical and Electronics",
+        "Electronics Mechanic",
+        "Wireman",
+        "Mechanic Refrigeration & AC",
+        "Pipe Fitter",
+        "Plumber",
+        "Draftsman (Civil)",
+        "Stenography (English)",
+        "Forger and Heat Treater",
+        "Machinist (Grinder)"
+      ]
+    },
+    "qualification": {
+      "evidence": "Applicants must have passed Matriculation (10th class) under the 10+2 examination system with a minimum of 50% aggregate marks from a recognized Board. Applicants must possess an ITI certificate in the relevant trade",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Applicants must have passed Matriculation (10th class) under the 10+2 examination system with a minimum of 50% aggregate marks from a recognized Board and possess an ITI certificate in the relevant trade, affiliated to NCVT/SCVT."
+    },
+    "total_vacancies": {
+      "evidence": "he case of direct recruitment from the open market to Level-1 posts (Pay Scale: ₹18,000 – ₹56,900), candidates who have completed apprenticeship tr",
+      "source": "rule",
+      "value": 1
+    }
+  },
+  "first_seen": "2026-12-23T13:48:24+00:00",
+  "id": "e70a3db9b418",
+  "kind": "notification",
+  "org": "RRC Western Railway",
+  "pdf": {
+    "bytes": 4819551,
+    "pages": 27,
+    "sha256": "acb0bd39e3deb0c033e5712fa45c3bdda23e746763dccd2e8fb125e9371464c7",
+    "text_kind": "text"
+  },
+  "source_id": "rrc-wr",
+  "status": "pending_review",
+  "title": "to view / download Notification (English) - Uploaded on 23/12/2026",
+  "url": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf"
+}
