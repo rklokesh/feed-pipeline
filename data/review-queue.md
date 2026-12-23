@@ -1,12 +1,12 @@
-# Review queue — 63 pending
+# Review queue — 61 pending
 
-_Updated 2026-12-23T18:21:56+00:00_
+_Updated 2026-12-23T20:38:36+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | NTA | other | Subject-wise attendance in UGC-NET December 2026 Examination-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Branch Officer/Estate Manager Examination 2021 Provisi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Branch_Officer_Estate_Manager_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-18-परीक्षा/2026, वेटनरी फार्मासिस्ट मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANrQY4YdCS9+D6y9T6X3jtJrNwtdOWaFQM=) |
 | 2026-12-23 | MPPSC | other | सहायक प्राध्यापक (अर्थशास्त्र) परीक्षा 2025 के पद हेतु साक्षात्कार आयोजन संबंधी सूचना, दिन | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Economics_Exam_2025_Dated_23_12_20261.pdf) |
@@ -25,10 +25,8 @@ _Updated 2026-12-23T18:21:56+00:00_
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | MPPSC | other | सहायक प्राध्‍यापक (अर्थशास्‍त्र) परीक्षा - 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने सं | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Economics_Exam_2025_Dated_23_12_2026.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | MPPSC | result | Written Exam Result - State Forest Service Main Exam 2026, Dated 21/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_State_Forest_Service_Main_Exam_2026_Dated_21_12_2026.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
 | 2026-12-23 | RRC Western Railway | result | to view/downlaod Corrigendum to the cut-off marks published on 16.12.2026 | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf) |
 | 2026-12-23 | CISF | notification | 22 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of Mock Test for Computer | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=-kXqYj9kuOvO-ObovMCXL-YqY6RropZW3wt3SabI_uAbK9U0Qvn_Ga60RkFeNPDXGossvSyERR1fz8TUKOyCW_T9EfUKJu211TzZ40YHgjs) |
