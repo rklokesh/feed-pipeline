@@ -1,11 +1,34 @@
 {
+  "auto_published": true,
   "board_url": "https://rssb.rajasthan.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-04",
+    "last_date": null,
+    "list": true,
+    "posts": "Driver",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Rajasthan State Motor Garage Department has released the document verification schedule for provisionally selected candidates of the Driver Recruitment 2024.",
+    "summary_hi": "राजस्थान स्टेट मोटर गैराज विभाग ने ड्राइवर भर्ती 2024 के अनंतिम रूप से चयनित अभ्यर्थियों के लिए दस्तावेज सत्यापन का कार्यक्रम जारी कर दिया है।",
+    "title_en": "RSSB Driver Exam 2024 Document Verification Schedule",
+    "title_hi": "आरएसएसबी ड्राइवर परीक्षा 2024 दस्तावेज सत्यापन अनुसूची",
+    "type": "Update",
+    "vacancies": 4508
+  },
+  "exam": {
+    "key": "rssb-driver-2024",
+    "name_en": "RSSB Driver 2024",
+    "name_hi": "आरएसएसबी ड्राइवर 2024"
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "340cfdcddcdd",
+  "issue": 3022,
+  "issue_tidy": true,
   "kind": "result",
   "org": "RSSB Rajasthan",
   "pdf": {
@@ -14,8 +37,12 @@
     "sha256": "ac6b1cfb3b4d73aa6b64150712f85cec5190aee7b3949f6b56ed4de74702ef5e",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T10:29:24Z",
+  "qual": [
+    "10th"
+  ],
   "source_id": "rssb-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "21-12-2026 - Driver 2024 : Office Order Regarding the Schedule for Document Verification of Provisionally Selected Candidates (Important Instructions, Checklist & Formats)",
   "url": "https://rssb.rajasthan.gov.in/storage/news_item/1797837669.pdf"
 }
