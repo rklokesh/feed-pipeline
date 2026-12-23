@@ -1,20 +1,6 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": {
-    "confidence": "high",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": null,
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "Internal message from commissioner on foundation day, not a recruitment or exam notice",
-    "summary_en": "Commissioner's message on the occasion of KVS Foundation Day.",
-    "summary_hi": "स्थापना दिवस के अवसर पर आयुक्त का संदेश।",
-    "title_en": "KVS Foundation Day Message",
-    "title_hi": "केन्द्रीय विद्यालय संगठन स्थापना दिवस संदेश",
-    "type": "Update",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 1891951,
     "pages": 1,
     "sha256": "3eb9543994eecd2ce3ecf405481cb134626eb70463b64158ac34d845a0130122",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf"
 }
