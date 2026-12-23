@@ -27,14 +27,16 @@
   "issue": 2958,
   "issue_tidy": true,
   "kind": "notification",
-  "notice_date": "2026-12-15",
+  "notice_date": "2026-12-14",
   "org": "KVS",
   "page": {
     "after_en": [
-      "Selected candidates will be called for document verification and formal appointment by KVS."
+      "Provisional selection is subject to document verification and final outcome of pending court cases.",
+      "Selected candidates should follow instructions sent via email or published on official websites."
     ],
     "after_hi": [
-      "चयनित उम्मीदवारों को केन्द्रीय विद्यालय संगठन द्वारा दस्तावेज़ सत्यापन और औपचारिक नियुक्ति के लिए बुलाया जाएगा।"
+      "अनंतिम चयन दस्तावेज़ सत्यापन और लंबित अदालती मामलों के अंतिम परिणाम के अधीन है।",
+      "चयनित उम्मीदवारों को ईमेल के माध्यम से भेजे गए या आधिकारिक वेबसाइटों पर प्रकाशित निर्देशों का पालन करना चाहिए।"
     ],
     "age": [],
     "apply_start": null,
@@ -42,44 +44,68 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the official selection panel PDF"
+      "Verify your roll number and name in the notice PDF",
+      "Check registered email regularly",
+      "Visit official KVS, NVS, and CBSE websites for updates"
     ],
     "checklist_hi": [
-      "आधिकारिक चयन पैनल पीडीएफ में अपना रोल नंबर जांचें"
+      "सूचना पीडीएफ में अपना रोल नंबर और नाम सत्यापित करें",
+      "नियमित रूप से पंजीकृत ईमेल की जाँच करें",
+      "अपडेट के लिए आधिकारिक केवीएस, एनवीएस और सीबीएसई वेबसाइटों पर जाएं"
     ],
     "conducted_by_en": "Kendriya Vidyalaya Sangathan (KVS)",
-    "conducted_by_hi": "केन्द्रीय विद्यालय संगठन (KVS)",
-    "dates": [],
+    "conducted_by_hi": "केन्द्रीय विद्यालय संगठन (केवीएस)",
+    "dates": [
+      {
+        "label_en": "Notice Date",
+        "label_hi": "सूचना तिथि",
+        "value_en": "14 Dec 2026",
+        "value_hi": "14 दिसं 2026"
+      }
+    ],
     "documents_en": [
-      "Selection panel PDF copy"
+      "Check email and official websites for document verification instructions."
     ],
     "documents_hi": [
-      "चयन पैनल पीडीएफ प्रति"
+      "दस्तावेज़ सत्यापन के निर्देशों के लिए ईमेल और आधिकारिक वेबसाइटों की जांच करें।"
     ],
     "eligibility": [],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the official list of selected candidates for the Post Graduate Teacher (PGT) in Mathematics under KVS direct recruitment advertisement 01/2025.",
-        "a_hi": "यह केन्द्रीय विद्यालय संगठन सीधी भर्ती विज्ञापन 01/2025 के तहत गणित में स्नातकोत्तर शिक्षक (PGT) के लिए चयनित उम्मीदवारों की आधिकारिक सूची है।",
+        "a_en": "It is the list of provisionally selected candidates for the post of Post Graduate Teacher in Mathematics under Kendriya Vidyalaya Sangathan based on direct recruitment notification 01/2025.",
+        "a_hi": "यह सीधी भर्ती अधिसूचना 01/2025 के आधार पर केन्द्रीय विद्यालय संगठन के अंतर्गत गणित में स्नातकोत्तर शिक्षक के पद के लिए अनंतिम रूप से चयनित उम्मीदवारों की सूची है।",
         "q_en": "What is the KVS PGT Mathematics Selection Panel?",
-        "q_hi": "केन्द्रीय विद्यालय संगठन स्नातकोत्तर शिक्षक गणित चयन पैनल क्या है?"
+        "q_hi": "केवीएस स्नातकोत्तर शिक्षक गणित चयन पैनल क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "File Number",
+        "label_hi": "फ़ाइल संख्या",
+        "value_en": "11053/16/2026/KVS(HQ)/RPS",
+        "value_hi": "11053/16/2026/केवीएस(मुख्यालय)/आरपीएस"
+      }
+    ],
     "faq": [
       {
-        "a_en": "Kendriya Vidyalaya Sangathan (KVS) has released the selection panel.",
-        "a_hi": "केन्द्रीय विद्यालय संगठन (KVS) ने चयन पैनल जारी किया है।",
-        "q_en": "Who has released the PGT Mathematics selection panel?",
-        "q_hi": "स्नातकोत्तर शिक्षक गणित चयन पैनल किसने जारी किया है?"
+        "a_en": "The selection panel was released on 14 December 2026.",
+        "a_hi": "चयन पैनल 14 दिसंबर 2026 को जारी किया गया था।",
+        "q_en": "When was the KVS PGT Mathematics selection panel released?",
+        "q_hi": "केवीएस स्नातकोत्तर शिक्षक गणित चयन पैनल कब जारी किया गया था?"
       },
       {
-        "a_en": "This is for direct recruitment advertisement number 01/2025.",
-        "a_hi": "यह सीधी भर्ती विज्ञापन संख्या 01/2025 के लिए है।",
-        "q_en": "Which advertisement number is this selection panel for?",
-        "q_hi": "यह चयन पैनल किस विज्ञापन संख्या के लिए है?"
+        "a_en": "This selection panel belongs to Direct Recruitment Notification No. 01/2025.",
+        "a_hi": "यह चयन पैनल सीधी भर्ती अधिसूचना संख्या 01/2025 से संबंधित है।",
+        "q_en": "Which notification does this selection panel belong to?",
+        "q_hi": "यह चयन पैनल किस अधिसूचना से संबंधित है?"
+      },
+      {
+        "a_en": "No, the selection is provisional and subject to the final outcome of any pending court cases.",
+        "a_hi": "नहीं, चयन अनंतिम है और किसी भी लंबित अदालत के मामले के अंतिम परिणाम के अधीन है।",
+        "q_en": "Is the selection final?",
+        "q_hi": "क्या चयन अंतिम है?"
       }
     ],
     "fees": [],
@@ -87,23 +113,21 @@
     "h1_hi": "केन्द्रीय विद्यालय संगठन स्नातकोत्तर शिक्षक गणित चयन पैनल 2025 – रिज़ल्ट जारी",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official KVS website at kvs.gov.in.",
-      "Click on the announcement or notice section regarding the PGT Mathematics selection panel.",
-      "Download and check the PDF file for your name and roll number."
+      "Check the official notification PDF for your roll number and name.",
+      "Check your registered email and the KVS, NVS, and CBSE websites for further instructions."
     ],
     "how_hi": [
-      "केन्द्रीय विद्यालय संगठन की आधिकारिक वेबसाइट kvs.gov.in पर जाएं।",
-      "स्नातकोत्तर शिक्षक गणित चयन पैनल से संबंधित घोषणा या नोटिस अनुभाग पर क्लिक करें।",
-      "अपना नाम और रोल नंबर देखने के लिए पीडीएफ फाइल डाउनलोड करें।"
+      "अपना रोल नंबर और नाम देखने के लिए आधिकारिक अधिसूचना पीडीएफ देखें।",
+      "अगले निर्देशों के लिए अपने पंजीकृत ईमेल और केवीएस, एनवीएस तथा सीबीएसई की वेबसाइटों की जांच करें।"
     ],
-    "intro_en": "Kendriya Vidyalaya Sangathan (KVS) has published the selection panel for the Post Graduate Teacher (PGT) Mathematics post under direct recruitment advertisement 01/2025. Candidates interested in the final selection status can view the issued panel. This notice lists the selected candidates for the PGT Mathematics position.",
-    "intro_hi": "केन्द्रीय विद्यालय संगठन (KVS) ने सीधी भर्ती विज्ञापन 01/2025 के तहत स्नातकोत्तर शिक्षक (PGT) गणित पद के लिए चयन पैनल जारी कर दिया है। अंतिम चयन स्थिति में रुचि रखने वाले उम्मीदवार जारी पैनल देख सकते हैं। यह नोटिस स्नातकोत्तर शिक्षक गणित पद के लिए चयनित उम्मीदवारों की सूची प्रदान करता है।",
+    "intro_en": "Kendriya Vidyalaya Sangathan (KVS) has published the select panel for the post of Post Graduate Teacher (Maths) through Direct Recruitment against Recruitment Notification No. 01/2025. The selection is provisional and subject to the outcome of pending court cases. Candidates whose roll numbers and names appear in the list should regularly check their email and the KVS, NVS, and CBSE websites for further updates.",
+    "intro_hi": "केन्द्रीय विद्यालय संगठन (केवीएस) ने भर्ती अधिसूचना संख्या 01/2025 के विरुद्ध सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (गणित) के पद के लिए चयन पैनल प्रकाशित कर दिया है। यह चयन अनारक्षित है और किसी भी न्यायालय में लंबित अदालत के मामलों के अंतिम परिणाम के अधीन है। जिन उम्मीदवारों के रोल नंबर और नाम सूची में हैं, उन्हें आगे के अपडेट के लिए अपने ईमेल और केवीएस, एनवीएस और सीबीएसई की वेबसाइटों की नियमित जांच करनी चाहिए।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
     "not_en": [],
     "not_hi": [],
-    "notice_date": null,
+    "notice_date": "2026-12-14",
     "official_site": "https://kvs.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
@@ -111,7 +135,7 @@
       {
         "label_en": "Post Name",
         "label_hi": "पद का नाम",
-        "value_en": "PGT Mathematics",
+        "value_en": "Post Graduate Teacher (Mathematics)",
         "value_hi": "स्नातकोत्तर शिक्षक (गणित)"
       },
       {
@@ -121,24 +145,24 @@
         "value_hi": "01/2025"
       },
       {
-        "label_en": "Notice Type",
-        "label_hi": "नोटिस का प्रकार",
-        "value_en": "Selection Panel / Result",
-        "value_hi": "चयन पैनल / रिज़ल्ट"
+        "label_en": "Notice Date",
+        "label_hi": "सूचना तिथि",
+        "value_en": "14 Dec 2026",
+        "value_hi": "14 दिसं 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Direct Recruitment Selection Process",
+      "Direct Recruitment Examination (Tier-2)",
       "Selection Panel Publication"
     ],
     "selection_hi": [
-      "सीधी भर्ती चयन प्रक्रिया",
+      "सीधी भर्ती परीक्षा (टीयर-2)",
       "चयन पैनल प्रकाशन"
     ],
     "share_card": {
-      "headline_en": "Selection Panel 2025",
-      "headline_hi": "चयन पैनल 2025",
+      "headline_en": "Selection Panel Out",
+      "headline_hi": "चयन पैनल जारी",
       "kind": "result",
       "line_en": "PGT Mathematics",
       "line_hi": "स्नातकोत्तर शिक्षक गणित",
@@ -146,12 +170,12 @@
     },
     "status_en": "Selection panel declared",
     "status_hi": "चयन पैनल घोषित",
-    "summary_en": "Central Kendriya Vidyalaya Sangathan (KVS) has released the selection panel for PGT Mathematics under direct recruitment advertisement number 01/2025. Candidates who appeared for the selection process can check the official panel. Download the selection list through the provided link.",
-    "summary_hi": "केन्द्रीय विद्यालय संगठन (KVS) ने सीधी भर्ती विज्ञापन संख्या 01/2025 के अंतर्गत स्नातकोत्तर शिक्षक (गणित) के पद हेतु चयन पैनल जारी कर दिया है। चयन प्रक्रिया में शामिल होने वाले उम्मीदवार आधिकारिक पैनल देख सकते हैं। दिए गए लिंक के माध्यम से चयन सूची डाउनलोड करें।",
+    "summary_en": "Kendriya Vidyalaya Sangathan (KVS) has released the selection panel for the post of Post Graduate Teacher (Mathematics) under Direct Recruitment Notification No. 01/2025. Selected candidates should check their email and official websites for further updates.",
+    "summary_hi": "केन्द्रीय विद्यालय संगठन ने सीधी भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत स्नातकोत्तर शिक्षक (गणित) के पद हेतु चयन पैनल जारी कर दिया है। चयनित उम्मीदवारों को सलाह दी जाती है कि वे अपने ईमेल और आधिकारिक वेबसाइट की नियमित जांच करें।",
     "vacancies": [
       {
-        "detail_en": "Direct Recruitment 2025",
-        "detail_hi": "सीधी भर्ती 2025",
+        "detail_en": "Category-wise select panel published for KVS and NVS",
+        "detail_hi": "केवीएस और एनवीएस के लिए श्रेणी-वार चयन पैनल प्रकाशित किया गया",
         "post_en": "PGT Mathematics",
         "post_hi": "स्नातकोत्तर शिक्षक (गणित)",
         "total": null
@@ -159,10 +183,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who applied and appeared for KVS PGT Mathematics direct recruitment 01/2025"
+      "Candidates who appeared for the KVS PGT Mathematics direct recruitment exam under notification 01/2025."
     ],
     "who_hi": [
-      "केन्द्रीय विद्यालय संगठन स्नातकोत्तर शिक्षक गणित सीधी भर्ती 01/2025 के लिए आवेदन करने और उपस्थित होने वाले उम्मीदवार"
+      "वे उम्मीदवार जिन्होंने अधिसूचना 01/2025 के अंतर्गत केवीएस स्नातकोत्तर शिक्षक गणित सीधी भर्ती परीक्षा दी थी।"
     ]
   },
   "pdf": {
@@ -172,10 +196,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-15T07:26:46Z",
-  "qual": [
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "kvs-pgt-mathematics-selection-panel-2025-result-out",
   "source_id": "kvs-home",
   "status": "approved",
