@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://rect.crpf.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-30",
+    "list": true,
+    "posts": "Inspector, Sub-Inspector, Assistant Sub-Inspector, Head Constable, and Constable",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Central Reserve Police Force (CRPF) has announced recruitment for 502 Paramedical Staff posts. Eligible candidates can apply online from 01/01/2027 to 30/01/2027.",
+    "summary_hi": "केंद्रीय रिजर्व पुलिस बल (सीआरपीएफ) ने ५०२ पैरामेडिकल स्टाफ पदों पर भर्ती की घोषणा की है। योग्य उम्मीदवार ०१/०१/२०२७ से ३०/०१/२०२७ तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "CRPF Paramedical Staff Recruitment 2027",
+    "title_hi": "सीआरपीएफ पैरामेडिकल स्टाफ भर्ती २०२७",
+    "type": "Job",
+    "vacancies": 502
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -73,6 +90,8 @@
   },
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "96f6e4344e64",
+  "issue": 3082,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "CRPF",
   "pdf": {
@@ -81,8 +100,15 @@
     "sha256": "d62eb822fb12e8f62bcffccfc422578c00b47e0f65beb7db99546e0e9b59395f",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T13:43:21Z",
+  "qual": [
+    "10th",
+    "12th",
+    "diploma",
+    "graduate"
+  ],
   "source_id": "crpf-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "1 ADVERTISEMENT NOTICE 21-Dec-2026 (644 KB)",
   "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf"
 }

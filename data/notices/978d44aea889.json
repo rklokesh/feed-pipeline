@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Non Technical Popular Categories Graduate",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRB has released the shortlist of candidates for Document Verification and Medical Examination for CEN 06/2025 Graduate NTPC posts based on CBT-2, CBAT and CBTST performance.",
+    "summary_hi": "आरआरबी ने सीबीटी-2, सीबीएटी और सीबीटीएसटी के प्रदर्शन के आधार पर सीईएन 06/2025 स्नातक एनटीपीसी पदों के लिए दस्तावेज़ सत्यापन और चिकित्सा परीक्षा हेतु शॉर्टलिस्ट जारी कर दी है।",
+    "title_en": "RRB CEN 06/2025 Graduate NTPC DV Result",
+    "title_hi": "आरआरबी सीईएन 06/2025 स्नातक एनटीपीसी डीवी परिणाम",
+    "type": "Result",
+    "vacancies": null
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -19,6 +36,8 @@
   },
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "978d44aea889",
+  "issue": 3083,
+  "issue_tidy": true,
   "kind": "result",
   "org": "RRB",
   "pdf": {
@@ -27,8 +46,12 @@
     "sha256": "4205d2748aa08cd3bc763eca893c90ec312b5c41a88309db95197cb82ef95f45",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T13:43:53Z",
+  "qual": [
+    "graduate"
+  ],
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 06/2025: Result CEN 06-2025 for DV",
   "url": "https://rrb.indianrailways.gov.in/-/image/1797936100154Result_CEN_06-2025_for_DV.pdf/examsDocuments"
 }
