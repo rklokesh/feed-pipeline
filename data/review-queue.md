@@ -1,18 +1,9 @@
-# Review queue — 130 pending
+# Review queue — 126 pending
 
-_Updated 2026-12-23T08:59:53+00:00_
+_Updated 2026-12-23T09:25:36+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | RRB | notification | RRB CEN 08/2026: Indicative Notice Regarding Tentative Schedule of CBT for the Post of Sta | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797427557399Indicative_Notice_Regarding_Tentative_Schedule_of_CBT_for_the_Post_of_Station_Master.-1-2_organized_(1).pdf/examsDocuments) |
-| 2026-12-23 | ESIC | other | 1 Regional Office Mumbai UDC Appointment Order O.O. 360 A of 2026- PDF size:(260.98 KB) .  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Steno_Appointment_Order_O_O_No_361_A_of_2026_1798007736.pdf) |
-| 2026-12-23 | MPPSC | other | Obtained Mark List - Scientific Officer Chemistry 2023 Provisional Part 13 Per - UR Catego | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Sci_Offi_Chem_2023_Prov_Part__13_Per__UR_Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | RPSC | answer_key | 22/12/2026 Final Answer Key for Raj. State And Sub. Services Comb. Comp. (Pre) Exam - 2026 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/FEE41C1F-E870-453E-8E71-1CDC58C6DE14.pdf) |
-| 2026-12-23 | RSSB Rajasthan | result | 20-12-2026 - Lab Assistant 2026 : Document Verification Schedule for Provisionally Selecte | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797743240.pdf) |
-| 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत KVS में TGT (शारीरिक एवं स्वास्थ्य शिक्षा) तथा NV | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf) |
-| 2026-12-23 | RPSC | result | 21/12/2026 Result Preamble and Cutoff Marks (Qualified for Mains) for Raj. State And Sub.  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf) |
-| 2026-12-23 | RSSB Rajasthan | notification | 22-12-2026 - Contractual Teaching Associate (Raj-CES) 2026 : Last Chance of Editing for on | — | 3540 (AI) | — | female 300, general 300, obc 300, pwd 300, sc_st 300 (AI) | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797939237.pdf) |
-| 2026-12-23 | RRC Western Railway | notification | to view/download tentative schedule for Document Verification and Trial | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/4df15803-575d-4aa2-b3be-d7fceabadc03.pdf) |
 | 2026-12-23 | RRB | notification | RRB CEN 09/2026: RRB Guwahati CEN 09-2026 CBT Notice English | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797578741293RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments) |
 | 2026-12-23 | ESIC | other | 1 Regional Office Mumbai UDC Appointment Order O.O. 360 A of 2026- PDF size:(260.98 KB) .  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Lapse_of_offer_of_appointment_to_the_post_of_Upper_Division_Clerk_UDC_in_Maharashtra_Region_of_Employees_rsquo_State_Insurance_Corporation_1798007736.pdf) |
 | 2026-12-23 | HPSC | result | Roll wise marks of selected candidates for the posts of Veterinary Surgeon (Advt. No. 7(IV | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Marks_Sel_Veter_Sur_Advt_7_IV_1995_18_12_2026.pdf) |
@@ -134,3 +125,8 @@ _Updated 2026-12-23T08:59:53+00:00_
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D35AF7D7B9124DEF98E106274BCF38E2.pdf) |
 | 2026-12-23 | ESIC | update | 9 ESIC HOSPITAL TIRUPPUR Corrigendum to Walk-in Interview for Engagement of Full-Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Corrigendum_to_Walk_in_Interview_for_Engagement_of_Full_Time_Specialists_and_Senior_Residents_on_Contract_Basis_1797830622.pdf) |
+| 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQG+WVuZM+unMUP9hC5nzlKHhOWSYzg9cLc=) |
+| 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFFnpwoF7ROwSmQehHsbhV0A0h6vxboodY=) |
+| 2026-12-15 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFec35/EkVZFQG9p8xCZsiBgp9PE5x7vdU=) |
+| 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQGzgDv5JoMZrY3N+sw9daPL523388CI3Iw=) |
+| 2026-12-14 | KVS | other | स्थापना दिवस-2026 के अवसर पर आयुक्त, के.वि.सं. का संदेश। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121456.pdf) |
