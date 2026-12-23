@@ -1,12 +1,29 @@
 {
+  "auto_published": true,
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-03-07",
+    "last_date": null,
+    "list": true,
+    "posts": "संयुक्त अवर अधीनस्थ सेवा",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "The UPSSSC has announced the main exam date for the Combined Lower Subordinate (Intermediate Level) Examination 2026, which will be held on March 7, 2027.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने संयुक्त अवर अधीनस्थ सेवा मुख्य परीक्षा 2026 की तिथि घोषित कर दी है, जो 7 मार्च 2027 को आयोजित की जाएगी।",
+    "title_en": "UPSSSC Combined Lower Subordinate Exam 2026 Mains Date",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग संयुक्त अवर अधीनस्थ सेवा मुख्य परीक्षा तिथि",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-23T12:56:04+00:00",
   "id": "3389587a543e",
+  "issue": 3091,
+  "issue_tidy": true,
   "kind": "other",
   "org": "UPSSSC",
   "pdf": {
@@ -15,8 +32,9 @@
     "sha256": "bd01a0c3ac52fc628312ccdd38fb36e24bd2b71f9eefeedd10577ba3b538ba6f",
     "text_kind": "ocr-legacy-font"
   },
+  "published_at": "2026-12-23T14:58:45Z",
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?GBP0QZUxTbYpgzPjh6AKj/VfmGuC7M1GKF/jVX6DGhc="
 }
