@@ -1,26 +1,27 @@
 # Review queue — 57 pending
 
-_Updated 2026-12-23T13:48:24+00:00_
+_Updated 2026-12-23T14:18:07+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Chemistry) Exam 2026, Dated 2 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_Scientific_Officer_Chemistry_Exam_2026_Dated_23_12_2026.pdf) |
+| 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Biology) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_Scientific_Officer_Biology_Exam_2026_Dated_23_12_2026.pdf) |
+| 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Chemistry) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_Scientific_Officer__Chemistry_Exam_2026_Dated_23_12_2026.pdf) |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Biology) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_Scientific_Officer_Biology_Exam_2026_Dated_23_12_2026.pdf) |
+| 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (English) - Uploaded on 23/12/2026 | 2027-01-23 | 1 | 15–24 (AI) | 100 | [open](https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
-| 2026-12-23 | UPPSC | update | 08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. J | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R) |
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
+| 2026-12-23 | UKSSSC | other | Accessible Version : View (1 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261223167081369.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?GBP0QZUxTbYpgzPjh6AKj/VfmGuC7M1GKF/jVX6DGhc=) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
+| 2026-12-23 | MPPSC | other | सहायक प्राध्‍यापक (अर्थशास्‍त्र) परीक्षा - 2025 के पद हेतु उम्‍मीदवारी निरस्‍त किए जाने सं | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_Assistant_Professor_Economics_Exam_2025_Dated_23_12_2026.pdf) |
+| 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | RPSC | update | 18/12/2026 Press Note Regarding Corrigendum No. 19/2026-27 for Raj. State And Sub. Service | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/237D052E-3E84-4111-BA20-14BCB8768CD9.pdf) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - State Forest Service Main Exam 2026, Dated 21/12/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_State_Forest_Service_Main_Exam_2026_Dated_21_12_2026.pdf) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Scientific Officer Chemistry 2023 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | KVS | other | श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संब | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) |
-| 2026-12-23 | RRB | other | RRB CEN 04/2026: CBT 1 publishing | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments) |
-| 2026-12-23 | RRB | result | RRB CEN 06/2025: Cut off Marks of CEN 06-2025 for DV | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797936275597Cut_off_Marks_of_CEN_06-2025_for_DV.pdf/examsDocuments) |
-| 2026-12-23 | CRPF | notification | 1 ADVERTISEMENT NOTICE 21-Dec-2026 (644 KB) | 2027-01-30 | 502 (AI) | 20–25 | — | [open](https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf) |
-| 2026-12-23 | RRB | result | RRB CEN 06/2025: Result CEN 06-2025 for DV | — | — | — | 24 | [open](https://rrb.indianrailways.gov.in/-/image/1797936100154Result_CEN_06-2025_for_DV.pdf/examsDocuments) |
 | 2026-12-23 | MPPSC | result | Written Exam Result - State Forest Service Main Exam 2026, Dated 21/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_State_Forest_Service_Main_Exam_2026_Dated_21_12_2026.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
 | 2026-12-23 | RRC Western Railway | result | to view/downlaod Corrigendum to the cut-off marks published on 16.12.2026 | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf) |
@@ -58,6 +59,5 @@ _Updated 2026-12-23T13:48:24+00:00_
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D35AF7D7B9124DEF98E106274BCF38E2.pdf) |
 | 2026-12-23 | ESIC | update | 9 ESIC HOSPITAL TIRUPPUR Corrigendum to Walk-in Interview for Engagement of Full-Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Corrigendum_to_Walk_in_Interview_for_Engagement_of_Full_Time_Specialists_and_Senior_Residents_on_Contract_Basis_1797830622.pdf) |
-| 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFFnpwoF7ROwSmQehHsbhV0A0h6vxboodY=) |
 | 2026-12-15 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFec35/EkVZFQG9p8xCZsiBgp9PE5x7vdU=) |
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQGzgDv5JoMZrY3N+sw9daPL523388CI3Iw=) |
