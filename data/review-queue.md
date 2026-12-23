@@ -1,24 +1,16 @@
-# Review queue — 63 pending
+# Review queue — 55 pending
 
-_Updated 2026-12-23T13:20:11+00:00_
+_Updated 2026-12-23T13:38:15+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | KVS | notification | वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थिय | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122393.pdf) |
-| 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf) |
+| 2026-12-23 | UPPSC | update | 08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. J | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R) |
+| 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | 2025-09-21 | — | — | — | [open](https://psc.wb.gov.in/Download?param1=20261222214813_schedule_PT_WBJSE23.pdf&param2=advertisement) |
-| 2026-12-23 | RSSB Rajasthan | other | 16-12-2026 - Lab Attendant 2025 : District List for Exam | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797443394.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=) |
-| 2026-12-23 | ESIC | result | 2 SIC Hospital, Gorimedu, Puducherry RESULT OF THE WALK-IN INTERVIEW HELD ON 17.12.2026 FO | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/RESULT_OF_THE_WALK_IN_INTERVIEW_HELD_ON_17_12_2026_FOR_ENGAGEMENT_OF_FULL_TIME_PART_TIME_SPECIALISTS_ONE_YEAR_AND_SENIOR_RESIDENTS_UNDER_THE_RESIDENCY_SCHEME_THREE_YEARS_ON_CONTRACT_BASIS_1797939764.pdf) |
-| 2026-12-23 | HPSC | result | Subject Knowledge Test result dated 22.12.2026 for the posts of Senior Scientific Officer  | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Result_SKT_SSO_Tox_22_12_2026.pdf) |
-| 2026-12-23 | MPPSC | result | Written Exam Result - Assistant District Public Prosecution Officer Exam 2026, Dated 22/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf) |
-| 2026-12-23 | RSSB Rajasthan | other | 21-12-2026 - Basic and Senior Computer Instructor 2026 : Last chance of Document Verificat | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797831237.pdf) |
-| 2026-12-23 | HPSC | result | Final result dated 22.12.2026 for the posts of Assistant Director (DNA, Lie-Detection) (Ad | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Final_Result_SSO_AD_22_12_2026.pdf) |
 | 2026-12-23 | RPSC | update | 18/12/2026 Press Note Regarding Corrigendum No. 19/2026-27 for Raj. State And Sub. Service | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/237D052E-3E84-4111-BA20-14BCB8768CD9.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - State Forest Service Main Exam 2026, Dated 21/12/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_State_Forest_Service_Main_Exam_2026_Dated_21_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Scientific Officer Chemistry 2023 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
