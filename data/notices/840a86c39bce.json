@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-15",
+    "list": true,
+    "posts": "Assistant Engineer & Junior Engineer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Employees State Insurance Corporation Regional Office Telangana has invited applications from retired engineers for engagement on a contractual basis. Eligible candidates should apply in the prescribed format within 30 days from the advertisement date.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम क्षेत्रीय कार्यालय तेलंगाना ने सेवानिवृत्त इंजीनियरों के लिए संविदा के आधार पर आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार निर्धारित प्रारूप में विज्ञापन तिथि से 30 दिनों के भीतर आवेदन करें।",
+    "title_en": "ESIC Telangana Retired Engineers Recruitment 2026 – Apply for 5 Posts",
+    "title_hi": "ईएसआईसी तेलंगाना सेवानिवृत्त इंजीनियर भर्ती 2026 – 5 पदों के लिए आवेदन करें",
+    "type": "Job",
+    "vacancies": 5
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 65,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "diploma",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -17,16 +43,330 @@
   },
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "840a86c39bce",
+  "issue": 3067,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-16",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will be called for a personal interview.",
+      "Selected candidates will undergo verification of credentials and medical fitness before contractual engagement."
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को व्यक्तिगत साक्षात्कार के लिए बुलाया जाएगा।",
+      "चयनित उम्मीदवारों को संविदात्मक नियुक्ति से पहले क्रेडेंशियल्स और मेडिकल फिटनेस के सत्यापन से गुजरना होगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "Below 65 years as on date of commencement of engagement",
+        "value_hi": "संविदा की शुरुआत की तिथि को 65 वर्ष से कम"
+      }
+    ],
+    "apply_start": null,
+    "apply_url": "https://rotelangana.esic.gov.in/",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility regarding age and retirement post.",
+      "Fill application form (Annexure-A) correctly.",
+      "Attach self-attested copies of experience, PPO, and educational certificates.",
+      "Send via Speed/Registered Post and email before the last date."
+    ],
+    "checklist_hi": [
+      "आयु और सेवानिवृत्ति पद के संबंध में पात्रता की जांच करें।",
+      "आवेदन पत्र (अनुलग्नक-ए) सही ढंग से भरें।",
+      "अनुभव, पीपीओ और शैक्षणिक प्रमाण पत्र की स्व-प्रमाणित प्रतियां संलग्न करें।",
+      "अंतिम तिथि से पहले स्पीड/रजिस्टर्ड पोस्ट और ईमेल के माध्यम से भेजें।"
+    ],
+    "conducted_by_en": "Employees’ State Insurance Corporation (ESIC)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "16 Dec 2026",
+        "value_hi": "16 दिस 2026"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "value_en": "15 Jan 2027",
+        "value_hi": "15 जन 2027"
+      }
+    ],
+    "documents_en": [
+      "Educational and professional qualification certificates",
+      "Proof of date of birth",
+      "Service/experience certificate(s)",
+      "Last promotion order and proof of post held at retirement",
+      "Copy of Pension Payment Order (PPO) and last pay certificate/slip",
+      "Vigilance clearance / no-pending-disciplinary-case certificate",
+      "Undertaking regarding no simultaneous engagement",
+      "Recent passport size photograph"
+    ],
+    "documents_hi": [
+      "शैक्षणिक और व्यावसायिक योग्यता प्रमाण पत्र",
+      "जन्मतिथि का प्रमाण",
+      "सेवा/अनुभव प्रमाण पत्र",
+      "अंतिम पदोन्नति आदेश और सेवानिवृत्ति के समय पद का प्रमाण",
+      "पेंशन भुगतान आदेश (पीपीओ) की प्रति और अंतिम वेतन प्रमाण पत्र/पर्ची",
+      "सतर्कता निकासी / कोई लंबित अनुशासनात्मक मामला नहीं प्रमाण पत्र",
+      "कोई समवर्ती संविदा नहीं होने के संबंध में उपक्रम",
+      "हाल का पासपोर्ट आकार का फोटोग्राफ"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Category",
+        "label_hi": "श्रेणी",
+        "value_en": "Retired Central Government / State Government employees, and retired employees of Public Sector Undertakings / Semi-Government bodies",
+        "value_hi": "सेवानिवृत्त केंद्र सरकार / राज्य सरकार के कर्मचारी, और सार्वजनिक क्षेत्र के उपक्रमों / अर्ध-सरकारी निकायों के सेवानिवृत्त कर्मचारी"
+      },
+      {
+        "label_en": "Junior Engineer (Civil) Qualification",
+        "label_hi": "कनिष्ठ इंजीनियर (सिविल) योग्यता",
+        "value_en": "Diploma or Degree in Civil Engineering from a recognised University or Institute, having held Junior Engineer (Civil) or Assistant Engineer (Civil) at retirement.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय या संस्थान से सिविल इंजीनियरिंग में डिप्लोमा या डिग्री, सेवानिवृत्ति के समय कनिष्ठ इंजीनियर (सिविल) या सहायक इंजीनियर (सिविल) का पद धारण किया हो।"
+      },
+      {
+        "label_en": "Junior Engineer (Electrical) Qualification",
+        "label_hi": "कनिष्ठ इंजीनियर (विद्युत) योग्यता",
+        "value_en": "Diploma or Degree in Electrical Engineering from a recognised University or Institute, having held Junior Engineer (Electrical) or Assistant Engineer (Electrical) at retirement.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय या संस्थान से इलेक्ट्रिकल इंजीनियरिंग में डिप्लोमा या डिग्री, सेवानिवृत्ति के समय कनिष्ठ इंजीनियर (विद्युत) या सहायक इंजीनियर (विद्युत) का पद धारण किया हो।"
+      },
+      {
+        "label_en": "Assistant Engineer (Electrical) Qualification",
+        "label_hi": "सहायक इंजीनियर (विद्युत) योग्यता",
+        "value_en": "B.E./B.Tech in Electrical Engineering with 2 years experience OR Diploma in Electrical Engineering with 3 years experience in planning, construction and execution of electrical projects, having held Assistant Engineer (Electrical) or Executive Engineer (Electrical) at retirement.",
+        "value_hi": "इलेक्ट्रिकल इंजीनियरिंग में बी.ई./बी.टेक और 2 साल का अनुभव या इलेक्ट्रिकल इंजीनियरिंग में डिप्लोमा और 3 साल का अनुभव, सेवानिवृत्ति के समय सहायक इंजीनियर (विद्युत) या कार्यकारी इंजीनियर (विद्युत) का पद धारण किया हो।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a contractual recruitment process by the Employees’ State Insurance Corporation, Telangana, to hire eligible retired engineers from government and public sector backgrounds for official work in hospitals and regional offices.",
+        "a_hi": "यह अस्पतालों और क्षेत्रीय कार्यालयों में आधिकारिक कार्य के लिए सरकारी और सार्वजनिक क्षेत्र की पृष्ठभूमि से योग्य सेवानिवृत्त इंजीनियरों को काम पर रखने के लिए कर्मचारी राज्य बीमा निगम, तेलंगाना द्वारा एक संविदात्मक भर्ती प्रक्रिया है।",
+        "q_en": "What is ESIC Retired Engineers Engagement?",
+        "q_hi": "ईएसआईसी सेवानिवृत्त इंजीनियर भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Junior Engineer Consolidated Remuneration (PSU/Semi-Govt)",
+        "label_hi": "कनिष्ठ इंजीनियर समेकित पारिश्रमिक (पीएसयू/अर्ध-सरकारी)",
+        "value_en": "₹56,000 per month",
+        "value_hi": "₹56,000 प्रति माह"
+      },
+      {
+        "label_en": "Assistant Engineer Consolidated Remuneration (PSU/Semi-Govt)",
+        "label_hi": "सहायक इंजीनियर समेकित पारिश्रमिक (पीएसयू/अर्ध-सरकारी)",
+        "value_en": "₹71,000 per month",
+        "value_hi": "₹71,000 प्रति माह"
+      },
+      {
+        "label_en": "Central/State Government Retirees Remuneration",
+        "label_hi": "केंद्रीय/राज्य सरकार के सेवानिवृत्त कर्मचारियों का पारिश्रमिक",
+        "value_en": "Last drawn Basic Pay Minus pension drawn",
+        "value_hi": "अंतिम बार प्राप्त मूल वेतन घटा, प्राप्त पेंशन"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to apply is within 30 days from the date of advertisement, which is 15 January 2027.",
+        "a_hi": "आवेदन करने की अंतिम तिथि विज्ञापन की तिथि से 30 दिन यानी 15 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply for ESIC Telangana Retired Engineers Recruitment 2026?",
+        "q_hi": "ईएसआईसी तेलंगाना सेवानिवृत्त इंजीनियर भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "A total of 5 vacancies are available for Junior Engineer and Assistant Engineer posts.",
+        "a_hi": "कनिष्ठ इंजीनियर और सहायक इंजीनियर के पदों के लिए कुल 5 रिक्तियां उपलब्ध हैं।",
+        "q_en": "How many vacancies are available in this recruitment?",
+        "q_hi": "इस भर्ती में कुल कितनी रिक्तियां उपलब्ध हैं?"
+      },
+      {
+        "a_en": "Candidates must be below 65 years of age as on the date of commencement of engagement.",
+        "a_hi": "संविदा की शुरुआत की तिथि को उम्मीदवार की आयु 65 वर्ष से कम होनी चाहिए।",
+        "q_en": "What is the age limit for ESIC Retired Engineers engagement?",
+        "q_hi": "ईएसआईसी सेवानिवृत्त इंजीनियर नियुक्ति के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Applications should be sent to the Deputy Director (Administration), ESI Corporation, Regional Office, 5-9-23, Hill Fort Road, Adarsh Nagar, Hyderabad-500 063, Telangana and emailed to admn.ts@esic.gov.in.",
+        "a_hi": "आवेदन उप निदेशक (प्रशासन), ईएसआई कॉरपोरेशन, क्षेत्रीय कार्यालय, 5-9-23, हिल फोर्ट रोड, आदर्श नगर, हैदराबाद-500 063, तेलंगाना को भेजे जाने चाहिए और admn.ts@esic.gov.in पर ईमेल किए जाने चाहिए।",
+        "q_en": "Where should I send the filled application form?",
+        "q_hi": "भरा हुआ आवेदन पत्र कहाँ भेजना चाहिए?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "ESIC Telangana Retired Engineers Recruitment 2026 – Apply for 5 Posts",
+    "h1_hi": "ईएसआईसी तेलंगाना सेवानिवृत्त इंजीनियर भर्ती 2026 – 5 पदों के लिए आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Download the application format (Annexure-A) from the official website.",
+      "Fill out the application form completely and attach self-attested copies of required documents.",
+      "Super-scribe the envelope with the name of the post and Advertisement Number.",
+      "Send the application by Speed Post or Registered Post to the Deputy Director (Administration), ESI Corporation, Regional Office, 5-9-23, Hill Fort Road, Adarsh Nagar, Hyderabad-500 063, Telangana and email a copy to admn.ts@esic.gov.in within 30 days."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट से आवेदन प्रारूप (अनुलग्नक-ए) डाउनलोड करें।",
+      "आवेदन पत्र को पूरी तरह से भरें और आवश्यक दस्तावेजों की स्व-प्रमाणित प्रतियां संलग्न करें।",
+      "लिफाफे पर पद का नाम और विज्ञापन संख्या लिखें।",
+      "आवेदन को स्पीड पोस्ट या रजिस्टर्ड पोस्ट द्वारा उप निदेशक (प्रशासन), ईएसआई कॉरपोरेशन, क्षेत्रीय कार्यालय, 5-9-23, हिल फोर्ट रोड, आदर्श नगर, हैदराबाद-500 063, तेलंगाना को भेजें और 30 दिनों के भीतर admn.ts@esic.gov.in पर ईमेल करें।"
+    ],
+    "intro_en": "The Employees’ State Insurance Corporation (ESIC) Regional Office, Telangana has issued a notification for the engagement of retired engineers on a contractual basis for 5 vacancies including Junior Engineer and Assistant Engineer posts. Eligible and willing retired Central Government, State Government, PSU, or Semi-Government employees should apply in the prescribed format within 30 days from the date of advertisement. The initial period of engagement is one year, extendable by one more year. Candidates must read the official notification carefully before applying.",
+    "intro_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी) क्षेत्रीय कार्यालय, तेलंगाना ने कनिष्ठ इंजीनियर और सहायक इंजीनियर के पदों सहित 5 रिक्तियों के लिए संविदा के आधार पर सेवानिवृत्त इंजीनियरों की नियुक्ति हेतु अधिसूचना जारी की है। योग्य और इच्छुक सेवानिवृत्त केंद्र सरकार, राज्य सरकार, सार्वजनिक क्षेत्र के उपक्रम या अर्ध-सरकारी कर्मचारी विज्ञापन तिथि से 30 दिनों के भीतर निर्धारित प्रारूप में आवेदन करें। नियुक्ति की प्रारंभिक अवधि एक वर्ष है, जिसे एक वर्ष और बढ़ाया जा सकता है। उम्मीदवारों को आवेदन करने से पहले आधिकारिक अधिसूचना को ध्यान से पढ़ना चाहिए।",
+    "last_date": "2027-01-15",
+    "mistakes_en": [
+      "Submitting incomplete applications or failing to enclose required certificates.",
+      "Sending applications after the 30-day deadline.",
+      "Failing to super-scribe the envelope with the post name and advertisement number."
+    ],
+    "mistakes_hi": [
+      "अधूरे आवेदन जमा करना या आवश्यक प्रमाण पत्र संलग्न करने में विफल रहना।",
+      "30 दिन की समय सीमा के बाद आवेदन भेजना।",
+      "लिफाफे पर पद का नाम और विज्ञापन संख्या लिखना भूल जाना।"
+    ],
+    "not_en": [
+      "Candidates above 65 years of age.",
+      "Candidates with incomplete applications or applications received after the due date."
+    ],
+    "not_hi": [
+      "65 वर्ष से अधिक आयु के उम्मीदवार।",
+      "अधूरे आवेदन या अंतिम तिथि के बाद प्राप्त आवेदन वाले उम्मीदवार।"
+    ],
+    "notice_date": "2026-12-16",
+    "official_site": "https://www.esic.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Assistant Engineer & Junior Engineer",
+        "value_hi": "सहायक इंजीनियर और कनिष्ठ इंजीनियर"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "5",
+        "value_hi": "5"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "value_en": "15 Jan 2027",
+        "value_hi": "15 जन 2027"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Below 65 years",
+        "value_hi": "65 वर्ष से कम"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Screening and Interview",
+        "value_hi": "स्क्रीनिंग और साक्षात्कार"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "02/2026",
+        "value_hi": "02/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Junior Engineer",
+        "label_hi": "कनिष्ठ इंजीनियर",
+        "value_en": "₹56,000 (PSU/Semi-Govt) or Last drawn basic minus pension (Govt)",
+        "value_hi": "₹56,000 (पीएसयू/अर्ध-सरकारी) या अंतिम मूल वेतन माइनस पेंशन (सरकारी)"
+      },
+      {
+        "label_en": "Assistant Engineer",
+        "label_hi": "सहायक इंजीनियर",
+        "value_en": "₹71,000 (PSU/Semi-Govt) or Last drawn basic minus pension (Govt)",
+        "value_hi": "₹71,000 (पीएसयू/अर्ध-सरकारी) या अंतिम मूल वेतन माइनस पेंशन (सरकारी)"
+      }
+    ],
+    "selection_en": [
+      "Screening of applications for eligibility",
+      "Personal interview before a Selection Committee",
+      "Verification of credentials and medical fitness"
+    ],
+    "selection_hi": [
+      "पात्रता के लिए आवेदनों की स्क्रीनिंग",
+      "चयन समिति के समक्ष व्यक्तिगत साक्षात्कार",
+      "क्रेडेंशियल्स और मेडिकल फिटनेस का सत्यापन"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Retired Engineers",
+      "line_hi": "सेवानिवृत्त इंजीनियर",
+      "posts": 5
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Employees State Insurance Corporation Regional Office Telangana has invited applications from retired engineers for engagement on a contractual basis. Eligible candidates should apply in the prescribed format within 30 days from the advertisement date.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम क्षेत्रीय कार्यालय तेलंगाना ने सेवानिवृत्त इंजीनियरों के लिए संविदा के आधार पर आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार निर्धारित प्रारूप में विज्ञापन तिथि से 30 दिनों के भीतर आवेदन करें।",
+    "vacancies": [
+      {
+        "detail_en": "Regional Office - Telangana / ESIC Super Specialty Hospital, Sanathnagar",
+        "detail_hi": "क्षेत्रीय कार्यालय - तेलंगाना / ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर",
+        "post_en": "Junior Engineer (Civil)",
+        "post_hi": "कनिष्ठ इंजीनियर (सिविल)",
+        "total": "2"
+      },
+      {
+        "detail_en": "ESIC Super Speciality Hospital, Sanathnagar",
+        "detail_hi": "ईएसआईसी सुपर स्पेशलिटी अस्पताल, सनथनगर",
+        "post_en": "Junior Engineer (Electrical)",
+        "post_hi": "कनिष्ठ इंजीनियर (विद्युत)",
+        "total": "1"
+      },
+      {
+        "detail_en": "Regional Office - Telangana / ESIC Medical College & Hospital, Sanathnagar",
+        "detail_hi": "क्षेत्रीय कार्यालय - तेलंगाना / ईएसआईसी मेडिकल कॉलेज एंड हॉस्पिटल, सनथनगर",
+        "post_en": "Assistant Engineer (Electrical)",
+        "post_hi": "सहायक इंजीनियर (विद्युत)",
+        "total": "2"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Retired engineers from Central or State Government, PSUs, or Semi-Government bodies meeting the age and qualification criteria."
+    ],
+    "who_hi": [
+      "आयु और योग्यता मापदंडों को पूरा करने वाले केंद्र या राज्य सरकार, पीएसयू या अर्ध-सरकारी निकायों के सेवानिवृत्त इंजीनियर।"
+    ]
+  },
   "pdf": {
     "bytes": 190026,
     "pages": 5,
     "sha256": "f7cae8a8fb360fb24a254138c3cd6a6ec78df993379f0271211a53e1595f0808",
     "text_kind": "text"
   },
+  "published_at": "2026-12-23T13:05:07Z",
+  "qual": [
+    "diploma",
+    "graduate"
+  ],
+  "rewrite": true,
+  "slug": "esic-telangana-retired-engineers-recruitment-2026-apply-for-5-po",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "5 Regional Office, Telangana Engagement of Retired Engineers on Contractual basis for the post of Assistant Engineer(Electrical), Junior Engineer(Electrical) & Junior Engineer(Civil) in Telangana Region- PDF size:(185.57 KB) . Annexure-A (Application Format)- PDF size:(28.56 KB) . 2026-12-22 Last Da",
-  "url": "https://esic.gov.in/attachments/recruitmentfile/Engagement_of_Retired_Engineers_on_Contractual_basis_for_the_post_of_Assistant_Engineer_Electrical_Junior_Engineer_Electrical_amp_Junior_Engineer_Civil_in_Telangana_Region_1797913382.pdf"
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Engagement_of_Retired_Engineers_on_Contractual_basis_for_the_post_of_Assistant_Engineer_Electrical_Junior_Engineer_Electrical_amp_Junior_Engineer_Civil_in_Telangana_Region_1797913382.pdf",
+  "verify": {
+    "at": "2026-12-23",
+    "missing": [
+      "Last date: 2027-01-15"
+    ],
+    "tries": 1
+  }
 }
