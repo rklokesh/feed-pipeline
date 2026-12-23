@@ -1,6 +1,6 @@
-# Review queue — 62 pending
+# Review queue — 68 pending
 
-_Updated 2026-12-23T23:08:44+00:00_
+_Updated 2026-12-23T23:38:47+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,12 @@ _Updated 2026-12-23T23:08:44+00:00_
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
 | 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Assistant District Public Prosecution Officer Exa | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?VhtpomIDgBwZfNDZu/KnnYCM+x80J3uLUs1kgzdXxtA=) |
+| 2026-12-23 | MPESB | other | Website Data Retention Policy | — | — | — | — | [open](https://esb.mp.gov.in/Website_Data_Removing_Order_20032025.pdf) |
+| 2026-12-23 | UKSSSC | other | Accessible Version : View (3 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf) |
+| 2026-12-23 | KVS | other | दिनांक 18.12.2026 को परिसंचरण द्वारा (By Circulation) सम्पन्न केन्द्रीय विद्यालय संगठन के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
 | 2026-12-23 | RRC Western Railway | result | to view/downlaod Corrigendum to the cut-off marks published on 16.12.2026 | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf) |
 | 2026-12-23 | CISF | notification | 22 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of Mock Test for Computer | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=-kXqYj9kuOvO-ObovMCXL-YqY6RropZW3wt3SabI_uAbK9U0Qvn_Ga60RkFeNPDXGossvSyERR1fz8TUKOyCW_T9EfUKJu211TzZ40YHgjs) |
