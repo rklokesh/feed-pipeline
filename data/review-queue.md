@@ -1,10 +1,9 @@
-# Review queue — 21 pending
+# Review queue — 18 pending
 
-_Updated 2026-12-24T15:40:59+00:00_
+_Updated 2026-12-24T16:11:01+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | KVS | other | शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नवीन प्रवेश के संबंध में। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
@@ -16,8 +15,6 @@ _Updated 2026-12-24T15:40:59+00:00_
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti__IMO_Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Deputy Commandant - 2025 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/CC91EBF16A3A49339F5EE6537E5C4CA8.pdf) |
-| 2026-12-23 | RRC Western Railway | notification | to view/download Notice No. 52 for declaration of Provisional Panel Part - 16 - Uploaded o | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/8ea9b2b1-2928-4279-a528-711e5357dd18.pdf) |
 | 2026-12-23 | CISF | notification | 23 Dec Recruitment for the post of Constable (Fire) in CISF - 2024 : Revision of Vacancies | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=hGvB_1awOyBP1Mo83_fxb3HFzw-xkZU8E5DWY_1HgDE_L_v908oFDBIy1Yarhz6DCHe5Anfqq1mSsiddlHiZRdGLmXiJAsl2u51rjZZ_oQE) |
 | 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122350.pdf) |
 | 2026-12-23 | RPSC | other | 18/12/2026 Press Note Regarding Interview Dates for Asst. Engineer Comb. Comp. Exam - 2024 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf) |
