@@ -31,10 +31,12 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Shortlisted candidates will be called for the interview round."
+      "Shortlisted candidates must submit their hardcopy documents to MPPSC for the interview stage.",
+      "Final selection will be based on interview performance and written exam marks."
     ],
     "after_hi": [
-      "शॉर्टलिस्ट किए गए उम्मीदवारों को इंटरव्यू दौर के लिए बुलाया जाएगा।"
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को साक्षात्कार चरण के लिए अपने दस्तावेज एमपीपीएससी को जमा करने होंगे।",
+      "अंतिम चयन साक्षात्कार के प्रदर्शन और लिखित परीक्षा के अंकों के आधार पर होगा।"
     ],
     "age": [],
     "apply_start": null,
@@ -42,63 +44,103 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the official PDF list",
-      "Keep your documents ready for the next stage"
+      "Find your roll number in the official PDF result list.",
+      "Gather all mandatory certificates as listed in the checklist proforma.",
+      "Dispatch documents to the commission office within the stipulated timeframe."
     ],
     "checklist_hi": [
-      "आधिकारिक पीडीएफ सूची में अपना रोल नंबर जांचें",
-      "अगले चरण के लिए अपने दस्तावेज तैयार रखें"
+      "आधिकारिक पीडीएफ परिणाम सूची में अपना रोल नंबर खोजें।",
+      "चेकलिस्ट प्रोफॉर्मा में सूचीबद्ध सभी अनिवार्य प्रमाण पत्र एकत्र करें।",
+      "निर्धारित समय सीमा के भीतर आयोग कार्यालय को दस्तावेज प्रेषित करें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
     "dates": [
       {
-        "label_en": "Written exam date",
-        "label_hi": "लिखित परीक्षा तिथि",
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
         "value_en": "01 Nov 2026",
         "value_hi": "01 नव 2026"
       },
       {
-        "label_en": "Result notification date",
-        "label_hi": "परिणाम सूचना तिथि",
+        "label_en": "Result declaration date",
+        "label_hi": "परिणाम घोषणा तिथि",
         "value_en": "22 Dec 2026",
-        "value_hi": "22 दिस 2026"
+        "value_hi": "22 दिसं 2026"
       }
     ],
     "documents_en": [
-      "Copy of result / roll number",
-      "Educational certificates",
-      "Identity proof"
+      "Information sheet for interview (Praroop-1)",
+      "Copy of online application form",
+      "Copy of exam admit card",
+      "Attendance sheet and personal details sheet",
+      "High School and Higher Secondary mark sheets",
+      "Graduation mark sheets and degree",
+      "Two years law practice certificate",
+      "MP employment registration certificate",
+      "Local resident / domicile certificate",
+      "Caste certificate (if applicable)",
+      "Income and asset certificate for EWS",
+      "Photo ID proof (Aadhar, Voter ID, PAN card, etc.)"
     ],
     "documents_hi": [
-      "परिणाम / रोल नंबर की प्रति",
-      "शैक्षणिक प्रमाण पत्र",
-      "पहचान प्रमाण"
+      "साक्षात्कार हेतु संक्षिप्त जानकारी पत्रक",
+      "ऑनलाइन आवेदन पत्र की छायाप्रति",
+      "प्रवेश पत्र की छायाप्रति",
+      "उपस्थिति पत्रक और व्यक्तिगत विवरण पत्रक",
+      "हाई स्कूल और हायर सेकेण्डरी की अंकसूची",
+      "स्नातक की समस्त वर्षों की अंकसूचियाँ एवं उपाधि",
+      "विधि व्यवसाय में दो वर्ष पूर्ण करने संबंधी प्रमाण पत्र",
+      "मप्र राज्य का रोजगार कार्यालय का जीवित पंजीयन प्रमाण-पत्र",
+      "मूल निवासी स्थानीय निवासी प्रमाण-पत्र",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "ईडब्ल्यूएस प्रमाण पत्र",
+      "पहचान पत्र (आधार कार्ड, मतदाता परिचय पत्र, पैन कार्ड, आदि)"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Selection Basis",
+        "label_hi": "चयन आधार",
+        "value_en": "Written Exam and Interview",
+        "value_hi": "लिखित परीक्षा और साक्षात्कार"
+      }
+    ],
     "exam_date": "2026-11-01",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "The Assistant District Public Prosecution Officer Exam is conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for prosecution services in the state.",
-        "a_hi": "सहायक जिला लोक अभियोजन अधिकारी परीक्षा मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य में अभियोजन सेवाओं के लिए योग्य उम्मीदवारों की भर्ती के लिए आयोजित की जाती है।",
+        "a_en": "The Assistant District Public Prosecution Officer Exam is conducted by the Madhya Pradesh Public Service Commission to select qualified law graduates for prosecution posts in the state.",
+        "a_hi": "सहायक जिला लोक अभियोजन अधिकारी परीक्षा मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य में अभियोजन पदों के लिए योग्य विधि स्नातकों का चयन करने के लिए आयोजित की जाती है।",
         "q_en": "What is the MPPSC ADPO Exam?",
         "q_hi": "एमपीपीएससी एडीपीओ परीक्षा क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Exam Centers",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Indore, Bhopal, Jabalpur, Gwalior",
+        "value_hi": "इंदौर, भोपाल, जबलपुर, ग्वालियर"
+      }
+    ],
     "faq": [
       {
-        "a_en": "The result was declared on 22 December 2026.",
-        "a_hi": "परिणाम 22 दिसंबर 2026 को घोषित किया गया था।",
-        "q_en": "When was the MPPSC ADPO written exam result declared?",
-        "q_hi": "एमपीपीएससी एडीपीओ लिखित परीक्षा का परिणाम कब घोषित किया गया था?"
+        "a_en": "The written exam was conducted on 01 November 2026.",
+        "a_hi": "लिखित परीक्षा 01 नवंबर 2026 को आयोजित की गई थी।",
+        "q_en": "When was the MPPSC ADPO written exam held?",
+        "q_hi": "एमपीपीएससी एडीपीओ लिखित परीक्षा कब आयोजित की गई थी?"
       },
       {
-        "a_en": "You can check your result by downloading the roll number-wise PDF list from the official MPPSC website.",
-        "a_hi": "आप आधिकारिक एमपीपीएससी वेबसाइट से रोल नंबर-वार पीडीएफ सूची डाउनलोड करके अपना परिणाम देख सकते हैं।",
-        "q_en": "How can I check my MPPSC ADPO result?",
-        "q_hi": "मैं अपना एमपीपीएससी एडीपीओ परिणाम कैसे देख सकता हूँ?"
+        "a_en": "A total of 343 candidates have been provisionally shortlisted for the interview.",
+        "a_hi": "साक्षात्कार के लिए कुल 343 उम्मीदवारों को अनंतिम रूप से शॉर्टलिस्ट किया गया है।",
+        "q_en": "How many candidates are shortlisted for the interview?",
+        "q_hi": "साक्षात्कार के लिए कितने उम्मीदवारों को शॉर्टलिस्ट किया गया है?"
+      },
+      {
+        "a_en": "The total number of notified vacancies is 107.",
+        "a_hi": "विज्ञापित रिक्तियों की कुल संख्या 107 है।",
+        "q_en": "What is the total number of vacancies for MPPSC ADPO 2026?",
+        "q_hi": "एमपीपीएससी एडीपीओ 2026 के लिए कुल रिक्तियां कितनी हैं?"
       }
     ],
     "fees": [],
@@ -106,22 +148,28 @@
     "h1_hi": "एमपीपीएससी एडीपीओ रिज़ल्ट 2026 – लिखित परीक्षा शॉर्टलिस्ट और कट ऑफ",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website.",
-      "Go to the Results section.",
-      "Click on the Assistant District Public Prosecution Officer Exam 2026 written exam result link.",
-      "Check your roll number in the PDF list."
+      "Check the official MPPSC notice for the roll number-wise list of shortlisted candidates.",
+      "Download and print the document verification proforma from the notice.",
+      "Prepare all required educational, caste, residency, and professional practice certificates.",
+      "Send the physical copies of documents to the MPPSC office as instructed."
     ],
     "how_hi": [
-      "एमपीपीएससी की आधिकारिक वेबसाइट पर जाएं।",
-      "परिणाम अनुभाग पर जाएं।",
-      "सहायक जिला लोक अभियोजन अधिकारी परीक्षा 2026 लिखित परीक्षा परिणाम लिंक पर क्लिक करें।",
-      "पीडीएफ सूची में अपना रोल नंबर जांचें।"
+      "शॉर्टलिस्ट किए गए उम्मीदवारों की रोल नंबर वार सूची के लिए आधिकारिक एमपीपीएससी नोटिस देखें।",
+      "नोटिस से दस्तावेज़ सत्यापन प्रोफॉर्मा डाउनलोड और प्रिंट करें।",
+      "सभी आवश्यक शैक्षणिक, जाति, निवास और पेशेवर अभ्यास प्रमाण पत्र तैयार करें।",
+      "निर्देशानुसार दस्तावेजों की भौतिक प्रतियां एमपीपीएससी कार्यालय को भेजें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has announced the written examination result for the Assistant District Public Prosecution Officer (ADPO) Exam 2026. The written exam was conducted on 01 November 2026. Candidates have been provisionally shortlisted for the interview round based on their performance. The list contains the roll numbers of successful candidates.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने सहायक जिला लोक अभियोजन अधिकारी (एडीपीओ) परीक्षा 2026 के लिए लिखित परीक्षा का परिणाम घोषित कर दिया है। लिखित परीक्षा 01 नवंबर 2026 को आयोजित की गई थी। उम्मीदवारों को उनके प्रदर्शन के आधार पर इंटरव्यू दौर के लिए अनंतिम रूप से शॉर्टलिस्ट किया गया है। सूची में सफल उम्मीदवारों के रोल नंबर दिए गए हैं।",
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has published the written exam result and interview shortlist for the Assistant District Public Prosecution Officer Exam 2026. The written exam was conducted on 01 November 2026 across centers in Indore, Bhopal, Jabalpur, and Gwalior. A total of 343 candidates have been provisionally shortlisted for the interview round against 107 notified vacancies. Shortlisted candidates must send their required documents and application forms to the commission as per the instructions.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने सहायक जिला लोक अभियोजन अधिकारी परीक्षा 2026 के लिए लिखित परीक्षा परिणाम और साक्षात्कार शॉर्टलिस्ट जारी कर दिया है। लिखित परीक्षा 01 नवंबर 2026 को इंदौर, भोपाल, जबलपुर और ग्वालियर के केंद्रों पर आयोजित की गई थी। विज्ञापित 107 रिक्तियों के विरुद्ध कुल 343 उम्मीदवारों को साक्षात्कार दौर के लिए अनंतिम रूप से शॉर्टलिस्ट किया गया है। शॉर्टलिस्ट किए गए उम्मीदवारों को निर्देशों के अनुसार अपने आवश्यक दस्तावेज और आवेदन पत्र आयोग को भेजने होंगे।",
     "last_date": null,
-    "mistakes_en": [],
-    "mistakes_hi": [],
+    "mistakes_en": [
+      "Ensure caste and domicile certificates contain required details like dispatch number, seal, and date.",
+      "Verify that all degrees and certificates are issued on or before the application last date."
+    ],
+    "mistakes_hi": [
+      "सुनिश्चित करें कि जाति और मूल निवासी प्रमाण पत्र में क्रमांक, सील और दिनांक का उल्लेख हो।",
+      "सत्यापित करें कि सभी डिग्रियां और प्रमाण पत्र आवेदन की अंतिम तिथि या उससे पहले जारी किए गए हों।"
+    ],
     "not_en": [],
     "not_hi": [],
     "notice_date": "2026-12-22",
@@ -132,12 +180,12 @@
       {
         "label_en": "Posts",
         "label_hi": "पद",
-        "value_en": "Assistant District Public Prosecution Officer (ADPO)",
-        "value_hi": "सहायक जिला लोक अभियोजन अधिकारी (एडीपीओ)"
+        "value_en": "Assistant District Public Prosecution Officer",
+        "value_hi": "सहायक जिला लोक अभियोजन अधिकारी"
       },
       {
         "label_en": "Total vacancies",
-        "label_hi": "कुल वैकेंसी",
+        "label_hi": "कुल रिक्तियां",
         "value_en": "107",
         "value_hi": "107"
       },
@@ -146,44 +194,52 @@
         "label_hi": "परीक्षा तिथि",
         "value_en": "01 Nov 2026",
         "value_hi": "01 नव 2026"
+      },
+      {
+        "label_en": "Result date",
+        "label_hi": "परिणाम तिथि",
+        "value_en": "22 Dec 2026",
+        "value_hi": "22 दिसं 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Exam",
-      "Interview"
+      "Written Examination",
+      "Interview",
+      "Document Verification"
     ],
     "selection_hi": [
       "लिखित परीक्षा",
-      "साक्षात्कार"
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
     ],
     "share_card": {
-      "headline_en": "Written Result Out",
-      "headline_hi": "लिखित परीक्षा रिज़ल्ट जारी",
+      "headline_en": "Result & Shortlist 2026",
+      "headline_hi": "रिज़ल्ट और शॉर्टलिस्ट 2026",
       "kind": "result",
-      "line_en": "ADPO Exam 2026",
-      "line_hi": "एडीपीओ परीक्षा 2026",
+      "line_en": "Assistant District Public",
+      "line_hi": "सहायक जिला लोक अभियोजन",
       "posts": 107
     },
-    "status_en": "Written exam result declared",
-    "status_hi": "लिखित परीक्षा परिणाम घोषित",
-    "summary_en": "Madhya Pradesh Public Service Commission has released the written exam result and interview shortlist for the Assistant District Public Prosecution Officer Exam 2026. Candidates who appeared for the exam can check their roll numbers in the list.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक जिला लोक अभियोजन अधिकारी परीक्षा 2026 का लिखित परीक्षा परिणाम और इंटरव्यू शॉर्टलिस्ट जारी कर दी है। परीक्षा में शामिल उम्मीदवार सूची में अपने रोल नंबर देख सकते हैं।",
+    "status_en": "Written exam result declared, interview shortlist released",
+    "status_hi": "लिखित परीक्षा परिणाम घोषित, साक्षात्कार शॉर्टलिस्ट जारी",
+    "summary_en": "Madhya Pradesh Public Service Commission has released the written exam result for the Assistant District Public Prosecution Officer Exam 2026. Candidates can check their roll numbers in the list for the interview stage.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक जिला लोक अभियोजन अधिकारी परीक्षा 2026 का लिखित परीक्षा परिणाम जारी कर दिया है। उम्मीदवार साक्षात्कार के लिए अपनी रोल नंबर सूची देख सकते हैं।",
     "vacancies": [
       {
         "detail_en": "UR 43, SC 17, ST 21, OBC 15, EWS 11",
         "detail_hi": "अनारक्षित 43, एससी 17, एसटी 21, ओबीसी 15, ईडब्ल्यूएस 11",
-        "post_en": "Assistant District Public Prosecution Officer (ADPO)",
-        "post_hi": "सहायक जिला लोक अभियोजन अधिकारी (एडीपीओ)",
+        "post_en": "Assistant District Public Prosecution Officer",
+        "post_hi": "सहायक जिला लोक अभियोजन अधिकारी",
         "total": "107"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the MPPSC ADPO written exam 2026"
+      "Candidates who appeared for the MPPSC ADPO written exam held on 01 November 2026."
     ],
     "who_hi": [
-      "एमपीपीएससी एडीपीओ लिखित परीक्षा 2026 में शामिल होने वाले उम्मीदवार"
+      "वे उम्मीदवार जिन्होंने 01 नवंबर 2026 को आयोजित एमपीपीएससी एडीपीओ लिखित परीक्षा दी थी।"
     ]
   },
   "pdf": {
@@ -193,10 +249,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-23T13:24:17Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-adpo-result-2026-written-exam-shortlist-cut-off",
   "source_id": "mppsc-home",
   "status": "approved",

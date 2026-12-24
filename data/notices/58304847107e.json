@@ -31,10 +31,10 @@
   "org": "ESIC",
   "page": {
     "after_en": [
-      "Selected candidates will be notified regarding the further appointment and document verification process by the authority."
+      "Selected candidates will receive an email regarding their temporary engagement and joining formalities."
     ],
     "after_hi": [
-      "चयनित उम्मीदवारों को प्राधिकरण द्वारा आगे की नियुक्ति और दस्तावेज सत्यापन प्रक्रिया के बारे में सूचित किया जाएगा।"
+      "चयनित उम्मीदवारों को उनकी अस्थायी नियुक्ति और ज्वाइनिंग औपचारिकता के संबंध में एक ईमेल प्राप्त होगा।"
     ],
     "age": [],
     "apply_start": null,
@@ -42,51 +42,77 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check the official result PDF for your selection status."
+      "Verify your name and category in the selection list",
+      "Check your email for further instructions from ESIC"
     ],
     "checklist_hi": [
-      "अपनी चयन स्थिति के लिए आधिकारिक परिणाम पीडीएफ की जांच करें।"
+      "चयन सूची में अपना नाम और श्रेणी सत्यापित करें",
+      "ईएसआईसी से आगे के निर्देशों के लिए अपना ईमेल जांचें"
     ],
     "conducted_by_en": "Employees' State Insurance Corporation (ESIC)",
     "conducted_by_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी)",
     "dates": [
       {
+        "label_en": "Walk-in-Interview Date",
+        "label_hi": "वॉक-इन-इंटरव्यू तिथि",
+        "value_en": "16 Dec 2026",
+        "value_hi": "16 दिसंबर 2026"
+      },
+      {
         "label_en": "Result Declaration Date",
-        "label_hi": "परिणाम घोषणा की तिथि",
+        "label_hi": "परिणाम घोषणा तिथि",
         "value_en": "22 Dec 2026",
-        "value_hi": "22 दिसम्बर 2026"
+        "value_hi": "22 दिसंबर 2026"
       }
     ],
     "documents_en": [
-      "Official result PDF"
+      "Tamilnadu Medical Council Registration Certificate",
+      "Identity Proof",
+      "Educational and Professional Certificates"
     ],
     "documents_hi": [
-      "आधिकारिक परिणाम पीडीएफ"
+      "तमिलनाडु मेडिकल काउंसिल पंजीकरण प्रमाण पत्र",
+      "पहचान प्रमाण",
+      "शैक्षणिक और व्यावसायिक प्रमाण पत्र"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Medical Registration",
+        "label_hi": "मेडिकल पंजीकरण",
+        "value_en": "Tamilnadu Medical Council Registration Certificate required for specific candidates.",
+        "value_hi": "विशिष्ट उम्मीदवारों के लिए तमिलनाडु मेडिकल काउंसिल पंजीकरण प्रमाण पत्र आवश्यक है।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "This is the official announcement of interview results for candidates who applied and appeared for Full Time / Part Time Specialist and Senior Resident positions at ESIC Hospital Tirunelveli.",
-        "a_hi": "यह ईएसआईसी अस्पताल तिरुनेलवेली में फुल टाइम / पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट पदों के लिए आवेदन करने और इंटरव्यू में शामिल होने वाले उम्मीदवारों के इंटरव्यू परिणामों की आधिकारिक घोषणा है।",
-        "q_en": "What is the ESIC Hospital Tirunelveli Specialist and Senior Resident Result?",
-        "q_hi": "ईएसआईसी अस्पताल तिरुनेलवेली स्पेशलिस्ट और सीनियर रेजिडेंट रिजल्ट क्या है?"
+        "a_en": "It is the provisional selection list of candidates who attended the walk-in-interview for medical specialist and senior resident positions at ESIC Hospital Tirunelveli.",
+        "a_hi": "यह ईएसआईसी अस्पताल तिरुनेलवेली में मेडिकल स्पेशलिस्ट और सीनियर रेजिडेंट पदों के लिए वॉक-इन-इंटरव्यू में भाग लेने वाले उम्मीदवारों की अनंतिम चयन सूची है।",
+        "q_en": "What is the ESIC Tirunelveli Specialist and Senior Resident Result?",
+        "q_hi": "ईएसआईसी तिरुनेलवेली स्पेशलिस्ट और सीनियर रेजिडेंट रिजल्ट क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Engagement Basis",
+        "label_hi": "नियुक्ति का आधार",
+        "value_en": "Purely on temporary basis",
+        "value_hi": "पूरी तरह से अस्थायी आधार पर"
+      }
+    ],
     "faq": [
       {
-        "a_en": "The result was released on 22 Dec 2026.",
-        "a_hi": "परिणाम 22 दिसम्बर 2026 को जारी किया गया था।",
-        "q_en": "When was the ESIC Hospital Tirunelveli Specialist and Senior Resident result released?",
-        "q_hi": "ईएसआईसी अस्पताल तिरुनेलवेली स्पेशलिस्ट और सीनियर रेजिडेंट का रिजल्ट कब जारी किया गया?"
+        "a_en": "The walk-in-interview was held on 16 Dec 2026.",
+        "a_hi": "वॉक-इन-इंटरव्यू 16 दिसंबर 2026 को आयोजित किया गया था।",
+        "q_en": "When was the walk-in-interview held for ESIC Hospital Tirunelveli?",
+        "q_hi": "ईएसआईसी अस्पताल तिरुनेलवेली के लिए वॉक-इन-इंटरव्यू कब आयोजित किया गया था?"
       },
       {
-        "a_en": "You can check the result on the official ESIC website under the recruitments section or via the direct link provided on this page.",
-        "a_hi": "आप आधिकारिक ईएसआईसी वेबसाइट पर भर्ती अनुभाग के तहत या इस पृष्ठ पर दिए गए सीधे लिंक के माध्यम से परिणाम देख सकते हैं।",
-        "q_en": "Where can I check the ESIC Tirunelveli interview result?",
-        "q_hi": "मैं ईएसआईसी तिरुनेलवेली इंटरव्यू रिजल्ट कहां देख सकता हूं?"
+        "a_en": "The result was declared on 22 Dec 2026.",
+        "a_hi": "परिणाम 22 दिसंबर 2026 को घोषित किया गया था।",
+        "q_en": "When was the ESIC Tirunelveli result declared?",
+        "q_hi": "ईएसआईसी तिरुनेलवेली रिजल्ट कब घोषित किया गया?"
       }
     ],
     "fees": [],
@@ -94,74 +120,84 @@
     "h1_hi": "ईएसआईसी अस्पताल तिरुनेलवेली स्पेशलिस्ट और सीनियर रेजिडेंट रिजल्ट 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official ESIC website or click the direct result link provided.",
-      "Download the PDF notice containing the interview result.",
-      "Check your roll number or name in the list of selected candidates."
+      "Open the official ESIC recruitment notice or PDF.",
+      "Check the selection list for your department and name.",
+      "Look out for email communications regarding engagement."
     ],
     "how_hi": [
-      "आधिकारिक ईएसआईसी वेबसाइट पर जाएं या दिए गए सीधे परिणाम लिंक पर क्लिक करें।",
-      "इंटरव्यू परिणाम वाला पीडीएफ नोटिस डाउनलोड करें।",
-      "चयनित उम्मीदवारों की सूची में अपना रोल नंबर या नाम जांचें।"
+      "आधिकारिक ईएसआईसी भर्ती नोटिस या पीडीएफ खोलें।",
+      "अपने विभाग और नाम के लिए चयन सूची देखें।",
+      "नियुक्ति के संबंध में ईमेल संचार की प्रतीक्षा करें।"
     ],
-    "intro_en": "Employees' State Insurance Corporation (ESIC) has released the interview results for the recruitment of Full Time / Part Time Specialist and Senior Resident posts at ESIC Hospital Tirunelveli. Candidates who participated in the interview process can check the declared results. This page provides the essential details and direct access to the official result announcement.",
-    "intro_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी) ने ईएसआईसी अस्पताल तिरुनेलवेली में फुल टाइम / पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट पदों की भर्ती के लिए इंटरव्यू परिणाम जारी कर दिया है। इंटरव्यू प्रक्रिया में भाग लेने वाले उम्मीदवार घोषित परिणामों की जांच कर सकते हैं। यह पृष्ठ आवश्यक विवरण और आधिकारिक परिणाम घोषणा तक सीधी पहुंच प्रदान करता है।",
+    "intro_en": "Employees' State Insurance Corporation (ESIC) Hospital, Tirunelveli has released the result of the walk-in-interview held on 16 Dec 2026 for recruitment to Full Time/Part Time Specialist and Senior Resident posts. Candidates who appeared for the interview can check the provisional selection list. Selected candidates will be notified via email for temporary engagement.",
+    "intro_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी) अस्पताल, तिरुनेलवेली ने फुल टाइम/पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट पदों पर भर्ती के लिए 16 दिसंबर 2026 को आयोजित वॉक-इन-इंटरव्यू का परिणाम जारी कर दिया है। इंटरव्यू में शामिल होने वाले उम्मीदवार अनंतिम चयन सूची देख सकते हैं। चयनित उम्मीदवारों को अस्थायी नियुक्ति के लिए ईमेल के माध्यम से सूचित किया जाएगा।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
     "not_en": [],
     "not_hi": [],
     "notice_date": "2026-12-22",
-    "official_site": "https://esic.gov.in/recruitments",
+    "official_site": "https://esic.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Organisation",
-        "label_hi": "संगठन",
-        "value_en": "ESIC Hospital Tirunelveli",
-        "value_hi": "ईएसआईसी अस्पताल तिरुनेलवेली"
-      },
-      {
-        "label_en": "Post Name",
-        "label_hi": "पद का नाम",
+        "label_en": "Posts",
+        "label_hi": "पद",
         "value_en": "Full Time / Part Time Specialist, Senior Resident",
         "value_hi": "फुल टाइम / पार्ट टाइम स्पेशलिस्ट, सीनियर रेजिडेंट"
       },
       {
-        "label_en": "Notice Type",
-        "label_hi": "सूचना का प्रकार",
-        "value_en": "Result of Interview",
-        "value_hi": "इंटरव्यू रिजल्ट"
+        "label_en": "Interview Date",
+        "label_hi": "इंटरव्यू तिथि",
+        "value_en": "16 Dec 2026",
+        "value_hi": "16 दिसंबर 2026"
+      },
+      {
+        "label_en": "Result Date",
+        "label_hi": "परिणाम तिथि",
+        "value_en": "22 Dec 2026",
+        "value_hi": "22 दिसंबर 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Interview",
-      "Result Declaration"
+      "Walk-in-Interview",
+      "Provisional Selection List",
+      "Document Verification / Joining"
     ],
     "selection_hi": [
-      "इंटरव्यू",
-      "परिणाम घोषणा"
+      "वॉक-इन-इंटरव्यू",
+      "अनंतिम चयन सूची",
+      "दस्तावेज़ सत्यापन / ज्वाइनिंग"
     ],
     "share_card": {
-      "headline_en": "Interview Result 2026",
-      "headline_hi": "इंटरव्यू रिजल्ट 2026",
+      "headline_en": "Result Declared 2026",
+      "headline_hi": "परिणाम घोषित 2026",
       "kind": "result",
-      "line_en": "Tirunelveli Specialist/SR",
-      "line_hi": "तिरुनेलवेली स्पेशलिस्ट/एसआर",
+      "line_en": "ESIC Tirunelveli Result",
+      "line_hi": "ईएसआईसी तिरुनेलवेली रिजल्ट",
       "posts": null
     },
     "status_en": "Result declared",
-    "status_hi": "रिजल्ट घोषित",
-    "summary_en": "View the interview results for Full Time / Part Time Specialist and Senior Resident posts at ESIC Hospital Tirunelveli. Candidates who appeared for the interview can check their selection status in the official result notice.",
-    "summary_hi": "ईएसआईसी अस्पताल तिरुनेलवेली में फुल टाइम / पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट पदों के लिए इंटरव्यू परिणाम देखें। इंटरव्यू में शामिल होने वाले उम्मीदवार आधिकारिक परिणाम नोटिस में अपनी चयन स्थिति की जांच कर सकते हैं।",
-    "vacancies": [],
+    "status_hi": "परिणाम घोषित",
+    "summary_en": "Check the provisional selection list for Full Time/Part Time Specialist and Senior Resident posts at ESIC Hospital Tirunelveli based on the walk-in-interview held on 16 Dec 2026.",
+    "summary_hi": "16 दिसंबर 2026 को आयोजित वॉक-इन-इंटरव्यू के आधार पर ईएसआईसी अस्पताल तिरुनेलवेली में फुल टाइम/पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट पदों के लिए अनंतिम चयन सूची देखें।",
+    "vacancies": [
+      {
+        "detail_en": "Selected candidates include Dr. Sivasubramanian (Radiology), Dr. G.A. Scindiaa (Biochemistry), Dr. P. Shri Harini (Pathology), Dr. Swathikaa P. (Orthopaedics), Rn Ram Vignesh (Paediatrics), and Dr. Mohan K (Accident & Emergency).",
+        "detail_hi": "चयनित उम्मीदवारों में डॉ. शिवसुब्रमनियन (रेडियोलॉजी), डॉ. जी.ए. सिंधिया (बायोकैमिस्ट्री), डॉ. पी. श्री हरिणी (पैथोलॉजी), डॉ. स्वाथिका पी. (ऑर्थोपेडिक्स), आरएन राम विग्नेश (पीडियाट्रिक्स) और डॉ. मोहन के (एक्सीडेंट एंड इमरजेंसी) शामिल हैं।",
+        "post_en": "Full Time / Part Time Specialist & Senior Resident",
+        "post_hi": "फुल टाइम / पार्ट टाइम स्पेशलिस्ट और सीनियर रेजिडेंट",
+        "total": null
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the interview for specialist and senior resident posts at ESIC Hospital Tirunelveli."
+      "Candidates who attended the walk-in-interview at ESIC Hospital Tirunelveli on 16 Dec 2026."
     ],
     "who_hi": [
-      "ईएसआईसी अस्पताल तिरुनेलवेली में स्पेशलिस्ट और सीनियर रेजिडेंट पदों के लिए इंटरव्यू में शामिल होने वाले उम्मीदवार।"
+      "वे उम्मीदवार जो 16 दिसंबर 2026 को ईएसआईसी अस्पताल तिरुनेलवेली में वॉक-इन-इंटरव्यू में शामिल हुए थे।"
     ]
   },
   "pdf": {
@@ -171,11 +207,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-23T11:30:29Z",
-  "qual": [
-    "graduate",
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "esic-hospital-tirunelveli-specialist-and-senior-resident-result",
   "source_id": "esic-recruitment",
   "status": "approved",

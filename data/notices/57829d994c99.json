@@ -31,10 +31,12 @@
   "org": "KVS",
   "page": {
     "after_en": [
-      "Candidates whose documents are verified successfully in Phase 2 will proceed to the final appointment stage."
+      "Scrutiny and verification of submitted documents by Kendriya Vidyalaya Sangathan",
+      "Further stages of recruitment process as per KVS guidelines"
     ],
     "after_hi": [
-      "जिन अभ्यर्थियों के दस्तावेज़ चरण 2 में सफलतापूर्वक सत्यापित हो जाएंगे, वे अंतिम नियुक्ति चरण में आगे बढ़ेंगे।"
+      "केंद्रीय विद्यालय संगठन द्वारा जमा किए गए दस्तावेज़ों की जांच और सत्यापन",
+      "केवीएस दिशानिर्देशों के अनुसार भर्ती प्रक्रिया के आगे के चरण"
     ],
     "age": [],
     "apply_start": null,
@@ -42,54 +44,103 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the PDF list",
-      "Keep all original certificates ready for verification",
-      "Check the official website for venue and date details"
+      "Check your roll number in the official PDF list",
+      "Gather all 10th to highest qualification marksheets and certificates",
+      "Fill out the bio-data form",
+      "Scan documents in PDF format and self-attest",
+      "Send email before 26 Dec 2026"
     ],
     "checklist_hi": [
-      "पीडीएफ सूची में अपना रोल नंबर जांचें",
-      "सत्यापन के लिए सभी मूल प्रमाण पत्र तैयार रखें",
-      "स्थान और तिथि विवरण के लिए आधिकारिक वेबसाइट देखें"
+      "आधिकारिक पीडीएफ सूची में अपना रोल नंबर जांचें",
+      "10वीं से लेकर उच्चतम योग्यता तक के सभी अंक पत्र और प्रमाण पत्र एकत्र करें",
+      "बायो-डेटा फॉर्म भरें",
+      "दस्तावेज़ों को पीडीएफ प्रारूप में स्कैन करें और स्व-सत्यापित करें",
+      "26 दिसम् 2026 से पहले ईमेल भेजें"
     ],
     "conducted_by_en": "Kendriya Vidyalaya Sangathan (KVS)",
     "conducted_by_hi": "केंद्रीय विद्यालय संगठन (केवीएस)",
-    "dates": [],
+    "dates": [
+      {
+        "label_en": "Notice Date",
+        "label_hi": "सूचना तिथि",
+        "value_en": "23 Dec 2026",
+        "value_hi": "23 दिसम् 2026"
+      },
+      {
+        "label_en": "Document Submission Last Date",
+        "label_hi": "दस्तावेज़ जमा करने की अंतिम तिथि",
+        "value_en": "26 Dec 2026",
+        "value_hi": "26 दिसम् 2026"
+      }
+    ],
     "documents_en": [
-      "Printout of the document verification letter / notice",
-      "Original and self-attested copies of educational certificates",
-      "Identity proof",
-      "Category certificate if applicable"
+      "Duly filled bio-data format",
+      "Certificates and marksheets starting from 10th onwards",
+      "Caste / Category certificate (SC / OBC-NCL) in prescribed proforma for Central Government",
+      "Undertaking for willingness to be posted anywhere in India",
+      "Copy of Aadhar Card",
+      "Admit Card of Tier-I and Tier-II examination",
+      "No Objection Certificate / Vigilance Clearance / Service Certificate with work profile (if applicable)"
     ],
     "documents_hi": [
-      "दस्तावेज़ सत्यापन पत्र / नोटिस का प्रिंटआउट",
-      "शैक्षणिक प्रमाण पत्र की मूल और स्व-सत्यापित प्रतियां",
-      "पहचान प्रमाण",
-      "यदि लागू हो तो श्रेणी प्रमाण पत्र"
+      "विधिवत भरा हुआ बायो-डेटा प्रारूप",
+      "10वीं से आगे के प्रमाण पत्र और अंकतालिकाएं",
+      "केंद्र सरकार के लिए निर्धारित प्रोफॉर्मा में जाति / श्रेणी प्रमाण पत्र (एससी / ओबीसी-एनसीएल)",
+      "भारत में कहीं भी तैनात होने की इच्छा का मुचलका",
+      "आधार कार्ड की प्रति",
+      "टीयर-I और टीयर-II परीक्षा का प्रवेश पत्र",
+      "अनापत्ति प्रमाण पत्र / सतर्कता निकासी / कार्य प्रोफाइल के साथ सेवा प्रमाण पत्र (यदि लागू हो)"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Shortlisting Criteria",
+        "label_hi": "शॉर्टलिस्टिंग मानदंड",
+        "value_en": "Based on Tier-I and Tier-II examination performance",
+        "value_hi": "टीयर-I और टीयर-II परीक्षा के प्रदर्शन के आधार पर"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the second stage of document verification conducted by Kendriya Vidyalaya Sangathan for candidates shortlisted under the Senior Secretariat Assistant recruitment to verify their eligibility and certificates.",
-        "a_hi": "यह वरिष्ठ सचिवालय सहायक भर्ती के तहत शॉर्टलिस्ट किए गए अभ्यर्थियों की पात्रता और प्रमाण पत्र सत्यापित करने के लिए केंद्रीय विद्यालय संगठन द्वारा आयोजित दस्तावेज़ सत्यापन का दूसरा चरण है।",
+        "a_en": "It is the second round of document verification conducted by Kendriya Vidyalaya Sangathan for candidates shortlisted through Tier-I and Tier-II exams for the Senior Secretariat Assistant recruitment.",
+        "a_hi": "यह वरिष्ठ सचिवालय सहायक भर्ती के लिए टीयर-I और टीयर-II परीक्षाओं के माध्यम से शॉर्टलिस्ट किए गए उम्मीदवारों के लिए केंद्रीय विद्यालय संगठन द्वारा आयोजित दस्तावेज़ सत्यापन का दूसरा दौर है।",
         "q_en": "What is KVS SSA Phase 2 Document Verification?",
-        "q_hi": "केवीएस एसएसए द्वितीय चरण दस्तावेज़ सत्यापन क्या है?"
+        "q_hi": "केवीएस एसएसए चरण 2 दस्तावेज़ सत्यापन क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Ex-Servicemen Quota",
+        "label_hi": "भूतपूर्व सैनिक कोटा",
+        "value_en": "Vacancies under ESM quota are already filled; ESM candidates need not submit documents.",
+        "value_hi": "ईएसएम कोटा के तहत रिक्तियां पहले ही भर चुकी हैं; ईएसएम उम्मीदवारों को दस्तावेज़ जमा करने की आवश्यकता नहीं है।"
+      }
+    ],
     "faq": [
       {
-        "a_en": "You can download the PDF notice from the official KVS website and use the search function to find your roll number.",
-        "a_hi": "आप आधिकारिक केवीएस वेबसाइट से पीडीएफ नोटिस डाउनलोड कर सकते हैं और अपना रोल नंबर खोजने के लिए खोज सुविधा का उपयोग कर सकते हैं।",
-        "q_en": "How can I check my name in the KVS SSA Phase 2 DV list?",
-        "q_hi": "मैं केवीएस एसएसए चरण 2 डीवी सूची में अपना नाम कैसे देख सकता हूँ?"
+        "a_en": "The last date to submit scanned documents via email is 26.12.2026.",
+        "a_hi": "ईमेल के माध्यम से स्कैन किए गए दस्तावेज़ जमा करने की अंतिम तिथि 26.12.2026 है।",
+        "q_en": "What is the last date to submit documents for KVS SSA Phase 2 DV?",
+        "q_hi": "केवीएस एसएसए चरण 2 डीवी के लिए दस्तावेज़ जमा करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "This notice is issued under Advertisement Number 01/2025.",
-        "a_hi": "यह नोटिस विज्ञापन संख्या 01/2025 के तहत जारी किया गया है।",
-        "q_en": "Which advertisement number is associated with this KVS SSA notice?",
-        "q_hi": "इस केवीएस एसएसए नोटिस से कौन सा विज्ञापन संख्या जुड़ा है?"
+        "a_en": "You must send the documents to ssa.dv.kvs@gmail.com.",
+        "a_hi": "आपको ssa.dv.kvs@gmail.com पर दस्तावेज़ भेजने होंगे।",
+        "q_en": "What is the email address to send KVS SSA DV documents?",
+        "q_hi": "केवीएस एसएसए डीवी दस्तावेज़ भेजने के लिए ईमेल पता क्या है?"
+      },
+      {
+        "a_en": "No, Ex-Servicemen candidates are not required to submit documents as ESM vacancies are already filled.",
+        "a_hi": "नहीं, भूतपूर्व सैनिकों को दस्तावेज़ जमा करने की आवश्यकता नहीं है क्योंकि ईएसएम रिक्तियां पहले ही भरी जा चुकी हैं।",
+        "q_en": "Are Ex-Servicemen candidates required to submit documents for this round?",
+        "q_hi": "क्या भूतपूर्व सैनिक उम्मीदवारों को इस दौर के लिए दस्तावेज़ जमा करने की आवश्यकता है?"
+      },
+      {
+        "a_en": "Candidates must mention their Name, Roll Number, and Post Applied for (Senior Secretariat Assistant) in the subject line.",
+        "a_hi": "उम्मीदवारों को विषय पंक्ति में अपना नाम, रोल नंबर और पद का नाम (वरिष्ठ सचिवालय सहायक) उल्लेख करना होगा।",
+        "q_en": "What details should be mentioned in the subject line of the email?",
+        "q_hi": "ईमेल की विषय पंक्ति में किन विवरणों का उल्लेख किया जाना चाहिए?"
       }
     ],
     "fees": [],
@@ -97,30 +148,38 @@
     "h1_hi": "केवीएस वरिष्ठ सचिवालय सहायक दस्तावेज़ सत्यापन सूची 2026 – द्वितीय चरण चयनित सूची",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official KVS website at kvs.gov.in",
-      "Click on the announcements or notices section regarding the Senior Secretariat Assistant Phase 2 DV list",
-      "Open the PDF notice and check your roll number in the selected list",
-      "Download and save the notice for future reference"
+      "Check your name and roll number in the Phase 2 document verification list.",
+      "Prepare all requisite documents including bio-data, 10th onwards marksheets, caste certificate, Aadhar card, and admit cards.",
+      "Scan all documents clearly in PDF format and self-attest them.",
+      "Send the email to ssa.dv.kvs@gmail.com with your Name, Roll Number, and Post Applied for in the subject line on or before 26.12.2026."
     ],
     "how_hi": [
-      "केवीएस की आधिकारिक वेबसाइट kvs.gov.in पर जाएं",
-      "वरिष्ठ सचिवालय सहायक द्वितीय चरण डीवी सूची से संबंधित घोषणाओं या नोटिस अनुभाग पर क्लिक करें",
-      "पीडीएफ नोटिस खोलें और चयनित सूची में अपना रोल नंबर जांचें",
-      "भविष्य के संदर्भ के लिए नोटिस को डाउनलोड और सहेजें"
+      "चरण 2 दस्तावेज़ सत्यापन सूची में अपना नाम और रोल नंबर जांचें।",
+      "बायो-डेटा, 10वीं से आगे की अंकतालिकाएं, जाति प्रमाण पत्र, आधार कार्ड और एडमिट कार्ड सहित सभी आवश्यक दस्तावेज़ तैयार करें।",
+      "सभी दस्तावेज़ों को पीडीएफ प्रारूप में स्पष्ट रूप से स्कैन करें और स्व-सत्यापित करें।",
+      "विषय पंक्ति में अपना नाम, रोल नंबर और पद का नाम लिखकर 26.12.2026 को या उससे पहले ssa.dv.kvs@gmail.com पर ईमेल भेजें।"
     ],
-    "intro_en": "Kendriya Vidyalaya Sangathan (KVS) has published the list of candidates called for the second phase of document verification for the Senior Secretariat Assistant (SSA) recruitment under Advertisement Number 01/2025. Candidates who appeared for the examination and are awaiting the next stage can now check the official list. This notice contains the roll numbers of shortlisted candidates along with instructions for the document verification process.",
-    "intro_hi": "केंद्रीय विद्यालय संगठन (केवीएस) ने विज्ञापन संख्या 01/2025 के तहत वरिष्ठ सचिवालय सहायक (एसएसए) भर्ती के लिए दस्तावेज़ सत्यापन के दूसरे चरण हेतु बुलाए गए अभ्यर्थियों की सूची प्रकाशित कर दी है। परीक्षा में शामिल होने वाले और अगले चरण का इंतजार कर रहे अभ्यर्थी अब आधिकारिक सूची देख सकते हैं। इस सूचना में दस्तावेज़ सत्यापन प्रक्रिया के निर्देशों के साथ शॉर्टलिस्ट किए गए अभ्यर्थियों के रोल नंबर शामिल हैं।",
+    "intro_en": "Kendriya Vidyalaya Sangathan (KVS) has published the notice regarding the second round of document verification for the Senior Secretariat Assistant (SSA) post against Recruitment Notification No. 01/2025. Candidates whose roll numbers and names appear in the list are required to submit scanned copies of their requisite documents via email by 26.12.2026. Ex-Servicemen candidates are not required to submit documents for this round as ESM vacancies are already filled. Candidates must ensure all certificates are clear, legible, and self-attested.",
+    "intro_hi": "केंद्रीय विद्यालय संगठन (केवीएस) ने भर्ती अधिसूचना संख्या 01/2025 के तहत वरिष्ठ सचिवालय सहायक (एसएसए) पद के लिए दस्तावेज़ सत्यापन के दूसरे दौर के संबंध में सूचना जारी की है। जिन उम्मीदवारों के नाम और रोल नंबर सूची में हैं, उन्हें 26.12.2026 तक ईमेल के माध्यम से अपने आवश्यक दस्तावेज़ों की स्कैन की गई प्रतियां जमा करनी होंगी। भूतपूर्व सैनिकों को इस दौर के लिए दस्तावेज़ जमा करने की आवश्यकता नहीं है क्योंकि रिक्तियां पहले ही भरी जा चुकी हैं।",
     "last_date": null,
     "mistakes_en": [
-      "Failing to check all pages of the PDF for your roll number",
-      "Missing the specified date and venue for document verification"
+      "Do not forget to mention Name, Roll Number, and Post Applied for in the subject line of the email.",
+      "Ensure all documents are clear, legible, and self-attested before scanning.",
+      "Do not submit documents after the deadline of 26.12.2026."
     ],
     "mistakes_hi": [
-      "अपने रोल नंबर के लिए पीडीएफ के सभी पृष्ठों की जांच न करना",
-      "दस्तावेज़ सत्यापन के लिए निर्धारित तिथि और स्थान से चूक जाना"
+      "ईमेल की विषय पंक्ति में नाम, रोल नंबर और पद का उल्लेख करना न भूलें।",
+      "स्कैन करने से पहले सुनिश्चित करें कि सभी दस्तावेज़ स्पष्ट, पठनीय और स्व-सत्यापित हों।",
+      "26.12.2026 की समय सीमा के बाद दस्तावेज़ न भेजें।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Ex-Servicemen candidates (as vacancies are already filled)",
+      "Candidates who fail to submit documents by the stipulated timeline"
+    ],
+    "not_hi": [
+      "भूतपूर्व सैनिक उम्मीदवार (चूंकि रिक्तियां पहले ही भरी जा चुकी हैं)",
+      "जो उम्मीदवार निर्धारित समय सीमा के भीतर दस्तावेज़ जमा करने में विफल रहते हैं"
+    ],
     "notice_date": "2026-12-23",
     "official_site": "https://kvs.gov.in/",
     "physical": [],
@@ -139,42 +198,56 @@
         "value_hi": "01/2025"
       },
       {
-        "label_en": "Notice Type",
-        "label_hi": "सूचना का प्रकार",
-        "value_en": "Phase 2 Document Verification List",
-        "value_hi": "द्वितीय चरण दस्तावेज़ सत्यापन सूची"
+        "label_en": "Document Submission Last Date",
+        "label_hi": "दस्तावेज़ जमा करने की अंतिम तिथि",
+        "value_en": "26 Dec 2026",
+        "value_hi": "26 दिसम् 2026"
+      },
+      {
+        "label_en": "Email for Submission",
+        "label_hi": "जमा करने के लिए ईमेल",
+        "value_en": "ssa.dv.kvs@gmail.com",
+        "value_hi": "ssa.dv.kvs@gmail.com"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Examination",
-      "Document Verification Phase 1",
-      "Document Verification Phase 2"
+      "Tier-I Examination",
+      "Tier-II Examination",
+      "Document Verification (Phase 1 & Phase 2)"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
-      "दस्तावेज़ सत्यापन चरण 1",
-      "दस्तावेज़ सत्यापन चरण 2"
+      "टीयर-I परीक्षा",
+      "टीयर-II परीक्षा",
+      "दस्तावेज़ सत्यापन (चरण 1 और चरण 2)"
     ],
     "share_card": {
-      "headline_en": "Document Verification",
-      "headline_hi": "दस्तावेज़ सत्यापन",
+      "headline_en": "DV List Released",
+      "headline_hi": "दस्तावेज़ सत्यापन सूची जारी",
       "kind": "sched",
-      "line_en": "SSA Phase 2 DV List",
-      "line_hi": "एसएसए द्वितीय चरण डीवी सूची",
+      "line_en": "KVS SSA Phase 2 DV",
+      "line_hi": "केवीएस एसएसए चरण 2 डीवी",
       "posts": null
     },
-    "status_en": "Phase 2 document verification list released",
+    "status_en": "Phase 2 Document Verification list released",
     "status_hi": "द्वितीय चरण दस्तावेज़ सत्यापन सूची जारी",
-    "summary_en": "Kendriya Vidyalaya Sangathan has released the list of candidates shortlisted for the second phase of document verification for the Senior Secretariat Assistant post. Candidates can check their roll numbers in the official notice issued under advertisement number 01/2025.",
-    "summary_hi": "केंद्रीय विद्यालय संगठन ने वरिष्ठ सचिवालय सहायक पद के लिए दस्तावेज़ सत्यापन के दूसरे चरण हेतु शॉर्टलिस्ट किए गए अभ्यर्थियों की सूची जारी कर दी है। अभ्यर्थी विज्ञापन संख्या 01/2025 के तहत जारी आधिकारिक सूचना में अपने रोल नंबर देख सकते हैं।",
-    "vacancies": [],
+    "summary_en": "Kendriya Vidyalaya Sangathan has released the list of candidates selected for the second phase of document verification for the Senior Secretariat Assistant post under Advt No 01/2025. Shortlisted candidates must email their scanned documents by 26.12.2026.",
+    "summary_hi": "केंद्रीय विद्यालय संगठन ने विज्ञापन संख्या 01/2025 के तहत वरिष्ठ सचिवालय सहायक पद के लिए दस्तावेज़ सत्यापन के दूसरे चरण हेतु चयनित अभ्यर्थियों की सूची जारी कर दी है। चयनित अभ्यर्थी 26.12.2026 तक अपने स्कैन किए गए दस्तावेज़ ईमेल करें।",
+    "vacancies": [
+      {
+        "detail_en": "Shortlisted candidates list released for Phase 2 DV",
+        "detail_hi": "चरण 2 दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची जारी",
+        "post_en": "Senior Secretariat Assistant (SSA)",
+        "post_hi": "वरिष्ठ सचिवालय सहायक (एसएसए)",
+        "total": null
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the KVS SSA recruitment 01/2025 and are awaiting Phase 2 document verification"
+      "Candidates shortlisted for Phase 2 Document Verification of KVS SSA Recruitment 2025"
     ],
     "who_hi": [
-      "केवीएस एसएसए भर्ती 01/2025 के लिए परीक्षा देने वाले और द्वितीय चरण के दस्तावेज़ सत्यापन की प्रतीक्षा कर रहे अभ्यर्थी"
+      "केवीएस एसएसए भर्ती 2025 के चरण 2 दस्तावेज़ सत्यापन के लिए शॉर्टलिस्ट किए गए उम्मीदवार"
     ]
   },
   "pdf": {
@@ -184,10 +257,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-23T13:23:37Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "kvs-senior-secretariat-assistant-dv-list-2026-phase-2-selected-l",
   "source_id": "kvs-home",
   "status": "approved",

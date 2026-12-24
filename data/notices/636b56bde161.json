@@ -4,15 +4,15 @@
   "card": {
     "confidence": "high",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2027-01-17",
     "list": true,
     "posts": "उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक), सहायक उपनिरीक्षक (लेखा)",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
     "summary_en": "UP Police has released the direct recruitment notification for Sub Inspector and Assistant Sub Inspector posts for 2026. Interested candidates should read the official notification for details.",
     "summary_hi": "उत्तर प्रदेश पुलिस ने वर्ष 2026 के लिए उपनिरीक्षक और सहायक उपनिरीक्षक के पदों पर सीधी भर्ती की विज्ञप्ति जारी कर दी है। योग्य उम्मीदवार विवरण के लिए आधिकारिक अधिसूचना देखें।",
-    "title_en": "UP Police SI and ASI Recruitment 2026 – Notification for Posts",
-    "title_hi": "उत्तर प्रदेश पुलिस उपनिरीक्षक और सहायक उपनिरीक्षक भर्ती 2026 – पदों के लिए विज्ञप्ति",
+    "title_en": "UP Police SI and ASI Recruitment 2026 – Apply Online for 151 Posts",
+    "title_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई भर्ती 2026 – 151 पदों के लिए ऑनलाइन आवेदन",
     "type": "Job",
     "vacancies": null
   },
@@ -21,8 +21,8 @@
     "age_max": null,
     "age_min": null,
     "age_on": null,
-    "domicile": "Uttar Pradesh",
-    "qual": null,
+    "domicile": null,
+    "qual": "graduate",
     "relax": {}
   },
   "exam": {
@@ -43,143 +43,282 @@
   "org": "UP Police",
   "page": {
     "after_en": [
-      "Candidates who qualify the written exam will be called for document verification and physical tests."
+      "Candidates who qualify the written exam will be called for computer typing and shorthand tests, followed by document verification."
     ],
     "after_hi": [
-      "लिखित परीक्षा में सफल होने वाले उम्मीदवारों को दस्तावेज़ सत्यापन और शारीरिक परीक्षण के लिए बुलाया जाएगा।"
+      "लिखित परीक्षा में सफल होने वाले अभ्यर्थियों को कंप्यूटर टंकण और आशुलिपि परीक्षा के लिए बुलाया जाएगा, जिसके बाद दस्तावेज़ सत्यापन होगा।"
     ],
     "age": [],
-    "apply_start": null,
-    "apply_url": null,
+    "apply_start": "2026-12-18",
+    "apply_url": "https://uppbpb.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Read the official notice thoroughly."
+      "Check your eligibility and required typing speed.",
+      "Keep your graduation marksheet and O Level certificate ready.",
+      "Submit the online form before 17 January 2027."
     ],
     "checklist_hi": [
-      "आधिकारिक नोटिस को अच्छी तरह पढ़ें।"
+      "अपनी पात्रता और आवश्यक टंकण गति की जाँच करें।",
+      "अपनी स्नातक अंकतालिका और ओ लेवल प्रमाण पत्र तैयार रखें।",
+      "17 जनवरी 2027 से पहले ऑनलाइन फॉर्म जमा करें।"
     ],
     "conducted_by_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPBPB)",
     "conducted_by_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड",
-    "dates": [],
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "विज्ञाप्ति तिथि",
+        "value_en": "17 Dec 2026",
+        "value_hi": "17 दिसं 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
+        "value_en": "18 Dec 2026",
+        "value_hi": "18 दिसं 2026"
+      },
+      {
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन अंतिम तिथि",
+        "value_en": "17 Jan 2027",
+        "value_hi": "17 जन 2027"
+      },
+      {
+        "label_en": "Fee submission last date",
+        "label_hi": "शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "17 Jan 2027",
+        "value_hi": "17 जन 2027"
+      },
+      {
+        "label_en": "Fee adjustment last date",
+        "label_hi": "शुल्क समायोजन की अंतिम तिथि",
+        "value_en": "20 Jan 2027",
+        "value_hi": "20 जन 2027"
+      }
+    ],
     "documents_en": [
-      "Educational certificates",
-      "Identity proof",
-      "Category certificate if applicable"
+      "Educational mark sheets and degree certificates",
+      "NIELIT O Level computer certificate",
+      "Caste and category certificates (if applicable)",
+      "Scanned photograph and signature"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
-      "पहचान प्रमाण",
-      "श्रेणी प्रमाण पत्र यदि लागू हो"
+      "शैक्षिक अंकतालिका और डिग्री प्रमाण पत्र",
+      "नीलिट ओ लेवल कंप्यूटर प्रमाण पत्र",
+      "जाति और श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "स्कैन की गई फोटो और हस्ताक्षर"
     ],
     "eligibility": [
       {
-        "label_en": "Notification Details",
-        "label_hi": "अधिसूचना विवरण",
-        "value_en": "As per UP Police recruitment rules for SI and ASI posts.",
-        "value_hi": "उत्तर प्रदेश पुलिस उपनिरीक्षक और सहायक उपनिरीक्षक भर्ती नियमों के अनुसार।"
+        "label_en": "SI (Confidential) Education",
+        "label_hi": "एसआई (गोपनीय) शिक्षा",
+        "value_en": "Graduate from a recognized university, Hindi typing 25 wpm, English typing 30 wpm, Hindi shorthand 80 wpm, and NIELIT 'O' Level computer certificate.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक, हिंदी टंकण 25 शब्द प्रति मिनट, अंग्रेजी टंकण 30 शब्द प्रति मिनट, हिंदी आशुलिपि 80 शब्द प्रति मिनट और नीलिट 'ओ' लेवल कंप्यूटर प्रमाण पत्र।"
+      },
+      {
+        "label_en": "ASI (Clerk) Education",
+        "label_hi": "एएसआई (लिपिक) शिक्षा",
+        "value_en": "Graduate from a recognized university, Hindi typing 25 wpm, English typing 30 wpm, and NIELIT 'O' Level computer certificate.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक, हिंदी टंकण 25 शब्द प्रति मिनट, अंग्रेजी टंकण 30 शब्द प्रति मिनट और नीलिट 'ओ' लेवल कंप्यूटर प्रमाण पत्र।"
+      },
+      {
+        "label_en": "ASI (Accounts) Education",
+        "label_hi": "एएसआई (लेखा) शिक्षा",
+        "value_en": "Graduate in Commerce (B.Com) or Post Graduate Diploma in Accountancy from a recognized university, Hindi typing 15 wpm, and NIELIT 'O' Level computer certificate.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से वाणिज्य में स्नातक या लेखा शास्त्र में परास्नातक डिप्लोमा, हिंदी टंकण 15 शब्द प्रति मिनट और नीलिट 'ओ' लेवल कंप्यूटर प्रमाण पत्र।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "This is a direct recruitment process conducted by the Uttar Pradesh Police Recruitment and Promotion Board for Sub Inspector and Assistant Sub Inspector positions.",
-        "a_hi": "यह उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड द्वारा उपनिरीक्षक और सहायक उपनिरीक्षक पदों के लिए आयोजित की जाने वाली सीधी भर्ती प्रक्रिया है।",
+        "a_en": "This is a direct recruitment process conducted by UPPBPB for ministerial posts including Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) in the Uttar Pradesh Police.",
+        "a_hi": "यह उत्तर प्रदेश पुलिस में उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) सहित ministerial पदों के लिए UPPBPB द्वारा आयोजित की जाने वाली सीधी भर्ती प्रक्रिया है।",
         "q_en": "What is UP Police SI and ASI Recruitment?",
-        "q_hi": "उत्तर प्रदेश पुलिस उपनिरीक्षक और सहायक उपनिरीक्षक भर्ती क्या है?"
+        "q_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई भर्ती क्या है?"
       }
     ],
     "extra": [],
     "faq": [
       {
-        "a_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPBPB) has released the notice.",
-        "a_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPBPB) ने नोटिस जारी किया है।",
-        "q_en": "Which board has released the SI and ASI recruitment 2026 notice?",
-        "q_hi": "किस बोर्ड ने उपनिरीक्षक और सहायक उपनिरीक्षक भर्ती 2026 का नोटिस जारी किया है?"
+        "a_en": "There are a total of 151 vacancies for Sub Inspector and Assistant Sub Inspector posts.",
+        "a_hi": "उपनिरीक्षक और सहायक उपनिरीक्षक पदों के लिए कुल 151 रिक्तियां हैं।",
+        "q_en": "What is the total number of vacancies in UP Police SI and ASI Recruitment 2026?",
+        "q_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई भर्ती 2026 में कुल कितनी रिक्तियां हैं?"
       },
       {
-        "a_en": "Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) posts are included.",
-        "a_hi": "उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) के पद शामिल हैं।",
-        "q_en": "What posts are included in this recruitment?",
-        "q_hi": "इस भर्ती में कौन से पद शामिल हैं?"
+        "a_en": "Online applications can be submitted from 18 December 2026 to 17 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन 18 दिसंबर 2026 से 17 जनवरी 2027 तक किए जा सकते हैं।",
+        "q_en": "What are the online application dates for UP Police SI and ASI 2026?",
+        "q_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई 2026 के लिए ऑनलाइन आवेदन की तिथियां क्या हैं?"
+      },
+      {
+        "a_en": "The application fee is ₹500 for General, EWS, and OBC candidates, and ₹400 for SC and ST candidates.",
+        "a_hi": "सामान्य, ईडब्ल्यूएस और ओबीसी अभ्यर्थियों के लिए आवेदन शुल्क ₹500 और एससी तथा एसटी अभ्यर्थियों के लिए ₹400 है।",
+        "q_en": "What is the application fee for UP Police SI and ASI Recruitment?",
+        "q_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई भर्ती के लिए आवेदन शुल्क कितना है?"
+      },
+      {
+        "a_en": "Candidates must be graduates from a recognized university with Hindi typing at 25 wpm, English typing at 30 wpm, and a NIELIT O Level computer certificate.",
+        "a_hi": "अभ्यर्थियों के पास मान्यता प्राप्त विश्वविद्यालय से स्नातक, 25 शब्द प्रति मिनट हिंदी टंकण, 30 शब्द प्रति मिनट अंग्रेजी टंकण और नीलिट ओ लेवल कंप्यूटर प्रमाण पत्र होना चाहिए।",
+        "q_en": "What is the educational qualification for UP Police ASI Clerk?",
+        "q_hi": "उत्तर प्रदेश पुलिस एएसआई लिपिक के लिए शैक्षिक अर्हता क्या है?"
       }
     ],
-    "fees": [],
-    "h1_en": "UP Police SI and ASI Recruitment 2026 – Notification for Posts",
-    "h1_hi": "उत्तर प्रदेश पुलिस उपनिरीक्षक और सहायक उपनिरीक्षक भर्ती 2026 – पदों के लिए विज्ञप्ति",
+    "fees": [
+      {
+        "amount": "₹500",
+        "cat_en": "General / EWS / OBC",
+        "cat_hi": "सामान्य / ई०डब्लू०एस० / अन्य पिछड़ा वर्ग"
+      },
+      {
+        "amount": "₹400",
+        "cat_en": "SC / ST",
+        "cat_hi": "अनुसूचित जाति / अनुसूचित जनजाति"
+      }
+    ],
+    "h1_en": "UP Police SI and ASI Recruitment 2026 – Apply Online for 151 Posts",
+    "h1_hi": "उत्तर प्रदेश पुलिस एसआई और एएसआई भर्ती 2026 – 151 पदों के लिए ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official UPPBPB website.",
-      "Read the notification carefully.",
-      "Proceed to apply online when the link is active."
+      "Visit the official website uppbpb.gov.in.",
+      "Complete One Time Registration (OTR).",
+      "Fill out the online application form carefully.",
+      "Upload required educational and reservation certificates.",
+      "Pay the application fee and submit the final form."
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट पर जाएं।",
-      "अधिसूचना को ध्यान से पढ़ें।",
-      "लिंक सक्रिय होने पर ऑनलाइन आवेदन करें।"
+      "आधिकारिक वेबसाइट uppbpb.gov.in पर जाएं।",
+      "वन टाइम रजिस्ट्रेशन (ओटीआर) पूरा करें।",
+      "ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें।",
+      "आवश्यक शैक्षिक और आरक्षण प्रमाण पत्र अपलोड करें।",
+      "आवेदन शुल्क का भुगतान करें और अंतिम रूप से फॉर्म जमा करें।"
     ],
-    "intro_en": "The Uttar Pradesh Police Recruitment and Promotion Board (UPPBPB) has issued the recruitment notification for Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) posts for 2026. Candidates who meet the eligibility criteria can read the official notification for complete details regarding the application process, age limit, and selection stages. This notification is published on the official UPPBPB website.",
-    "intro_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPBPB) ने वर्ष 2026 के लिए उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) के पदों के लिए भर्ती विज्ञप्ति जारी की है। जो उम्मीदवार पात्रता मापदंडों को पूरा करते हैं, वे आवेदन प्रक्रिया, आयु सीमा और चयन चरणों के बारे में पूरी जानकारी के लिए आधिकारिक अधिसूचना पढ़ सकते हैं। यह विज्ञप्ति आधिकारिक वेबसाइट पर प्रकाशित की गई है।",
-    "last_date": null,
+    "intro_en": "Uttar Pradesh Police Recruitment and Promotion Board (UPPBPB) has issued the notification for direct recruitment to 151 posts of Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) for 2026. Online applications begin on 18 December 2026 and will close on 17 January 2027. Candidates must complete One Time Registration (OTR) before applying. Interested and eligible candidates should read the official notification carefully before submitting their online forms.",
+    "intro_hi": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPBPB) ने वर्ष 2026 के लिए उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) के 151 पदों पर सीधी भर्ती की विज्ञप्ति जारी की है। ऑनलाइन आवेदन 18 दिसंबर 2026 से शुरू होंगे और 17 जनवरी 2027 को समाप्त होंगे। आवेदन करने से पहले अभ्यर्थियों को ओटीआर (वन टाइम रजिस्ट्रेशन) करना अनिवार्य है। योग्य और इच्छुक उम्मीदवार आवेदन करने से पहले आधिकारिक अधिसूचना को ध्यान से पढ़ें।",
+    "last_date": "2027-01-17",
     "mistakes_en": [
-      "Do not miss reading the official notification carefully before applying."
+      "Do not forget to complete One Time Registration (OTR) before applying.",
+      "Ensure all uploaded documents match the details entered in the application form."
     ],
     "mistakes_hi": [
-      "आवेदन करने से पहले आधिकारिक अधिसूचना को ध्यान से पढ़ना न भूलें।"
+      "आवेदन करने से पहले वन टाइम रजिस्ट्रेशन (ओटीआर) पूरा करना न भूलें।",
+      "सुनिश्चित करें कि सभी अपलोड किए गए दस्तावेज़ आवेदन पत्र में दर्ज विवरण से मेल खाते हों।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Appearing candidates or those without the required educational and computer certificates at the time of application."
+    ],
+    "not_hi": [
+      "आवेदन करते समय अपेक्षित शैक्षिक और कंप्यूटर प्रमाण पत्र न रखने वाले या अपीयरिंग अभ्यर्थी।"
+    ],
     "notice_date": "2026-12-17",
-    "official_site": "https://uppbpb.gov.in/",
+    "official_site": "https://uppbpb.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
         "label_en": "Posts",
         "label_hi": "पद",
-        "value_en": "Sub Inspector (Confidential), ASI (Clerk), ASI (Accounts)",
-        "value_hi": "उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक), सहायक उपनिरीक्षक (लेखा)"
+        "value_en": "Sub Inspector & Assistant Sub Inspector",
+        "value_hi": "उपनिरीक्षक एवं सहायक उपनिरीक्षक"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "151",
+        "value_hi": "151"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "18 Dec 2026 to 17 Jan 2027",
+        "value_hi": "18 दिसं 2026 से 17 जन 2027"
+      },
+      {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "17 Jan 2027",
+        "value_hi": "17 जन 2027"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "PRPB-B(Li0S0)-01 / 2026",
+        "value_en_hi": "पीआरपीबी-बी(लि0सं०)-01 / 2026"
       }
     ],
-    "salary": [],
+    "salary": [
+      {
+        "label_en": "Police SI (Confidential)",
+        "label_hi": "पुलिस उप निरीक्षक (गोपनीय)",
+        "value_en": "Pay Band 9300-34800, Grade Pay 4200, Level-6 (₹35,400–1,12,400)",
+        "value_hi": "पे बैण्ड 9300-34800, ग्रेड पे 4200, लेवल-6 (₹35,400–1,12,400)"
+      },
+      {
+        "label_en": "Police ASI (Clerk)",
+        "label_hi": "पुलिस सहायक उप निरीक्षक (लिपिक)",
+        "value_en": "Pay Band 5200-20200, Grade Pay 2800, Level-5 (₹29,200–92,300)",
+        "value_hi": "पे बैण्ड 5200-20200, ग्रेड पे 2800, लेवल-5 (₹29,200–92,300)"
+      },
+      {
+        "label_en": "Police ASI (Accounts)",
+        "label_hi": "पुलिस सहायक उप निरीक्षक (लेखा)",
+        "value_en": "Pay Band 5200-20200, Grade Pay 2800, Level-5 (₹29,200–92,300)",
+        "value_hi": "पे बैण्ड 5200-20200, ग्रेड पे 2800, लेवल-5 (₹29,200–92,300)"
+      }
+    ],
     "selection_en": [
       "Written Examination",
-      "Document Verification and Physical Standard Test",
-      "Medical Examination"
+      "Computer Typing and Shorthand Test",
+      "Document Verification and Physical Standards Test"
     ],
     "selection_hi": [
       "लिखित परीक्षा",
-      "दस्तावेज़ सत्यापन और शारीरिक मानक परीक्षण",
-      "चिकित्सा परीक्षण"
+      "कंप्यूटर टंकण एवं आशुलिपि परीक्षा",
+      "दस्तावेज़ सत्यापन एवं शारीरिक मानक परीक्षण"
     ],
     "share_card": {
       "headline_en": "Recruitment 2026",
       "headline_hi": "भर्ती 2026",
       "kind": "job",
-      "line_en": "SI & ASI Recruitment",
-      "line_hi": "एसआई और एएसआई भर्ती",
-      "posts": null
+      "line_en": "SI and ASI Posts",
+      "line_hi": "एसआई और एएसआई पद",
+      "posts": "151"
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "UP Police has released the direct recruitment notification for Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) posts for 2026. Interested candidates should check the official website for details.",
-    "summary_hi": "उत्तर प्रदेश पुलिस ने वर्ष 2026 के लिए उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती की विज्ञप्ति जारी कर दी है। योग्य उम्मीदवार विवरण के लिए आधिकारिक वेबसाइट देखें।",
+    "summary_en": "UP Police has released the direct recruitment notification for Sub Inspector (Confidential), Assistant Sub Inspector (Clerk), and Assistant Sub Inspector (Accounts) posts for 2026. Eligible candidates can apply online from 18 December 2026 to 17 January 2027.",
+    "summary_hi": "उत्तर प्रदेश पुलिस ने वर्ष 2026 के लिए उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) और सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती की विज्ञप्ति जारी कर दी है। योग्य उम्मीदवार 18 दिसंबर 2026 से 17 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Refer to official notification",
-        "detail_hi": "आधिकारिक अधिसूचना देखें",
-        "post_en": "Sub Inspector (Confidential), ASI (Clerk) & ASI (Accounts)",
-        "post_hi": "उपनिरीक्षक (गोपनीय), सहायक उपनिरीक्षक (लिपिक) एवं सहायक उपनिरीक्षक (लेखा)",
-        "total": ""
+        "detail_en": "UR 14, EWS 02, OBC 07, SC 06, ST 00",
+        "detail_hi": "अनारक्षित 14, ईडब्ल्यूएस 02, ओबीसी 07, एससी 06, एसटी 00",
+        "post_en": "Police Sub Inspector (Confidential)",
+        "post_hi": "पुलिस उप निरीक्षक (गोपनीय)",
+        "total": "29"
+      },
+      {
+        "detail_en": "UR 43, EWS 10, OBC 28, SC 21, ST 02",
+        "detail_hi": "अनारक्षित 43, ईडब्ल्यूएस 10, ओबीसी 28, एससी 21, एसटी 02",
+        "post_en": "Police Assistant Sub Inspector (Clerk)",
+        "post_hi": "पुलिस सहायक उप निरीक्षक (लिपिक)",
+        "total": "104"
+      },
+      {
+        "detail_en": "UR 10, EWS 01, OBC 04, SC 03, ST 00",
+        "detail_hi": "अनारक्षित 10, ईडब्ल्यूएस 01, ओबीसी 04, एससी 03, एसटी 00",
+        "post_en": "Police Assistant Sub Inspector (Accounts)",
+        "post_hi": "पुलिस सहायक उप निरीक्षक (लेखा)",
+        "total": "18"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible candidates aspiring to join UP Police as SI or ASI."
+      "Graduates with required typing and computer qualifications looking for a police department job in UP."
     ],
     "who_hi": [
-      "उत्तर प्रदेश पुलिस में उपनिरीक्षक या सहायक उपनिरीक्षक के रूप में शामिल होने के इच्छुक योग्य उम्मीदवार।"
+      "उत्तर प्रदेश में पुलिस विभाग की नौकरी चाहने वाले अपेक्षित टंकण और कंप्यूटर अर्हता प्राप्त स्नातक।"
     ]
   },
   "pdf": {
@@ -189,10 +328,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-23T11:58:56Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "up-police-si-and-asi-recruitment-2026-notification-for-posts",
   "source_id": "uppbpb-home",
   "status": "approved",

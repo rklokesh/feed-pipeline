@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "certificate format document",
+    "summary_en": "This is a format for the EWS income and assets certificate required for recruitment.",
+    "summary_hi": "यह भर्ती के लिए आवश्यक आर्थिक रूप से कमजोर वर्ग प्रमाण पत्र का प्रारूप है।",
+    "title_en": "ESIC Medical College Hyderabad EWS Certificate Format",
+    "title_hi": "ईएसआईसी मेडिकल कॉलेज हैदराबाद आर्थिक रूप से कमजोर वर्ग प्रमाण पत्र प्रारूप",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest:429"
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Hospital, Sanathnagar, Hyderabad, Telangana RECRUITMENT OF FACULTY AND SENIOR RESIDENTS ON CONTRACTUAL BASIS- PDF size:(861.58 KB) . Application Form- PDF size:(832.63 KB) . Format of OBC Certificate- PDF size:(6",
   "url": "https://esic.gov.in/attachments/recruitmentfile/Format_of_EWS_Certificate_1798091002.pdf"
 }

@@ -12,7 +12,7 @@
     "summary_en": "Rajasthan RSSB has opened the last chance for candidates to edit their online application forms for the contractual teaching associate recruitment from December 23 to December 29, 2026.",
     "summary_hi": "राजस्थान कर्मचारी चयन बोर्ड ने संविदा टीचिंग एसोसिएशन भर्ती के ऑनलाइन आवेदन पत्र में संशोधन करने के लिए 23 दिसंबर से 29 दिसंबर 2026 तक अंतिम अवसर प्रदान किया है।",
     "title_en": "RSSB Contractual Teaching Associate Application Form Edit Notice 2026",
-    "title_hi": "राजस्थान कर्मचारी चयन बोर्ड संविदा टीचिंग एसोसिएशन आवेदन फॉर्म संशोधन सूचना 2026",
+    "title_hi": "राजस्थान कर्मचारी चयन बोर्ड संविदा टीचिंग एसोसिएट आवेदन फॉर्म संशोधन सूचना 2026",
     "type": "Update",
     "vacancies": 3540
   },
@@ -88,14 +88,14 @@
   "issue": 3000,
   "issue_tidy": true,
   "kind": "notification",
-  "notice_date": "2026-12-23",
+  "notice_date": "2026-12-22",
   "org": "RSSB Rajasthan",
   "page": {
     "after_en": [
-      "Evaluation of answers and final result declaration based on corrected details."
+      "Final result preparation based on corrected application data and exam performance."
     ],
     "after_hi": [
-      "उत्तरों का मूल्यांकन और संशोधित विवरण के आधार पर अंतिम परिणाम की घोषणा।"
+      "संशोधित आवेदन डेटा और परीक्षा प्रदर्शन के आधार पर अंतिम परिणाम तैयार किया जाएगा।"
     ],
     "age": [],
     "apply_start": "2026-04-30",
@@ -103,153 +103,175 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your online application form thoroughly.",
-      "Keep ₹300 ready for online fee payment.",
-      "Complete the editing process before 29 Dec 2026."
+      "Check category and marital status carefully before submitting edits.",
+      "Pay the ₹300 fee online.",
+      "Keep a printout of the modified application."
     ],
     "checklist_hi": [
-      "अपने ऑनलाइन आवेदन पत्र की अच्छी तरह से जांच करें।",
-      "ऑनलाइन शुल्क भुगतान के लिए ₹300 तैयार रखें।",
-      "29 दिसंबर 2026 से पहले संशोधन प्रक्रिया पूरी करें।"
+      "संशोधन सबमिट करने से पहले श्रेणी और वैवाहिक स्थिति की सावधानीपूर्वक जाँच करें।",
+      "₹300 का शुल्क ऑनलाइन भुगतान करें।",
+      "संशोधित आवेदन का प्रिंटआउट सुरक्षित रखें।"
     ],
-    "conducted_by_en": "Rajasthan Staff Selection Board (RSSB)",
-    "conducted_by_hi": "राजस्थान कर्मचारी चयन बोर्ड (RSSB)",
+    "conducted_by_en": "Rajasthan Subordinate and Ministerial Services Selection Board (RSSB)",
+    "conducted_by_hi": "राजस्थान कर्मचारी चयन बोर्ड",
     "dates": [
       {
-        "label_en": "Original notification date",
-        "label_hi": "मूल अधिसूचना तिथि",
+        "label_en": "Notification Date",
+        "label_hi": "अधिसूचना तिथि",
         "value_en": "30 Apr 2026",
         "value_hi": "30 अप्रैल 2026"
       },
       {
-        "label_en": "Paper I exam date",
-        "label_hi": "पेपर I परीक्षा तिथि",
+        "label_en": "First Paper Exam Date",
+        "label_hi": "प्रथम पत्र परीक्षा तिथि",
         "value_en": "17 Nov 2026",
         "value_hi": "17 नवंबर 2026"
       },
       {
-        "label_en": "Paper II exam date",
-        "label_hi": "पेपर II परीक्षा तिथि",
+        "label_en": "Second Paper Exam Date",
+        "label_hi": "द्वितीय पत्र परीक्षा तिथि",
         "value_en": "07 Dec 2026 to 21 Dec 2026",
         "value_hi": "07 दिसंबर 2026 से 21 दिसंबर 2026"
       },
       {
-        "label_en": "Edit window starts",
-        "label_hi": "संशोधन विंडो शुरू",
+        "label_en": "Edit Window Starts",
+        "label_hi": "संशोधन विंडो प्रारंभ",
         "value_en": "23 Dec 2026",
         "value_hi": "23 दिसंबर 2026"
       },
       {
-        "label_en": "Edit window ends",
+        "label_en": "Edit Window Ends",
         "label_hi": "संशोधन विंडो समाप्त",
-        "value_en": "29 Dec 2026",
-        "value_hi": "29 दिसंबर 2026"
+        "value_en": "29 Dec 2026 (23:59 PM)",
+        "value_hi": "29 दिसंबर 2026 (रात्रि 23:59 बजे)"
       }
     ],
-    "documents_en": [],
-    "documents_hi": [],
-    "eligibility": [],
+    "documents_en": [
+      "Application ID / Login credentials",
+      "Details for correction"
+    ],
+    "documents_hi": [
+      "आवेदन आईडी / लॉगिन विवरण",
+      "संशोधन हेतु विवरण"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Note on Edits",
+        "label_hi": "संशोधন निर्देश",
+        "value_en": "Candidates cannot change their own name, father's name, date of birth, photograph, signature, thumb impression, handwriting sample, and educational qualifications.",
+        "value_hi": "अभ्यर्थी स्वयं का नाम, पिता का नाम, जन्म तिथि, स्वयं का फोटोग्राफ, हस्ताक्षर, अंगूठा का निशान व हस्तलिपि नमूना तथा शैक्षणिक योग्यता में संशोधन नहीं कर सकेंगे।"
+      }
+    ],
     "exam_date": "2026-11-17",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an official notification providing candidates a final opportunity to correct mistakes in their submitted online application forms for the contractual teaching associate recruitment.",
-        "a_hi": "यह एक आधिकारिक अधिसूचना है जो अभ्यर्थियों को संविदा टीचिंग एसोसिएशन भर्ती के लिए उनके सबमिट किए गए ऑनलाइन आवेदन पत्रों में गलतियों को सुधारने का अंतिम अवसर प्रदान करती है।",
-        "q_en": "What is the RSSB Teaching Associate Form Edit Notice?",
-        "q_hi": "आरएसएसबी टीचिंग एसोसिएशन फॉर्म संशोधन सूचना क्या है?"
+        "a_en": "This is an official notice giving candidates a final opportunity to correct errors in their submitted online application forms for the Raj-CES Teaching Associate Recruitment 2026 by paying a fee.",
+        "a_hi": "यह एक आधिकारिक सूचना है जो उम्मीदवारों को शुल्क का भुगतान करके राज-सेस टीचिंग एसोसिएट भर्ती 2026 के लिए अपने जमा किए गए ऑनलाइन आवेदन पत्रों में त्रुटियों को सुधारने का अंतिम अवसर देती है।",
+        "q_en": "What is the RSSB Teaching Associate Application Edit Notice?",
+        "q_hi": "आरएसएसबी टीचिंग एसोसिएट आवेदन संशोधन नोटिस क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Notice Issue Date",
+        "label_hi": "नोटिस जारी होने की तिथि",
+        "value_en": "22 Dec 2026",
+        "value_hi": "22 दिसंबर 2026"
+      }
+    ],
     "faq": [
       {
-        "a_en": "The last date to edit the application form is 29 December 2026 (up to 23:59 hours).",
-        "a_hi": "आवेदन पत्र में संशोधन करने की अंतिम तिथि 29 दिसंबर 2026 (रात 23:59 बजे तक) है।",
-        "q_en": "When is the last date to edit the RSSB Teaching Associate application form?",
-        "q_hi": "आरएसएसबी टीचिंग एसोसिएशन आवेदन पत्र में संशोधन करने की अंतिम तिथि क्या है?"
+        "a_en": "You can edit your application form from December 23, 2026, to December 29, 2026 (up to 23:59 hours).",
+        "a_hi": "आप 23 दिसंबर 2026 से 29 दिसंबर 2026 (रात्रि 23:59 बजे तक) अपने आवेदन पत्र में संशोधन कर सकते हैं।",
+        "q_en": "When can I edit my RSSB Teaching Associate application form?",
+        "q_hi": "मैं अपने आरएसएसबी टीचिंग एसोसिएट आवेदन पत्र में कब संशोधन कर सकता हूँ?"
       },
       {
-        "a_en": "A fee of ₹300 is required for making corrections in the online application form.",
-        "a_hi": "ऑनलाइन आवेदन पत्र में संशोधन करने के लिए ₹300 का शुल्क देय है।",
+        "a_en": "A fee of ₹300 is required to be paid online for making modifications.",
+        "a_hi": "संशोधन करने के लिए ₹300 का शुल्क ऑनलाइन भुगतान करना होगा।",
         "q_en": "What is the fee for editing the application form?",
-        "q_hi": "आवेदन पत्र में संशोधन करने के लिए शुल्क कितना है?"
+        "q_hi": "आवेदन पत्र में संशोधन करने के लिए कितना शुल्क है?"
       },
       {
-        "a_en": "No, changes to educational qualifications, name, father's name, date of birth, photo, and signature are not allowed.",
-        "a_hi": "नहीं, शैक्षणिक योग्यता, नाम, पिता का नाम, जन्म तिथि, फोटो और हस्ताक्षर में बदलाव की अनुमति नहीं है।",
-        "q_en": "Can I change my educational qualification during the edit window?",
-        "q_hi": "क्या मैं संशोधन विंडो के दौरान अपनी शैक्षणिक योग्यता बदल सकता हूँ?"
+        "a_en": "No, changes to educational qualifications, candidate name, father's name, date of birth, photo, signature, thumb impression, and handwriting sample are not allowed.",
+        "a_hi": "नहीं, शैक्षणिक योग्यता, उम्मीदवार का नाम, पिता का नाम, जन्म तिथि, फोटो, हस्ताक्षर, अंगूठा निशान और हस्तलिपि नमूने में बदलाव की अनुमति नहीं है।",
+        "q_en": "Can I change my educational qualification during this edit window?",
+        "q_hi": "क्या मैं इस संशोधन विंडो के दौरान अपनी शैक्षणिक योग्यता बदल सकता हूँ?"
       }
     ],
     "fees": [
       {
         "amount": "₹300",
-        "cat_en": "All Categories (Correction Fee)",
-        "cat_hi": "सभी श्रेणियां (संशोधन शुल्क)"
+        "cat_en": "Application Edit Fee",
+        "cat_hi": "आवेदन संशोधन शुल्क"
       }
     ],
     "h1_en": "RSSB Contractual Teaching Associate Application Form Edit Notice 2026",
-    "h1_hi": "राजस्थान कर्मचारी चयन बोर्ड संविदा टीचिंग एसोसिएशन आवेदन फॉर्म संशोधन सूचना 2026",
+    "h1_hi": "राजस्थान कर्मचारी चयन बोर्ड संविदा टीचिंग एसोसिएट आवेदन फॉर्म संशोधन सूचना 2026",
     "hindi_notice_url": null,
     "how_en": [
-      "Log in to the official RSSB portal with your credentials.",
-      "Navigate to the application form edit section for the Teaching Associate recruitment.",
-      "Make the required changes in allowed fields.",
-      "Pay the correction fee of ₹300 online and submit."
+      "Visit the official RSSB website or log into the recruitment portal.",
+      "Navigate to the application form edit section for Raj-CES Teaching Associate Recruitment 2026.",
+      "Make the necessary corrections in permissible fields.",
+      "Pay the required edit fee of ₹300 online.",
+      "Submit the updated form and take a printout for future reference."
     ],
     "how_hi": [
-      "अपने क्रेडेंशियल्स के साथ आधिकारिक आरएसएसबी पोर्टल पर लॉगिन करें।",
-      "टीचिंग एसोसिएट भर्ती के लिए आवेदन पत्र संशोधन अनुभाग पर जाएं।",
-      "अनुमत फ़ील्ड में आवश्यक परिवर्तन करें।",
-      "₹300 का संशोधन शुल्क ऑनलाइन भुगतान करें और सबमिट करें।"
+      "आधिकारिक वेबसाइट पर जाएं या रिक्रूटमेंट पोर्टल पर लॉगिन करें।",
+      "राज-सेस टीचिंग एसोसिएट भर्ती 2026 के आवेदन फॉर्म एडिट सेक्शन पर जाएं।",
+      "अनुमत प्रविष्टियों में आवश्यक संशोधन करें।",
+      "निर्धारित ₹300 का संशोधन शुल्क ऑनलाइन भुगतान करें।",
+      "फॉर्म सबमिट करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें।"
     ],
-    "intro_en": "Rajasthan Staff Selection Board (RSSB) has issued a notice providing the final opportunity for candidates to edit their online application forms for the Contractual Teaching Associate (Raj-CES) Recruitment 2026. The correction window is active from December 23, 2026, to December 29, 2026. Candidates can modify permitted details by paying a fee of ₹300. No further opportunities for correction will be provided after this deadline.",
-    "intro_hi": "राजस्थान कर्मचारी चयन बोर्ड (RSSB) ने संविदा टीचिंग एसोसिएशन (राज-सीईएस) भर्ती 2026 के लिए ऑनलाइन आवेदन पत्र में संशोधन करने हेतु अंतिम अवसर प्रदान करने की सूचना जारी की है। संशोधन विंडो 23 दिसंबर 2026 से 29 दिसंबर 2026 तक खुली है। अभ्यर्थी ₹300 का शुल्क भुगतान करके अनुमत विवरणों में संशोधन कर सकते हैं। इस समय सीमा के बाद संशोधन का कोई अन्य अवसर नहीं दिया जाएगा।",
+    "intro_en": "The Rajasthan Subordinate and Ministerial Services Selection Board (RSSB) has issued a notice regarding the last opportunity to edit online application forms for the Rajasthan College Education Society (Raj-CES) Contractual Teaching Associate Recruitment 2026. The application edit window is open from December 23, 2026, to December 29, 2026 (up to 23:59 hours). Candidates who appeared for the exams can make corrections to permissible fields by paying a fee of ₹300. No further opportunities or offline requests will be accepted after this deadline.",
+    "intro_hi": "राजस्थान कर्मचारी चयन बोर्ड (RSSB) ने राजस्थान कॉलेज एजुकेशन सोसाइटी (Raj-CES) संविदा टीचिंग एसोसिएट सीधी भर्ती 2026 के ऑनलाइन आवेदन पत्र में संशोधन करने के लिए अंतिम अवसर की सूचना जारी की है। आवेदन संशोधन विंडो 23 दिसंबर 2026 से 29 दिसंबर 2026 (रात्रि 23:59 बजे तक) खुली है। जिन उम्मीदवारों ने परीक्षा दी है, वे निर्धारित ₹300 शुल्क का ऑनलाइन भुगतान करके अपने आवेदन में आवश्यक संशोधन कर सकते हैं। इस समय सीमा के बाद कोई अन्य अवसर या ऑफलाइन प्रार्थना पत्र स्वीकार नहीं किया जाएगा।",
     "last_date": null,
     "mistakes_en": [
-      "Do not miss the deadline of 29 December 2026 for making corrections.",
-      "Ensure correct category, sub-category, and marital status details are updated as errors affect the final result."
+      "Do not leave errors in category, sub-category, or marital status, as these can adversely affect your final exam results.",
+      "Ensure modifications are completed before the deadline of 29 December 2026."
     ],
     "mistakes_hi": [
-      "संशोधन करने के लिए 29 दिसंबर 2026 की समय सीमा न चूकें।",
-      "सुनिश्चित करें कि श्रेणी, उप-श्रेणी और वैवाहिक स्थिति का विवरण सही ढंग से अपडेट किया गया है क्योंकि त्रुटियों से अंतिम परिणाम प्रभावित होता है।"
+      "श्रेणी, उप-श्रेणी या वैवाहिक स्थिति में त्रुटि न रहने दें, क्योंकि इससे परीक्षा परिणाम पर प्रतिकूल प्रभाव पड़ सकता है।",
+      "29 दिसंबर 2026 की समय सीमा से पहले संशोधन अवश्य पूरा कर लें।"
     ],
     "not_en": [
-      "Candidates cannot change their own name, father's name, date of birth, photograph, signature, thumb impression, handwriting sample, and educational qualifications."
+      "Candidates cannot change candidate name, father's name, date of birth, photograph, signature, thumb impression, handwriting sample, and educational qualifications during this edit window."
     ],
     "not_hi": [
-      "अभ्यर्थी स्वयं का नाम, पिता का नाम, जन्म तिथि, फोटोग्राफ, हस्ताक्षर, अंगूठे का निशान, हस्तलिपि नमूना और शैक्षणिक योग्यता में बदलाव नहीं कर सकते हैं।"
+      "अभ्यर्थी इस संशोधन विंडो के दौरान अपना नाम, पिता का नाम, जन्म तिथि, फोटो, हस्ताक्षर, अंगूठा निशान, हस्तलिपि और शैक्षणिक योग्यता में बदलाव नहीं कर सकते हैं।"
     ],
-    "notice_date": null,
+    "notice_date": "2026-12-22",
     "official_site": "https://rssb.rajasthan.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Posts",
-        "label_hi": "पद",
-        "value_en": "Teaching Associate (Raj-CES)",
-        "value_hi": "टीचिंग एसोसिएट (राज-सीईएस)"
+        "label_en": "Post Name",
+        "label_hi": "पद का नाम",
+        "value_en": "Teaching Associate (Contractual)",
+        "value_hi": "टीचिंग एसोसिएट (संविदा आधारित)"
       },
       {
-        "label_en": "Total vacancies",
-        "label_hi": "कुल वैकेंसी",
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल पद",
         "value_en": "3,540",
         "value_hi": "3,540"
       },
       {
-        "label_en": "Edit window",
+        "label_en": "Edit Window",
         "label_hi": "संशोधन विंडो",
         "value_en": "23 Dec 2026 to 29 Dec 2026",
         "value_hi": "23 दिसंबर 2026 से 29 दिसंबर 2026"
       },
       {
-        "label_en": "Edit fee",
+        "label_en": "Edit Fee",
         "label_hi": "संशोधन शुल्क",
         "value_en": "₹300",
         "value_hi": "₹300"
       },
       {
-        "label_en": "Advertisement number",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "06/2026",
         "value_hi": "06/2026"
@@ -257,14 +279,16 @@
     ],
     "salary": [],
     "selection_en": [
-      "Written Examination (Paper I & Paper II)"
+      "Written Examination (First Paper - General Knowledge and Second Paper - Subject-wise)",
+      "Document Verification"
     ],
     "selection_hi": [
-      "लिखित परीक्षा (पेपर I और पेपर II)"
+      "लिखित परीक्षा (प्रथम पत्र - सामान्य ज्ञान और द्वितीय पत्र - विषयवार)",
+      "दस्तावेज़ सत्यापन"
     ],
     "share_card": {
-      "headline_en": "Edit Form 2026",
-      "headline_hi": "फॉर्म संशोधन 2026",
+      "headline_en": "Form Edit Notice 2026",
+      "headline_hi": "फॉर्म संशोधन सूचना 2026",
       "kind": "corr",
       "line_en": "Teaching Associate",
       "line_hi": "टीचिंग एसोसिएट",
@@ -272,23 +296,23 @@
     },
     "status_en": "Application form edit window open from 23 Dec to 29 Dec 2026",
     "status_hi": "आवेदन पत्र संशोधन विंडो 23 दिसंबर से 29 दिसंबर 2026 तक खुली है",
-    "summary_en": "Rajasthan RSSB has opened the last chance for candidates to edit their online application forms for the contractual teaching associate recruitment from December 23 to December 29, 2026.",
-    "summary_hi": "राजस्थान कर्मचारी चयन बोर्ड ने संविदा टीचिंग एसोसिएशन भर्ती के ऑनलाइन आवेदन पत्र में संशोधन करने के लिए 23 दिसंबर से 29 दिसंबर 2026 तक अंतिम अवसर प्रदान किया है।",
+    "summary_en": "Rajasthan RSSB has provided the last chance to edit online application forms for the contractual Teaching Associate recruitment from December 23 to December 29, 2026. Candidates can modify specific details by paying a fee of ₹300.",
+    "summary_hi": "राजस्थान कर्मचारी चयन बोर्ड ने संविदा टीचिंग एसोसिएट भर्ती के ऑनलाइन आवेदन पत्र में संशोधन करने के लिए 23 दिसंबर से 29 दिसंबर 2026 तक अंतिम अवसर प्रदान किया है। उम्मीदवार ₹300 का शुल्क देकर आवेदन में संशोधन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Contractual basis recruitment for 3540 posts",
-        "detail_hi": "3540 पदों पर संविदा आधारित भर्ती",
-        "post_en": "Teaching Associate (Raj-CES)",
-        "post_hi": "टीचिंग एसोसिएट (राज-सीईएस)",
+        "detail_en": "Raj-CES Contractual Teaching Associate Direct Recruitment 2026",
+        "detail_hi": "राज-सेस संविदा टीचिंग एसोसिएट सीधी भर्ती 2026",
+        "post_en": "Teaching Associate (Contractual)",
+        "post_hi": "टीचिंग एसोसिएट (संविदा)",
         "total": "3540"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who applied for the RSSB Contractual Teaching Associate Recruitment 2026 and need to correct errors in their forms."
+      "Candidates who applied for the Raj-CES Teaching Associate Recruitment 2026 and need to correct mistakes in their forms."
     ],
     "who_hi": [
-      "वे अभ्यर्थी जिन्होंने आरएसएसबी संविदा टीचिंग एसोसिएशन भर्ती 2026 के लिए आवेदन किया है और अपने फॉर्म में त्रुटियों को सुधारना चाहते हैं।"
+      "राज-सेस टीचिंग एसोसिएट भर्ती 2026 के लिए आवेदन करने वाले और अपने फॉर्म में त्रुटियों को सुधारने के इच्छुक उम्मीदवार।"
     ]
   },
   "pdf": {
@@ -298,10 +322,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-23T09:13:27Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "rssb-contractual-teaching-associate-application-form-edit-notice",
   "source_id": "rssb-home",
   "status": "approved",
