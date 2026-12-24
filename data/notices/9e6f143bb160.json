@@ -1,20 +1,6 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
-  "card": {
-    "confidence": "low",
-    "exam_date": null,
-    "last_date": null,
-    "list": false,
-    "posts": null,
-    "provider": "gemini/gemini-flash-lite-latest",
-    "skip_reason": "No content or notice text available in the PDF",
-    "summary_en": "The notice does not contain any readable text or details.",
-    "summary_hi": "इस नोटिस में कोई पठनीय पाठ या विवरण नहीं है।",
-    "title_en": "UPSSSC Notice",
-    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग सूचना",
-    "type": "Update",
-    "vacancies": null
-  },
+  "card": null,
   "extraction": {
     "ai": null
   },
@@ -27,10 +13,10 @@
     "bytes": 1168636,
     "pages": 2,
     "sha256": "662dd2672e797ec79b2cc19cce146f1010b734d0fec1d9a335605f57ef07b94a",
-    "text_kind": "scanned"
+    "text_kind": "ocr-legacy-font"
   },
   "source_id": "upsssc-home",
-  "status": "skipped",
+  "status": "pending_review",
   "title": "",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8="
 }
