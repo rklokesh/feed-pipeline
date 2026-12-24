@@ -1,11 +1,29 @@
 {
+  "auto_published": true,
   "board_url": "https://www.rrc-wr.com/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Level 1 Posts",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRC Western Railway has declared the provisional panel part 16 for Level 1 recruitment under CEN No. RRC-1/2019. Check the notice for selected candidate details.",
+    "summary_hi": "आरआरसी पश्चिमी रेलवे ने सीईएन संख्या आरआरसी-1/2019 के तहत लेवल 1 भर्ती के लिए अनंतिम पैनल भाग 16 घोषित कर दिया है। चयनित उम्मीदवार का विवरण देखने के लिए नोटिस देखें।",
+    "title_en": "RRC Western Railway Level 1 Provisional Panel Part 16",
+    "title_hi": "आरआरसी पश्चिमी रेलवे लेवल 1 अनंतिम पैनल भाग 16",
+    "type": "Result",
+    "vacancies": 1
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
   "fields": {},
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "e9b50ccc81b5",
+  "issue": 3165,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "RRC Western Railway",
   "pdf": {
@@ -14,8 +32,9 @@
     "sha256": "3c6e1c687c022efc135625f9607be53d9c8a8c6fa7ff7accc2c7739b317e8b57",
     "text_kind": "text"
   },
+  "published_at": "2026-12-24T15:26:23Z",
   "source_id": "rrc-wr",
-  "status": "pending_review",
+  "status": "approved",
   "title": "to view/download Notice No. 52 for declaration of Provisional Panel Part - 16 - Uploaded on 18/12/2026",
   "url": "https://www.rrc-wr.com/rrwc/Files/8ea9b2b1-2928-4279-a528-711e5357dd18.pdf"
 }
