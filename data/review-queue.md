@@ -1,25 +1,21 @@
-# Review queue — 73 pending
+# Review queue — 66 pending
 
-_Updated 2026-12-24T10:11:27+00:00_
+_Updated 2026-12-24T10:57:01+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | ESIC | result | 1 ESIC Dental College & Hospital, Kalaburagi, Karnataka Result of Walk in interview held o | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_interview_held_on_24_12_2026_at_ESIC_Dental_College_Kalaburagi_Gulbarga_Karantaka_1798105744.pdf) |
+| 2026-12-24 | MPPSC | other | आयोग कार्यालय में 15 नग स्‍टील अलमारियों की आवश्‍यकता के संदर्भ में GeM पर Bid की सूचना, द | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Vigyapti_13332_39_93_Store_Dated_24_12_2026.pdf) |
+| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23_compressed.pdf) |
+| 2026-12-24 | MPPSC | answer_key | Final Answer Key - Law Officer Exam 2026 Dated 24/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Final_Answer_Key_Law_Officer_Exam_2026_Dated_24_12_2026.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
-| 2026-12-24 | ESIC | other | 1 REGIONAL OFFICE, KOLKATA ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS IN WB & SI | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_IN_WB_amp_SIKKIM_REGION_1798103521.pdf) |
-| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2025)/22 ... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfduQpQMGswoCONZNpf3VWH5ezOE0RjaP7jU=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
-| 2026-12-24 | Supreme Court of India | answer_key | Answer keys of the Objective Type Test and Objective Type Technical Aptitude Test for the  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf) |
-| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Application_Form_1798091002.pdf) |
 | 2026-12-23 | ESIC | result | 10 ESIC Hospital Tinsukia Result for the post of PTS/FTS(Pathologist)- PDF size:(346.39 KB | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_the_post_of_PTS_FTS_Pathologist_1797827748.pdf) |
 | 2026-12-23 | NTA | other | Subject-wise attendance in UGC-NET December 2026 Examination-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
-| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-20-परीक्षा/2026, महाधिवक्ता कार्यालय (कम्प्यूटर संवर्ग) मुख्य पर... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANwcD67F8H32jYbRMBmsim1Jg0kkplv7C8=) |
-| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-09-परीक्षा/2026, विधान भवन रक्षक एवं विधान भवन आग्निक / अग्निरक्... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANziXfoK896tDfbpgmCcJuN14xBHGpA1wk=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-14-परीक्षा/2026, लेखा परीक्षक एवं सहायक लेखाकार मुख्य परीक्षा (प... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANq2r92qS7mjTliQ7rwv6td9ZnyaraHMik=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI=) |
 | 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Chemistry) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_Scientific_Officer__Chemistry_Exam_2026_Dated_23_12_2026.pdf) |
@@ -33,10 +29,7 @@ _Updated 2026-12-24T10:11:27+00:00_
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | UP Police | other | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उत्तर प्रदेश हो | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/vig2_171220262857336c-c622-4933-a83f-b61bc0e73dec.pdf) |
 | 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | KVS | other | दिनांक 18.12.2026 को परिसंचरण द्वारा (By Circulation) सम्पन्न केन्द्रीय विद्यालय संगठन के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Scientific Officer Chemistry 2023 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
 | 2026-12-23 | KVS | other | श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संब | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
