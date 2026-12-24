@@ -1,9 +1,15 @@
-# Review queue — 68 pending
+# Review queue — 74 pending
 
-_Updated 2026-12-24T05:06:25+00:00_
+_Updated 2026-12-24T06:14:47+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Format_of_SC_ST_Certificate_1798091002.pdf) |
+| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | None–69 (AI) | 500 | [open](https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf) |
+| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Format_of_EWS_Certificate_1798091002.pdf) |
+| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Format_of_OBC_Certificate_1798091002.pdf) |
+| 2026-12-24 | Supreme Court of India | answer_key | Answer keys of the Objective Type Test and Objective Type Technical Aptitude Test for the  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf) |
+| 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Application_Form_1798091002.pdf) |
 | 2026-12-23 | ESIC | result | 10 ESIC Hospital Tinsukia Result for the post of PTS/FTS(Pathologist)- PDF size:(346.39 KB | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_the_post_of_PTS_FTS_Pathologist_1797827748.pdf) |
 | 2026-12-23 | NTA | other | Subject-wise attendance in UGC-NET December 2026 Examination-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |

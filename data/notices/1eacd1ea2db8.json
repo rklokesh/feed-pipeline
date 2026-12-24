@@ -1,0 +1,91 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ITMENT OF FACULTY AND SENIOR RESIDENTS ON CONTRACTUAL BASIS Advertisement No: 03/2026 Dated: 23.12.2026 ESIC Medical College Hospital, Sanathnagar, Hyderabad proposes to f",
+      "source": "rule",
+      "value": "03/2026 Dated"
+    },
+    "age_limit": {
+      "evidence": "1. Faculty 69 Years ... The crucial date of determining the age limit, work experience and other criteria regarding eligibility for the post shall be the date of Walk- in Interview.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-04",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "plication shall be downloaded from the website of ESIC viz. https://www.esic.gov.in/recruitments . ii) All the candidates should produce original documents in respect of all th",
+      "source": "rule",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "apply_url": {
+      "evidence": "https://www.esic.gov.in/recruitments",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "exam_date": {
+      "evidence": "04-01-27 (Monday) ... 08-01-27 (Friday)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-04 to 2027-01-08"
+    },
+    "fee": {
+      "evidence": "01 SC/ST Candidates, Female Candidates, Ex-servicemen & PH candidates. NIL\n02 All other categories Rs.500/-",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obc": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "fee_amounts": {
+      "evidence": "erview. 4 A-12016/13/2024-ADMN-MC-Part(8) I/4785555/2026 h) Application Fee: The application fee will be collected through online payment system (SB Collect) at the venue at the time of registration / document verification. (Note: Fee once paid will not be refunded under any circumstances.) Amount of Application fee: Sl.No. Category Fee A",
+      "source": "rule",
+      "value": [
+        500
+      ]
+    },
+    "post_names": {
+      "evidence": "Senior Resident, Assistant Professor, Associate Professor, Professor",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Senior Resident",
+        "Assistant Professor",
+        "Associate Professor",
+        "Professor",
+        "Senior Resident (1 YR)"
+      ]
+    },
+    "qualification": {
+      "evidence": "As per Medical Institutions Q( ualifications of Faculty) Regulations 2025 (NMC Gazette Notification dtd.30-06-2025).",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per Medical Institutions (Qualifications of Faculty) Regulations 2025 (NMC Gazette Notification dtd.30-06-2025)."
+    }
+  },
+  "first_seen": "2026-12-24T06:14:47+00:00",
+  "id": "1eacd1ea2db8",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 882255,
+    "pages": 5,
+    "sha256": "840058ae63549e166dce30c69259d50cdfc69ad56278a1848003c28bfd37969a",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Hospital, Sanathnagar, Hyderabad, Telangana RECRUITMENT OF FACULTY AND SENIOR RESIDENTS ON CONTRACTUAL BASIS- PDF size:(861.58 KB) . Application Form- PDF size:(832.63 KB) . Format of OBC Certificate- PDF size:(6",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf"
+}
