@@ -1,11 +1,34 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2026-10-12",
+    "last_date": null,
+    "list": true,
+    "posts": "Section Controller",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Railway Recruitment Boards has announced the CBT result and shortlisting for the CBAT exam under CEN 03/2026 for Section Controller posts. Qualified candidates can check their scores and status.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने सेक्शन कंट्रोलर पदों के लिए सीईएन 03/2026 के तहत सीबीटी परिणाम और सीबीएट परीक्षा के लिए शॉर्टलिस्टिंग घोषित कर दी है। योग्य उम्मीदवार अपने अंक और स्थिति देख सकते हैं।",
+    "title_en": "RRB Section Controller CEN 03/2026 CBT Result",
+    "title_hi": "आरआरबी सेक्शन कंट्रोलर सीईएन 03/2026 सीबीटी परिणाम",
+    "type": "Result",
+    "vacancies": null
+  },
+  "exam": {
+    "key": "rrb-section-controller-2026",
+    "name_en": "RRB Section Controller 2026",
+    "name_hi": "आरआरबी सेक्शन कंट्रोलर 2026"
+  },
   "extraction": {
     "ai": null
   },
   "fields": {},
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "e135ecfb00f8",
+  "issue": 3156,
+  "issue_tidy": true,
   "kind": "result",
   "org": "RRB",
   "pdf": {
@@ -14,8 +37,12 @@
     "sha256": "0925dd81c26d2750598e824be8c4a00b149ba80703fb9c76c1692949059495db",
     "text_kind": "text"
   },
+  "published_at": "2026-12-24T14:35:29Z",
+  "qual": [
+    "graduate"
+  ],
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 03/2026: Result CBT of 03-2026 (2)",
   "url": "https://rrb.indianrailways.gov.in/-/image/1797589630184Result_CBT_of_03-2026_(2).pdf/examsDocuments"
 }

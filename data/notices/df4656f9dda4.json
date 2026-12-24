@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.joinindiannavy.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "10+2 B.Tech Cadet",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "This is an application procedure guide rather than a job vacancy notification or official announcement.",
+    "summary_en": "This document outlines the step-by-step procedure to apply for the Indian Navy 10+2 B.Tech Cadet entry online.",
+    "summary_hi": "यह दस्तावेज भारतीय नौसेना 10+2 बी.टेक कैडेट प्रवेश के लिए ऑनलाइन आवेदन करने की चरण-दर-चरण प्रक्रिया को रेखांकित करता है।",
+    "title_en": "Indian Navy 10+2 B.Tech Cadet Entry Application Procedure",
+    "title_hi": "भारतीय नौसेना 10+2 बी.टेक कैडेट एंट्री आवेदन प्रक्रिया",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -36,7 +51,7 @@
     "text_kind": "text"
   },
   "source_id": "navy-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "to download 10+2 B.Tech Cadet entry application procedure.",
   "url": "https://www.joinindiannavy.gov.in/files/Procedure_10+2_B.Tech_cadet_entry_application.pdf"
 }

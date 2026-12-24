@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://www.rrc-wr.com/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-23",
+    "list": true,
+    "posts": "Act Apprentice",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Western Railway has invited online applications for engagement as Act Apprentices for 6,473 slots. Eligible candidates can apply online through the official website.",
+    "summary_hi": "पश्चिमी रेलवे ने 6,473 पदों पर एक्ट अप्रेंटिस के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "Western Railway Act Apprentice Recruitment 2026",
+    "title_hi": "पश्चिमी रेलवे एक्ट अप्रेंटिस भर्ती 2026",
+    "type": "Job",
+    "vacancies": 6473
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -107,6 +124,8 @@
   },
   "first_seen": "2026-12-23T13:48:24+00:00",
   "id": "e70a3db9b418",
+  "issue": 3160,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "RRC Western Railway",
   "pdf": {
@@ -115,8 +134,13 @@
     "sha256": "acb0bd39e3deb0c033e5712fa45c3bdda23e746763dccd2e8fb125e9371464c7",
     "text_kind": "text"
   },
+  "published_at": "2026-12-24T14:36:58Z",
+  "qual": [
+    "10th",
+    "iti"
+  ],
   "source_id": "rrc-wr",
-  "status": "pending_review",
+  "status": "approved",
   "title": "to view / download Notification (English) - Uploaded on 23/12/2026",
   "url": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf"
 }
