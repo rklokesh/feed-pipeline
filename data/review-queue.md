@@ -1,9 +1,10 @@
-# Review queue — 13 pending
+# Review queue — 14 pending
 
-_Updated 2026-12-24T16:41:04+00:00_
+_Updated 2026-12-24T17:11:09+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Forest Service Examination 2027 (Adv No.16/2026), Date | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Service Examination 2027 (Adv No.15/2026), Dated 24/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
