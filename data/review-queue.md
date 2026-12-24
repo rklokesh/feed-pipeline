@@ -1,6 +1,6 @@
-# Review queue — 30 pending
+# Review queue — 28 pending
 
-_Updated 2026-12-24T20:16:19+00:00_
+_Updated 2026-12-24T20:41:13+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9,10 +9,8 @@ _Updated 2026-12-24T20:16:19+00:00_
 | 2026-12-24 | NTA | other | Introduction of "My NTA Profile" – One Registration for Every NTA Examination-reg. Read Mo | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf) |
 | 2026-12-24 | NTA | notification | Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027- | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf) |
 | 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Forest Service Examination 2027 (Adv No.16/2026), Date | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf) |
-| 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Service Examination 2027 (Adv No.15/2026), Dated 24/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612241430419101.pdf) |
 | 2026-12-24 | MPPSC | result | Caveat Vigyapti on Selection List - Assistant Director/Veterinary Assistant Surgeon/Veteri | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fgybUrIGrRYA5rZwwQ2qA8aXA4dxxqxoU=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c6TcG67wtgHBXM8hlgmti1wiNYc6fIPCI=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c34BBQDZCWztvoHWtSzsUKivH7a2LS+N4=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8=) |
