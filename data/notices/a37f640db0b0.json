@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.sci.gov.in/recruitments/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal employee directory list, not a recruitment notice",
+    "summary_en": "This is an internal list of empanelled computer and photostat machine operators with their locations in the Supreme Court of India.",
+    "summary_hi": "यह भारत के उच्चतम न्यायालय में उनके स्थानों के साथ पैनलबद्ध कंप्यूटर और फोटोस्टेट मशीन ऑपरेटरों की एक आंतरिक सूची है।",
+    "title_en": "Supreme Court Computer and Photostat Machine Operators List",
+    "title_hi": "सुप्रीम कोर्ट कंप्यूटर और फोटोस्टेट मशीन ऑपरेटर सूची",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "sci-recruitment",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone Directory Argument Transcripts Accounts Steps taken during COVID-19 Employee Corner Officers Servant Rules Important Links Officers / Officials Empanelled Operators",
   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf"
 }
