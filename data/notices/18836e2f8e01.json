@@ -1,0 +1,85 @@
+{
+  "board_url": "https://www.joinindiannavy.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_last": {
+      "evidence": {
+        "apply_last": "Last date for Online Application – 04 Feb 27"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-04"
+    },
+    "apply_or_official_url": {
+      "evidence": "using formulae mentioned in Join Indian Navy website (URL - https://www.joinindiannavy.gov.in/files/normalisation.pdf) 6.2. BE/ B.Tech. For candidates who have completed or are in final year of BE/",
+      "source": "rule",
+      "value": "https://www.joinindiannavy.gov.in/files/normalisation.pdf"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "Apply Online from – 01 Jan 27"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-01"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.joinindiannavy.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.joinindiannavy.gov.in"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "1 Executive Branch {GS(X)/ Hydro Cadre} ... 2 Pilot ... 3 Naval Air Operations Officer (Observers) ... 4 Air Traffic Controller (ATC) ... 5 Logistics ... 6 Education ... 7 Engineering Branch {General Service (GS)} ... 8 Submarine Tech Engineering ... 9 Electrical Branch {General Service (GS)} ... 10 Submarine Tech Electrical ... 11 Naval Constructor ... 12 Law"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Executive Branch {GS(X)/ Hydro Cadre}",
+        "Pilot",
+        "Naval Air Operations Officer (Observers)",
+        "Air Traffic Controller (ATC)",
+        "Logistics",
+        "Education",
+        "Engineering Branch {General Service (GS)}",
+        "Submarine Tech Engineering",
+        "Electrical Branch {General Service (GS)}",
+        "Submarine Tech Electrical",
+        "Naval Constructor",
+        "Law"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Eligible streams of Bachelor of Engineering/ Bachelor of Technology and Other Qualifications"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "BE/ B.Tech, MBA, B.Sc/ B.Com/ B.Sc.(IT), MCA/ M.Sc (IT), ME/ M.Tech, Degree in Law"
+    },
+    "total_vacancies": {
+      "evidence": "d Women {maximum of 02 Jan 2003 to {GS(X)/ Hydro (including 11 vacancies in GS (X) and 01 01 Jul 2008* Cadre} 08 Hydro) vacancy in Hydro for women} 2 Pi",
+      "source": "rule",
+      "value": 11
+    }
+  },
+  "first_seen": "2026-12-24T11:56:32+00:00",
+  "id": "18836e2f8e01",
+  "kind": "notification",
+  "org": "Indian Navy",
+  "pdf": {
+    "bytes": 787185,
+    "pages": 2,
+    "sha256": "5090921ab7a9c7b5be32f5c9c3aed86fba1820dfc58a7306af6b0978cadde526",
+    "text_kind": "text"
+  },
+  "source_id": "navy-home",
+  "status": "pending_review",
+  "title": "Online application window for SSC (various entries) for Jan 28 Course will be live from 01 Jan to 04 Feb 27 . Download Advertisement.",
+  "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf"
+}

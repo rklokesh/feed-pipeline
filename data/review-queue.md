@@ -1,12 +1,12 @@
-# Review queue — 60 pending
+# Review queue — 53 pending
 
-_Updated 2026-12-24T11:26:33+00:00_
+_Updated 2026-12-24T11:56:32+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | KVS | notification | विज्ञापन संख्या 04/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर अधीक्षण अभियंता के पद भरने के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122468.pdf) |
-| 2026-12-24 | KVS | notification | विज्ञापन संख्या 03/2026 के तहत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा अधिशासी अभियंता  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf) |
-| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23_compressed.pdf) |
+| 2026-12-24 | Indian Navy | notification | Online application window for SSC (various entries) for Jan 28 Course will be live from 01 | 2027-02-04 (AI) | 11 | — | — | [open](https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf) |
+| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf) |
+| 2026-12-24 | RRB | notification | RRB CEN 05/2025: Re-Medical Appeal CEN 05-2025 dt 24.12.2026 (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798113194567Re-Medical_Appeal_CEN_05-2025_dt_24.12.2026_(1).pdf/examsDocuments) |
 | 2026-12-24 | KVS | notification | विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
@@ -26,14 +26,7 @@ _Updated 2026-12-24T11:26:33+00:00_
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
-| 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | CISF | notification | 22 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of Mock Test for Computer | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=-kXqYj9kuOvO-ObovMCXL-YqY6RropZW3wt3SabI_uAbK9U0Qvn_Ga60RkFeNPDXGossvSyERR1fz8TUKOyCW_T9EfUKJu211TzZ40YHgjs) |
-| 2026-12-23 | RPSC | other | 16/12/2026 Pickup List against Non-Joiner for Asst. Statistical Officer (Eco. and Statisti | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/94A08FECC1C74ACEB32D5AC886E86530.pdf) |
-| 2026-12-23 | ESIC | notification | 5 Regional Office, Telangana Engagement of Retired Engineers on Contractual basis for the  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Annexure_A_Application_Format_1797913382.pdf) |
-| 2026-12-23 | UKSSSC | other | Accessible Version : View (792 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf) |
-| 2026-12-23 | MPPSC | result | Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provisional Part 13 Per  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_IMO__Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122148.pdf) |
 | 2026-12-23 | CISF | result | 22 Dec WITHHELD CASES CLEARED AFTER VERIFICATION FROM CFSL/CFPB/DISTRICT AUTHORITIES CT/GD | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=WG_lUuhAtzOl8fstjSl0YEp6_yGbVSm16455zY7PoHf07qMe9aNhmeY4BIt54HTR2rb3-O6fb_HG2dt2RLJ5H9J2bEF9vyPQQ8_tgyK7QHY) |
 | 2026-12-23 | MPPSC | result | Selection List - Scientific Officer Chemistry 2023 Provisional Part 13 Per - UR Category,  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
 | 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261221222537_Announcement_PT_WBJSE2023_web.pdf&param2=advertisement) |

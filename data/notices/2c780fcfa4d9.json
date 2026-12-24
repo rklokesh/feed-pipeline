@@ -1,0 +1,42 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "CEN 05/2025"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 05/2025"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Various posts of CEN 05/2025 (JE, DMS, CMA)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "JE",
+        "DMS",
+        "CMA"
+      ]
+    }
+  },
+  "first_seen": "2026-12-24T11:56:32+00:00",
+  "id": "2c780fcfa4d9",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 1170807,
+    "pages": 4,
+    "sha256": "a9e6f6ba8a7b7f3e74f34400c9574648f8df2251492c6d254cd2eeeb47395471",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 05/2025: Re-Medical Appeal CEN 05-2025 dt 24.12.2026 (1)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798113194567Re-Medical_Appeal_CEN_05-2025_dt_24.12.2026_(1).pdf/examsDocuments"
+}
