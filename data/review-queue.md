@@ -1,12 +1,13 @@
-# Review queue — 66 pending
+# Review queue — 60 pending
 
-_Updated 2026-12-24T10:57:01+00:00_
+_Updated 2026-12-24T11:26:33+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | MPPSC | other | आयोग कार्यालय में 15 नग स्‍टील अलमारियों की आवश्‍यकता के संदर्भ में GeM पर Bid की सूचना, द | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Vigyapti_13332_39_93_Store_Dated_24_12_2026.pdf) |
-| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23_compressed.pdf) |
-| 2026-12-24 | MPPSC | answer_key | Final Answer Key - Law Officer Exam 2026 Dated 24/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Final_Answer_Key_Law_Officer_Exam_2026_Dated_24_12_2026.pdf) |
+| 2026-12-24 | KVS | notification | विज्ञापन संख्या 04/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर अधीक्षण अभियंता के पद भरने के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122468.pdf) |
+| 2026-12-24 | KVS | notification | विज्ञापन संख्या 03/2026 के तहत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा अधिशासी अभियंता  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122414.pdf) |
+| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23_compressed.pdf) |
+| 2026-12-24 | KVS | notification | विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
@@ -16,9 +17,7 @@ _Updated 2026-12-24T10:57:01+00:00_
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
-| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-14-परीक्षा/2026, लेखा परीक्षक एवं सहायक लेखाकार मुख्य परीक्षा (प... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANq2r92qS7mjTliQ7rwv6td9ZnyaraHMik=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI=) |
-| 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Chemistry) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_Scientific_Officer__Chemistry_Exam_2026_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Biology) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_Scientific_Officer_Biology_Exam_2026_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
@@ -29,11 +28,6 @@ _Updated 2026-12-24T10:57:01+00:00_
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | Supreme Court of India | info | Accessibility Citizen's Charter Guided Tour FAQs Webcast India Code Pay Scales Telephone D | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122337.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | UP Police | notification | मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस मे | — | — | — | — | [open](https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Scientific Officer Chemistry 2023 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | KVS | other | श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संब | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
-| 2026-12-23 | RRC Western Railway | result | to view/downlaod Corrigendum to the cut-off marks published on 16.12.2026 | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf) |
 | 2026-12-23 | CISF | notification | 22 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of Mock Test for Computer | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=-kXqYj9kuOvO-ObovMCXL-YqY6RropZW3wt3SabI_uAbK9U0Qvn_Ga60RkFeNPDXGossvSyERR1fz8TUKOyCW_T9EfUKJu211TzZ40YHgjs) |
 | 2026-12-23 | RPSC | other | 16/12/2026 Pickup List against Non-Joiner for Asst. Statistical Officer (Eco. and Statisti | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/94A08FECC1C74ACEB32D5AC886E86530.pdf) |
 | 2026-12-23 | ESIC | notification | 5 Regional Office, Telangana Engagement of Retired Engineers on Contractual basis for the  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Annexure_A_Application_Format_1797913382.pdf) |
