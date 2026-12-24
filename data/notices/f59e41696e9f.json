@@ -1,0 +1,93 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "rmat at Annexure-A, super-scribing the name of the post and Advt. No. on the envelope/subject line, along with self-attested copies of the following documents, so as to reach the",
+      "source": "rule",
+      "value": "on the envelope/subject line"
+    },
+    "age_limit": {
+      "evidence": "The candidate must be below 65 years of age as on the date of commencement of the contractual engagement.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 65,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": "on or before [20/01/2027]",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-20"
+    },
+    "apply_or_official_url": {
+      "evidence": "nd the interview schedule will be displayed on the website [https://roap@esic.gov.in]; no separate communication will be sent. Candidates should carry original docu",
+      "source": "rule",
+      "value": "https://roap@esic.gov.in"
+    },
+    "apply_start": {
+      "evidence": "Dated: [21/12/2026]",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-21"
+    },
+    "apply_url": {
+      "evidence": "https://roap@esic.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://roap@esic.gov.in"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": null,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "post_names": {
+      "evidence": "1 Junior Engineer (JE) [02] [Civil ], 2 Junior Engineer (JE) [02] [Electrical]",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Junior Engineer (JE) [Civil]",
+        "Junior Engineer (JE) [Electrical]"
+      ]
+    },
+    "qualification": {
+      "evidence": "Junior Engineer (Civil): Diploma or Degree in Civil from a recognized University or Institute.\nJunior Engineer (Electrical): Diploma or Degree in Electrical from a recognized University or Institute.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Diploma or Degree in Civil/Electrical from a recognized University or Institute."
+    },
+    "total_vacancies": {
+      "evidence": "1 Junior Engineer (JE) [02] [Civil ], 2 Junior Engineer (JE) [02] [Electrical]",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 4
+    }
+  },
+  "first_seen": "2026-12-24T12:47:49+00:00",
+  "id": "f59e41696e9f",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 657567,
+    "pages": 4,
+    "sha256": "b7335dba9bdf7be1a48dd82133c87ac6b2e59a90d255a4f0841df777bcd650e4",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF size:(642.16 KB) . 2026-12-24 Others 12890/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf"
+}

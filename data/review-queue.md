@@ -1,19 +1,22 @@
-# Review queue — 53 pending
+# Review queue — 51 pending
 
-_Updated 2026-12-24T11:56:32+00:00_
+_Updated 2026-12-24T12:47:49+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | Indian Navy | notification | Online application window for SSC (various entries) for Jan 28 Course will be live from 01 | 2027-02-04 (AI) | 11 | — | — | [open](https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf) |
-| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf) |
-| 2026-12-24 | RRB | notification | RRB CEN 05/2025: Re-Medical Appeal CEN 05-2025 dt 24.12.2026 (1) | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798113194567Re-Medical_Appeal_CEN_05-2025_dt_24.12.2026_(1).pdf/examsDocuments) |
-| 2026-12-24 | KVS | notification | विज्ञापन संख्या 03/2026 के अंतर्गत प्रतिनियुक्ति के आधार पर स्थानांतरण द्वारा सहायक निदेशक | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122490-1.pdf) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fgybUrIGrRYA5rZwwQ2qA8aXA4dxxqxoU=) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c6TcG67wtgHBXM8hlgmti1wiNYc6fIPCI=) |
+| 2026-12-24 | ESIC | result | 1 ESIC MCH, Gulbarga DECLARATION OF RESULT FOR THE POST OF TEACHING FACULTY & SENIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_THE_POST_OF_TEACHING_FACULTY_amp_SENIOR_RESIDENT_FOR_BROAD_SPECIALTY_DEPARTMENTS_ON_CONTRACT_BASIS_1798114896.pdf) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c34BBQDZCWztvoHWtSzsUKivH7a2LS+N4=) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8=) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fT40LUhoR6jwARReNP53DMUMfAmHWxZME=) |
+| 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
+| 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
 | 2026-12-23 | ESIC | result | 10 ESIC Hospital Tinsukia Result for the post of PTS/FTS(Pathologist)- PDF size:(346.39 KB | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_the_post_of_PTS_FTS_Pathologist_1797827748.pdf) |
-| 2026-12-23 | NTA | other | Subject-wise attendance in UGC-NET December 2026 Examination-reg. Read More | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Branch Officer/Estate Manager Examination 2021 Provisional Part 13 pe | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_Branch_Offic_Estate_Manag_Exam_2021_Prov_Part_13_Per_UR_Cate_Dated_23_12_2026.pdf) |
@@ -24,12 +27,8 @@ _Updated 2026-12-24T11:56:32+00:00_
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (English) - Uploaded on 23/12/2026 | 2027-01-23 | 1 | 15–24 (AI) | 100 | [open](https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
-| 2026-12-23 | IBPS | notification | CRP-CSA-XVI Posted on 23 Dec, 2026 | — | — | — | — | [open](https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | CISF | result | 22 Dec WITHHELD CASES CLEARED AFTER VERIFICATION FROM CFSL/CFPB/DISTRICT AUTHORITIES CT/GD | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=WG_lUuhAtzOl8fstjSl0YEp6_yGbVSm16455zY7PoHf07qMe9aNhmeY4BIt54HTR2rb3-O6fb_HG2dt2RLJ5H9J2bEF9vyPQQ8_tgyK7QHY) |
-| 2026-12-23 | MPPSC | result | Selection List - Scientific Officer Chemistry 2023 Provisional Part 13 Per - UR Category,  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=An_20261221222537_Announcement_PT_WBJSE2023_web.pdf&param2=advertisement) |
 | 2026-12-23 | CISF | result | 21 Dec Recruitment of ASI/Steno and HC/Min (LDCE) - 2024 in CISF: Declaration of result of | 2025-02-25 | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=sloA5uAwfWdNI9gTRaMjSH62rj6h-F0tuoBm8-QwovWiMgCkTWQ0P7cTM-b0q_6MBcgMuuXrCYKGGfWqxjhjbVm0N1SgBTx4Nyb_Mcso_1M) |
 | 2026-12-23 | MPPSC | other | Obtained Mark List - Insurance Medical Officer/Assistant Surgeon 2024 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List__IMO_Asst_Surg__2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 2) - Uploaded on 21-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/03ffb33d-4adc-4068-ae67-14f73ca49c7d.pdf) |
@@ -55,5 +54,4 @@ _Updated 2026-12-24T11:56:32+00:00_
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D35AF7D7B9124DEF98E106274BCF38E2.pdf) |
 | 2026-12-23 | ESIC | update | 9 ESIC HOSPITAL TIRUPPUR Corrigendum to Walk-in Interview for Engagement of Full-Time Spec | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Corrigendum_to_Walk_in_Interview_for_Engagement_of_Full_Time_Specialists_and_Senior_Residents_on_Contract_Basis_1797830622.pdf) |
-| 2026-12-15 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQFec35/EkVZFQG9p8xCZsiBgp9PE5x7vdU=) |
 | 2026-12-15 | UPSSSC | notification | विज्ञापन संख्या-16-परीक्षा/2026, प्रारम्भिक अर्हता परीक्षा-2026 की लिखित परीक्षा... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?6UdWyqWbQQGzgDv5JoMZrY3N+sw9daPL523388CI3Iw=) |
