@@ -1,6 +1,20 @@
 {
   "board_url": "https://kvs.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "उपायुक्त",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "internal circular regarding joining of an officer",
+    "summary_en": "This is an internal office order regarding the joining of Shri Deepak Kumar Dabral as Deputy Commissioner at KVS Headquarters.",
+    "summary_hi": "यह श्री दीपक कुमार डबराल के केंद्रीय विद्यालय संगठन मुख्यालय में उपायुक्त के पद पर कार्यभार ग्रहण करने से संबंधित आंतरिक कार्यालय आदेश है।",
+    "title_en": "KVS Deputy Commissioner Joining Notice",
+    "title_hi": "केन्द्रीय विद्यालय संगठन उपायुक्त कार्यभार ग्रहण सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -22,7 +36,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संबंध में। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf"
 }
