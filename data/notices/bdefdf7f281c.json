@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "statistical data release on exam attendance, not a job vacancy or admission notice",
+    "summary_en": "NTA has released the subject-wise attendance details for the UGC-NET December examination.",
+    "summary_hi": "एनटीए ने यूजीसी-नेट दिसंबर परीक्षा के लिए विषयवार उपस्थिति विवरण जारी कर दिया है।",
+    "title_en": "UGC NET December Examination Subject-wise Attendance",
+    "title_hi": "यूजीसी नेट दिसंबर परीक्षा विषयवार उपस्थिति",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "ocr"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Subject-wise attendance in UGC-NET December 2026 Examination-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261223205824.pdf"
 }
