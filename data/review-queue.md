@@ -1,15 +1,14 @@
-# Review queue — 51 pending
+# Review queue — 46 pending
 
-_Updated 2026-12-24T12:47:49+00:00_
+_Updated 2026-12-24T13:16:39+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fgybUrIGrRYA5rZwwQ2qA8aXA4dxxqxoU=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c6TcG67wtgHBXM8hlgmti1wiNYc6fIPCI=) |
-| 2026-12-24 | ESIC | result | 1 ESIC MCH, Gulbarga DECLARATION OF RESULT FOR THE POST OF TEACHING FACULTY & SENIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_THE_POST_OF_TEACHING_FACULTY_amp_SENIOR_RESIDENT_FOR_BROAD_SPECIALTY_DEPARTMENTS_ON_CONTRACT_BASIS_1798114896.pdf) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c34BBQDZCWztvoHWtSzsUKivH7a2LS+N4=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fT40LUhoR6jwARReNP53DMUMfAmHWxZME=) |
+| 2026-12-24 | MPPSC | result | Selection List - Assistant Director/Veterinary Assistant Surgeon/Veterinary Extension Offi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
+| 2026-12-24 | MPPSC | update | Obtained Mark List - Assistant Director/Veterinary Assistant Surgeon/Veterinary Extension  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
+| 2026-12-24 | MPPSC | result | Written Exam Result - Assistant Director, Farmer Welfare & Agriculture Development Departm | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_AD_Farmer_Welfare_Agri_Dev_Dept_Field_Ext_Exam_2025_Dated_24_12_2026.pdf) |
+| 2026-12-24 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Assistant Director, Farmer Welfare & Agriculture  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_AD_Farmer_Welfare_Agri_Dev_Dept_Field_Ext_Exam_2025_Dated_24_12_2026.pdf) |
+| 2026-12-24 | MPPSC | result | Caveat Vigyapti on Selection List - Assistant Director/Veterinary Assistant Surgeon/Veteri | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
@@ -29,10 +28,6 @@ _Updated 2026-12-24T12:47:49+00:00_
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | CISF | result | 21 Dec Recruitment of ASI/Steno and HC/Min (LDCE) - 2024 in CISF: Declaration of result of | 2025-02-25 | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=sloA5uAwfWdNI9gTRaMjSH62rj6h-F0tuoBm8-QwovWiMgCkTWQ0P7cTM-b0q_6MBcgMuuXrCYKGGfWqxjhjbVm0N1SgBTx4Nyb_Mcso_1M) |
-| 2026-12-23 | MPPSC | other | Obtained Mark List - Insurance Medical Officer/Assistant Surgeon 2024 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List__IMO_Asst_Surg__2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 2) - Uploaded on 21-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/03ffb33d-4adc-4068-ae67-14f73ca49c7d.pdf) |
-| 2026-12-23 | RSSB Rajasthan | other | 18-12-2026 - Common Eligibility Test(Senior Secondary Level) 2026 : Press Note For Questio | — | — | — | — | [open](https://rssb.rajasthan.gov.in/storage/news_item/1797596077.pdf) |
 | 2026-12-23 | DSSSB | other | REJECTION NOTICE NO: 215 POST NAME - TRANSLATOR (HINDI) POST CODE-07/24 DEPARTMENT: LEGISL | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/215_2.pdf) |
 | 2026-12-23 | RPSC | result | 17/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BC353A4A9931444399A60BD2C6A41671.pdf) |
 | 2026-12-23 | RPSC | other | 17/12/2026 Pickup List against Non-Joiner for Group Instructor/ Surveyor/ Asst Apprentices | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3E228D8120F346169865862729C23959.pdf) |
