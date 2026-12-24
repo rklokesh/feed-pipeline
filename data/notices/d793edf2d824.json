@@ -1,5 +1,20 @@
 {
   "board_url": "https://www.joinindiannavy.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "It is a wall calendar PDF, not a job notice or recruitment update.",
+    "summary_en": "Indian Navy has released its wall calendar for the year 2027 for viewing.",
+    "summary_hi": "भारतीय नौसेना ने वर्ष 2027 के लिए अपना वॉल कैलेंडर जारी किया है।",
+    "title_en": "Indian Navy Wall Calendar 2027",
+    "title_hi": "भारतीय नौसेना वॉल कैलेंडर 2027",
+    "type": "Update",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-23T08:59:53+00:00",
   "id": "d793edf2d824",
@@ -9,7 +24,7 @@
     "error": "ConnectionError: HTTPSConnectionPool(host='www.joinindiannavy.gov.in', port=443): Read timed out."
   },
   "source_id": "navy-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Calendar 2027 Download Indian Navy UPSC X (Twitter) Facebook Instagram YouTube",
   "url": "https://www.joinindiannavy.gov.in/files/calendar/DMPR_IN_Wall_Calendar_2027.pdf"
 }
