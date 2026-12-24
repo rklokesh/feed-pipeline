@@ -1,23 +1,18 @@
-# Review queue — 18 pending
+# Review queue — 13 pending
 
-_Updated 2026-12-24T16:11:01+00:00_
+_Updated 2026-12-24T16:41:04+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Service Examination 2027 (Adv No.15/2026), Dated 24/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI=) |
 | 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
-| 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
-| 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti__IMO_Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
-| 2026-12-23 | CISF | notification | 23 Dec Recruitment for the post of Constable (Fire) in CISF - 2024 : Revision of Vacancies | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=hGvB_1awOyBP1Mo83_fxb3HFzw-xkZU8E5DWY_1HgDE_L_v908oFDBIy1Yarhz6DCHe5Anfqq1mSsiddlHiZRdGLmXiJAsl2u51rjZZ_oQE) |
 | 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122350.pdf) |
-| 2026-12-23 | RPSC | other | 18/12/2026 Press Note Regarding Interview Dates for Asst. Engineer Comb. Comp. Exam - 2024 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf) |
 | 2026-12-23 | RRB | notification | RRB CEN 08/2026: Indicative Notice Regarding Tentative Schedule of CBT for the Post of Sta | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797427557397Indicative_Notice_Regarding_Tentative_Schedule_of_CBT_for_the_Post_of_Station_Master.-1-2_organized.pdf/examsDocuments) |
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
 | 2026-12-23 | RPSC | result | 22/12/2026 Result Preamble and Cutoff Marks (Main List) for Asst. Prof. (College Education | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/D35AF7D7B9124DEF98E106274BCF38E2.pdf) |
