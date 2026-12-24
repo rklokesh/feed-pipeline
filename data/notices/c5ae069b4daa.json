@@ -1,5 +1,20 @@
 {
   "board_url": "https://dsssb.delhi.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Translator (Hindi)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "individual candidate rejection notice for non-submission of e-dossier",
+    "summary_en": "DSSSB has released a rejection notice for the Translator (Hindi) post code 07/24 due to non-submission of e-dossiers.",
+    "summary_hi": "DSSSB ने ई-ड dossier जमा न करने के कारण ट्रांसलेटर (हिंदी) पोस्ट कोड 07/24 के लिए अस्वीकरण सूचना जारी की है।",
+    "title_en": "DSSSB Translator Hindi Post Code 07/24 Rejection Notice",
+    "title_hi": "DSSSB ट्रांसलेटर हिंदी पोस्ट कोड 07/24 अस्वीकरण सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "dsssb-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "REJECTION NOTICE NO: 215 POST NAME - TRANSLATOR (HINDI) POST CODE-07/24 DEPARTMENT: LEGISLATIVE ASSEMBLY SECRETARIAT Date: 17-12-2026 | 153.58 KB",
   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/215_2.pdf"
 }
