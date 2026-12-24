@@ -1,6 +1,6 @@
-# Review queue — 74 pending
+# Review queue — 76 pending
 
-_Updated 2026-12-24T06:14:47+00:00_
+_Updated 2026-12-24T06:45:04+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,8 @@ _Updated 2026-12-24T06:14:47+00:00_
 | 2026-12-23 | UKSSSC | other | Accessible Version : View (3 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf) |
 | 2026-12-23 | KVS | other | दिनांक 18.12.2026 को परिसंचरण द्वारा (By Circulation) सम्पन्न केन्द्रीय विद्यालय संगठन के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122294.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=) |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Scientific Officer Chemistry 2023 Provisional Part 13  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti_Sci_Offi_Chem_2023_Prov_Part__13_Per_UR_Cate_Dated_22_12_2026.pdf) |
+| 2026-12-23 | KVS | other | श्री दीपक कुमार डबराल के केविसं (मुख्या.) में उपायुक्त के पद पर कार्यभार ग्रहण करने के संब | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122226.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
 | 2026-12-23 | RRC Western Railway | result | to view/downlaod Corrigendum to the cut-off marks published on 16.12.2026 | — | — | — | — | [open](https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf) |
 | 2026-12-23 | CISF | notification | 22 Dec Recruitment of Paramedical Staff in CISF - 2026 : Release of Mock Test for Computer | — | — | — | — | [open](https://cisfrectt.cisf.gov.in/file_open.php?fnm=-kXqYj9kuOvO-ObovMCXL-YqY6RropZW3wt3SabI_uAbK9U0Qvn_Ga60RkFeNPDXGossvSyERR1fz8TUKOyCW_T9EfUKJu211TzZ40YHgjs) |
