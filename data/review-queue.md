@@ -1,9 +1,11 @@
-# Review queue — 71 pending
+# Review queue — 73 pending
 
-_Updated 2026-12-24T09:27:54+00:00_
+_Updated 2026-12-24T09:57:46+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | ESIC | result | 1 ESIC Dental College & Hospital, Kalaburagi, Karnataka Result of Walk in interview held o | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_of_Walk_in_interview_held_on_24_12_2026_at_ESIC_Dental_College_Kalaburagi_Gulbarga_Karantaka_1798105744.pdf) |
+| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
 | 2026-12-24 | ESIC | other | 1 REGIONAL OFFICE, KOLKATA ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS IN WB & SI | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_IN_WB_amp_SIKKIM_REGION_1798103521.pdf) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2025)/22 ... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfduQpQMGswoCONZNpf3VWH5ezOE0RjaP7jU=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
