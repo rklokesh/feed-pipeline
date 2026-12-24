@@ -1,9 +1,13 @@
-# Review queue — 14 pending
+# Review queue — 18 pending
 
-_Updated 2026-12-24T18:11:07+00:00_
+_Updated 2026-12-24T18:41:26+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | UPPSC | result | 24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb) |
+| 2026-12-24 | UPPSC | result | 1. RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi) |
+| 2026-12-24 | NTA | other | Introduction of "My NTA Profile" – One Registration for Every NTA Examination-reg. Read Mo | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf) |
+| 2026-12-24 | NTA | notification | Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027- | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf) |
 | 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Forest Service Examination 2027 (Adv No.16/2026), Date | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | MPPSC | notification | Recruitment Advertisement for State Service Examination 2027 (Adv No.15/2026), Dated 24/12 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
