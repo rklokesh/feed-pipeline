@@ -1,9 +1,13 @@
-# Review queue — 76 pending
+# Review queue — 80 pending
 
-_Updated 2026-12-24T07:57:38+00:00_
+_Updated 2026-12-24T08:27:40+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2025)/22 ... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfduQpQMGswoCONZNpf3VWH5ezOE0RjaP7jU=) |
+| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
+| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
+| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
 | 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Format_of_SC_ST_Certificate_1798091002.pdf) |
 | 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | None–69 (AI) | 500 | [open](https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf) |
 | 2026-12-24 | ESIC | notification | 1 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल, सनतनगर, हैदराबाद / ESIC Medical College & Ho | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Format_of_EWS_Certificate_1798091002.pdf) |
