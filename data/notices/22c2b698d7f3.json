@@ -4,15 +4,15 @@
   "card": {
     "confidence": "high",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2026-12-28",
     "list": true,
     "posts": "Assistant Professor (Vyakaran)",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
     "summary_en": "Rajasthan Public Service Commission has released the revised result and cutoff marks for Assistant Professor Sanskrit College Education Exam 2024 in Vyakaran subject. Qualified candidates must submit detailed application forms by 28-12-2026.",
     "summary_hi": "राजस्थान लोक सेवा आयोग ने सहायक आचार्य संस्कृत कॉलेज शिक्षा परीक्षा 2024 के व्याकरण विषय का संशोधित परिणाम और कटऑफ अंक जारी कर दिए हैं। सफल अभ्यर्थी 28-12-2026 तक विस्तृत आवेदन पत्र भेजें।",
-    "title_en": "RPSC Assistant Professor Vyakaran Revised Result 2026 – Cut Off",
-    "title_hi": "आरपीएससी सहायक आचार्य व्याकरण संशोधित परिणाम 2026 – कट ऑफ",
+    "title_en": "RPSC Assistant Professor Sanskrit College Vyakaran Revised Result 2026 – Cut Off",
+    "title_hi": "आरपीएससी सहायक आचार्य संस्कृत कॉलेज व्याकरण संशोधित परिणाम 2026 – कट ऑफ",
     "type": "Result",
     "vacancies": null
   },
@@ -41,14 +41,14 @@
   "org": "RPSC",
   "page": {
     "after_en": [
-      "Eligibility checking of shortlisted candidates based on advertisement conditions",
+      "Scrutiny of candidate eligibility based on advertisement terms",
       "Release of interview schedule",
       "Conduct of interviews"
     ],
     "after_hi": [
-      "विज्ञापन की शर्तों के अनुसार शॉर्टलिस्ट किए गए अभ्यर्थियों की पात्रता की जांच",
+      "विज्ञापन की शर्तों के अनुसार अभ्यर्थियों की पात्रता की जांच",
       "साक्षात्कार कार्यक्रम जारी करना",
-      "साक्षात्कार आयोजित करना"
+      "साक्षात्कार का आयोजन"
     ],
     "age": [],
     "apply_start": null,
@@ -56,16 +56,16 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the revised result PDF",
-      "Download and fill out the detailed application form",
-      "Attach two sets of document photocopies",
-      "Mail or submit the form to RPSC before 28 Dec 2026"
+      "Check your roll number in the revised result PDF.",
+      "Download and print the detailed application form.",
+      "Gather all educational and category certificates.",
+      "Submit the complete application by 28 Dec 2026."
     ],
     "checklist_hi": [
-      "संशोधित परिणाम पीडीएफ में अपना रोल नंबर जांचें",
-      "विस्तृत आवेदन पत्र डाउनलोड करें और भरें",
-      "दस्तावेज़ फोटोकॉपी के दो सेट संलग्न करें",
-      "28 दिसम्‍बर 2026 से पहले आरपीएससी को आवेदन भेजें"
+      "संशोधित परिणाम पीडीएफ में अपना रोल नंबर जांचें।",
+      "विस्तृत आवेदन पत्र डाउनलोड करें और प्रिंट करें।",
+      "सभी शैक्षणिक और श्रेणी प्रमाण पत्र एकत्र करें।",
+      "28 दिसंबर 2026 तक पूर्ण आवेदन जमा करें।"
     ],
     "conducted_by_en": "Rajasthan Public Service Commission (RPSC)",
     "conducted_by_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी)",
@@ -77,8 +77,14 @@
         "value_hi": "18 दिसम्‍बर 2026"
       },
       {
+        "label_en": "Original Result Date",
+        "label_hi": "मूल परिणाम दिनांक",
+        "value_en": "20 Nov 2025",
+        "value_hi": "20 नवंबर 2025"
+      },
+      {
         "label_en": "Last date to submit detailed application form",
-        "label_hi": "विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि",
+        "label_hi": "विस्तृत आवेदन पत्र भेजने की अंतिम तिथि",
         "value_en": "28 Dec 2026",
         "value_hi": "28 दिसम्‍बर 2026"
       }
@@ -88,95 +94,122 @@
       "Educational qualification certificates and mark sheets",
       "Professional qualification certificates",
       "Caste certificate",
-      "Other required supporting certificates"
+      "Other required supporting documents and photo copies"
     ],
     "documents_hi": [
-      "विस्तृत आवेदन पत्र 2 प्रतियों में",
-      "शैक्षणिक योग्यता प्रमाण पत्र और अंक तालिका",
+      "विस्तृत आवेदन पत्र (2 प्रतियों में)",
+      "शैक्षणिक योग्यता प्रमाण पत्र एवं अंक तालिकाएं",
       "प्रशैक्षणिक योग्यता प्रमाण पत्र",
       "जाति प्रमाण पत्र",
-      "अन्य आवश्यक प्रमाण पत्र"
+      "अन्य आवश्यक प्रमाण-पत्रों की फोटो प्रतियां"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Qualification",
+        "label_hi": "योग्यता",
+        "value_en": "As per Rajasthan Sanskrit Education (College Branch) Service Rules, 2022 and advertisement conditions.",
+        "value_hi": "राजस्थान संस्कृत शिक्षा (महाविद्यालय शाखा) सेवा नियम, 2022 एवं विज्ञापन की शर्तों के अनुसार।"
+      }
     ],
     "eligibility": [],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the updated list of candidates qualified for the interview round based on court order revisions for the Assistant Professor Sanskrit College Education recruitment.",
-        "a_hi": "यह न्यायालय के आदेश के बाद सहायक आचार्य संस्कृत कॉलेज शिक्षा भर्ती के लिए साक्षात्कार दौर के लिए अर्हता प्राप्त करने वाले अभ्यर्थियों की अद्यतन सूची है।",
-        "q_en": "What is RPSC Assistant Professor Revised Result?",
-        "q_hi": "आरपीएससी सहायक आचार्य संशोधित परिणाम क्या है?"
+        "a_en": "It is an updated list of candidates qualified for the interview stage of the Assistant Professor Sanskrit College Education Exam 2024 in Vyakaran subject, revised following a court order.",
+        "a_hi": "यह न्यायालय के आदेश की पालना में सहायक आचार्य संस्कृत कॉलेज शिक्षा परीक्षा 2024 के व्याकरण विषय के साक्षात्कार हेतु सफल घोषित किए गए अभ्यर्थियों की संशोधित सूची है।",
+        "q_en": "What is the RPSC Assistant Professor Vyakaran Revised Result?",
+        "q_hi": "आरपीएससी सहायक आचार्य व्याकरण संशोधित परिणाम क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Advertisement Number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "Assistant Professor (Sanskrit Education Dept.) Exam-2024",
-        "value_hi": "सहायक आचार्य (संस्कृत शिक्षा विभाग) प्रतियोगी परीक्षा-2024"
+        "label_en": "General (UR) Cut Off",
+        "label_hi": "सामान्य (अनारक्षित) कट ऑफ",
+        "value_en": "89.63",
+        "value_hi": "89.63"
+      },
+      {
+        "label_en": "ST Cut Off",
+        "label_hi": "अनुसूचित जनजाति कट ऑफ",
+        "value_en": "88.84",
+        "value_hi": "88.84"
+      },
+      {
+        "label_en": "OBC Cut Off",
+        "label_hi": "अन्य पिछड़ा वर्ग कट ऑफ",
+        "value_en": "89.63",
+        "value_hi": "89.63"
+      },
+      {
+        "label_en": "MBC Cut Off",
+        "label_hi": "एमबीसी कट ऑफ",
+        "value_en": "89.63",
+        "value_hi": "89.63"
+      },
+      {
+        "label_en": "EWS Cut Off",
+        "label_hi": "ईडब्ल्यूएस कट ऑफ",
+        "value_en": "84.98",
+        "value_hi": "84.98"
       }
     ],
     "faq": [
       {
-        "a_en": "The revised result was released on 18 December 2026.",
-        "a_hi": "संशोधित परिणाम 18 दिसंबर 2026 को जारी किया गया था।",
-        "q_en": "When was the RPSC Assistant Professor Vyakaran revised result released?",
-        "q_hi": "आरपीएससी सहायक आचार्य व्याकरण संशोधित परिणाम कब जारी किया गया?"
+        "a_en": "A total of 04 additional candidates have been declared provisionally successful for the interview.",
+        "a_hi": "कुल 04 अतिरिक्त अभ्यर्थियों को साक्षात्कार हेतु अस्थाई रूप से सफल घोषित किया गया है।",
+        "q_en": "How many additional candidates are qualified in the RPSC Vyakaran revised result?",
+        "q_hi": "आरपीएससी व्याकरण संशोधित परिणाम में कुल कितने अतिरिक्त अभ्यर्थी सफल हुए हैं?"
       },
       {
-        "a_en": "A total of 04 additional candidates have been provisionally declared successful for the interview.",
-        "a_hi": "कुल 04 अतिरिक्त अभ्यर्थियों को साक्षात्कार के लिए अनंतिम रूप से सफल घोषित किया गया है।",
-        "q_en": "How many candidates are newly qualified in the Vyakaran revised result?",
-        "q_hi": "व्याकरण संशोधित परिणाम में कुल कितने अभ्यर्थी नए सफल घोषित हुए हैं?",
-        "q_hi_answer": "कुल 04 अतिरिक्त अभ्यर्थियों को साक्षात्कार के लिए अनंतिम रूप से सफल घोषित किया गया है।"
-      },
-      {
-        "a_en": "The last date to submit the detailed application form to the RPSC office is 28 December 2026.",
-        "a_hi": "आरपीएससी कार्यालय में विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि 28 दिसंबर 2026 है।",
+        "a_en": "Qualified candidates must submit their detailed application form to the RPSC office by 28 December 2026.",
+        "a_hi": "सफल अभ्यर्थियों को 28 दिसंबर 2026 तक आरपीएससी कार्यालय में अपना विस्तृत आवेदन पत्र भेजना होगा।",
         "q_en": "What is the last date to submit the detailed application form?",
         "q_hi": "विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The General category cut-off marks is 89.63.",
-        "a_hi": "सामान्य श्रेणी के कट-ऑफ अंक 89.63 हैं।",
+        "a_en": "The cut-off marks for General (UR) is 89.63.",
+        "a_hi": "सामान्य (अनारक्षित) श्रेणी के लिए कट-ऑफ अंक 89.63 है।",
         "q_en": "What is the General category cut-off marks for Vyakaran?",
-        "q_hi": "व्याकरण के लिए सामान्य श्रेणी के कट-ऑफ अंक क्या हैं?"
+        "q_hi": "व्याकरण के लिए सामान्य वर्ग की कट-ऑफ अंक क्या है?"
       },
       {
-        "a_en": "You can download the revised result and application form from the official RPSC website at rpsc.rajasthan.gov.in.",
-        "a_hi": "आप आरपीएससी की आधिकारिक वेबसाइट rpsc.rajasthan.gov.in से संशोधित परिणाम और आवेदन पत्र डाउनलोड कर सकते हैं।",
-        "q_en": "Where can I download the revised result and application form?",
-        "q_hi": "मैं संशोधित परिणाम और आवेदन पत्र कहां से डाउनलोड कर सकता हूं?"
+        "a_en": "You can download the form from the official RPSC website at https://rpsc.rajasthan.gov.in.",
+        "a_hi": "आप इसे आरपीएससी की आधिकारिक वेबसाइट https://rpsc.rajasthan.gov.in से डाउनलोड कर सकते हैं।",
+        "q_en": "Where can I download the detailed application form?",
+        "q_hi": "विस्तृत आवेदन पत्र कहाँ से डाउनलोड किया जा सकता है?"
       }
     ],
     "fees": [],
-    "h1_en": "RPSC Assistant Professor Vyakaran Revised Result 2026 – Cut Off",
-    "h1_hi": "आरपीएससी सहायक आचार्य व्याकरण संशोधित परिणाम 2026 – कट ऑफ",
+    "h1_en": "RPSC Assistant Professor Sanskrit College Vyakaran Revised Result 2026 – Cut Off",
+    "h1_hi": "आरपीएससी सहायक आचार्य संस्कृत कॉलेज व्याकरण संशोधित परिणाम 2026 – कट ऑफ",
     "hindi_notice_url": null,
     "how_en": [
       "Visit the official RPSC website at rpsc.rajasthan.gov.in.",
-      "Download the detailed application form from the website.",
-      "Fill out the form completely in two copies.",
+      "Download the detailed application form for the Assistant Professor exam.",
+      "Fill out the application form completely in two copies.",
       "Attach self-attested photocopies of all educational, professional, caste, and other required certificates.",
-      "Send the completed application to the RPSC office by 28 Dec 2026."
+      "Send the completed application packet to the RPSC office on or before 28 Dec 2026."
     ],
     "how_hi": [
       "आरपीएससी की आधिकारिक वेबसाइट rpsc.rajasthan.gov.in पर जाएं।",
-      "वेबसाइट से विस्तृत आवेदन पत्र डाउनलोड करें।",
+      "सहायक आचार्य परीक्षा के लिए विस्तृत आवेदन पत्र डाउनलोड करें।",
       "आवेदन पत्र को पूरी तरह से दो प्रतियों में भरें।",
-      "सभी शैक्षणिक, प्रशैक्षणिक, जाति और अन्य वांछित प्रमाण-पत्रों की फोटो प्रतियां संलग्न करें।",
-      "पूर्ण रूप से भरे हुए आवेदन को 28 दिसम्‍बर 2026 तक आयोग कार्यालय में भेजें।"
+      "समस्त शैक्षणिक, प्रशैक्षणिक, जाति एवं अन्य वांछित प्रमाण-पत्रों की फोटो प्रतियां संलग्न करें।",
+      "पूर्ण रूप से भरे गए आवेदन को 28 दिसंबर 2026 तक आवश्यक रूप से आयोग कार्यालय में भेजें।"
     ],
-    "intro_en": "The Rajasthan Public Service Commission (RPSC) has published a revised result and cut-off marks for the Assistant Professor (Sanskrit College Education) Competitive Examination 2024 in Vyakaran subject. This revision follows the Hon'ble Rajasthan High Court order dated 24.09.2026 in D.B. Civil Writ Petition No. 7120/2025 and connected matters. Additional candidates have been provisionally declared successful for the interview stage. Qualified candidates must submit their filled detailed application forms in two copies along with required documents by 28 December 2026.",
-    "intro_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी) ने संस्कृत शिक्षा विभाग के अंतर्गत सहायक आचार्य (संस्कृत कॉलेज शिक्षा) प्रतियोगी परीक्षा 2024 के व्याकरण विषय का संशोधित परिणाम और कटऑफ अंक जारी कर दिए हैं। यह संशोधन माननीय राजस्थान उच्च न्यायालय, जयपुर के आदेश दिनांक 24.09.2026 की पालना में किया गया है। इसके तहत अतिरिक्त अभ्यर्थियों को साक्षात्कार के लिए अनंतिम रूप से सफल घोषित किया गया है। सफल अभ्यर्थियों को अपने विस्तृत आवेदन पत्र दो प्रतियों में सभी आवश्यक दस्तावेजों के साथ 28 दिसंबर 2026 तक आयोग कार्यालय में भेजने होंगे।",
-    "last_date": null,
+    "intro_en": "The Rajasthan Public Service Commission (RPSC) has published a revised result for the Assistant Professor (Sanskrit College Education) Competitive Examination 2024 in Vyakaran subject. This revised result is issued pursuant to the order of the Hon'ble Rajasthan High Court, Jaipur, in D.B. Civil Writ Petition No. 7120 / 2025 and connected petitions. Additional candidates have been provisionally declared successful for the interview stage. Qualified candidates must download the detailed application form from the RPSC website and submit it in two copies along with self-attested copies of educational, professional, caste, and other required certificates to the Commission office by 28 December 2026.",
+    "intro_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी) ने संस्कृत शिक्षा विभाग के अंतर्गत सहायक आचार्य (संस्कृत कॉलेज शिक्षा) प्रतियोगी परीक्षा 2024 के व्याकरण विषय का संशोधित परिणाम जारी कर दिया है। यह संशोधित परिणाम माननीय राजस्थान उच्च न्यायालय, जयपुर द्वारा पारित आदेश की पालना में जारी किया गया है। इसके तहत अतिरिक्त अभ्यर्थियों को साक्षात्कार हेतु अस्थाई रूप से सफल घोषित किया गया है। सफल अभ्यर्थियों को आयोग की वेबसाइट से विस्तृत आवेदन पत्र डाउनलोड करके उसे दो प्रतियों में भरकर समस्त शैक्षणिक, प्रशैक्षणिक, जाति एवं अन्य वांछित प्रमाण-पत्रों की प्रतियों के साथ 28 दिसंबर 2026 तक आयोग कार्यालय में भिजवाना होगा।",
+    "last_date": "2026-12-28",
     "mistakes_en": [
-      "Do not forget to submit the detailed application form in two copies.",
-      "Ensure all required document photocopies are attached before sending by 28 Dec 2026."
+      "Do not miss the submission deadline of 28 Dec 2026.",
+      "Ensure the application form is filled in duplicate (2 copies).",
+      "Do not forget to attach self-attested photocopies of all required certificates."
     ],
     "mistakes_hi": [
-      "विस्तृत आवेदन पत्र दो प्रतियों में भेजना न भूलें।",
-      "28 दिसम्‍बर 2026 से पहले भेजने से पहले सभी आवश्यक दस्तावेजों की फोटोकॉपी संलग्न करना सुनिश्चित करें।"
+      "28 दिसंबर 2026 की अंतिम तिथि न चूकें।",
+      "आवेदन पत्र को दो प्रतियों में भरना सुनिश्चित करें।",
+      "सभी आवश्यक प्रमाण-पत्रों की स्व-प्रमाणित प्रतियां लगाना न भूलें।"
     ],
     "not_en": [],
     "not_hi": [],
@@ -198,7 +231,19 @@
         "value_hi": "संशोधित परिणाम (साक्षात्कार)"
       },
       {
-        "label_en": "Detailed Form Last Date",
+        "label_en": "Exam Year",
+        "label_hi": "परीक्षा वर्ष",
+        "value_en": "2024",
+        "value_hi": "2024"
+      },
+      {
+        "label_en": "Result Type",
+        "label_hi": "परिणाम प्रकार",
+        "value_en": "Revised Result (Qualified for Interview)",
+        "value_hi": "संशोधित परिणाम (साक्षात्कार हेतु सफल)"
+      },
+      {
+        "label_en": "Last Date for Detailed Application",
         "label_hi": "विस्तृत आवेदन की अंतिम तिथि",
         "value_en": "28 Dec 2026",
         "value_hi": "28 दिसम्‍बर 2026"
@@ -208,12 +253,12 @@
     "selection_en": [
       "Written Examination",
       "Interview",
-      "Document Verification"
+      "Document Verification and Eligibility Check"
     ],
     "selection_hi": [
       "लिखित परीक्षा",
       "साक्षात्कार",
-      "दस्तावेज़ सत्यापन"
+      "दस्तावेज सत्यापन एवं पात्रता जांच"
     ],
     "share_card": {
       "headline_en": "Revised Result 2026",
@@ -223,14 +268,22 @@
       "line_hi": "सहायक आचार्य व्याकरण",
       "posts": null
     },
-    "status_en": "Revised result declared for interview",
-    "status_hi": "साक्षात्कार के लिए संशोधित परिणाम घोषित",
-    "summary_en": "Rajasthan Public Service Commission has released the revised result and cutoff marks for Assistant Professor Sanskrit College Education Exam 2024 in Vyakaran subject. Qualified candidates must submit detailed application forms by 28-12-2026.",
-    "summary_hi": "राजस्थान लोक सेवा आयोग ने सहायक आचार्य संस्कृत कॉलेज शिक्षा परीक्षा 2024 के व्याकरण विषय का संशोधित परिणाम और कटऑफ अंक जारी कर दिए हैं। सफल अभ्यर्थी 28-12-2026 तक विस्तृत आवेदन पत्र भेजें।",
-    "vacancies": [],
+    "status_en": "Revised result declared, detailed application form submission open till 28 Dec 2026",
+    "status_hi": "संशोधित परिणाम घोषित, विस्तृत आवेदन पत्र जमा करने की अंतिम तिथि 28 दिसंबर 2026",
+    "summary_en": "Rajasthan Public Service Commission (RPSC) has released the revised result and cutoff marks for Assistant Professor (Sanskrit College Education) Exam 2024 in Vyakaran subject. Qualified candidates must submit their detailed application forms by 28-12-2026.",
+    "summary_hi": "राजस्थान लोक सेवा आयोग ने सहायक आचार्य (संस्कृत कॉलेज शिक्षा) परीक्षा 2024 के व्याकरण विषय का संशोधित परिणाम और कटऑफ अंक जारी कर दिए हैं। सफल अभ्यर्थियों को 28-12-2026 तक विस्तृत आवेदन पत्र भेजना होगा।",
+    "vacancies": [
+      {
+        "detail_en": "Roll numbers of newly qualified candidates: 2030551, 2033996, 2034029, 2042018",
+        "detail_hi": "नतीजों में सफल अतिरिक्त अभ्यर्थियों के रोल नंबर: 2030551, 2033996, 2034029, 2042018",
+        "post_en": "Assistant Professor (Vyakaran)",
+        "post_hi": "सहायक आचार्य (व्याकरण)",
+        "total": "04 (Additional Candidates)"
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the RPSC Assistant Professor Vyakaran exam 2024 and want to check their revised qualification status."
+      "Candidates who appeared for the RPSC Assistant Professor Vyakaran Exam 2024 and want to check their revised qualification status."
     ],
     "who_hi": [
       "वे अभ्यर्थी जिन्होंने आरपीएससी सहायक आचार्य व्याकरण परीक्षा 2024 दी है और अपना संशोधित परिणाम देखना चाहते हैं।"

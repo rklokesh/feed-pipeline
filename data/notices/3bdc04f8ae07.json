@@ -31,12 +31,12 @@
   "org": "RPSC",
   "page": {
     "after_en": [
-      "Recommendation of names for appointment upon receiving demand from the department.",
-      "Document verification and joining formalities by the department."
+      "Recommendation of names for appointment upon requisition by the department",
+      "Document verification and joining formalities"
     ],
     "after_hi": [
-      "विभाग से मांग प्राप्त होने पर नियुक्ति हेतु नामों की संस्तुति।",
-      "विभाग द्वारा दस्तावेज़ सत्यापन और जॉइनिंग की औपचारिकताएं।"
+      "विभाग द्वारा मांग प्राप्त होने पर नियुक्ति के लिए नामों की संस्तुति",
+      "दस्तावेज सत्यापन और जॉइनिंग औपचारिकताएं"
     ],
     "age": [],
     "apply_start": null,
@@ -44,56 +44,64 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the declared reserve list PDF.",
-      "Verify your category cut-off marks."
+      "Check your roll number in the reserve list PDF",
+      "Note your merit rank and category cut-off marks"
     ],
     "checklist_hi": [
-      "घोषित आरक्षित सूची पीडीएफ में अपना रोल नंबर जांचें।",
-      "अपनी श्रेणी के कट-ऑफ अंकों का मिलान करें।"
+      "आरक्षित सूची पीडीएफ में अपना रोल नंबर जांचें",
+      "अपनी मेरिट रैंक और श्रेणी-वार कट-ऑफ अंक नोट करें"
     ],
     "conducted_by_en": "Rajasthan Public Service Commission (RPSC)",
-    "conducted_by_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी)",
+    "conducted_by_hi": "राजस्थान लोक सेवा आयोग (RPSC)",
     "dates": [
       {
-        "label_en": "Interview Dates",
-        "label_hi": "साक्षात्कार तिथि",
+        "label_en": "Written exam result date",
+        "label_hi": "लिखित परीक्षा परिणाम तिथि",
+        "value_en": "03 Sep 2026",
+        "value_hi": "03.09.2026"
+      },
+      {
+        "label_en": "Interview dates",
+        "label_hi": "साक्षात्कार तिथियां",
         "value_en": "07 Dec 2026 to 18 Dec 2026",
-        "value_hi": "07 दिसंबर 2026 से 18 दिसंबर 2026"
+        "value_hi": "07.12.2026 से 18.12.2026"
       },
       {
         "label_en": "Result Declaration Date",
         "label_hi": "परिणाम जारी होने की तिथि",
         "value_en": "22 Dec 2026",
-        "value_hi": "22 दिसंबर 2026"
+        "value_hi": "22.12.2026"
       }
     ],
     "documents_en": [
-      "Original Identity Proof",
-      "Educational Qualification Certificates",
-      "Caste Certificate (if applicable)"
+      "Valid photo ID",
+      "Educational qualification certificates",
+      "Interview call letter",
+      "Caste and category certificates if applicable"
     ],
     "documents_hi": [
-      "मूल पहचान पत्र",
+      "वैध फोटो पहचान पत्र",
       "शैक्षणिक योग्यता प्रमाण पत्र",
-      "जाति प्रमाण पत्र (यदि लागू हो)"
+      "साक्षात्कार बुलावा पत्र",
+      "जाति और श्रेणी प्रमाण पत्र यदि लागू हो"
     ],
     "eligibility": [],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a reserve list of candidates prepared by the Rajasthan Public Service Commission after conducting the interviews for the Vice Principal and Superintendent ITI examination 2024, meant for recommendation of appointment if demand is received from the department.",
-        "a_hi": "यह राजस्थान लोक सेवा आयोग द्वारा उप प्राचार्य और अधीक्षक आईटीआई परीक्षा 2024 के साक्षात्कार के बाद तैयार की गई अभ्यर्थियों की एक आरक्षित सूची है, जिसका उपयोग विभाग से मांग प्राप्त होने पर नियुक्ति के लिए संस्तुति हेतु किया जाता है।",
+        "a_en": "It is a supplementary list of successful candidates released by RPSC after interviews for the 2024 recruitment, against which names may be recommended for appointment if requisition is received from the department within the specified time.",
+        "a_hi": "यह 2024 की भर्ती के साक्षात्कार के बाद आरपीएससी द्वारा जारी सफल उम्मीदवारों की एक पूरक सूची है, जिसके विरुद्ध विभाग से निर्धारित समय में मांग प्राप्त होने पर नियुक्ति के लिए नाम संस्तुति किए जा सकते हैं।",
         "q_en": "What is the RPSC Vice Principal / Superintendent ITI Reserve List?",
-        "q_hi": "आरपीएससी उप प्राचार्य / अधीक्षक आईटीआई आरक्षित सूची क्या है?"
+        "q_hi": "आरपीएससी उपाचार्य / अधीक्षक आईटीआई आरक्षित सूची क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Department",
-        "label_hi": "विभाग",
-        "value_en": "Skill, Employment & Entrepreneurship Department, Technical Education",
-        "value_hi": "कौशल, नियोजन एवं उद्यमिता विभाग, प्राविधिक शिक्षा"
+        "label_en": "Note on Provisional Candidates",
+        "label_hi": "प्रोविजनल अभ्यर्थियों के संबंध में नोट",
+        "value_en": "P stands for Provisional. One result kept in sealed cover as per court order.",
+        "value_hi": "P का तात्पर्य प्रोविजनल से है। न्यायालय के आदेशानुसार एक परिणाम सील्ड कवर में रखा गया है।"
       }
     ],
     "faq": [
@@ -101,13 +109,19 @@
         "a_en": "The reserve list result was released on 22 December 2026.",
         "a_hi": "आरक्षित सूची का परिणाम 22 दिसंबर 2026 को जारी किया गया था।",
         "q_en": "When was the RPSC Vice Principal / Superintendent ITI reserve list result released?",
-        "q_hi": "आरपीएससी उप प्राचार्य / अधीक्षक आईटीआई आरक्षित सूची परिणाम कब जारी किया गया?"
+        "q_hi": "आरपीएससी उपाचार्य / अधीक्षक आईटीआई आरक्षित सूची परिणाम कब जारी किया गया था?"
       },
       {
-        "a_en": "A total of 18 candidates have been provisionally selected in the reserve list.",
-        "a_hi": "आरक्षित सूची में कुल 18 अभ्यर्थियों को अनंतिम रूप से चयनित किया गया है।",
-        "q_en": "How many candidates are selected in the RPSC Vice Principal ITI reserve list?",
-        "q_hi": "आरपीएससी उप प्राचार्य आईटीआई आरक्षित सूची में कुल कितने अभ्यर्थियों का चयन हुआ है?"
+        "a_en": "A total of 18 candidates are included in the reserve list.",
+        "a_hi": "आरक्षित सूची में कुल 18 उम्मीदवारों को शामिल किया गया है।",
+        "q_en": "How many candidates are included in the reserve list?",
+        "q_hi": "आरक्षित सूची में कुल कितने उम्मीदवारों को शामिल किया गया है?"
+      },
+      {
+        "a_en": "The interviews were conducted from 07 December 2026 to 18 December 2026.",
+        "a_hi": "साक्षात्कार 07 दिसंबर 2026 से 18 दिसंबर 2026 तक आयोजित किए गए थे।",
+        "q_en": "When were the interviews conducted for this exam?",
+        "q_hi": "इस परीक्षा के लिए साक्षात्कार कब आयोजित किए गए थे?"
       }
     ],
     "fees": [],
@@ -115,19 +129,19 @@
     "h1_hi": "आरपीएससी उप प्राचार्य एवं आईटीआई अधीक्षक रिजल्ट 2026 – आरक्षित सूची",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official RPSC website.",
-      "Go to the News and Events or Result section.",
-      "Click on the link for 'Reserve List Result and Cutoff Marks for Vice Principal / Superintendent ITI - 2024'.",
-      "Download and check your roll number in the PDF."
+      "Go to the official RPSC website.",
+      "Click on the results section and open the reserve list notice for Vice Principal / Superintendent ITI 2024.",
+      "Check your roll number and merit rank in the PDF.",
+      "Download and save the notice for future reference."
     ],
     "how_hi": [
-      "आरपीएससी की आधिकारिक वेबसाइट पर जाएं।",
-      "न्यूज़ और इवेंट्स या रिज़ल्ट सेक्शन में जाएं।",
-      "उपाचार्य / अधीक्षक आईटीआई - 2024 के परिणाम और कट-ऑफ लिंक पर क्लिक करें।",
-      "पीडीएफ डाउनलोड करें और अपना रोल नंबर जांचें।"
+      "आधिकारिक आरपीएससी वेबसाइट पर जाएं।",
+      "परिणाम अनुभाग पर क्लिक करें और उपाचार्य / अधीक्षक आईटीआई 2024 की आरक्षित सूची की सूचना खोलें।",
+      "पीडीएफ में अपना रोल नंबर और मेरिट रैंक जांचें।",
+      "भविष्य के संदर्भ के लिए सूचना को डाउनलोड और सुरक्षित रखें।"
     ],
-    "intro_en": "The Rajasthan Public Service Commission (RPSC) has released the reserve list result and cut-off marks for the Vice Principal and Superintendent ITI Competitive Examination 2024. The interviews were conducted from 07.12.2026 to 18.12.2026. Based on the interview, a total of 18 candidates have been placed in the reserve list according to their merit ranks. Candidates who appeared for the exam can check their roll numbers and category-wise cut-off marks from the official notice.",
-    "intro_hi": "राजस्थान लोक सेवा आयोग (आरपीएससी) ने उप प्राचार्य एवं अधीक्षक, औद्योगिक प्रशिक्षण संस्थान प्रतियोगी परीक्षा-2024 के लिए आरक्षित सूची का परिणाम और कट-ऑफ अंक जारी कर दिए हैं। साक्षात्कार 07.12.2026 से 18.12.2026 तक आयोजित किए गए थे। साक्षात्कार के उपरांत कुल 18 अभ्यर्थियों को उनकी मेरिट के अनुसार आरक्षित सूची में सफल घोषित किया गया है।",
+    "intro_en": "Rajasthan Public Service Commission (RPSC) has released the reserve list result and cut-off marks for the Vice Principal / Superintendent ITI Competitive Examination 2024. The interviews for the provisionally successful candidates were conducted from 07 December 2026 to 18 December 2026. Based on the interviews, a total of 18 candidates have been placed in the reserve list as per their merit numbers. Candidates who appeared for the interview can check their results and category-wise cut-off marks.",
+    "intro_hi": "राजस्थान लोक सेवा आयोग (RPSC) ने उपाचार्य / अधीक्षक, औद्योगिक प्रशिक्षण संस्थान प्रतियोगी परीक्षा-2024 के लिए आरक्षित सूची का परिणाम और कट-ऑफ अंक जारी कर दिए हैं। साक्षात्कार के लिए अस्थाई रूप से सफल अभ्यर्थियों के साक्षात्कार 07 दिसंबर 2026 से 18 दिसंबर 2026 तक आयोजित किए गए थे। साक्षात्कार के उपरांत कुल 18 अभ्यर्थियों को उनकी मेरिट क्रमांक के अनुसार आरक्षित सूची में सफल घोषित किया गया है।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
@@ -139,32 +153,38 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post Name",
-        "label_hi": "पद का नाम",
-        "value_en": "Vice Principal / Superintendent ITI",
-        "value_hi": "उपाचार्य / अधीक्षक आईटीआई"
-      },
-      {
-        "label_en": "Exam Year",
-        "label_hi": "परीक्षा वर्ष",
-        "value_en": "2024",
-        "value_hi": "2024"
+        "label_en": "Exam Name",
+        "label_hi": "परीक्षा का नाम",
+        "value_en": "Vice Principal / Superintendent ITI Exam 2024",
+        "value_hi": "उपाचार्य / अधीक्षक, औद्योगिक प्रशिक्षण संस्थान प्रतियोगी परीक्षा-2024"
       },
       {
         "label_en": "Total Candidates Selected",
-        "label_hi": "कुल चयनित अभ्यर्थी",
+        "label_hi": "चयनित कुल अभ्यर्थी",
         "value_en": "18",
         "value_hi": "18"
+      },
+      {
+        "label_en": "Result Type",
+        "label_hi": "परिणाम प्रकार",
+        "value_en": "Reserve List Result & Cut Off Marks",
+        "value_hi": "आरक्षित सूची परिणाम और कट ऑफ अंक"
+      },
+      {
+        "label_en": "Interview Dates",
+        "label_hi": "साक्षात्कार तिथियां",
+        "value_en": "07 Dec 2026 to 18 Dec 2026",
+        "value_hi": "07.12.2026 से 18.12.2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Objective Type Examination",
+      "Written Examination (Objective Type)",
       "Interview",
       "Document Verification"
     ],
     "selection_hi": [
-      "लिखित वस्तुनिष्ठ परीक्षा",
+      "लिखित परीक्षा (वस्तुनिष्ठ प्रकार)",
       "साक्षात्कार",
       "दस्तावेज़ सत्यापन"
     ],
@@ -172,29 +192,29 @@
       "headline_en": "Reserve List Result",
       "headline_hi": "आरक्षित सूची परिणाम",
       "kind": "result",
-      "line_en": "Vice Principal / ITI Supt.",
-      "line_hi": "उपाचार्य / आईटीआई अधीक्षक",
+      "line_en": "Vice Principal / Supt ITI",
+      "line_hi": "उपाचार्य / अधीक्षक आईटीआई",
       "posts": 18
     },
     "status_en": "Reserve list result and cut-off marks declared",
-    "status_hi": "आरक्षित सूची का परिणाम एवं कट-ऑफ अंक घोषित",
-    "summary_en": "Rajasthan Public Service Commission has released the reserve list result and cutoff marks for the Vice Principal and Superintendent ITI Examination 2024. A total of 18 candidates have been provisionally declared successful. Candidates can check their roll numbers and category-wise cut-off marks.",
-    "summary_hi": "राजस्थान लोक सेवा आयोग ने उप प्राचार्य एवं अधीक्षक आईटीआई परीक्षा 2024 के लिए आरक्षित सूची का परिणाम और कटऑफ अंक जारी कर दिए हैं। कुल 18 अभ्यर्थियों को अनंतिम रूप से सफल घोषित किया गया है।",
+    "status_hi": "आरक्षित सूची का परिणाम और कट-ऑफ अंक घोषित",
+    "summary_en": "Rajasthan Public Service Commission has released the reserve list result and cutoff marks for the Vice Principal and Superintendent ITI Examination 2024. Candidates can check their roll numbers and category-wise cut-off marks in the official notice.",
+    "summary_hi": "राजस्थान लोक सेवा आयोग ने उप प्राचार्य एवं अधीक्षक आईटीआई परीक्षा 2024 के लिए आरक्षित सूची का परिणाम और कटऑफ अंक जारी कर दिए हैं। उम्मीदवार आधिकारिक सूचना में अपने रोल नंबर और श्रेणी-वार कटऑफ अंक देख सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Reserve List Candidates",
-        "detail_hi": "आरक्षित सूची के अभ्यर्थी",
+        "detail_en": "Reserve list candidates numbering 18 declared successful.",
+        "detail_hi": "आरक्षित सूची में 18 अभ्यर्थियों को सफल घोषित किया गया।",
         "post_en": "Vice Principal / Superintendent ITI",
         "post_hi": "उपाचार्य / अधीक्षक आईटीआई",
-        "total": "18"
+        "total": "18 (Reserve List)"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the RPSC Vice Principal / Superintendent ITI 2024 interviews."
+      "Candidates who appeared for the Vice Principal / Superintendent ITI 2024 interview."
     ],
     "who_hi": [
-      "वे अभ्यर्थी जिन्होंने आरपीएससी उप प्राचार्य / अधीक्षक आईटीआई 2024 के साक्षात्कार में भाग लिया था।"
+      "वे अभ्यर्थी जो उपाचार्य / अधीक्षक आईटीआई 2024 साक्षात्कार में शामिल हुए थे।"
     ]
   },
   "pdf": {
