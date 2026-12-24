@@ -1,18 +1,12 @@
-# Review queue — 46 pending
+# Review queue — 36 pending
 
-_Updated 2026-12-24T13:16:39+00:00_
+_Updated 2026-12-24T13:46:37+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | MPPSC | result | Selection List - Assistant Director/Veterinary Assistant Surgeon/Veterinary Extension Offi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Selection_List_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
-| 2026-12-24 | MPPSC | update | Obtained Mark List - Assistant Director/Veterinary Assistant Surgeon/Veterinary Extension  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Obtained_Mark_List_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
-| 2026-12-24 | MPPSC | result | Written Exam Result - Assistant Director, Farmer Welfare & Agriculture Development Departm | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_AD_Farmer_Welfare_Agri_Dev_Dept_Field_Ext_Exam_2025_Dated_24_12_2026.pdf) |
-| 2026-12-24 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Assistant Director, Farmer Welfare & Agriculture  | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_AD_Farmer_Welfare_Agri_Dev_Dept_Field_Ext_Exam_2025_Dated_24_12_2026.pdf) |
-| 2026-12-24 | MPPSC | result | Caveat Vigyapti on Selection List - Assistant Director/Veterinary Assistant Surgeon/Veteri | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
 | 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
-| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
 | 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
 | 2026-12-23 | ESIC | result | 10 ESIC Hospital Tinsukia Result for the post of PTS/FTS(Pathologist)- PDF size:(346.39 KB | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_the_post_of_PTS_FTS_Pathologist_1797827748.pdf) |
@@ -28,10 +22,6 @@ _Updated 2026-12-24T13:16:39+00:00_
 | 2026-12-23 | UPPSC | update | 1. NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE) |
 | 2026-12-23 | RPSC | result | 23/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/93D3ACCD2F8048EAA1264F5ADA7440FE.pdf) |
 | 2026-12-23 | ESIC | result | 1 ESIC Medical College & Hospital, Ludhiana Result for faculty interview dated 23.12.2026- | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Result_for_faculty_interview_dated_23_12_2026_1798023135.pdf) |
-| 2026-12-23 | DSSSB | other | REJECTION NOTICE NO: 215 POST NAME - TRANSLATOR (HINDI) POST CODE-07/24 DEPARTMENT: LEGISL | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/215_2.pdf) |
-| 2026-12-23 | RPSC | result | 17/12/2026 Revised Result Preamble and Cutoff Marks (Qualified for Interview) for Asst. Pr | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/BC353A4A9931444399A60BD2C6A41671.pdf) |
-| 2026-12-23 | RPSC | other | 17/12/2026 Pickup List against Non-Joiner for Group Instructor/ Surveyor/ Asst Apprentices | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/3E228D8120F346169865862729C23959.pdf) |
-| 2026-12-23 | Central Warehousing Corporation | notification | Vacancy Circular for the post of Managing Director, Central Warehousing Corporation (CWC)  | — | — | — | — | [open](https://cwceportal.com/Careers/Guidelines/46/46_Advertisement%20for%20MD-CWC_d4574ec5-4ca3-4011-bada-9e0be299889e.pdf) |
 | 2026-12-23 | MPPSC | result | परीक्षा परिणाम की घोषणा के संबंध में सूचना, दिनांक 21/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/suchna_patra.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?1mkFufGF/qZs9XtMnXV2q/2Gxhtjbx1mhV+JsK4oT2I=) |
 | 2026-12-23 | Indian Navy | info | Calendar 2027 Download Indian Navy UPSC X (Twitter) Facebook Instagram YouTube | — | — | — | — | [open](https://www.joinindiannavy.gov.in/files/calendar/DMPR_IN_Wall_Calendar_2027.pdf) |
