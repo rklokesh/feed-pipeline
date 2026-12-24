@@ -1,15 +1,12 @@
-# Review queue — 24 pending
+# Review queue — 21 pending
 
-_Updated 2026-12-24T14:40:57+00:00_
+_Updated 2026-12-24T15:10:55+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-24 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612241430419101.pdf) |
 | 2026-12-24 | KVS | other | शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नवीन प्रवेश के संबंध में। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122418.pdf) |
-| 2026-12-24 | JKSSB | notification | 13 of 2026 -- (24/12/2026) | 2027-02-03 | 409 (AI) | None–40 (AI) | 600, 700 | [open](https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
-| 2026-12-24 | DSSSB | result | Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates fo | — | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI=) |
