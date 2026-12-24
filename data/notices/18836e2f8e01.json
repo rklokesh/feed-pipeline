@@ -18,8 +18,8 @@
   },
   "editor_notes": [],
   "elig": {
-    "age_max": null,
-    "age_min": null,
+    "age_max": 27,
+    "age_min": 19,
     "age_on": null,
     "domicile": null,
     "qual": "graduate",
@@ -103,23 +103,82 @@
   "org": "Indian Navy",
   "page": {
     "after_en": [
-      "SSB interview for shortlisted candidates, followed by medical examination and joining at INA Ezhimala."
+      "Shortlisted candidates will appear for the SSB interview.",
+      "Medically fit candidates will join the Indian Naval Academy (INA) Ezhimala, Kerala."
     ],
     "after_hi": [
-      "शॉर्टलिस्ट किए गए उम्मीदवारों के लिए एसएसबी साक्षात्कार, उसके बाद चिकित्सा परीक्षण और आईएनए एझिमाला में शामिल होना।"
+      "शॉर्टलिस्ट किए गए उम्मीदवार एसएसबी साक्षात्कार के लिए उपस्थित होंगे।",
+      "चिकित्सकीय रूप से फिट उम्मीदवार भारतीय नौसेना अकादमी (आईएनए) एझिमला, केरल में शामिल होंगे।"
     ],
-    "age": [],
+    "age": [
+      {
+        "label_en": "Executive Branch {GS(X)/ Hydro Cadre}",
+        "label_hi": "एग्जीक्यूटिव ब्रांच {जीएस (एक्स)/ हाइड्रो कैडर}",
+        "value_en": "02 Jan 2003 to 01 Jul 2008",
+        "value_hi": "02 जन 2003 से 01 जुला 2008"
+      },
+      {
+        "label_en": "Pilot",
+        "label_hi": "पायलट",
+        "value_en": "02 Jan 2004 to 01 Jan 2009",
+        "value_hi": "02 जन 2004 से 01 जन 2009"
+      },
+      {
+        "label_en": "Naval Air Operations Officer",
+        "label_hi": "नवल एयर ऑपरेशंस ऑफिसर",
+        "value_en": "02 Jan 2004 to 01 Jan 2009",
+        "value_hi": "02 जन 2004 से 01 जन 2009"
+      },
+      {
+        "label_en": "Air Traffic Controller (ATC)",
+        "label_hi": "एयर ट्रैफिक कंट्रोलर (एटीसी)",
+        "value_en": "02 Jan 2003 to 01 Jan 2007",
+        "value_hi": "02 जन 2003 से 01 जन 2007"
+      },
+      {
+        "label_en": "Logistics",
+        "label_hi": "लॉजिस्टिक्स",
+        "value_en": "02 Jan 2003 to 01 Jul 2008",
+        "value_hi": "02 जन 2003 से 01 जुला 2008"
+      },
+      {
+        "label_en": "Education (General)",
+        "label_hi": "एजुकेशन (सामान्य)",
+        "value_en": "02 Jan 2003 to 01 Jan 2007",
+        "value_hi": "02 जन 2003 से 01 जन 2007"
+      },
+      {
+        "label_en": "Education (Post-Graduate)",
+        "label_hi": "एजुकेशन (स्नातकोत्तर)",
+        "value_en": "02 Jan 2001 to 01 Jan 2007",
+        "value_hi": "02 जन 2001 से 01 जन 2007"
+      },
+      {
+        "label_en": "Engineering Branch / Electrical / Naval Constructor",
+        "label_hi": "इंजीनियरिंग ब्रांच / इलेक्ट्रिकल / नवल कंस्ट्रक्टर",
+        "value_en": "02 Jan 2003 to 01 Jul 2008",
+        "value_hi": "02 जन 2003 से 01 जुला 2008"
+      },
+      {
+        "label_en": "Law",
+        "label_hi": "लॉ",
+        "value_en": "02 Jan 2001 to 01 Jan 2006",
+        "value_hi": "02 जन 2001 से 01 जन 2006"
+      }
+    ],
     "apply_start": "2027-01-01",
     "apply_url": "https://www.joinindiannavy.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility and age criteria before applying.",
-      "Keep scanned copies of required documents ready."
+      "Check eligibility criteria and age limits before applying.",
+      "Keep scanned copies of photograph, signature, and educational certificates ready.",
+      "Submit the online application well before 04 February 2027."
     ],
     "checklist_hi": [
-      "आवेदन करने से पहले पात्रता और आयु मापदंडों की जांच करें।",
-      "आवश्यक दस्तावेजों की स्कैन की गई प्रतियां तैयार रखें।"
+      "आवेदन करने से पहले पात्रता मापदंड और आयु सीमा की जांच करें।",
+      "तस्वीर, हस्ताक्षर और शैक्षणिक प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें।",
+      "04 फरवरी 2027 से पहले ऑनलाइन आवेदन जमा करें।"
     ],
     "conducted_by_en": "Indian Navy",
     "conducted_by_hi": "भारतीय नौसेना",
@@ -131,10 +190,10 @@
         "value_hi": "01 जन 2027"
       },
       {
-        "label_en": "Last date for Online Application",
+        "label_en": "Last date for online application",
         "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
         "value_en": "04 Feb 2027",
-        "value_hi": "04 फेब 2027"
+        "value_hi": "04 फर 2027"
       }
     ],
     "documents_en": [
@@ -143,24 +202,30 @@
       "NCC 'C' certificate (if applicable)"
     ],
     "documents_hi": [
-      "अर्हक डिग्री प्रमाण पत्र और अंक पत्र",
-      "कक्षा X और XII के अंक पत्र",
+      "योग्यता डिग्री प्रमाण पत्र और मार्कशीट",
+      "कक्षा 10वीं और 12वीं की मार्कशीट",
       "एनसीसी 'सी' प्रमाण पत्र (यदि लागू हो)"
     ],
     "eligibility": [
       {
+        "label_en": "Nationality",
+        "label_hi": "राष्ट्रीयता",
+        "value_en": "Must fulfill conditions of nationality as laid down by the Government of India.",
+        "value_hi": "भारत सरकार द्वारा निर्धारित राष्ट्रीयता की शर्तों को पूरा करना होगा।"
+      },
+      {
         "label_en": "Education",
         "label_hi": "शिक्षा",
-        "value_en": "BE/ B.Tech, MBA, B.Sc/ B.Com/ B.Sc.(IT), MCA/ M.Sc (IT), ME/ M.Tech, Degree in Law",
-        "value_hi": "बीई/ बी.टेक, एमबीए, बीएससी/ बी.कॉम/ बीएससी (आईटी), एमसीए/ एम.एससी (आईटी), एमई/ एम.टेक, लॉ डिग्री"
+        "value_en": "BE/ B.Tech, MBA, B.Sc/ B.Com/ B.Sc.(IT), MCA/ M.Sc (IT), ME/ M.Tech, Degree in Law with required minimum percentage as per specific entries.",
+        "value_hi": "विशिष्ट प्रविष्टियों के अनुसार आवश्यक न्यूनतम प्रतिशत के साथ बीई/बी.टेक, एमबीए, बीएससी/बीकॉम/बीएससी (आईटी), एमसीए/एमएससी (आईटी), एमई/एम.टेक, लॉ की डिग्री।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is an entry scheme for unmarried male and female engineering graduates and postgraduates to join the Indian Navy as Short Service Commission Officers.",
-        "a_hi": "यह शॉर्ट सर्विस कमीशन ऑफिसर के रूप में भारतीय नौसेना में शामिल होने के लिए अविवाहित पुरुष और महिला इंजीनियरिंग स्नातकों और स्नातकोत्तरों के लिए एक प्रवेश योजना है।",
+        "a_en": "It is a Short Service Commission entry for unmarried men and women to join the Indian Navy as officers across various branches like Executive, Technical, Education, and Logistics.",
+        "a_hi": "यह कार्यकारी, तकनीकी, शिक्षा और लॉजिस्टिक्स जैसी विभिन्न शाखाओं में अधिकारियों के रूप में भारतीय नौसेना में शामिल होने के लिए अविवाहित पुरुषों और महिलाओं के लिए एक शॉर्ट सर्विस कमीशन एंट्री है।",
         "q_en": "What is Indian Navy SSC Officer Entry?",
         "q_hi": "भारतीय नौसेना एसएससी ऑफिसर एंट्री क्या है?"
       }
@@ -168,23 +233,28 @@
     "extra": [
       {
         "label_en": "Tenure of Commission",
-        "label_hi": "कमिश्रिंग की अवधि",
+        "label_hi": "कमीशन की अवधि",
         "value_en": "Initially for 10 years extendable by 02 + 02 years",
-        "value_hi": "प्रारंभ में 10 वर्ष जिसे 02 + 02 वर्ष बढ़ाया जा सकता है"
+        "value_hi": "शुरुआत में 10 साल के लिए जिसे 02 + 02 साल बढ़ाया जा सकता है"
       }
     ],
     "faq": [
       {
         "a_en": "The last date to apply online is 04 February 2027.",
         "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 04 फरवरी 2027 है।",
-        "q_en": "What is the last date to apply for Indian Navy SSC Officer Jan 2028 Course?",
-        "q_hi": "भारतीय नौसेना एसएससी ऑफिसर जनवरी 2028 कोर्स के लिए आवेदन करने की अंतिम तिथि क्या है?"
+        "q_en": "What is the last date to apply for Indian Navy SSC Jan 2028 Course?",
+        "q_hi": "भारतीय नौसेना एसएससी जनवरी 2028 कोर्स के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "Unmarried men and women holding BE/B.Tech, MBA, MCA, M.Sc, or Law degrees depending on the branch can apply.",
-        "a_hi": "शाखा के आधार पर बीई/बी.टेक, एमबीए, एमसीए, एम.एससी या लॉ की डिग्री रखने वाले अविवाहित पुरुष और महिलाएं आवेदन कर सकते हैं।",
-        "q_en": "Who can apply for the Indian Navy SSC Officer recruitment?",
-        "q_hi": "भारतीय नौसेना एसएससी ऑफिसर भर्ती के लिए कौन आवेदन कर सकता है?"
+        "a_en": "The online application window opens on 01 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन विंडो 01 जनवरी 2027 को खुलती है।",
+        "q_en": "When does the online application window open?",
+        "q_hi": "ऑनलाइन आवेदन विंडो कब खुलती है?"
+      },
+      {
+        "a_en": "Unmarried eligible men and women who possess requisite degrees like BE/B.Tech, MBA, MCA, M.Tech, or Law as per the specific branch criteria can apply.",
+        "a_hi": "विशिष्ट शाखा मानदंडों के अनुसार बीई/बी.टेक, एमबीए, एमसीए, एम.टेक या लॉ जैसी आवश्यक डिग्री रखने वाले अविवाहित योग्य पुरुष और महिलाएं आवेदन कर सकते हैं।",
+        "q_en": "Who is eligible to apply for Indian Navy SSC Officers?"
       }
     ],
     "fees": [],
@@ -192,69 +262,81 @@
     "h1_hi": "भारतीय नौसेना एसएससी ऑफिसर भर्ती 2027 – जनवरी 2028 कोर्स के लिए ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website joinindiannavy.gov.in",
-      "Register and fill out the online application form.",
-      "Upload necessary documents and submit before the last date."
+      "Go to the official website joinindiannavy.gov.in.",
+      "Register and fill out the online application form for SSC Jan 2028 course.",
+      "Upload necessary documents and submit the application before the last date."
     ],
     "how_hi": [
       "आधिकारिक वेबसाइट joinindiannavy.gov.in पर जाएं।",
-      "पंजीकरण करें और ऑनलाइन आवेदन पत्र भरें।",
-      "आवश्यक दस्तावेज अपलोड करें और अंतिम तिथि से पहले जमा करें।"
+      "एसएससी जनवरी 2028 कोर्स के लिए ऑनलाइन आवेदन पत्र पंजीकृत करें और भरें।",
+      "आवश्यक दस्तावेज अपलोड करें और अंतिम तिथि से पहले आवेदन जमा करें।"
     ],
-    "intro_en": "The Indian Navy has released the official notification for Short Service Commission (SSC) Officers for various entries for the January 2028 (ST 28) course commencing at Indian Naval Academy (INA) Ezhimala, Kerala. Eligible unmarried men and women can submit their online applications from 01 January 2027 to 04 February 2027. Candidates should carefully verify their educational qualifications, age limits, and branch preferences before applying through the official website. Multiple applications by any candidate will lead to the cancellation of their candidature.",
-    "intro_hi": "भारतीय नौसेना ने भारतीय नौसेना अकादमी (आईएनए) एझिमाला, केरल में जनवरी 2028 (एसटी 28) कोर्स के लिए विभिन्न प्रविष्टियों के तहत शॉर्ट सर्विस कमीशन (एसएससी) अधिकारियों की भर्ती हेतु आधिकारिक अधिसूचना जारी की है। योग्य अविवाहित पुरुष और महिला उम्मीदवार 01 जनवरी 2027 से 04 फरवरी 2027 तक अपने ऑनलाइन आवेदन जमा कर सकते हैं। उम्मीदवारों को आधिकारिक वेबसाइट के माध्यम से आवेदन करने से पहले अपनी शैक्षिक योग्यताओं, आयु सीमा और शाखा वरीयताओं की सावधानीपूर्वक जांच करनी चाहिए।",
+    "intro_en": "The Indian Navy has released the notification for Short Service Commission (SSC) Officers for various entries for the January 2028 (ST 28) course commencing at Indian Naval Academy (INA) Ezhimala, Kerala. Eligible unmarried men and women can submit their online applications from 01 January 2027 to 04 February 2027. Candidates must possess the required educational qualifications such as BE/B.Tech, MBA, MCA, or relevant degrees as per the specific branch or cadre. Selection of candidates will be based on the shortlisting of applications according to normalized marks in the qualifying degree followed by the SSB interview.",
+    "intro_hi": "भारतीय नौसेना ने भारतीय नौसेना अकादमी (आईएनए) एझिमला, केरल में शुरू होने वाले जनवरी 2028 (एसटी 28) कोर्स के लिए विभिन्न प्रविष्टियों के वास्ते शॉर्ट सर्विस कमीशन (एसएससी) अधिकारियों की अधिसूचना जारी कर दी है। योग्य अविवाहित पुरुष और महिला उम्मीदवार 01 जनवरी 2027 से 04 फरवरी 2027 तक अपने ऑनलाइन आवेदन जमा कर सकते हैं। उम्मीदवारों के पास विशिष्ट शाखा या संवर्ग के अनुसार बीई/बी.टेक, एमबीए, एमसीए या संबंधित डिग्री जैसी आवश्यक शैक्षणिक योग्यता होनी चाहिए। उम्मीदवारों का चयन योग्यता डिग्री में सामान्यीकृत अंकों के अनुसार आवेदनों की शॉर्टलिस्टिंग और उसके बाद एसएसबी साक्षात्कार के आधार पर किया जाएगा।",
     "last_date": "2027-02-04",
     "mistakes_en": [
-      "Do not submit multiple applications as it leads to cancellation."
+      "Do not submit multiple applications as it leads to cancellation of candidature."
     ],
     "mistakes_hi": [
-      "एक से अधिक आवेदन जमा न करें क्योंकि इससे उम्मीदवारी रद्द हो जाती है।"
+      "कई आवेदन जमा न करें क्योंकि इससे उम्मीदवारी रद्द हो जाती है।"
     ],
     "not_en": [
-      "Candidates submitting multiple applications will have their candidature cancelled."
+      "Candidates submitting multiple applications for the course will have their candidature cancelled."
     ],
     "not_hi": [
-      "कई आवेदन जमा करने वाले उम्मीदवारों की उम्मीदवारी रद्द कर दी जाएगी।"
+      "कोर्स के लिए कई आवेदन जमा करने वाले उम्मीदवारों की उम्मीदवारी रद्द कर दी जाएगी।"
     ],
     "notice_date": null,
-    "official_site": "https://www.joinindiannavy.gov.in",
+    "official_site": "https://www.joinindiannavy.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
         "label_en": "Posts",
-        "label_hi": "पद",
+        "label_hi": "पदों",
         "value_en": "Executive, Pilot, Naval Air Operations Officer, ATC, Logistics, Education, Engineering, Electrical, Naval Constructor and Law",
         "value_hi": "एग्जीक्यूटिव, पायलट, नवल एयर ऑपरेशंस ऑफिसर, एटीसी, लॉजिस्टिक्स, एजुकेशन, इंजीनियरिंग, इलेक्ट्रिकल, नवल कंस्ट्रक्टर और लॉ"
       },
       {
-        "label_en": "Apply Online",
-        "label_hi": "ऑनलाइन आवेदन",
-        "value_en": "01 Jan 2027 to 04 Feb 2027",
-        "value_hi": "01 जन 2027 से 04 फेब 2027"
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "11",
+        "value_hi": "11"
       },
       {
-        "label_en": "Course Starting",
-        "label_hi": "कोर्स शुरू",
-        "value_en": "January 2028",
-        "value_hi": "जनवरी 2028"
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "01 Jan 2027 to 04 Feb 2027",
+        "value_hi": "01 जन 2027 से 04 फर 2027"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Shortlisting based on marks and SSB Interview",
+        "value_hi": "अंकों और एसएसबी साक्षात्कार के आधार पर शॉर्टलिस्टिंग"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "JAN 2028 (ST 28) Course",
+        "value_hi": "जनवरी 2028 (एसटी 28) कोर्स"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Shortlisting of application based on normalised marks obtained in the qualifying degree.",
+      "Shortlisting of applications based on normalised marks obtained in the qualifying degree.",
       "SSB interview for shortlisted candidates."
     ],
     "selection_hi": [
-      "अर्हक डिग्री में प्राप्त सामान्यीकृत अंकों के आधार पर आवेदन की शॉर्टलिस्टिंग।",
+      "अर्हक डिग्री में प्राप्त सामान्यीकृत अंकों के आधार पर आवेदनों की शॉर्टलिस्टिंग।",
       "शॉर्टलिस्ट किए गए उम्मीदवारों के लिए एसएसबी साक्षात्कार।"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
       "headline_hi": "भर्ती 2027",
       "kind": "job",
-      "line_en": "SSC Officer Jan 2028 Course",
-      "line_hi": "एसएससी ऑफिसर जनवरी 2028 कोर्स",
+      "line_en": "SSC Jan 28 Course",
+      "line_hi": "एसएससी जनवरी 28 कोर्स",
       "posts": 11
     },
     "status_en": "",
@@ -263,10 +345,10 @@
     "summary_hi": "भारतीय नौसेना ने जनवरी 2028 कोर्स के लिए शॉर्ट सर्विस कमीशन (एसएससी) के विभिन्न पदों हेतु योग्य अविवाहित पुरुष और महिला उम्मीदवारों से ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 01 जनवरी 2027 से 04 फरवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Men and Women (maximum of 11 vacancies in GS (X) and 01 vacancy in Hydro for women)",
+        "detail_en": "Men and Women (including 11 vacancies in GS(X) and 08 Hydro for women)",
         "detail_hi": "पुरुष और महिलाएं",
         "post_en": "Executive Branch {GS(X)/ Hydro Cadre}",
-        "post_hi": "एग्जीक्यूटिव ब्रांच",
+        "post_hi": "एग्जीक्यूटिव ब्रांच {जीएस (एक्स)/ हाइड्रो कैडर}",
         "total": "80"
       },
       {
@@ -280,14 +362,14 @@
         "detail_en": "Men and Women (maximum of 03 vacancies for women)",
         "detail_hi": "पुरुष और महिलाएं",
         "post_en": "Naval Air Operations Officer (Observers)",
-        "post_hi": "नवल एयर ऑपरेशंस ऑफिसर",
+        "post_hi": "नवल एयर ऑपरेशंस ऑफिसर (ऑब्जर्वर)",
         "total": "18"
       },
       {
         "detail_en": "Men and Women (maximum of 01 vacancy for women)",
         "detail_hi": "पुरुष और महिलाएं",
         "post_en": "Air Traffic Controller (ATC)",
-        "post_hi": "एयर ट्रैफिक कंट्रोलर",
+        "post_hi": "एयर ट्रैफिक कंट्रोलर (एटीसी)",
         "total": "07"
       },
       {
@@ -308,7 +390,7 @@
         "detail_en": "Men and Women (maximum of 04 vacancies for women)",
         "detail_hi": "पुरुष और महिलाएं",
         "post_en": "Engineering Branch {General Service (GS)}",
-        "post_hi": "इंजीनियरिंग ब्रांच",
+        "post_hi": "इंजीनियरिंग ब्रांच {जनरल सर्विस (जीएस)}",
         "total": "28"
       },
       {
@@ -322,7 +404,7 @@
         "detail_en": "Men and Women (maximum of 08 vacancies for women)",
         "detail_hi": "पुरुष और महिलाएं",
         "post_en": "Electrical Branch {General Service (GS)}",
-        "post_hi": "इलेक्ट्रिकल ब्रांच",
+        "post_hi": "इलेक्ट्रिकल ब्रांच {जनरल सर्विस (जीएस)}",
         "total": "55"
       },
       {
@@ -349,10 +431,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Unmarried engineering graduates and postgraduates meeting the specific branch criteria."
+      "Unmarried eligible men and women holding required degrees and meeting age criteria."
     ],
     "who_hi": [
-      "विशिष्ट शाखा मानदंडों को पूरा करने वाले अविवाहित इंजीनियरिंग स्नातक और स्नातकोत्तर।"
+      "अविवाहित योग्य पुरुष और महिलाएं जिनके पास आवश्यक डिग्रियां हैं और जो आयु मानदंड को पूरा करते हैं।"
     ]
   },
   "pdf": {
@@ -362,11 +444,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-24T12:04:33Z",
-  "qual": [
-    "graduate",
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "indian-navy-ssc-officer-recruitment-2027-apply-online-for-jan-20",
   "source_id": "navy-home",
   "status": "approved",
