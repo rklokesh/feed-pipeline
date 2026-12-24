@@ -1,5 +1,21 @@
 {
+  "auto_published": true,
   "board_url": "https://jkssb.nic.in/Advertisement.html",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-02-03",
+    "list": true,
+    "posts": "UT, Divisional, and District Cadre Posts",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "JKSSB has advertised 409 vacancies across various departments in Jammu and Kashmir. Eligible candidates can apply online from January 5, 2027, to February 3, 2027.",
+    "summary_hi": "JKSSB ने जम्मू और कश्मीर में विभिन्न विभागों के तहत 409 रिक्तियों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 5 जनवरी 2027 से 3 फरवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "JKSSB Various Departmental Cadre Posts Advt 13/2026",
+    "title_hi": "JKSSB विभिन्न विभागीय संवर्ग पद विज्ञापन 13/2026",
+    "type": "Job",
+    "vacancies": 409
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -114,6 +130,8 @@
   },
   "first_seen": "2026-12-24T14:40:57+00:00",
   "id": "cfb539ef8c43",
+  "issue": 3161,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "JKSSB",
   "pdf": {
@@ -122,8 +140,9 @@
     "sha256": "c8cd8edb2075f302613cf78628329ea90bdde4fcde3c28225a44fdc8d9161502",
     "text_kind": "text"
   },
+  "published_at": "2026-12-24T14:53:39Z",
   "source_id": "jkssb-adverts",
-  "status": "pending_review",
+  "status": "approved",
   "title": "13 of 2026 -- (24/12/2026)",
   "url": "https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf"
 }
