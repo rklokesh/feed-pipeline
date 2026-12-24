@@ -1,0 +1,129 @@
+{
+  "board_url": "https://jkssb.nic.in/Advertisement.html",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "----------------------------------------------------------- Advertisement Notification No. 13 of 2026 Dated: 24.12.2026 Subject: Advertisement for UT/Divisional/District Cadre posts",
+      "source": "rule",
+      "value": "tification No. 13 of 2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": "2026-01-01",
+        "max": 40,
+        "min": 18
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-01-01",
+        "max": 40,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": "r submission of Online a.) 05.01.2027 Applications: Cut-off/Last Date for submission of Online Application b.) 03.02.2027 Forms Name of the Post, Cadre, Pay Level, Category-wise break c.) up, Qualification and Criteria of Se",
+      "source": "rule",
+      "value": "2027-02-03"
+    },
+    "apply_start": {
+      "evidence": "regard to the posts being advertised are as under: Date of Commencement for submission of Online a.) 05.01.2027 Applications: Cut-off/Last Date for submission of Online Application b.) 03.02.2027 Forms Name of the Post, Cadre,",
+      "source": "rule",
+      "value": "2027-01-05"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.jkssb.nic.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.jkssb.nic.in"
+    },
+    "fee": {
+      "evidence": {
+        "female": null,
+        "general": 700,
+        "obc": 700,
+        "pwd": 600,
+        "sc_st": 600
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": 700,
+        "obc": 700,
+        "pwd": 600,
+        "sc_st": 600
+      }
+    },
+    "fee_amounts": {
+      "evidence": "affect the level of performance by such candidates. 5 08.) APPLICATION FEE: a) Fee payable: Rs. 700/-(Rupees Seven Hundred only). In case of candidates belonging to SC, ST-1, ST-2, EWS and PwBD category, the fee payable shall be Rs. 600/-(Rupees Six Hundred only). b) Fee can be paid only through online mode viz. Net Banking, Credit or De",
+      "source": "rule",
+      "value": [
+        600,
+        700
+      ]
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "03.02.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-03"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "1. Agriculture Production Department 3\n2. Department of Food, Civil Supplies & Consumer Affairs 17\n3. Finance Department 89\n4. General Administration Department 75\n5. Health and Medical Education Department 25\n6. Higher Education Department 12\n7. Home Department 03\n8. Jal Shakti Department 61\n9. Public Works (R&B) Department 110\n10. Tourism Department 10\n11. Transport Department 4"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Agriculture Production Department",
+        "Department of Food, Civil Supplies & Consumer Affairs",
+        "Finance Department",
+        "General Administration Department",
+        "Health and Medical Education Department",
+        "Higher Education Department",
+        "Home Department",
+        "Jal Shakti Department",
+        "Public Works (R&B) Department",
+        "Tourism Department",
+        "Transport Department"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "As per the Indent(s) and clarification(s) received from the Indenting Department(s), the Qualification(s) prescribed for the advertised posts is shown in Annexure-A to this Notification."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per the Indent(s) and clarification(s) received from the Indenting Department(s), the Qualification(s) prescribed for the advertised posts is shown in Annexure-A to this Notification."
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "TOTAL 409"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 409
+    }
+  },
+  "first_seen": "2026-12-24T14:40:57+00:00",
+  "id": "cfb539ef8c43",
+  "kind": "notification",
+  "org": "JKSSB",
+  "pdf": {
+    "bytes": 1150122,
+    "pages": 23,
+    "sha256": "c8cd8edb2075f302613cf78628329ea90bdde4fcde3c28225a44fdc8d9161502",
+    "text_kind": "text"
+  },
+  "source_id": "jkssb-adverts",
+  "status": "pending_review",
+  "title": "13 of 2026 -- (24/12/2026)",
+  "url": "https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf"
+}
