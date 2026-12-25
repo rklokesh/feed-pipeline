@@ -18,10 +18,10 @@
   },
   "editor_notes": [],
   "elig": {
-    "age_max": 40,
-    "age_min": 21,
+    "age_max": null,
+    "age_min": null,
     "age_on": "2027-01-01",
-    "domicile": null,
+    "domicile": "Madhya Pradesh",
     "qual": "graduate",
     "relax": {}
   },
@@ -43,39 +43,21 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Appearance in the preliminary exam",
-      "Main examination for qualified candidates",
-      "Interview and document verification"
+      "Appearance in the Preliminary Examination on 07 February 2027.",
+      "Qualifying candidates will be shortlisted for the Main Examination and subsequent interview rounds.",
+      "Document verification and final appointment by the respective department."
     ],
     "after_hi": [
-      "प्रारंभिक परीक्षा में शामिल होना",
-      "योग्य उम्मीदवारों के लिए मुख्य परीक्षा",
-      "साक्षात्कार और दस्तावेज सत्यापन"
+      "07 फरवरी 2027 को प्रारंभिक परीक्षा में शामिल होना।",
+      "योग्य उम्मीदवारों को मुख्य परीक्षा और उसके बाद के साक्षात्कार के दौर के लिए शॉर्टलिस्ट किया जाएगा।",
+      "संबंधित विभाग द्वारा दस्तावेज सत्यापन और अंतिम नियुक्ति।"
     ],
     "age": [
       {
-        "label_en": "Minimum age",
-        "label_hi": "न्यूनतम आयु",
-        "value_en": "21 years",
-        "value_hi": "21 वर्ष"
-      },
-      {
-        "label_en": "Maximum age (Uniformed posts)",
-        "label_hi": "अधिकतम आयु (वर्दीधारी पद)",
-        "value_en": "33 years",
-        "value_hi": "33 वर्ष"
-      },
-      {
-        "label_en": "Maximum age (Non-uniformed posts)",
-        "label_hi": "अधिकतम आयु (गैर-वर्दीधारी पद)",
-        "value_en": "40 years",
-        "value_hi": "40 वर्ष"
-      },
-      {
         "label_en": "As on date",
-        "label_hi": "आयु की गणना",
+        "label_hi": "इस तिथि के अनुसार",
         "value_en": "01 Jan 2027",
-        "value_hi": "01 जन 2027"
+        "value_hi": "01 Jan 2027"
       }
     ],
     "apply_start": "2026-12-26",
@@ -83,196 +65,206 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria",
-      "Keep documents ready",
-      "Apply before the last date"
+      "Verify all eligibility criteria including educational qualification and age before applying.",
+      "Keep your 10th marksheet ready to match name and date of birth.",
+      "Complete online application and fee payment before 08 January 2027 to avoid late fees.",
+      "Download your admit card starting from 28 January 2027."
     ],
     "checklist_hi": [
-      "पात्रता मापदंड की जांच करें",
-      "दस्तावेज़ तैयार रखें",
-      "अंतिथ तिथि से पहले आवेदन करें"
+      "आवेदन करने से पहले शैक्षणिक योग्यता और आयु सहित सभी पात्रता मानदंडों को सत्यापित करें।",
+      "नाम और जन्म तिथि का मिलान करने के लिए अपनी 10वीं की अंकसूची तैयार रखें।",
+      "विलंब शुल्क से बचने के लिए 08 जनवरी 2027 से पहले ऑनलाइन आवेदन और शुल्क भुगतान पूरा करें।",
+      "28 जनवरी 2027 से अपना एडमिट कार्ड डाउनलोड करें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग",
     "dates": [
       {
         "label_en": "Notification date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "24 Dec 2026",
-        "value_hi": "24 दिस 2026"
+        "value_hi": "24 Dec 2026"
       },
       {
         "label_en": "Online application starts",
         "label_hi": "ऑनलाइन आवेदन शुरू",
         "value_en": "26 Dec 2026",
-        "value_hi": "26 दिस 2026"
+        "value_hi": "26 Dec 2026"
       },
       {
         "label_en": "Last date to apply",
-        "label_hi": "आवेदन की अंतिम तिथि",
-        "value_en": "08 Jan 2027 (12:00 Noon)",
-        "value_hi": "08 जन 2027 (दोपहर 12:00 बजे)"
+        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "value_en": "08 Jan 2027",
+        "value_hi": "08 Jan 2027"
       },
       {
-        "label_en": "Correction window starts",
-        "label_hi": "सुधार विंडो शुरू",
-        "value_en": "28 Dec 2026",
-        "value_hi": "28 दिस 2026"
+        "label_en": "Last date with late fee",
+        "label_hi": "विलंब शुल्क के साथ अंतिम तिथि",
+        "value_en": "12 Jan 2027",
+        "value_hi": "12 Jan 2027"
       },
       {
-        "label_en": "Correction window ends",
-        "label_hi": "सुधार विंडो समाप्त",
-        "value_en": "10 Jan 2027",
-        "value_hi": "10 जन 2027"
+        "label_en": "Admit card availability",
+        "label_hi": "प्रवेश-पत्र की उपलब्धता",
+        "value_en": "28 Jan 2027",
+        "value_hi": "28 Jan 2027"
       },
       {
-        "label_en": "Exam date",
-        "label_hi": "परीक्षा तिथि",
+        "label_en": "Preliminary Exam Date",
+        "label_hi": "प्रारंभिक परीक्षा तिथि",
         "value_en": "07 Feb 2027",
-        "value_hi": "07 फर 2027"
+        "value_hi": "07 Feb 2027"
       }
     ],
     "documents_en": [
-      "Scanned photograph and signature",
+      "10th (High School) marksheet for date of birth and name verification",
       "Educational qualification certificates",
-      "Category certificate (if applicable)"
+      "Employment registration certificate (if applicable for Madhya Pradesh residents)",
+      "Caste / Category / Domicile certificate if claiming reservation"
     ],
     "documents_hi": [
-      "स्कैन की गई फोटो और हस्ताक्षर",
+      "जन्म तिथि और नाम सत्यापन के लिए 10वीं (हाई स्कूल) की अंकसूची",
       "शैक्षणिक योग्यता प्रमाण पत्र",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)"
+      "रोजगार पंजीयन प्रमाण पत्र (मध्य प्रदेश के निवासियों के लिए यदि लागू हो)",
+      "आरक्षण का दावा करने पर जाति / श्रेणी / मूल निवासी प्रमाण पत्र"
     ],
     "eligibility": [
       {
         "label_en": "Education",
-        "label_hi": "शैक्षणिक योग्यता",
-        "value_en": "Bachelor's degree in Science, Engineering, or Technology from a recognized university.",
-        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से विज्ञान, इंजीनियरिंग या प्रौद्योगिकी में स्नातक की डिग्री।"
+        "label_hi": "शिक्षा",
+        "value_en": "Degree in any branch of Science / Engineering / Technology",
+        "value_hi": "विज्ञान / इंजीनियरिंग / तकनीकी की किसी भी शाखा में स्नातक उपाधि"
       }
     ],
     "exam_date": "2027-02-07",
     "exam_pattern": [
       {
         "marks": "",
-        "part_en": "General Studies",
-        "part_hi": "सामान्य अध्ययन",
+        "part_en": "First Paper: General Studies",
+        "part_hi": "प्रथम प्रश्न पत्र : सामान्य अध्ययन",
         "questions": "",
         "time": "10:30 AM to 12:30 PM"
       },
       {
         "marks": "",
-        "part_en": "General Aptitude Test",
-        "part_hi": "सामान्य योग्यता परीक्षण",
+        "part_en": "Second Paper: General Aptitude Test",
+        "part_hi": "द्वितीय प्रश्न पत्र : सामान्य अभिरुचि परीक्षण",
         "questions": "",
         "time": "02:45 PM to 04:45 PM"
       }
     ],
     "explain": [
       {
-        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission for recruitment to forestry posts such as Assistant Conservator of Forest and Forest Ranger.",
-        "a_hi": "यह सहायक वन संरक्षक और वन रेंज अधिकारी जैसे वानिकी पदों पर भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
+        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission for recruitment to administrative and technical posts in the state forest department.",
+        "a_hi": "यह राज्य वन विभाग में प्रशासनिक और तकनीकी पदों पर भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
         "q_en": "What is MPPSC State Forest Service Examination?",
-        "q_hi": "मध्य प्रदेश राज्य वन सेवा परीक्षा क्या है?"
+        "q_hi": "एमपीपीएससी राज्य वन सेवा परीक्षा क्या है?"
       }
     ],
-    "extra": [],
-    "faq": [
+    "extra": [
       {
-        "a_en": "Online applications start on 26 December 2026.",
-        "a_hi": "ऑनलाइन आवेदन 26 दिसंबर 2026 से शुरू होते हैं।",
-        "q_en": "When does the online application start for MPPSC State Forest Service 2027?",
-        "q_hi": "एमपीपीएससी राज्य वन सेवा 2027 के लिए ऑनलाइन आवेदन कब शुरू होते हैं?"
+        "label_en": "Late fee for delayed application",
+        "label_hi": "विलंब शुल्क",
+        "value_en": "₹3,000 (Applicable from 09.01.2027 to 12.01.2027)",
+        "value_hi": "₹3000 (दिनांक 09.01.2027 से 12.01.2027 तक लागू)"
       },
       {
-        "a_en": "The last date to apply is 08 January 2027 up to 12:00 Noon.",
-        "a_hi": "आवेदन करने की अंतिम तिथि 08 जनवरी 2027 दोपहर 12:00 बजे तक है।",
+        "label_en": "Error correction fee",
+        "label_hi": "त्रुटि सुधार शुल्क",
+        "value_en": "₹50 per error per session",
+        "value_hi": "प्रति त्रुटि प्रति सत्र ₹50"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to apply online is 08 January 2027, and with a late fee, it is 12 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 08 जनवरी 2027 है, और विलंब शुल्क के साथ 12 जनवरी 2027 है।",
         "q_en": "What is the last date to apply for MPPSC State Forest Service 2027?",
         "q_hi": "एमपीपीएससी राज्य वन सेवा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
         "a_en": "The preliminary examination will be held on 07 February 2027.",
         "a_hi": "प्रारंभिक परीक्षा 07 फरवरी 2027 को आयोजित की जाएगी।",
-        "q_en": "What is the exam date for MPPSC State Forest Service 2027?",
-        "q_hi": "एमपीपीएससी राज्य वन सेवा 2027 की परीक्षा तिथि क्या है?"
-      }
-    ],
-    "fees": [
-      {
-        "amount": "₹500",
-        "cat_en": "Other districts / Out of MP / General",
-        "cat_hi": "अन्य जिले / मध्य प्रदेश से बाहर के आवेदक / सामान्य"
+        "q_en": "When is the MPPSC State Forest Service Preliminary Exam 2027 scheduled?",
+        "q_hi": "एमपीपीएससी राज्य वन सेवा प्रारंभिक परीक्षा 2027 कब आयोजित की जाएगी?"
       },
       {
-        "amount": "₹250",
-        "cat_en": "SC / ST / OBC / EWS (Resident of MP)",
-        "cat_hi": "अजा / अजजा / अन्य पिछड़ा वर्ग / ईडब्ल्यूएस (मध्य प्रदेश के मूल निवासी)"
+        "a_en": "Candidates must possess a degree in any branch of Science, Engineering, or Technology.",
+        "a_hi": "उम्मीदवारों के پاس विज्ञान, इंजीनियरिंग या तकनीकी की किसी भी शाखा में स्नातक की उपाधि होनी चाहिए।",
+        "q_en": "What is the educational qualification required for this exam?",
+        "q_hi": "इस परीक्षा के लिए आवश्यक शैक्षणिक योग्यता क्या है?"
       },
       {
-        "amount": "₹40",
-        "cat_en": "Portal fee (extra)",
-        "cat_hi": "पोर्टल शुल्क (अतिरिक्त)"
+        "a_en": "Admit cards will be available for download from 28 January 2027.",
+        "a_hi": "प्रवेश-पत्र 28 जनवरी 2027 से डाउनलोड के लिए उपलब्ध होंगे।",
+        "q_en": "When will the admit cards be available?",
+        "q_hi": "प्रवेश-पत्र कब उपलब्ध होंगे?"
+      },
+      {
+        "a_en": "A late fee of ₹3,000 is applicable for applications submitted between 09 January 2027 and 12 January 2027.",
+        "a_hi": "09 जनवरी 2027 से 12 जनवरी 2027 के बीच जमा किए गए आवेदनों के लिए ₹3,000 का विलंब शुल्क लागू है।",
+        "q_en": "What is the late fee amount if I miss the normal deadline?",
+        "q_hi": "यदि सामान्य समय सीमा छूट जाए तो विलंब शुल्क कितना है?"
+      },
+      {
+        "a_en": "No, manual or postal applications are not accepted; applications must be submitted online only.",
+        "a_hi": "नहीं, मैन्युअल या डाक द्वारा आवेदन स्वीकार नहीं किए जाते हैं; आवेदन केवल ऑनलाइन ही जमा किए जाने चाहिए।",
+        "q_en": "Can I submit an offline application via post?",
+        "q_hi": "क्या मैं डाक द्वारा ऑफ़लाइन आवेदन जमा कर सकता हूँ?"
+      },
+      {
+        "a_en": "Age is calculated as on 01 January 2027.",
+        "a_hi": "आयु की गणना 01 जनवरी 2027 के संदर्भ में की जाएगी।",
+        "q_en": "What is the as-on date for age calculation?",
+        "q_hi": "आयु की गणना के लिए संदर्भ तिथि क्या है?"
+      },
+      {
+        "a_en": "You can apply online through the MPOnline portal (www.mponline.gov.in) or MPPSC official website (www.mppsc.mp.gov.in).",
+        "a_hi": "आप एमपीऑनलाइन पोर्टल (www.mponline.gov.in) या एमपीपीएससी की आधिकारिक वेबसाइट (www.mppsc.mp.gov.in) के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "Where can I apply online?",
+        "q_hi": "मैं ऑनलाइन आवेदन कहाँ कर सकता हूँ?"
       }
     ],
+    "fees": [],
     "h1_en": "MPPSC State Forest Service Recruitment 2027 – Apply Online",
     "h1_hi": "मध्य प्रदेश राज्य वन सेवा परीक्षा भर्ती 2027 – ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
       "Visit the official MPOnline or MPPSC website.",
-      "Fill out the online application form carefully between 26 Dec 2026 and 08 Jan 2027.",
-      "Pay the required application fee and complete the submission.",
-      "Take a printout of the final submitted application form for future reference."
+      "Fill out the online application form carefully with correct details from your 10th marksheet.",
+      "Pay the required examination fee and late fee if applicable.",
+      "Verify that 'Payment Done' is mentioned and take a printout of the application."
     ],
     "how_hi": [
       "आधिकारिक एमपीऑनलाइन या एमपीपीएससी वेबसाइट पर जाएं।",
-      "26 दिसंबर 2026 से 08 जनवरी 2027 के बीच ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें।",
-      "आवश्यक आवेदन शुल्क का भुगतान करें और सबमिट करें।",
-      "भविष्य के संदर्भ के लिए अंतिम रूप से सबमिट किए गए आवेदन पत्र का प्रिंटआउट लें।"
+      "10वीं की अंकसूची के अनुसार सही विवरण के साथ ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें।",
+      "आवश्यक परीक्षा शुल्क और लागू होने पर विलंब शुल्क का भुगतान करें।",
+      "सत्यापित करें कि 'Payment Done' उल्लेखित है और आवेदन का प्रिंटआउट लें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the notification for the State Forest Service Examination 2027 under Advertisement No. 16/2026 dated 24.12.2026. Eligible candidates can submit their online applications from 26 December 2026 until 08 January 2027. The preliminary examination is scheduled to be held on 07 February 2027. Read the official notice for eligibility, physical standards, and fee details before applying.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने विज्ञापन क्रमांक 16/2026 दिनांक 24.12.2026 के अंतर्गत राज्य वन सेवा परीक्षा 2027 की अधिसूचना जारी कर दी है। योग्य उम्मीदवार 26 दिसंबर 2026 से 08 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं। प्रारंभिक परीक्षा 07 फरवरी 2027 को आयोजित की जाएगी। आवेदन करने से पहले योग्यता, शारीरिक मापदंड और शुल्क विवरण के लिए आधिकारिक सूचना पढ़ें।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has published the official notification for the State Forest Service Examination 2027 under advertisement number 16/2026. The preliminary exam is scheduled to be held on 07 February 2027 in two sessions. Eligible candidates with a degree in science, engineering, or technology can apply online through the official portals. The online application window is open from 26 December 2026 to 08 January 2027, with a late fee option available until 12 January 2027.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने विज्ञापन क्रमांक 16/2026 के तहत राज्य वन सेवा परीक्षा 2027 की आधिकारिक अधिसूचना जारी कर दी है। प्रारंभिक परीक्षा 07 फरवरी 2027 को दो सत्रों में आयोजित की जाएगी। विज्ञान, इंजीनियरिंग या तकनीकी में स्नातक की योग्यता रखने वाले योग्य उम्मीदवार आधिकारिक पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं। ऑनलाइन आवेदन 26 दिसंबर 2026 से 08 जनवरी 2027 तक स्वीकार किए जाएंगे, और विलंब शुल्क के साथ आवेदन करने की सुविधा 12 जनवरी 2027 तक उपलब्ध है।",
     "last_date": "2027-01-08",
     "mistakes_en": [
-      "Submitting the form after the last date",
-      "Incorrect details in the application form"
+      "Do not enter details that differ from your 10th marksheet.",
+      "Ensure the application fee payment shows 'Payment Done' status.",
+      "Avoid filling incorrect category or personal details, as correction is restricted and changes cannot be made after the correction window closes."
     ],
     "mistakes_hi": [
-      "अंतिथ तिथि के बाद फॉर्म जमा करना",
-      "आवेदन पत्र में गलत विवरण भरना"
+      "ऐसी जानकारी न भरें जो आपकी 10वीं की अंकसूची से भिन्न हो।",
+      "सुनिश्चित करें कि आवेदन शुल्क भुगतान में 'Payment Done' स्थिति दिखाई दे।",
+      "गलत श्रेणी या व्यक्तिगत विवरण भरने से बचें, क्योंकि त्रुटि सुधार सीमित है और सुधार अवधि समाप्त होने के बाद परिवर्तन नहीं किया जा सकता है।"
     ],
     "not_en": [
-      "Candidates who do not meet the educational or age criteria"
+      "Candidates who do not possess the mandatory educational qualification by 12 January 2027.",
+      "Candidates who submit manual or postal applications (only online submissions are accepted)."
     ],
     "not_hi": [
-      "जो उम्मीदवार शैक्षणिक या आयु मापदंड को पूरा नहीं करते हैं"
+      "वे उम्मीदवार जिनके पास 12 जनवरी 2027 तक अनिवार्य शैक्षणिक योग्यता नहीं है।",
+      "जो उम्मीदवार मैनुअल या डाक द्वारा आवेदन जमा करते हैं (केवल ऑनलाइन आवेदन स्वीकार किए जाते हैं)।"
     ],
     "notice_date": "2026-12-24",
-    "official_site": "https://www.mppsc.mp.gov.in",
-    "physical": [
-      {
-        "label_en": "Height (Male)",
-        "label_hi": "ऊंचाई (पुरुष)",
-        "value_en": "163 cm",
-        "value_hi": "163 सेमी"
-      },
-      {
-        "label_en": "Chest (Male)",
-        "label_hi": "सीना (पुरुष)",
-        "value_en": "79 cm (minimum 5 cm expansion)",
-        "value_hi": "79 सेमी (न्यूनतम 5 सेमी फुलाव)"
-      },
-      {
-        "label_en": "Height (Female)",
-        "label_hi": "ऊंचाई (महिला)",
-        "value_en": "150 cm",
-        "value_hi": "150 सेमी"
-      },
-      {
-        "label_en": "Chest (Female)",
-        "label_hi": "सीना (महिला)",
-        "value_en": "74 cm (minimum 5 cm expansion)",
-        "value_hi": "74 सेमी (न्यूनतम 5 सेमी फुलाव)"
-      }
-    ],
+    "official_site": "https://mppsc.mp.gov.in",
+    "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
@@ -282,41 +274,52 @@
         "value_hi": "राज्य वन सेवा परीक्षा 2027"
       },
       {
-        "label_en": "Apply online",
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन क्रमांक",
+        "value_en": "16/2026",
+        "value_hi": "16/2026"
+      },
+      {
+        "label_en": "Apply Online",
         "label_hi": "ऑनलाइन आवेदन",
         "value_en": "26 Dec 2026 to 08 Jan 2027",
-        "value_hi": "26 दिस 2026 से 08 जन 2027"
+        "value_hi": "26 Dec 2026 से 08 Jan 2027"
+      },
+      {
+        "label_en": "Last date with late fee",
+        "label_hi": "विलंब शुल्क के साथ अंतिम तिथि",
+        "value_en": "12 Jan 2027",
+        "value_hi": "12 Jan 2027"
       },
       {
         "label_en": "Exam date",
         "label_hi": "परीक्षा तिथि",
         "value_en": "07 Feb 2027",
-        "value_hi": "07 फर 2027"
-      }
-    ],
-    "salary": [
-      {
-        "label_en": "Assistant Conservator of Forest",
-        "label_hi": "सहायक वन संरक्षक",
-        "value_en": "Pay Scale ₹56,100–1,77,500 (Level 12)",
-        "value_hi": "वेतनमान ₹56,100–1,77,500 (लेवल 12)"
+        "value_hi": "07 Feb 2027"
       },
       {
-        "label_en": "Forest Ranger",
-        "label_hi": "वन रेंज अधिकारी",
-        "value_en": "Pay Scale ₹9,300–34,800 + Grade Pay ₹3,600 (Level 8)",
-        "value_hi": "वेतनमान ₹9,300–34,800 + ग्रेड पे ₹3,600 (लेवल 8)"
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Degree in Science / Engineering / Technology",
+        "value_hi": "विज्ञान / इंजीनियरिंग / तकनीकी में स्नातक"
+      },
+      {
+        "label_en": "Age limit as on",
+        "label_hi": "आयु सीमा इस तिथि के अनुसार",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 Jan 2027"
       }
     ],
+    "salary": [],
     "selection_en": [
       "Preliminary Examination",
       "Main Examination",
-      "Interview and Physical Fitness Test"
+      "Interview"
     ],
     "selection_hi": [
       "प्रारंभिक परीक्षा",
       "मुख्य परीक्षा",
-      "साक्षात्कार और शारीरिक दक्षता परीक्षा"
+      "साक्षात्कार"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
@@ -328,23 +331,23 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission has released the notification for State Forest Service Examination 2027. Eligible candidates can apply online from 26 December 2026 to 08 January 2027.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य वन सेवा परीक्षा 2027 के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 26 दिसंबर 2026 से 08 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Madhya Pradesh Public Service Commission has released the notification for State Forest Service Examination 2027. Eligible candidates can apply online.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य वन सेवा परीक्षा 2027 के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Refer to official notification for category-wise distribution",
-        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना देखें",
+        "detail_en": "Refer to official notification details",
+        "detail_hi": "आधिकारिक विज्ञापन विवरण देखें",
         "post_en": "State Forest Service Examination 2027",
         "post_hi": "राज्य वन सेवा परीक्षा 2027",
-        "total": null
+        "total": "Not specified"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Graduates in Science or Engineering aged 21-40 looking for a forest service career in Madhya Pradesh"
+      "Candidates holding a degree in Science, Engineering, or Technology who wish to appear for the State Forest Service Exam 2027."
     ],
     "who_hi": [
-      "मध्य प्रदेश में वन सेवा करियर चाहने वाले 21-40 वर्ष की आयु के विज्ञान या इंजीनियरिंग स्नातक"
+      "विज्ञान, इंजीनियरिंग या तकनीकी में डिग्री रखने वाले उम्मीदवार जो राज्य वन सेवा परीक्षा 2027 में शामिल होना चाहते हैं।"
     ]
   },
   "pdf": {
@@ -354,10 +357,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-25T08:17:36Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-state-forest-service-recruitment-2027-apply-online",
   "source_id": "mppsc-home",
   "status": "approved",
