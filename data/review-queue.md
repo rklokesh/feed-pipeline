@@ -1,19 +1,12 @@
-# Review queue — 26 pending
+# Review queue — 16 pending
 
-_Updated 2026-12-25T08:41:51+00:00_
+_Updated 2026-12-25T09:11:52+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-25 | RRB | other | RRB CEN 06/2026: NOTICE FOR RESCHEDULING OF CBT I SCHEDULED ON 23 12 2026 SHIFT III | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798175741280NOTICE_FOR_RESCHEDULING_OF_CBT_I_SCHEDULED_ON_23_12_2026__SHIFT_III.pdf/examsDocuments) |
 | 2026-12-24 | NTA | notification | Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027- | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf) |
-| 2026-12-24 | MPPSC | result | Caveat Vigyapti on Selection List - Assistant Director/Veterinary Assistant Surgeon/Veteri | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_AD_Veterinary_Assistant_Surgeon_VEO_Exam_2026_Dated_24_12_2026.pdf) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+c34BBQDZCWztvoHWtSzsUKivH7a2LS+N4=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+cSBkOf2Wzn5q0uecqAe1eZLE9ldOTRcb8=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?3gOS/EotG+fT40LUhoR6jwARReNP53DMUMfAmHWxZME=) |
 | 2026-12-24 | ESIC | notification | 3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF si | 2027-01-20 (AI) | 4 (AI) | None–65 (AI) |  (AI) | [open](https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf) |
 | 2026-12-24 | ESIC | result | 2 ESI-PGIMSR, ESIC Medical College & Hospital, Joka DECLARATION OF RESULT FOR JUNIOR RESID | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/DECLARATION_OF_RESULT_FOR_JUNIOR_RESIDENTS_TUTOR_ON_THE_BASIS_OF_WALK_IN_INTERVIEW_HELD_ON_11_12_2026_AGAINST_ADVT_NO_10_OF_2026_dt_01_12_2026_FOR_ESI_PGIMSR_ESIC_MEDICAL_COLLEGE_AND_HOSPITAL_amp_ODC_EZ_JOKA_1798114492.pdf) |
-| 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-19-परीक्षा/2026, अवर अभियंता (कृषि) मुख्य परीक्षा (प्रा०अ०प०-202... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdv32+6q5jeJc9v6PqR1E4oJjitkBK1Hj1g=) |
-| 2026-12-24 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdvRKiYE6aldfRrPSx/yhrx1H8dXCHvzHnk=) |
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
@@ -21,9 +14,6 @@ _Updated 2026-12-25T08:41:51+00:00_
 | 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
-| 2026-12-23 | UKSSSC | other | Accessible Version : View (792 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf) |
-| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?1mkFufGF/qZs9XtMnXV2q/2Gxhtjbx1mhV+JsK4oT2I=) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti__IMO_Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
 | 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122350.pdf) |
 | 2026-12-23 | RRB | notification | RRB CEN 08/2026: Indicative Notice Regarding Tentative Schedule of CBT for the Post of Sta | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797427557397Indicative_Notice_Regarding_Tentative_Schedule_of_CBT_for_the_Post_of_Station_Master.-1-2_organized.pdf/examsDocuments) |
