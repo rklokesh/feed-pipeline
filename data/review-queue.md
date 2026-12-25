@@ -1,7 +1,7 @@
 # Review queue — 1 pending
 
-_Updated 2026-12-25T12:12:00+00:00_
+_Updated 2026-12-25T12:42:02+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-25 | ESIC | update | 1 ESIC Medical College & Hospital, Namkum, Ranchi, Jharkhand Corrigendum regarding Recruit | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Corrigendum_regarding_Recruitment_of_Teaching_Faculty_Professor_Associate_Professor_Assistant_Professor_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_and_Hospital_Ranchi_Jharkhand_1798199102.pdf) |
+| 2026-12-25 | RRC Western Railway | result | to view/download Provisional Panel Part - 1 and category-wise cut-of Normalinsed Marks (%) | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/d300d471-8dca-4cd2-a204-300633a5e3e0.pdf) |
