@@ -1,5 +1,20 @@
 {
   "board_url": "https://uppsc.up.nic.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "General notice regarding reservation rules and court cases, not a job vacancy or update.",
+    "summary_en": "General notice by UPPSC regarding reservation rules and status of PCS and APO exam results awaiting court orders.",
+    "summary_hi": "उत्तर प्रदेश लोक सेवा आयोग द्वारा आरक्षण नियमों और न्यायालय के आदेश के इंतजार में पीसीएस तथा एपीओ परीक्षा परिणामों की स्थिति के संबंध में सामान्य सूचना।",
+    "title_en": "UPPSC Reservation and PCS/APO Exam Status Notice",
+    "title_hi": "उत्तर प्रदेश लोक सेवा आयोग आरक्षण और परीक्षा स्थिति सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "uppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "1. GENERAL NOTICE Visible upto : 25/01/2027",
   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZfY/PVPnkJy"
 }
