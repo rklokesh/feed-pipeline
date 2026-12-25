@@ -1,9 +1,10 @@
-# Review queue — 35 pending
+# Review queue — 36 pending
 
-_Updated 2026-12-25T07:11:47+00:00_
+_Updated 2026-12-25T07:41:48+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | HPSC | notification | Announcement dated 25.12.2026 regarding schedule of Interview for the posts of Senior Scie | — | — | — | — | [open](https://hpsc.gov.in/Portals/0/Ann_Int_Sch_SSO_Toxi_NDPS_25_12_2026.pdf) |
 | 2026-12-25 | RRB | other | RRB CEN 06/2026: NOTICE FOR RESCHEDULING OF CBT I SCHEDULED ON 23 12 2026 SHIFT III | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798175741280NOTICE_FOR_RESCHEDULING_OF_CBT_I_SCHEDULED_ON_23_12_2026__SHIFT_III.pdf/examsDocuments) |
 | 2026-12-24 | UPPSC | result | 24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb) |
 | 2026-12-24 | UPPSC | result | 1. RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi) |
