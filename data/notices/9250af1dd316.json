@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "General announcement about portal registration system, not a specific job vacancy or exam notice",
+    "summary_en": "NTA introduced My NTA Profile for one-time registration and pre-filled application forms for all NTA examinations.",
+    "summary_hi": "राष्ट्रीय परीक्षा एजेंसी ने सभी परीक्षाओं के लिए एक बार पंजीकरण और पूर्व-भरा हुआ आवेदन पत्र हेतु माई प्रोफाइल शुरू किया है।",
+    "title_en": "NTA My Profile One Registration System",
+    "title_hi": "राष्ट्रीय परीक्षा एजेंसी माई प्रोफाइल एकल पंजीकरण प्रणाली",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "text"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Introduction of \"My NTA Profile\" – One Registration for Every NTA Examination-reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261225195503.pdf"
 }
