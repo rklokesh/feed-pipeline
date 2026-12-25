@@ -1,9 +1,10 @@
-# Review queue — 28 pending
+# Review queue — 29 pending
 
-_Updated 2026-12-25T05:11:40+00:00_
+_Updated 2026-12-25T05:41:40+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | RRB | other | RRB CEN 06/2026: NOTICE FOR RESCHEDULING OF CBT I SCHEDULED ON 23 12 2026 SHIFT III | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1798175741280NOTICE_FOR_RESCHEDULING_OF_CBT_I_SCHEDULED_ON_23_12_2026__SHIFT_III.pdf/examsDocuments) |
 | 2026-12-24 | UPPSC | result | 24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb) |
 | 2026-12-24 | UPPSC | result | 1. RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),.. Visi | — | — | — | — | [open](https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi) |
 | 2026-12-24 | NTA | other | Introduction of "My NTA Profile" – One Registration for Every NTA Examination-reg. Read Mo | — | — | — | — | [open](https://nta.ac.in/Download/Notice/Notice_20261224185152.pdf) |
