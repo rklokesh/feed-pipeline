@@ -1,6 +1,6 @@
-# Review queue — 29 pending
+# Review queue — 35 pending
 
-_Updated 2026-12-25T06:11:42+00:00_
+_Updated 2026-12-25T06:41:45+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,10 +24,16 @@ _Updated 2026-12-25T06:11:42+00:00_
 | 2026-12-24 | UPSSSC | notification | विज्ञापन संख्या-23-परीक्षा/2026, क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अध... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?j8Grb07yfdso7eGoOpPGOR8zCJgcA4xwdBnDrX8WQqE=) |
 | 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyocdG0O8S2I56z/TwgfBquhltQ9wEdUEY=) |
 | 2026-12-23 | UPSSSC | notification | आयोग के विज्ञापन संख्या-22-परीक्षा/2026, खेल निदेशालय मुख्य परीक्षा (प्रा0अ0प0-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?xXXoPj+9YZyYdxeZZ+EQY1CIY14vO+GmKpKIsk2dNCY=) |
+| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-20-परीक्षा/2026, महाधिवक्ता कार्यालय (कम्प्यूटर संवर्ग) मुख्य पर... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANwcD67F8H32jYbRMBmsim1Jg0kkplv7C8=) |
+| 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-09-परीक्षा/2026, विधान भवन रक्षक एवं विधान भवन आग्निक / अग्निरक्... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAANziXfoK896tDfbpgmCcJuN14xBHGpA1wk=) |
 | 2026-12-23 | UPSSSC | notification | विज्ञापन संख्या-17-परीक्षा/2026, पशुधन प्रसार अधिकारी मुख्य परीक्षा (प्रा०अ०प०-2... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?q0YLifDtAAOlgTi2f550rirUU4davUkit4daQa7wDYI=) |
 | 2026-12-23 | MPPSC | result | Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/12/2026 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | MPPSC | result | Caveat Vigyapti on Written Exam Result - Scientific Officer (Physics) Exam 2026, Dated 23/ | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_on_Written_Exam_Result_-_Scientific_Officer_Physics_Exam_2026,_Dated_23_12_2026.pdf) |
 | 2026-12-23 | RRC Western Railway | notification | to view / download Notification (Hindi) - Uploaded on 23/12/2026 | 2027-01-23 (AI) | 6473 (AI) | 15–24 (AI) | — | [open](https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=) |
+| 2026-12-23 | UKSSSC | other | Accessible Version : View (792 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf) |
+| 2026-12-23 | UPSSSC | other |  | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?1mkFufGF/qZs9XtMnXV2q/2Gxhtjbx1mhV+JsK4oT2I=) |
+| 2026-12-23 | MPPSC | result | Caveat Vigyapti on Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provi | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti__IMO_Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf) |
 | 2026-12-23 | KVS | notification | भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122350.pdf) |
 | 2026-12-23 | RRB | notification | RRB CEN 08/2026: Indicative Notice Regarding Tentative Schedule of CBT for the Post of Sta | — | — | — | — | [open](https://rrb.indianrailways.gov.in/-/image/1797427557397Indicative_Notice_Regarding_Tentative_Schedule_of_CBT_for_the_Post_of_Station_Master.-1-2_organized.pdf/examsDocuments) |
 | 2026-12-23 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice) |
