@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-20",
+    "list": true,
+    "posts": "Junior Engineer (Civil/Electrical)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Employees' State Insurance Corporation invites applications from retired engineers for contractual engagement. Eligible candidates should apply by post and email before the last date.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम ने सेवानिवृत्त इंजीनियरों से अनुबंध के आधार पर आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार अंतिम तिथि से पहले डाक और ईमेल के माध्यम से आवेदन करें।",
+    "title_en": "ESIC AP Retired JE Recruitment 2026 – Apply for 4 Posts",
+    "title_hi": "ईएसआईसी आंध्र प्रदेश जूनियर इंजीनियर भर्ती 2026 – 4 पदों के लिए आवेदन करें",
+    "type": "Job",
+    "vacancies": 4
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 65,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "diploma",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -78,16 +104,384 @@
   },
   "first_seen": "2026-12-24T12:47:49+00:00",
   "id": "f59e41696e9f",
+  "issue": 3194,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-21",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Scrutiny of received applications by ESIC Andhra Pradesh",
+      "Publication of shortlist and interview schedule on the official website",
+      "Personal interview and document verification at the regional office",
+      "Execution of contractual agreement and joining at Vijayawada or Kakinada"
+    ],
+    "after_hi": [
+      "ईएसआईसी आंध्र प्रदेश द्वारा प्राप्त आवेदनों की जांच",
+      "आधिकारिक वेबसाइट पर शॉर्टलिस्ट किए गए उम्मीदवारों और साक्षात्कार कार्यक्रम का प्रकाशन",
+      "क्षेत्रीय कार्यालय में व्यक्तिगत साक्षात्कार और मूल दस्तावेजों का सत्यापन",
+      "अनुबंध पत्र पर हस्ताक्षर और विजयवाड़ा या काकीनाडा में कार्यभार ग्रहण करना"
+    ],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "Below 65 years (as on date of commencement of engagement)",
+        "value_hi": "65 वर्ष से कम (अनुबंध शुरू होने की तिथि तक)"
+      },
+      {
+        "label_en": "Tenure limit",
+        "label_hi": "कार्यकाल सीमा",
+        "value_en": "Engagement shall in no case continue beyond attaining 65 years of age",
+        "value_hi": "65 वर्ष की आयु पूर्ण होने के बाद अनुबंध किसी भी स्थिति में जारी नहीं रहेगा"
+      }
+    ],
+    "apply_start": "2026-12-21",
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Completed application in Annexure-A format",
+      "Self-attested copies of degree/diploma, PPO, and LPC attached",
+      "Vigilance declaration and undertaking signed",
+      "Post name and Advt. No. written on the envelope",
+      "Application posted by Speed/Registered Post and emailed to estt-ap@esic.gov.in before 20 Jan 2027"
+    ],
+    "checklist_hi": [
+      "अनुलग्नक-ए प्रारूप में भरा हुआ आवेदन पत्र",
+      "डिग्री/डिप्लोमा, पीपीओ और वेतन पर्ची की स्व-सत्यापित प्रतियां संलग्न",
+      "सतर्कता घोषणा और अंडरटेकिंग पर हस्ताक्षर",
+      "लिफाफे पर पद का नाम और विज्ञापन संख्या अंकित",
+      "20 जनवरी 2027 से पहले डाक द्वारा भेजना और estt-ap@esic.gov.in पर ईमेल करना"
+    ],
+    "conducted_by_en": "Employees' State Insurance Corporation (ESIC)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "21 Dec 2026",
+        "value_hi": "21 दिसंबर 2026"
+      },
+      {
+        "label_en": "Last date to receive applications",
+        "label_hi": "आवेदन प्राप्त होने की अंतिम तिथि",
+        "value_en": "20 Jan 2027",
+        "value_hi": "20 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Duly filled and signed application form (Annexure-A)",
+      "Proof of date of birth (Matriculation certificate)",
+      "Educational and professional engineering qualification certificates / marksheets",
+      "Service and experience certificates from the department of retirement",
+      "Last promotion order and proof of post held at retirement",
+      "Pension Payment Order (PPO) and Last Pay Certificate (LPC) / salary slip",
+      "Vigilance clearance or self-declaration as per format",
+      "Undertaking regarding non-engagement in any other conflicting assignment",
+      "Recent passport-size photograph"
+    ],
+    "documents_hi": [
+      "पूर्णतः भरा और हस्ताक्षरित आवेदन पत्र (अनुलग्नक-ए)",
+      "जन्मतिथि प्रमाण पत्र (10वीं का प्रमाणपत्र)",
+      "इंजीनियरिंग शैक्षणिक एवं तकनीकी योग्यता प्रमाणपत्र / अंकतालिकाएं",
+      "सेवानिवृत्ति विभाग से सेवा एवं अनुभव प्रमाणपत्र",
+      "अंतिम पदोन्नति आदेश और सेवानिवृत्ति के समय धारित पद का प्रमाण",
+      "पेंशन भुगतान आदेश (पीपीओ) और अंतिम वेतन प्रमाणपत्र (एलपीसी) / वेतन पर्ची",
+      "सतर्कता अनापत्ति प्रमाणपत्र या निर्धारित प्रारूप में स्व-घोषणा",
+      "किसी अन्य कार्य में संलग्न न होने संबंधी अंडरटेकिंग",
+      "हाल ही में खींची गई पासपोर्ट आकार की फोटो"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education (Civil)",
+        "label_hi": "शैक्षणिक योग्यता (सिविल)",
+        "value_en": "Diploma or Degree in Civil Engineering from a recognized University or Institute",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय या संस्थान से सिविल इंजीनियरिंग में डिप्लोमा या डिग्री"
+      },
+      {
+        "label_en": "Education (Electrical)",
+        "label_hi": "शैक्षणिक योग्यता (इलेक्ट्रिकल)",
+        "value_en": "Diploma or Degree in Electrical Engineering from a recognized University or Institute",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय या संस्थान से इलेक्ट्रिकल इंजीनियरिंग में डिप्लोमा या डिग्री"
+      },
+      {
+        "label_en": "Service Background",
+        "label_hi": "सेवा पृष्ठभूमि",
+        "value_en": "Retired Central / State Govt / PSU / Semi-Govt employees who held the post of JE or AE at retirement",
+        "value_hi": "केंद्र/राज्य सरकार/पीएसयू/अर्ध-सरकारी निकायों से सेवानिवृत्त कर्मचारी जो सेवानिवृत्ति के समय जेई या एई पद पर कार्यरत थे"
+      },
+      {
+        "label_en": "Vigilance Clearance",
+        "label_hi": "सतर्कता अनापत्ति",
+        "value_en": "Must be free from vigilance or disciplinary angle with clean track record",
+        "value_hi": "सतर्कता या अनुशासनात्मक मामलों से मुक्त एवं स्वच्छ सेवा रिकॉर्ड होना आवश्यक है"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a short-term contractual engagement for retired government and PSU engineers to supervise and monitor construction and maintenance works of ESIC hospitals, dispensaries, and office buildings in Andhra Pradesh.",
+        "a_hi": "यह आंध्र प्रदेश में ईएसआईसी अस्पतालों, औषधालयों और कार्यालय भवनों के निर्माण एवं रखरखाव कार्यों की निगरानी के लिए सेवानिवृत्त सरकारी व पीएसयू इंजीनियरों की एक संविदात्मक नियुक्ति है।",
+        "q_en": "What is the ESIC Retired Engineer engagement?",
+        "q_hi": "ईएसआईसी सेवानिवृत्त अभियंता अनुबंध क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Tenure of Contract",
+        "label_hi": "अनुबंध की अवधि",
+        "value_en": "Initially for up to 1 year, extendable by 1 more year based on satisfactory performance (maximum 2 years total, not exceeding 65 years of age)",
+        "value_hi": "शुरुआत में अधिकतम 1 वर्ष के लिए, संतोषजनक कार्य पर 1 वर्ष और विस्तार योग्य (अधिकतम 2 वर्ष, 65 वर्ष की आयु से अधिक नहीं)"
+      },
+      {
+        "label_en": "Place of Posting",
+        "label_hi": "तैनाती का स्थान",
+        "value_en": "Regional Office Vijayawada or ESIC Hospital Kakinada",
+        "value_hi": "क्षेत्रीय कार्यालय विजयवाड़ा या ईएसआईसी अस्पताल काकीनाडा"
+      },
+      {
+        "label_en": "Allowances",
+        "label_hi": "भत्ते",
+        "value_en": "No HRA or DA payable. Transport Allowance fixed without DA applicable for commuting",
+        "value_hi": "कोई एचआरए या महंगाई भत्ता देय नहीं होगा। आवागमन के लिए निर्धारित दर पर परिवहन भत्ता (बिना डीए) मिलेगा"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to submit the application by post and email is 20 January 2027.",
+        "a_hi": "डाक और ईमेल के माध्यम से आवेदन जमा करने की अंतिम तिथि 20 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply for ESIC Retired JE Recruitment?",
+        "q_hi": "ईएसआईसी सेवानिवृत्त जेई भर्ती के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Candidates must be below 65 years of age on the date of commencement of the contract.",
+        "a_hi": "अनुबंध शुरू होने की तिथि पर उम्मीदवार की आयु 65 वर्ष से कम होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Retired PSU employees receive a consolidated pay of ₹56,000 per month. For retired Central/State Government employees, it is last drawn basic pay minus pension.",
+        "a_hi": "पीएसयू सेवानिवृत्त कर्मचारियों को ₹56,000 प्रति माह एकमुश्त मिलेगा। केंद्र/राज्य सरकार के सेवानिवृत्त कर्मियों को अंतिम मूल वेतन में से पेंशन घटाकर भुगतान किया जाएगा।",
+        "q_en": "What is the monthly remuneration for Junior Engineers?",
+        "q_hi": "जूनियर इंजीनियर के लिए मासिक मानदेय कितना है?"
+      },
+      {
+        "a_en": "The postings will be at ESIC Regional Office, Vijayawada or ESIC Hospital, Kakinada.",
+        "a_hi": "तैनाती ईएसआईसी क्षेत्रीय कार्यालय, विजयवाड़ा या ईएसआईसी अस्पताल, काकीनाडा में की जाएगी।",
+        "q_en": "Where will the selected engineers be posted?",
+        "q_hi": "चयनित इंजीनियरों की तैनाती कहां होगी?"
+      },
+      {
+        "a_en": "Shortlisted candidates will be invited for a personal interview before a Selection Committee followed by document verification.",
+        "a_hi": "शॉर्टलिस्ट किए गए अभ्यर्थियों को चयन समिति के समक्ष व्यक्तिगत साक्षात्कार और दस्तावेज सत्यापन के लिए बुलाया जाएगा।",
+        "q_en": "What is the selection process?",
+        "q_hi": "चयन प्रक्रिया क्या है?"
+      },
+      {
+        "a_en": "Send by Speed/Registered Post to Regional Director (Establishment), ESI Corporation, Regional Office, 48-7-32A, Panchdeep Bhawan, ESI Hospital Road, Gunadala, Vijayawada-520004 and email to estt-ap@esic.gov.in.",
+        "a_hi": "स्पीड/रजिस्टर्ड पोस्ट से क्षेत्रीय निदेशक (स्थापना), ईएसआई निगम, क्षेत्रीय कार्यालय, 48-7-32A, पंचदीप भवन, ईएसआई अस्पताल रोड, गुणादला, विजयवाड़ा-520004 पर भेजें और estt-ap@esic.gov.in पर ईमेल करें।",
+        "q_en": "Where should the application form be sent?",
+        "q_hi": "आवेदन पत्र कहां भेजना है?"
+      },
+      {
+        "a_en": "No application fee is mentioned in the official advertisement.",
+        "a_hi": "आधिकारिक विज्ञापन में किसी भी आवेदन शुल्क का उल्लेख नहीं है।",
+        "q_en": "Is there any application fee?",
+        "q_hi": "क्या कोई आवेदन शुल्क है?"
+      },
+      {
+        "a_en": "No, only retired employees from Central Government, State Government, or PSUs / Semi-Government bodies are eligible.",
+        "a_hi": "नहीं, केवल केंद्र सरकार, राज्य सरकार या सार्वजनिक उपक्रमों/अर्ध-सरकारी निकायों से सेवानिवृत्त कर्मचारी ही पात्र हैं।",
+        "q_en": "Can private company retired engineers apply?",
+        "q_hi": "क्या निजी कंपनियों से सेवानिवृत्त इंजीनियर आवेदन कर सकते हैं?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0 (No fee mentioned)",
+        "cat_en": "All Candidates",
+        "cat_hi": "सभी उम्मीदवार"
+      }
+    ],
+    "h1_en": "ESIC AP Retired JE Recruitment 2026 – Apply for 4 Posts",
+    "h1_hi": "ईएसआईसी आंध्र प्रदेश जूनियर इंजीनियर भर्ती 2026 – 4 पदों के लिए आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Download the application form format given in Annexure-A of the notification.",
+      "Fill out the application form completely in capital letters.",
+      "Attach self-attested copies of education certificates, date of birth proof, service certificate, last promotion order, and PPO / last pay slip.",
+      "Include vigilance clearance / self-declaration and undertaking regarding no simultaneous engagement.",
+      "Super-scribe 'Application for the post of Junior Engineer (Civil/Electrical) - Advt. No. 02/2026' on the envelope and subject line.",
+      "Send the physical application via Speed Post / Registered Post to: Regional Director (Establishment), ESI Corporation, Regional Office, 48-7-32A, Panchdeep Bhawan, ESI Hospital Road, Gunadala, Vijayawada-520004.",
+      "Also email a scanned copy of the complete application to estt-ap@esic.gov.in on or before 20 January 2027."
+    ],
+    "how_hi": [
+      "अधिसूचना के अनुलग्नक-ए में दिए गए आवेदन पत्र प्रारूप को डाउनलोड करें।",
+      "आवेदन पत्र को अंग्रेजी के बड़े अक्षरों (कैपिटल लेटर्स) में पूरी तरह भरें।",
+      "शैक्षणिक प्रमाणपत्र, जन्मतिथि प्रमाण, सेवा प्रमाणपत्र, अंतिम पदोन्नति आदेश और पीपीओ / अंतिम वेतन पर्ची की स्व-सत्यापित प्रतियां संलग्न करें।",
+      "सतर्कता अनापत्ति / स्व-घोषणा और किसी अन्य कार्य में संलग्न न होने संबंधी अंडरटेकिंग जोड़ें।",
+      "लिफाफे और ईमेल के विषय में पद का नाम और विज्ञापन संख्या 02/2026 अवश्य लिखें।",
+      "आवेदन पत्र स्पीड पोस्ट या रजिस्टर्ड पोस्ट द्वारा इस पते पर भेजें: क्षेत्रीय निदेशक (स्थापना), ईएसआई निगम, क्षेत्रीय कार्यालय, 48-7-32A, पंचदीप भवन, ईएसआई अस्पताल रोड, गुणादला, विजयवाड़ा-520004।",
+      "आवेदन की स्कैन की गई प्रति 20 जनवरी 2027 से पहले estt-ap@esic.gov.in पर भी ईमेल करें।"
+    ],
+    "intro_en": "Employees' State Insurance Corporation (ESIC), Regional Office Andhra Pradesh has released recruitment advertisement number 02/2026 for the engagement of retired engineers on a contractual basis. A total of 4 vacancies are available for the post of Junior Engineer across Civil and Electrical disciplines for postings in Vijayawada and Kakinada. Retired engineers from Central or State Government, PSUs, or semi-government bodies who meet the eligibility criteria can apply. Duly filled application forms along with required enclosures must reach the Vijayawada office by post and email on or before 20 January 2027.",
+    "intro_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी), क्षेत्रीय कार्यालय आंध्र प्रदेश ने अनुबंध के आधार पर सेवानिवृत्त इंजीनियरों की भर्ती के लिए विज्ञापन संख्या 02/2026 जारी किया है। विजयवाड़ा और काकीनाडा में तैनाती के लिए सिविल और इलेक्ट्रिकल शाखाओं में जूनियर इंजीनियर के कुल 4 पदों पर रिक्तियां निकाली गई हैं। केंद्र या राज्य सरकार, पीएसयू या अर्ध-सरकारी निकायों से सेवानिवृत्त पात्र इंजीनियर इन पदों के लिए आवेदन कर सकते हैं। पूर्ण रूप से भरा हुआ आवेदन पत्र आवश्यक प्रमाणपत्रों सहित 20 जनवरी 2027 तक डाक एवं ईमेल द्वारा विजयवाड़ा कार्यालय पहुंच जाना चाहिए।",
+    "last_date": "2027-01-20",
+    "mistakes_en": [
+      "Not sending both physical application by post and email copy to estt-ap@esic.gov.in",
+      "Failing to mention the post and advertisement number on the envelope and email subject line",
+      "Omitting the Pension Payment Order (PPO) or Last Pay Certificate copy",
+      "Applying if already 65 years of age or older"
+    ],
+    "mistakes_hi": [
+      "डाक से हार्ड कॉपी भेजने के साथ-साथ estt-ap@esic.gov.in पर ईमेल न भेजना",
+      "लिफाफे या ईमेल विषय में पद का नाम और विज्ञापन संख्या न लिखना",
+      "पेंशन भुगतान आदेश (पीपीओ) या अंतिम वेतन पर्ची संलग्न न करना",
+      "65 वर्ष की आयु पूरी कर चुके होने के बाद भी आवेदन करना"
+    ],
+    "not_en": [
+      "Candidates who have already completed 65 years of age",
+      "Candidates facing vigilance, disciplinary, or criminal proceedings",
+      "Individuals engaged in conflicting private consultancies or contractual assignments who cannot submit an exclusivity undertaking"
+    ],
+    "not_hi": [
+      "जिनकी आयु 65 वर्ष पूरी हो चुकी है",
+      "जिनके विरुद्ध सतर्कता, अनुशासनात्मक या आपराधिक कार्रवाई लंबित हो",
+      "ऐसे व्यक्ति जो किसी अन्य संस्था में कार्यरत या परामर्शदाता हैं और संबंधित अंडरटेकिंग नहीं दे सकते"
+    ],
+    "notice_date": "2026-12-21",
+    "official_site": "https://www.esic.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Junior Engineer (Civil & Electrical)",
+        "value_hi": "कनिष्ठ अभियंता (सिविल एवं इलेक्ट्रिकल)"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "4 posts",
+        "value_hi": "4 पद"
+      },
+      {
+        "label_en": "Application mode",
+        "label_hi": "आवेदन का माध्यम",
+        "value_en": "Offline (Speed Post / Registered Post & Email)",
+        "value_hi": "ऑफलाइन (स्पीड पोस्ट / पंजीकृत डाक एवं ईमेल)"
+      },
+      {
+        "label_en": "Last date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "20 Jan 2027",
+        "value_hi": "20 जनवरी 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Diploma or Degree in Civil/Electrical Engineering",
+        "value_hi": "सिविल/इलेक्ट्रिकल इंजीनियरिंग में डिप्लोमा या डिग्री"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Below 65 years",
+        "value_hi": "65 वर्ष से कम"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Shortlisting and Personal Interview",
+        "value_hi": "शॉर्टलिस्टिंग और व्यक्तिगत साक्षात्कार"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "02/2026",
+        "value_hi": "02/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "PSU / Semi-Govt Retirees",
+        "label_hi": "पीएसयू / अर्ध-सरकारी सेवानिवृत्त",
+        "value_en": "₹56,000 per month (consolidated)",
+        "value_hi": "₹56,000 प्रति माह (एकमुश्त)"
+      },
+      {
+        "label_en": "Central / State Govt Retirees",
+        "label_hi": "केंद्र / राज्य सरकार के सेवानिवृत्त",
+        "value_en": "Last drawn Basic Pay minus pension drawn",
+        "value_hi": "अंतिम प्राप्त मूल वेतन में से मिलने वाली पेंशन घटाकर"
+      }
+    ],
+    "selection_en": [
+      "Screening of received applications against eligibility criteria",
+      "Shortlisting of eligible candidates for interview",
+      "Personal Interview before the Selection Committee",
+      "Verification of original documents and credentials / medical fitness"
+    ],
+    "selection_hi": [
+      "पात्रता मानदंडों के अनुसार प्राप्त आवेदनों की स्क्रूटनी",
+      "साक्षात्कार हेतु योग्य उम्मीदवारों की शॉर्टलिस्टिंग",
+      "चयन समिति के समक्ष व्यक्तिगत साक्षात्कार",
+      "मूल दस्तावेजों और सेवा अभिलेखों का सत्यापन / चिकित्सकीय उपयुक्तता"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Retired Junior Engineer",
+      "line_hi": "सेवानिवृत्त कनिष्ठ अभियंता",
+      "posts": "4"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Employees' State Insurance Corporation (ESIC), Regional Office Vijayawada invites applications from retired engineers for 4 Junior Engineer (Civil/Electrical) posts on a contract basis. Eligible retired government and PSU engineers below 65 years can apply by post and email. The last date to submit applications is 20 January 2027.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम (ईएसआईसी), क्षेत्रीय कार्यालय विजयवाड़ा ने अनुबंध के आधार पर जूनियर इंजीनियर (सिविल/इलेक्ट्रिकल) के 4 पदों हेतु सेवानिवृत्त इंजीनियरों से आवेदन मांगे हैं। 65 वर्ष से कम आयु वाले पात्र सेवानिवृत्त सरकारी व पीएसयू कर्मचारी डाक तथा ईमेल द्वारा आवेदन कर सकते हैं। आवेदन जमा करने की अंतिम तिथि 20 जनवरी 2027 है।",
+    "vacancies": [
+      {
+        "detail_en": "Regional Office Vijayawada: 1, ESIC Hospital Kakinada: 1",
+        "detail_hi": "क्षेत्रीय कार्यालय विजयवाड़ा: 1, ईएसआईसी अस्पताल काकीनाडा: 1",
+        "post_en": "Junior Engineer (Civil)",
+        "post_hi": "कनिष्ठ अभियंता (सिविल)",
+        "total": "2"
+      },
+      {
+        "detail_en": "Regional Office Vijayawada: 1, ESIC Hospital Kakinada: 1",
+        "detail_hi": "क्षेत्रीय कार्यालय विजयवाड़ा: 1, ईएसआईसी अस्पताल काकीनाडा: 1",
+        "post_en": "Junior Engineer (Electrical)",
+        "post_hi": "कनिष्ठ अभियंता (इलेक्ट्रिकल)",
+        "total": "2"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Retired Junior Engineers or Assistant Engineers from Central/State Government or PSUs possessing Civil or Electrical engineering diplomas/degrees",
+      "Retired engineers who are under 65 years of age and looking for contractual engagement in Andhra Pradesh"
+    ],
+    "who_hi": [
+      "केंद्र/राज्य सरकार या सार्वजनिक उपक्रमों से सेवानिवृत्त कनिष्ठ या सहायक अभियंता जिनके पास सिविल या इलेक्ट्रिकल इंजीनियरिंग में डिप्लोमा/डिग्री हो",
+      "सेवानिवृत्त इंजीनियर जिनकी आयु 65 वर्ष से कम है और वे आंध्र प्रदेश में अनुबंध पर कार्य करना चाहते हैं"
+    ]
+  },
   "pdf": {
     "bytes": 657567,
     "pages": 4,
     "sha256": "b7335dba9bdf7be1a48dd82133c87ac6b2e59a90d255a4f0841df777bcd650e4",
     "text_kind": "text"
   },
+  "published_at": "2026-12-25T09:18:34Z",
+  "qual": [
+    "diploma"
+  ],
+  "slug": "esic-ap-retired-je-recruitment-2026-apply-for-4-posts",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "3 Regional Office, Vijayawada ENGAGEMENT OF RETIRED ENGINEERS ON CONTRACTUAL BASIS- PDF size:(642.16 KB) . 2026-12-24 Others 12890/2026",
   "url": "https://esic.gov.in/attachments/recruitmentfile/ENGAGEMENT_OF_RETIRED_ENGINEERS_ON_CONTRACTUAL_BASIS_1798114274.pdf"
 }

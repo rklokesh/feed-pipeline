@@ -1,6 +1,20 @@
 {
   "board_url": "https://mppsc.mp.gov.in/",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Insurance Medical Officer / Assistant Surgeon",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Court caveat notification for selection list, not a direct job vacancy or direct result announcement for aspirants to act on.",
+    "summary_en": "MPPSC issued a caveat notification regarding the provisional selection list for Insurance Medical Officer and Assistant Surgeon 2024.",
+    "summary_hi": "एमपीपीएससी ने बीमा चिकित्सा पदाधिकारी और सहायक शल्य चिकित्सक 2024 की प्रावधिक चयन सूची के संबंध में केविएट विज्ञप्ति जारी की है।",
+    "title_en": "MPPSC Insurance Medical Officer and Assistant Surgeon 2024 Caveat",
+    "title_hi": "एमपीपीएससी बीमा चिकित्सा पदाधिकारी और सहायक शल्य चिकित्सक 2024 केविएट",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Caveat Vigyapti on Selection List - Insurance Medical Officer/Assistant Surgeon 2024 Provisional Part 13 Per - UR Category, Dated 22/12/2026",
   "url": "https://mppsc.mp.gov.in/uploads/files/Caveat_Vigyapti__IMO_Asst_Surg_2024_Prov_Part__13_Per__UR__Cate_Dated_22_12_2026.pdf"
 }

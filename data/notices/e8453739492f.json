@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "निकलने की सुविधा",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Refund and withdrawal notice for an existing admission exam, not required on main job/exam list",
+    "summary_en": "NTA has opened a window to withdraw candidature for JEE Main 2027 Session 1 with an 80 percent fee refund until 28 December 2026.",
+    "summary_hi": "एनटीए ने 28 दिसंबर 2026 तक 80 प्रतिशत शुल्क वापसी के साथ संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 के लिए उम्मीदवारी वापस लेने की सुविधा शुरू की है।",
+    "title_en": "JEE Main 2027 Session 1 Candidature Withdrawal and Refund",
+    "title_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 उम्मीदवारी वापसी और रिफंड",
+    "type": "Admission",
+    "vacancies": null
+  },
   "extraction": {
     "ai": "no-provider"
   },
@@ -21,7 +36,7 @@
     "text_kind": "ocr"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Facility to withdraw candidature with partial refund of application fee - JEE (Main) 2027-(Session 1) - reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261224183448.pdf"
 }

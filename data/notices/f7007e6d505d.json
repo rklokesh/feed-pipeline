@@ -1,5 +1,36 @@
 {
+  "auto_published": true,
   "board_url": "https://www.rrc-wr.com/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-23",
+    "list": true,
+    "posts": "Act Apprentice",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRC Western Railway invites online applications for 6,473 Act Apprentice positions under the Apprentices Act 1961 for the year 2026-27. Eligible candidates can apply online through the official website.",
+    "summary_hi": "पश्चिम रेलवे ने वर्ष 2026-27 के लिए एक्ट अप्रेंटिस के 6,473 पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "Western Railway Act Apprentice Recruitment 2026 – Apply Online for 6,473 Posts",
+    "title_hi": "पश्चिम रेलवे एक्ट अप्रेंटिस भर्ती 2026 – 6473 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 6473
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 24,
+    "age_min": 15,
+    "age_on": "2027-01-23",
+    "domicile": null,
+    "qual": "iti",
+    "relax": {
+      "OBC": 3,
+      "PwD": 10,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -67,16 +98,303 @@
   },
   "first_seen": "2026-12-23T13:48:24+00:00",
   "id": "f7007e6d505d",
+  "issue": 3196,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-23",
   "org": "RRC Western Railway",
+  "page": {
+    "after_en": [
+      "Release of merit list based on academic scores.",
+      "Document verification at allotted divisions and workshops.",
+      "Commencement of apprenticeship training."
+    ],
+    "after_hi": [
+      "शैक्षणिक अंकों के आधार पर मेरिट सूची जारी करना।",
+      "आवंटित मंडलों और कारखानों में दस्तावेज सत्यापन।",
+      "अप्रेंटिसशिप प्रशिक्षण की शुरुआत।"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "15 years",
+        "value_hi": "15 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "24 years",
+        "value_hi": "24 वर्ष"
+      },
+      {
+        "label_en": "As on date",
+        "label_hi": "इस तिथि के अनुसार",
+        "value_en": "23 Jan 2027",
+        "value_hi": "23 जनवरी 2027"
+      },
+      {
+        "label_en": "SC / ST relaxation",
+        "label_hi": "एससी / एसटी छूट",
+        "value_en": "5 years",
+        "value_hi": "5 वर्ष"
+      },
+      {
+        "label_en": "OBC relaxation",
+        "label_hi": "अन्य पिछड़ा वर्ग छूट",
+        "value_en": "3 years",
+        "value_hi": "3 वर्ष"
+      },
+      {
+        "label_en": "PwBD relaxation",
+        "label_hi": "दिव्यांगजन छूट",
+        "value_en": "10 years",
+        "value_hi": "10 वर्ष"
+      }
+    ],
+    "apply_start": "2026-12-24",
+    "apply_url": "https://www.rrc-wr.com",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check age and qualification eligibility before applying.",
+      "Keep scanned copies of 10th marksheet and ITI certificate ready.",
+      "Submit the online form before 23 January 2027."
+    ],
+    "checklist_hi": [
+      "आवेदन करने से पहले आयु और योग्यता की पात्रता की जांच करें।",
+      "10वीं की अंक तालिका और आईटीआई प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें।",
+      "23 जनवरी 2027 से पहले ऑनलाइन फॉर्म जमा करें।"
+    ],
+    "conducted_by_en": "Railway Recruitment Cell, Western Railway (RRC WR)",
+    "conducted_by_hi": "रेलवे भर्ती सेल, पश्चिम रेलवे",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "23 Dec 2026",
+        "value_hi": "23 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "24 Dec 2026",
+        "value_hi": "24 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "23 Jan 2027",
+        "value_hi": "23 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Valid personal email ID and mobile number",
+      "10th Class marksheet and certificate",
+      "ITI certificate and marksheet",
+      "Category certificate (if applicable)"
+    ],
+    "documents_hi": [
+      "वैध व्यक्तिगत ईमेल आईडी और मोबाइल नंबर",
+      "10वीं कक्षा की अंक तालिका और प्रमाण पत्र",
+      "आईटीआई प्रमाण पत्र और अंक तालिका",
+      "श्रेणी प्रमाण पत्र (यदि लागू हो)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Matriculation (10th class) with minimum 50% aggregate marks from a recognized board.",
+        "value_hi": "मान्यता प्राप्त बोर्ड से न्यूनतम 50% अंकों के साथ मैट्रिकुलेशन (10वीं कक्षा)।"
+      },
+      {
+        "label_en": "Technical Qualification",
+        "label_hi": "तकनीकी योग्यता",
+        "value_en": "ITI certificate affiliated to NCVT/SCVT in the relevant trade.",
+        "value_hi": "संबंधित ट्रेड में राष्ट्रीय व्यावसायिक प्रशिक्षण परिषद / राज्य व्यावसायिक प्रशिक्षण परिषद से संबंधित आईटीआई प्रमाण पत्र।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a 1-year apprenticeship training program conducted under the Apprentices Act 1961 in various workshops and divisions of Western Railway for ITI passouts.",
+        "a_hi": "यह आईटीआई पास उम्मीदवारों के लिए पश्चिम रेलवे के विभिन्न कारखानों और मंडलों में अप्रेंटिस अधिनियम 1961 के तहत आयोजित 1 वर्ष का अप्रेंटिसशिप प्रशिक्षण कार्यक्रम है।",
+        "q_en": "What is RRC Western Railway Act Apprentice?",
+        "q_hi": "आरआरसी पश्चिम रेलवे एक्ट अप्रेंटिस क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Apprentice Act",
+        "label_hi": "अप्रेंटिस अधिनियम",
+        "value_en": "Apprentices Act 1961",
+        "value_hi": "अप्रेंटिस अधिनियम 1961"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 6,473 vacancies available.",
+        "a_hi": "कुल 6,473 रिक्तियां उपलब्ध हैं।",
+        "q_en": "What is the total number of vacancies for RRC WR Apprentice Recruitment 2026?",
+        "q_hi": "आरआरसी डब्ल्यूआर अप्रेंटिस भर्ती 2026 के लिए कुल रिक्तियों की संख्या क्या है?"
+      },
+      {
+        "a_en": "The last date to submit online applications is 23 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 23 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply online?",
+        "q_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Candidates must have passed Matriculation (10th class) with a minimum of 50% marks and hold an ITI certificate in the relevant trade from NCVT/SCVT.",
+        "a_hi": "उम्मीदवारों के पास न्यूनतम 50% अंकों के साथ मैट्रिकुलेशन (10वीं कक्षा) और संबंधित ट्रेड में एनसीवीटी/एससीवीटी से आईटीआई प्रमाण पत्र होना चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Candidates must be between 15 and 24 years of age as on 23 January 2027, with age relaxations applicable for reserved categories.",
+        "a_hi": "23 जनवरी 2027 के अनुसार उम्मीदवारों की आयु 15 से 24 वर्ष के बीच होनी चाहिए, आरक्षित श्रेणियों के लिए आयु में छूट लागू है।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Eligible candidates can apply online through the official website www.rrc-wr.com.",
+        "a_hi": "योग्य उम्मीदवार आधिकारिक वेबसाइट www.rrc-wr.com के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "How can I apply for RRC Western Railway Apprentice?",
+        "q_hi": "मैं आरआरसी पश्चिम रेलवे अप्रेंटिस के लिए कैसे आवेदन कर सकता हूं?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "Western Railway Act Apprentice Recruitment 2026 – Apply Online for 6,473 Posts",
+    "h1_hi": "पश्चिम रेलवे एक्ट अप्रेंटिस भर्ती 2026 – 6473 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website of RRC Western Railway at www.rrc-wr.com.",
+      "Read the detailed notification instructions carefully before filling out the form.",
+      "Fill in the online application form with required personal and educational details.",
+      "Upload necessary documents and submit the application.",
+      "Take a printout of the final submitted application for future reference."
+    ],
+    "how_hi": [
+      "आरआरसी पश्चिम रेलवे की आधिकारिक वेबसाइट www.rrc-wr.com पर जाएं।",
+      "फॉर्म भरने से पहले विस्तृत अधिसूचना निर्देशों को ध्यानपूर्वक पढ़ें।",
+      "आवश्यक व्यक्तिगत और शैक्षणिक विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
+      "आवश्यक दस्तावेज अपलोड करें और आवेदन जमा करें।",
+      "भविष्य के संदर्भ के लिए अंतिम जमा किए गए आवेदन का प्रिंटआउट लें।"
+    ],
+    "intro_en": "Railway Recruitment Cell (RRC), Western Railway has released the official notification for the engagement of Act Apprentices under the Apprentices Act 1961 for the year 2026-27. A total of 6,473 vacancies are announced across various divisions and workshops. Online applications are open from 24 December 2026 to 23 January 2027. Candidates who have passed Matriculation with minimum 50% marks and hold an ITI certificate in the designated trade can apply.",
+    "intro_hi": "रेलवे भर्ती सेल (आरआरसी), पश्चिम रेलवे ने वर्ष 2026-27 के लिए अप्रेंटिस अधिनियम 1961 के अंतर्गत एक्ट अप्रेंटिस के पदों पर भर्ती के लिए आधिकारिक अधिसूचना जारी की है। विभिन्न मंडलों और कारखानों में कुल 6,473 रिक्तियों की घोषणा की गई है। ऑनलाइन आवेदन 24 दिसंबर 2026 से 23 जनवरी 2027 तक स्वीकार किए जाएंगे। 10वीं कक्षा में न्यूनतम 50% अंक और संबंधित ट्रेड में आईटीआई प्रमाण पत्र धारक उम्मीदवार आवेदन कर सकते हैं।",
+    "last_date": "2027-01-23",
+    "mistakes_en": [
+      "Do not wait until the last date to apply to avoid website traffic issues.",
+      "Ensure the email ID remains active throughout the selection process."
+    ],
+    "mistakes_hi": [
+      "वेबसाइट पर ट्रैफिक समस्याओं से बचने के लिए अंतिम तिथि तक प्रतीक्षा न करें।",
+      "सुनिश्चित करें कि पूरी चयन प्रक्रिया के दौरान ईमेल आईडी सक्रिय रहे।"
+    ],
+    "not_en": [
+      "Engineering graduates and diploma holders are not eligible under this notification as separate schemes exist for them.",
+      "Candidates whose results for SSC or ITI are not declared by the notification date are not eligible."
+    ],
+    "not_hi": [
+      "इंजीनियरिंग स्नातक और डिप्लोमा धारक इस अधिसूचना के तहत पात्र नहीं हैं क्योंकि उनके लिए अलग योजनाएं हैं।",
+      "वे उम्मीदवार जिनके एसएससी या आईटीआई के परिणाम अधिसूचना तिथि तक घोषित नहीं किए गए हैं, वे पात्र नहीं हैं।"
+    ],
+    "notice_date": "2026-12-23",
+    "official_site": "https://www.rrc-wr.com",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Act Apprentice",
+        "value_hi": "एक्ट अप्रेंटिस"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "6,473",
+        "value_hi": "6,473"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "24 Dec 2026 to 23 Jan 2027",
+        "value_hi": "24 दिसंबर 2026 से 23 जनवरी 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "10th Class (50% marks) + ITI in relevant trade",
+        "value_hi": "10वीं कक्षा (50% अंक) + संबंधित ट्रेड में आईटीआई"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "15 to 24 years (As on 23 Jan 2027)",
+        "value_hi": "15 से 24 वर्ष (23 जनवरी 2027 के अनुसार)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "RRC/WR/02/2026",
+        "value_hi": "RRC/WR/02/2026"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Preparation of merit list based on the percentage of marks in matriculation (with 50% aggregate) and ITI marks.",
+      "Document verification by respective divisions and workshops."
+    ],
+    "selection_hi": [
+      "मैट्रिकुलेशन (50% कुल अंकों के साथ) और आईटीआई के अंकों के प्रतिशत के आधार पर मेरिट सूची तैयार की जाएगी।",
+      "संबंधित मंडलों और कारखानों द्वारा दस्तावेज सत्यापन।"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026-27",
+      "headline_hi": "भर्ती 2026-27",
+      "kind": "job",
+      "line_en": "Act Apprentice",
+      "line_hi": "एक्ट अप्रेंटिस",
+      "posts": "6473"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "RRC Western Railway invites online applications for 6,473 Act Apprentice positions under the Apprentices Act 1961 for the year 2026-27. Eligible candidates holding a 10th pass and ITI certificate can apply online through the official website.",
+    "summary_hi": "पश्चिम रेलवे ने वर्ष 2026-27 के लिए एक्ट अप्रेंटिस के 6,473 पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। 10वीं और आईटीआई पास योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Various trades across Western Railway divisions and workshops",
+        "detail_hi": "पश्चिम रेलवे के विभिन्न मंडलों और कारखानों में विभिन्न ट्रेड",
+        "post_en": "Act Apprentice",
+        "post_hi": "एक्ट अप्रेंटिस",
+        "total": "6473"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates aged 15-24 years who have passed 10th and ITI and want apprenticeship training in Railways."
+    ],
+    "who_hi": [
+      "15-24 वर्ष की आयु के उम्मीदवार जिन्होंने 10वीं और आईटीआई पास किया है और रेलवे में अप्रेंटिसशिप प्रशिक्षण चाहते हैं।"
+    ]
+  },
   "pdf": {
     "bytes": 1457196,
     "pages": 15,
     "sha256": "ee38246014414f391fe4c9da5833f1ecf18cb20a2946a44f55230fe78a63bdf0",
     "text_kind": "text"
   },
+  "published_at": "2026-12-25T09:18:47Z",
+  "qual": [
+    "10th",
+    "iti"
+  ],
+  "slug": "western-railway-act-apprentice-recruitment-2026-apply-online-for",
   "source_id": "rrc-wr",
-  "status": "pending_review",
+  "status": "approved",
   "title": "to view / download Notification (Hindi) - Uploaded on 23/12/2026",
   "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
 }
