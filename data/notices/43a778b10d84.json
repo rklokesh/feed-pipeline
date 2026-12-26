@@ -1,5 +1,20 @@
 {
   "board_url": "https://jkssb.nic.in/Advertisement.html",
+  "card": {
+    "confidence": "low",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Various Posts",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "No PDF text or details available for this advertisement notice",
+    "summary_en": "The notice details are currently unavailable. Please check the official website for more information.",
+    "summary_hi": "नोटिस का विवरण वर्तमान में उपलब्ध नहीं है। कृपया अधिक जानकारी के लिए आधिकारिक वेबसाइट देखें।",
+    "title_en": "JKSSB Various Posts Examination 2026",
+    "title_hi": "जेकेएसएसबी विभिन्न पद परीक्षा 2026",
+    "type": "Job",
+    "vacancies": null
+  },
   "fields": {},
   "first_seen": "2026-12-26T15:37:22+00:00",
   "id": "43a778b10d84",
@@ -9,7 +24,7 @@
     "error": "ChunkedEncodingError: ('Connection broken: IncompleteRead(433973 bytes read, 808460 more expected)', IncompleteRead(433973 bytes read, 808460 more expected))"
   },
   "source_id": "jkssb-adverts",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "14 of 2026 -- (26/12/2026)",
   "url": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf"
 }
