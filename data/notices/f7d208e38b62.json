@@ -1,0 +1,86 @@
+{
+  "board_url": "https://jkssb.nic.in/Advertisement.html",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "----------------------------------------------------------- Advertisement Notification No. 15 of 2026 Dated: 28.12.2026 Subject: Advertisement for the posts of Constable (Executive)",
+      "source": "rule",
+      "value": "tification No. 15 of 2026"
+    },
+    "age_limit": {
+      "evidence": "The requirement of age for applying against these posts, as on 01.01.2026 for Open\nMerit & various Reserved Category Candidates, shall be as under:",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-01-01",
+        "max": 28,
+        "min": 18
+      }
+    },
+    "apply_last": {
+      "evidence": "r submission of Online a.) 08.02.2027 Applications: Cut-off/Last Date for submission of Online Application b.) 09.03.2027 Forms Name of the Post, Cadre, Pay Level, Category-wise break c.) up, Qualification and Criteria of Se",
+      "source": "rule",
+      "value": "2027-03-09"
+    },
+    "apply_start": {
+      "evidence": "regard to the posts being advertised are as under: Date of Commencement for submission of Online a.) 08.02.2027 Applications: Cut-off/Last Date for submission of Online Application b.) 09.03.2027 Forms Name of the Post, Cadre,",
+      "source": "rule",
+      "value": "2027-02-08"
+    },
+    "apply_url": {
+      "evidence": "(www.jkssb.nic.in)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.jkssb.nic.in"
+    },
+    "fee": {
+      "evidence": "Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates\nbelonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be\nRs.600/-(Rupees Six Hundred only).",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": 700,
+        "obc": 700,
+        "pwd": null,
+        "sc_st": 600
+      }
+    },
+    "fee_amounts": {
+      "evidence": "t year, in case eligible candidates are not available. 08.) APPLICATION FEE: a) Fee payable: Rs.700/-(Rupees Seven Hundred only).In case of candidates belonging to SC, ST-1,ST-2 and EWS category, the fee payable shall be Rs.600/-(Rupees Six Hundred only). b) Fee can be paid only through online mode viz. Net Banking, Credit or Debit cards.",
+      "source": "rule",
+      "value": [
+        600,
+        700
+      ]
+    },
+    "post_names": {
+      "evidence": "Subject: Advertisement for the posts of Constable (Executive) in J&K Police,\nHome Department.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Constable (Executive) in J&K Police"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "(CC-7585688) dated: 17.11.2026, among others, has received 1346 posts of Constable (Executive Police) Divisional Cadre in Home Department, Jammu and",
+      "source": "rule",
+      "value": 1346
+    }
+  },
+  "first_seen": "2026-12-28T17:18:36+00:00",
+  "id": "f7d208e38b62",
+  "kind": "notification",
+  "org": "JKSSB",
+  "pdf": {
+    "bytes": 882753,
+    "pages": 16,
+    "sha256": "04fa020e85ed6971f51fe29e38614df42ec0d8370ba748985be823ae04df8785",
+    "text_kind": "text"
+  },
+  "source_id": "jkssb-adverts",
+  "status": "pending_review",
+  "title": "15 of 2026 -- (28/12/2026)",
+  "url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf"
+}
