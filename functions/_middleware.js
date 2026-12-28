@@ -13,5 +13,7 @@ export async function onRequest({ request, next }) {
   }
   const res = await next();
   if (!(res.headers.get("content-type") || "").includes("text/html")) return res;
+  // Web Stories are AMP pages: AMP allows no outside scripts, so they get no AdSense tag
+  if (/^\/web-stories\/[^/]+\/?$/.test(url.pathname) && url.pathname !== "/web-stories/") return res;
   return new HTMLRewriter().on("head", { element(e) { e.append(ADSENSE, { html: true }); } }).transform(res);
 }
