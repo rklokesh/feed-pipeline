@@ -1,0 +1,71 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "the registered candidates are advised to visit the website (https://cmat.nta.nic.in/ ) and verify their particulars in their respective Online Application Form. Cor",
+      "source": "rule",
+      "value": "https://cmat.nta.nic.in/"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://cmat.nta.nic.in/"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://cmat.nta.nic.in/"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-11"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "11 February 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Common Management Admission Test (CMAT) - 2027"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Common Management Admission Test (CMAT) - 2027"
+      }
+    }
+  },
+  "first_seen": "2026-12-28T22:21:45+00:00",
+  "id": "b79506b418e5",
+  "kind": "notification",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 326562,
+    "pages": 2,
+    "sha256": "c9aca2d9f5231324b5fe2d7d04b62198ac70db5cc0ff041dbdfed4557f42de3a",
+    "text_kind": "text"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Correction in the particulars of online Application Form of Common Management Admission Test (CMAT) - 2027-reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261228183106.pdf"
+}

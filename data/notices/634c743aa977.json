@@ -1,0 +1,32 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "of candidates for appearing in the exam, are now hosted on https://exams.nta.nic.in/acccee/ Candidates may download their Admit Cards from the above-mentioned website usi",
+      "source": "rule",
+      "value": "https://exams.nta.nic.in/acccee/"
+    },
+    "exam_date": {
+      "evidence": "January 2027, in CBT mode on the date given below. Name of Examination Date of Examination Timing ACCCEE (January) -2027 04 January 2027 (Monday) 12:00 Noon to 03:00 PM Admit cards of candidates for appearing in t",
+      "source": "rule",
+      "value": "2027-01-04"
+    }
+  },
+  "first_seen": "2026-12-28T22:21:45+00:00",
+  "id": "634c743aa977",
+  "kind": "admit_card",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 496006,
+    "pages": 1,
+    "sha256": "9a3ee707faed0f2b049f7f2c085e38713712341a4b0133190d93e241f16a8ed0",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Release of Admit Cards for Common Entrance Examination for Army Cadet College ACC (10+2) / ACC(Graduate) – January 2027- Reg. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf"
+}
