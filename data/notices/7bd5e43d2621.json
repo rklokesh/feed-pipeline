@@ -1,5 +1,30 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Visiting / Part-Time Lecturers",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "ESIC Medical College and Hospital Bangalore invites applications for visiting or part-time lecturers on an hourly basis for the College of Nursing, Indiranagar. Eligible candidates may apply by email.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम मेडिकल कॉलेज और अस्पताल बेंगलुरु ने इंदिरा नगर स्थित नर्सिंग कॉलेज के लिए अंशकालिक व्याख्याताओं की भर्ती के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार ईमेल द्वारा आवेदन भेज सकते हैं।",
+    "title_en": "ESIC Nursing College Part-Time Lecturers Recruitment 2026",
+    "title_hi": "क-रा-बी-नि नर्सिंग कॉलेज अंशकालिक व्याख्याता भर्ती 2026",
+    "type": "Job",
+    "vacancies": 3
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 67,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "postgraduate",
+    "relax": {}
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -77,16 +102,271 @@
   },
   "first_seen": "2026-12-28T09:41:44+00:00",
   "id": "7bd5e43d2621",
+  "issue": 3227,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-24",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Periodic scrutiny of applications and scheduling of interviews",
+      "Interview before the Selection Board",
+      "Publication of results and issuance of offer of engagement"
+    ],
+    "after_hi": [
+      "आवेदनों की समय-समय पर जांच और साक्षात्कार का निर्धारण",
+      "चयन बोर्ड के समक्ष साक्षात्कार",
+      "परिणामों का प्रकाशन और नियुक्ति प्रस्ताव जारी करना"
+    ],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "67 years",
+        "value_hi": "67 वर्ष"
+      }
+    ],
+    "apply_start": "2026-12-24",
+    "apply_url": "https://www.esic.gov.in/recruitments",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility criteria for the desired subject",
+      "Download and fill out the official application form",
+      "Keep scanned copies of degrees, experience, and ID ready",
+      "Send the application by email before the cut-off date"
+    ],
+    "checklist_hi": [
+      "वांछित विषय के लिए पात्रता मानदंडों की जांच करें",
+      "आधिकारिक आवेदन पत्र डाउनलोड करें और भरें",
+      "डिग्री, अनुभव और आईडी की स्कैन की गई प्रतियां तैयार रखें",
+      "अतुलनीय तिथि से पहले ईमेल द्वारा आवेदन भेजें"
+    ],
+    "conducted_by_en": "Employees' State Insurance Corporation (ESIC)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम (क-रा-बी-नि)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिमूचना तिथि",
+        "value_en": "24 Dec 2026",
+        "value_hi": "24 दिसंबर 2026"
+      },
+      {
+        "label_en": "Application start date",
+        "label_hi": "आवेदन शुरू होने की तिथि",
+        "value_en": "24 Dec 2026",
+        "value_hi": "24 दिसंबर 2026"
+      }
+    ],
+    "documents_en": [
+      "Duly filled application form with photograph affixed",
+      "Two passport-size photographs",
+      "SSLC/10th or equivalent pass certificate (proof of date of birth)",
+      "12th/PUC certificate",
+      "UG and PG degree certificates and year-wise marks lists",
+      "Teaching experience certificates",
+      "Aadhaar card",
+      "Registration certificate",
+      "Caste certificate (if applicable)",
+      "No Objection Certificate (for employed candidates)"
+    ],
+    "documents_hi": [
+      "फोटोग्राफ के साथ भरा हुआ आवेदन पत्र",
+      "दो पासपोर्ट साइज फोटोग्राफ",
+      "एसएसएलसी/10वीं या समकक्ष प्रमाण पत्र (जन्म तिथि का प्रमाण)",
+      "12वीं/पीयूसी प्रमाण पत्र",
+      "स्नातक और स्नातकोत्तर डिग्री प्रमाण पत्र और वर्ष-वार अंक सूची",
+      "शिक्षण अनुभव प्रमाण पत्र",
+      "आधार कार्ड",
+      "पंजीकरण प्रमाण पत्र",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "अनापत्ति प्रमाण पत्र ( कार्यरत उम्मीदवारों के लिए)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Postgraduate qualification and teaching experience in the respective subject (Kannada, English or Psychology). Preference for those who have taught B.Sc. Nursing students.",
+        "value_hi": "संबंधित विषय (कन्नड़, अंग्रेजी या मनोविज्ञान) में स्नातकोत्तर योग्यता और शिक्षण अनुभव। बीएससी नर्सिंग छात्रों को पढ़ाने वाले उम्मीदवारों को प्राथमिकता दी जाएगी।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a rolling recruitment process by ESIC Medical College and Hospital, Bengaluru, to engage visiting or part-time lecturers on an hourly basis for ESIC College of Nursing, Indiranagar, for the academic year 2026-27.",
+        "a_hi": "यह शैक्षणिक वर्ष 2026-27 के लिए इंदिरा नगर स्थित क-रा-बी-नि नर्सिंग कॉलेज में प्रति घंटा के आधार पर विजिटिंग या पार्ट-टाइम लेक्चरर नियुक्त करने के लिए क-रा-बी-नि मेडिकल कॉलेज और अस्पताल, बेंगलुरु की एक रोलिंग भर्ती प्रक्रिया है।",
+        "q_en": "What is the ESIC Part-Time Lecturers recruitment?",
+        "q_hi": "क-रा-बी-नि पार्ट-टाइम लेक्चरर भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Remuneration",
+        "label_hi": "मानदेय",
+        "value_en": "Rs. 1,200/- per hour for theory classes",
+        "value_hi": "थ्योरी कक्षाओं के लिए ₹1,200 प्रति घंटा"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "This is a rolling advertisement. Applications may be submitted during its validity, and cut-off dates for each round of interviews will be notified on the ESIC website.",
+        "a_hi": "यह एक रोलिंग विज्ञापन है। इसकी वैधता के दौरान आवेदन जमा किए जा सकते हैं, और साक्षात्कार के प्रत्येक दौर के लिए कट-ऑफ तिथियां क-रा-बी-नि वेबसाइट पर अधिसूचित की जाएंगी।",
+        "q_en": "What is the last date to apply for ESIC Part-Time Lecturers Recruitment 2026?",
+        "q_hi": "क-रा-बी-नि पार्ट-टाइम लेक्चरर भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Candidates must download the application form from the official ESIC website and send the filled form with required documents by email to principal-nursingindiranagar.ka@esic.gov.in.",
+        "a_hi": "उम्मीदवारों को आधिकारिक क-रा-बी-नि वेबसाइट से आवेदन पत्र डाउनलोड करना होगा और आवश्यक दस्तावेजों के साथ भरा हुआ फॉर्म principal-nursingindiranagar.ka@esic.gov.in पर ईमेल करना होगा।",
+        "q_en": "How can I apply for ESIC Part-Time Lecturers?",
+        "q_hi": "मैं क-रा-बी-नि पार्ट-टाइम लेक्चरर के लिए कैसे आवेदन कर सकता हूं?"
+      },
+      {
+        "a_en": "The maximum age limit is 67 years as on the date of the interview.",
+        "a_hi": "साक्षात्कार की तिथि के अनुसार अधिकतम आयु सीमा 67 वर्ष है।",
+        "q_en": "What is the age limit for ESIC Part-Time Lecturers?",
+        "q_hi": "क-रा-बी-नि पार्ट-टाइम लेक्चरर के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Selected lecturers will receive ₹1,200 per hour for theory classes, payable at the end of the semester subject to statutory deductions.",
+        "a_hi": "चयनित व्याख्याताओं को थ्योरी कक्षाओं के लिए ₹1,200 प्रति घंटा मिलेगा, जिसका भुगतान वैधानिक कटौती के अधीन सेमेस्टर के अंत में किया जाएगा।",
+        "q_en": "What is the remuneration for ESIC Lecturers?",
+        "q_hi": "क-रा-बी-नि लेक्चरर के लिए मानदेय क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "ESIC Nursing College Part-Time Lecturers Recruitment 2026",
+    "h1_hi": "क-रा-बी-नि नर्सिंग कॉलेज अंशकालिक व्याख्याता भर्ती 2026",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Download the prescribed application form from the official ESIC website.",
+      "Fill out the form completely and affix a recent passport-size photograph.",
+      "Attach copies of requisite documents.",
+      "Send the scanned application and documents by email only to principal-nursingindiranagar.ka@esic.gov.in."
+    ],
+    "how_hi": [
+      "आधिकारिक क-रा-बी-नि वेबसाइट से निर्धारित आवेदन पत्र डाउनलोड करें।",
+      "फॉर्म को पूरी तरह भरें और हाल ही का पासपोर्ट साइज फोटोग्राफ चिपकाएं।",
+      "आवश्यक दस्तावेजों की प्रतियां संलग्न करें।",
+      "स्कैन किया गया आवेदन और दस्तावेज केवल principal-nursingindiranagar.ka@esic.gov.in पर ईमेल करें।"
+    ],
+    "intro_en": "ESIC Medical College and Hospital, Bengaluru has released a rolling advertisement for the engagement of Visiting or Part-Time Lecturers on an hourly basis for ESIC College of Nursing, Indiranagar for the academic year 2026-27. There are 3 vacancies available for subjects including Applied Psychology, Communicative English, and Kannada. Eligible candidates with a postgraduate qualification and teaching experience can apply by email. The maximum age limit is 67 years as on the date of the interview.",
+    "intro_hi": "कर्मचारी राज्य बीमा निगम मेडिकल कॉलेज और अस्पताल, बेंगलुरु ने शैक्षणिक वर्ष 2026-27 के लिए इंदिरा नगर स्थित नर्सिंग कॉलेज में विजिटिंग या पार्ट-टाइम लेक्चरर के पदों पर भर्ती के लिए रोलिंग विज्ञापन जारी किया है। एप्लाइड साइकोलॉजी, कम्युनिकेटिव इंग्लिश और कन्नड़ विषयों के लिए कुल 3 पद उपलब्ध हैं। स्नातकोत्तर योग्यता और शिक्षण अनुभव रखने वाले योग्य उम्मीदवार ईमेल के माध्यम से आवेदन कर सकते हैं। साक्षात्कार की तिथि के अनुसार अधिकतम आयु सीमा 67 वर्ष है।",
+    "last_date": null,
+    "mistakes_en": [
+      "Submitting applications by post or hand instead of email",
+      "Providing invalid email address or mobile number",
+      "Failing to attach mandatory certificates"
+    ],
+    "mistakes_hi": [
+      "ईमेल के बजाय डाक या हाथ से आवेदन भेजना",
+      "अमान्य ईमेल पता या मोबाइल नंबर देना",
+      "अनिवार्य प्रमाण पत्र संलग्न करने में विफल रहना"
+    ],
+    "not_en": [
+      "Candidates without postgraduate qualification in the respective subject",
+      "Incomplete applications or those not in the prescribed format"
+    ],
+    "not_hi": [
+      "संबंधित विषय में स्नातकोत्तर योग्यता के बिना उम्मीदवार",
+      "अधूरे आवेदन या निर्धारित प्रारूप में नहीं होने वाले आवेदन"
+    ],
+    "notice_date": "2026-12-24",
+    "official_site": "https://www.esic.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Visiting / Part-Time Lecturers",
+        "value_hi": "विजिटिंग / पार्ट-टाइम लेक्चरर"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल पद",
+        "value_en": "3",
+        "value_hi": "3"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "24 Dec 2026 onwards (Rolling Advertisement)",
+        "value_hi": "24 दिसंबर 2026 से (रोलिंग विज्ञापन)"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Max 67 years (as on date of interview)",
+        "value_hi": "अधिकतम 67 वर्ष (साक्षात्कार की तिथि के अनुसार)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "No.532/A/12/3/Rect.-ESICNC-INR/21-22/Estt.",
+        "value_hi": "No.532/A/12/3/Rect.-ESICNC-INR/21-22/Estt."
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Remuneration",
+        "label_hi": "मानदेय",
+        "value_en": "₹1,200 per hour",
+        "value_hi": "₹1,200 प्रति घंटा"
+      }
+    ],
+    "selection_en": [
+      "Shortlisting of applications based on eligibility and available vacancies",
+      "Interview before the Selection Board",
+      "Document verification"
+    ],
+    "selection_hi": [
+      "पात्रता और उपलब्ध रिक्तियों के आधार पर आवेदनों की शॉर्टलिस्टिंग",
+      "चयन बोर्ड के समक्ष साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Part-Time Lecturers",
+      "line_hi": "पार्ट-टाइम लेक्चरर",
+      "posts": 3
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "ESIC Medical College and Hospital, Bengaluru invites applications for Visiting or Part-Time Lecturers on an hourly basis for ESIC College of Nursing, Indiranagar. Eligible candidates can submit their applications by email.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम मेडिकल कॉलेज और अस्पताल, बेंगलुरु ने इंदिरा नगर स्थित नर्सिंग कॉलेज के लिए अंशकालिक व्याख्याताओं की भर्ती के लिए आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार ईमेल द्वारा आवेदन भेज सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Applied Psychology (1), Communicative English (1), Kannada (1)",
+        "detail_hi": "एप्लाइड साइकोलॉजी (1), कम्युनिकेटिव इंग्लिश (1), कन्नड़ (1)",
+        "post_en": "Visiting / Part-Time Lecturers",
+        "post_hi": "विजिटिंग / पार्ट-टाइम लेक्चरर",
+        "total": "3"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Postgraduates in Kannada, English, or Psychology with teaching experience"
+    ],
+    "who_hi": [
+      "कन्नड़, अंग्रेजी या मनोविज्ञान में स्नातकोत्तर और शिक्षण अनुभव वाले उम्मीदवार"
+    ]
+  },
   "pdf": {
     "bytes": 103461,
     "pages": 3,
     "sha256": "88e280a746498f9d4f4a2b95898005f91a6be5901a6cb8279e6e3e5057305dcb",
     "text_kind": "text"
   },
+  "published_at": "2026-12-28T09:50:51Z",
+  "qual": [
+    "postgraduate"
+  ],
+  "slug": "esic-nursing-college-part-time-lecturers-recruitment-2026",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "2 ESIC MEDICAL COLLEGE AND HOSPITAL RAJAJI NAGAR BANGALORE Rolling advertisement - ENGAGEMENT OF VISITING / PART-TIME LECTURERS ON HOURLY BASIS FOR ESIC COLLEGE OF NURSING, INDIRANAGAR, BENGALURU ACADEMIC YEAR 2026-27- PDF size:(101.04 KB) . Rolling advertisement application form- PDF size:(636.13 K",
   "url": "https://esic.gov.in/attachments/recruitmentfile/Rolling_advertisement_ENGAGEMENT_OF_VISITING_PART_TIME_LECTURERS_ON_HOURLY_BASIS_FOR_ESIC_COLLEGE_OF_NURSING_INDIRANAGAR_BENGALURU_ACADEMIC_YEAR_2026_27_1798450828.pdf"
 }
