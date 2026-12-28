@@ -17,7 +17,7 @@ import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STEPS = ["dedupe.py", "retype.py", "pages.py", "exams.py build", "publish.py build", "hubs.py build", "seo_pages.py",
-         "home_v3.py", "hindi_pages.py", "report_page.py", "info_pages.py", "seo_files.py"]
+         "home_v3.py", "hindi_pages.py", "report_page.py", "info_pages.py", "web_stories.py", "seo_files.py"]
 MUST_EXIST = ["site/index.html", "site/hi/index.html", "site/sitemap.xml", "site/_redirects", "site/exam/index.html"]
 
 

@@ -41,6 +41,11 @@ def sitemap(items):
     urls += [(f"{SITE_URL}/{p}/", "2026-10-28", "monthly", "0.3") for p in ("about", "contact", "privacy", "terms", "press")]
     items = [i for i in items if i["type"] != "Update"]   # minor updates are noindex: keep them out of the sitemap too
     urls += [(f"{SITE_URL}/notice/{i['slug']}/", i["lastmod"], "weekly", "0.8") for i in items]
+    ws = SITE / "web-stories"   # Web Stories (scripts/web_stories.py) and their index page
+    if (ws / "index.html").exists():
+        urls.append((f"{SITE_URL}/web-stories/", today, "daily", "0.6"))
+        lm = {i["slug"]: i["lastmod"] for i in items}
+        urls += [(f"{SITE_URL}/web-stories/{d.name}/", lm.get(d.name, today), "weekly", "0.6") for d in sorted(ws.iterdir()) if (d / "index.html").exists()]
     urls += [(f"{SITE_URL}/hi/notice/{i['slug']}/", i["lastmod"], "weekly", "0.8") for i in items
              if (SITE / "hi" / "notice" / i["slug"] / "index.html").exists()]
     urls += [(f"{SITE_URL}/{d.name}/", today, "daily", "0.8") for d in sorted(SITE.iterdir())

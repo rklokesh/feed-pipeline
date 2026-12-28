@@ -65,6 +65,34 @@ for (const e of document.querySelectorAll(".fit")) {
 </script></body></html>`;
 }
 
+// Portrait cover for the Web Story (720x960, 3:4): brand band, our logo, organisation, post line, headline, swipe hint
+function poster(t, o) {
+  const ol = orgLogo(o.logo);
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(data:font/woff2;base64,${P7})}
+@font-face{font-family:P9;src:url(data:font/woff2;base64,${P9})}
+@font-face{font-family:D;src:url(data:font/woff2;base64,${D9})}
+*{box-sizing:border-box;margin:0}
+body{width:720px;height:960px;font-family:P,D,sans-serif;font-weight:800;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.top{height:150px;background:#1A3E8C;color:#fff;display:flex;align-items:center;justify-content:center;gap:22px;font-size:54px;letter-spacing:2px}
+.top img{width:112px;height:112px}
+.tag{background:#D32F2F;color:#fff;font-size:34px;text-align:center;padding:14px 20px}
+.org{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px 30px;text-align:center}
+.org img{width:170px;height:170px;object-fit:contain}
+.on{font-family:P9,D,sans-serif;font-weight:900;font-size:120px;color:#7B1113;line-height:1.05}
+.line{font-size:36px;color:#22201C;line-height:1.2}
+.head{background:#FFD400;color:#111;font-size:58px;line-height:1.12;text-align:center;padding:24px 26px}
+.cta{background:#1A3E8C;color:#fff;font-size:30px;text-align:center;padding:20px;letter-spacing:1px}
+</style></head><body>
+<div class="top"><img src="data:image/png;base64,${LOGO}" alt=""><span>SARKARI CHART</span></div>
+<div class="tag">${esc(t.tagL)} · ${esc(t.tagR)}</div>
+<div class="org">${ol ? `<img src="data:image/png;base64,${ol}" alt="">` : ""}<div class="on fit" data-max="660">${esc(t.org)}</div><div class="line">${esc(t.line)}</div></div>
+<div class="head">${esc(t.headline)}</div>
+<div class="cta">SWIPE FOR FULL DETAILS ↑</div>
+<script>for (const e of document.querySelectorAll(".fit")) { e.style.display="inline-block"; let s=parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth>(+e.dataset.max) && s>30) { s-=4; e.style.fontSize=s+"px"; } }</script>
+</body></html>`;
+}
+
 const BRAND = {
   en: { org: "", tagL: "JOBS | ADMIT CARDS", tagR: "RESULTS | ANSWER KEYS", line: "Every official notice, clean and on time", headline: "Govt Jobs · Exams · Results", cta: "SARKARICHART.COM" },
   hi: { org: "", tagL: "नौकरी | एडमिट कार्ड", tagR: "रिज़ल्ट | आंसर की", line: "हर आधिकारिक सूचना, साफ़ और समय पर", headline: "सरकारी नौकरी · परीक्षा · रिज़ल्ट", cta: "SARKARICHART.COM" },
@@ -77,6 +105,12 @@ async function shot(html, path) {
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path });
 }
+const ppage = await browser.newPage({ viewport: { width: 720, height: 960 } });
+async function shotPortrait(html, path) {
+  await ppage.setContent(html, { waitUntil: "load" });
+  await ppage.evaluate(() => document.fonts.ready);
+  await ppage.screenshot({ path, type: "jpeg", quality: 82 });
+}
 await shot(card({ ...BRAND.en, org: "सरकारी चार्ट" }, {}, false), join(SITE, "og.png"));
 const dir = join(SITE, "notice");
 let made = 0;
@@ -86,10 +120,15 @@ for (const slug of existsSync(dir) ? readdirSync(dir) : []) {
   const o = JSON.parse(readFileSync(f, "utf8"));
   if (!o.en) continue;               // og.json from before the new cards: rewritten by pages.py on its next run
   const hf = join(dir, slug, ".oghash"), h = createHash("sha1").update("og2" + readFileSync(f, "utf8")).digest("hex");
-  if (existsSync(hf) && readFileSync(hf, "utf8") === h && existsSync(join(dir, slug, "og.png")) && existsSync(join(dir, slug, "og-hi.png"))) continue;
+  const sp = join(dir, slug, "story.jpg");
+  if (existsSync(hf) && readFileSync(hf, "utf8") === h && existsSync(join(dir, slug, "og.png")) && existsSync(join(dir, slug, "og-hi.png"))) {
+    if (!existsSync(sp)) { try { await shotPortrait(poster(o.en, o), sp); made++; } catch (e) { console.log("story poster failed", slug, e.message); } }
+    continue;
+  }
   try {
     await shot(card(o.en, o, false), join(dir, slug, "og.png"));
     await shot(card(o.hi, o, true), join(dir, slug, "og-hi.png"));
+    await shotPortrait(poster(o.en, o), sp);
     _wf(hf, h);
     made++;
   } catch (e) { console.log("og failed", slug, e.message); }
