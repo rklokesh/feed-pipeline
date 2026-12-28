@@ -1,0 +1,52 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "VISITING/PART TIME LECTURER"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "APPLICATION FOR INTERVIEWS FOR THE POST OF VISITING/PART TIME LECTURER FOR ESIC COLLEGE OF NURSING, INDIRANAGAR, BANGALORE"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "PG, UG"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "1. PG-------------\n2. UG-------------"
+      }
+    }
+  },
+  "first_seen": "2026-12-28T09:41:44+00:00",
+  "id": "c9df602d9ea6",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 651394,
+    "pages": 2,
+    "sha256": "cbc96736746d0fa36a1112391d323758f46d18ec779a24d93bc49e9c835d8694",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC MEDICAL COLLEGE AND HOSPITAL RAJAJI NAGAR BANGALORE Rolling advertisement - ENGAGEMENT OF VISITING / PART-TIME LECTURERS ON HOURLY BASIS FOR ESIC COLLEGE OF NURSING, INDIRANAGAR, BENGALURU ACADEMIC YEAR 2026-27- PDF size:(101.04 KB) . Rolling advertisement application form- PDF size:(636.13 K",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Rolling_advertisement_application_form_1798450828.pdf"
+}

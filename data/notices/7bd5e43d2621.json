@@ -1,0 +1,92 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "No.532/A/12/3/Rect.-ESICNC-INR/21-22/Estt.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "No.532/A/12/3/Rect.-ESICNC-INR/21-22/Estt."
+    },
+    "age_limit": {
+      "evidence": "Age limit: Not exceeding 67 years as on the date of interview.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 67,
+        "min": null
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "didates shall download the prescribed application form from https://www.esic.gov.in/recruitments and submit the duly filled form, with a recent passport-size photograph affixed",
+      "source": "rule",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "apply_start": {
+      "evidence": "Date: 24-12-2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-24"
+    },
+    "apply_url": {
+      "evidence": "https://www.esic.gov.in/recruitments",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.esic.gov.in/recruitments"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": null,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "Applied Psychology": "01 Applied Psychology (B. Sc. Nursing - 1st Year – 1st Semester)",
+        "Communicative English": "02 Communicative English (B. Sc. Nursing - 1st Year – 1st Semester)",
+        "Kannada": "03 Kannada (B. Sc. Nursing - 1st Year – 1st Semester)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Applied Psychology",
+        "Communicative English",
+        "Kannada"
+      ]
+    },
+    "qualification": {
+      "evidence": "Candidates shall possess a postgraduate qualification and teaching experience in the respective subject (Kannada, English or Psychology).",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Postgraduate qualification and teaching experience in the respective subject (Kannada, English or Psychology)"
+    },
+    "total_vacancies": {
+      "evidence": "led No/532/NURSINGCOLLEGE/PARTTIMELECTURERS/2013. I/4787583/2026 vacancies during the validity of this advertisement. 6. General Instructions 6.1 Candidat",
+      "source": "rule",
+      "value": 2026
+    }
+  },
+  "first_seen": "2026-12-28T09:41:44+00:00",
+  "id": "7bd5e43d2621",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 103461,
+    "pages": 3,
+    "sha256": "88e280a746498f9d4f4a2b95898005f91a6be5901a6cb8279e6e3e5057305dcb",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC MEDICAL COLLEGE AND HOSPITAL RAJAJI NAGAR BANGALORE Rolling advertisement - ENGAGEMENT OF VISITING / PART-TIME LECTURERS ON HOURLY BASIS FOR ESIC COLLEGE OF NURSING, INDIRANAGAR, BENGALURU ACADEMIC YEAR 2026-27- PDF size:(101.04 KB) . Rolling advertisement application form- PDF size:(636.13 K",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Rolling_advertisement_ENGAGEMENT_OF_VISITING_PART_TIME_LECTURERS_ON_HOURLY_BASIS_FOR_ESIC_COLLEGE_OF_NURSING_INDIRANAGAR_BENGALURU_ACADEMIC_YEAR_2026_27_1798450828.pdf"
+}
