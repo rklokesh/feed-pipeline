@@ -1,0 +1,80 @@
+{
+  "board_url": "https://kvs.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "054to6t2026/Kvs(H ps"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "054to6t2026/Kvs(H ps"
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-29"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "29.12.2026"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.kvs.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.kvs.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Senior Secretariat Assistant"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "+rF+Errq 16r{1o. (Senior Secretariat Assistant)"
+      }
+    }
+  },
+  "first_seen": "2026-12-28T12:37:57+00:00",
+  "id": "2bf962f53c19",
+  "kind": "notification",
+  "org": "KVS",
+  "pdf": {
+    "bytes": 53991,
+    "pages": 1,
+    "sha256": "3c0d94ee5a3aa87e91aeed7aeb1bec74912bfc396cc4fee51cf03c697ef1382b",
+    "text_kind": "text"
+  },
+  "source_id": "kvs-home",
+  "status": "pending_review",
+  "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत वरिष्ठ सचिवालय सहायक(SSA) के पद हेतु दस्तावेज़ के द्वितीय चरण के लिए दस्तावेज़ जमा करने की अंतिम तिथि में विस्तार। नई",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122834.pdf"
+}
