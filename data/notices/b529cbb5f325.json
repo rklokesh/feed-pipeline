@@ -1,0 +1,69 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "CEN 02/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 02/2026"
+    },
+    "apply_or_official_url": {
+      "evidence": "उ(cid:224)मीदवार(cid:585) को अपने डीवी स ेपहले पोट(cid:91)ल https://oirms-ir.gov.in/rrbdv के मा(cid:218)यम स ेसभी आव(cid:230)यक द(cid:232)तावेज(cid:585) (जसै े श(cid:162",
+      "source": "rule",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "https://oirms-ir.gov.in/rrbdv"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "conducted on 09/10/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-10-09"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "TECHNICIAN GRADE I SIGNAL - CEN 02/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "TECHNICIAN GRADE I SIGNAL"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "Total Number of candidates shortlisted for DV & Medical: 37 ONLY"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 37
+    }
+  },
+  "first_seen": "2026-12-28T08:11:45+00:00",
+  "id": "b529cbb5f325",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 858485,
+    "pages": 2,
+    "sha256": "fadcde708508359d0cf7e91d88cacae5c16e4e2703cb944b3900779dfc328ccd",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 02/2026: Main Publishing Tech 1",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798445125275Main_Publishing_Tech_1.pdf/examsDocuments"
+}
