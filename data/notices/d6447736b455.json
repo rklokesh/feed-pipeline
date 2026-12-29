@@ -35,12 +35,10 @@
   "org": "CGPSC",
   "page": {
     "after_en": [
-      "Document verification for selected candidates",
-      "Final appointment by the department"
+      "Selected candidates will undergo final appointment formalities and joining as per the department guidelines."
     ],
     "after_hi": [
-      "चयनित उम्मीदवारों का दस्तावेज़ सत्यापन",
-      "विभाग द्वारा अंतिम नियुक्ति"
+      "चयनित उम्मीदवारों की विभाग के दिशानिर्देशों के अनुसार अंतिम नियुक्ति औपचारिकताएं और जॉइनिंग होगी।"
     ],
     "age": [],
     "apply_start": null,
@@ -48,45 +46,74 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the selection list PDF",
-      "Keep your application details ready"
+      "Check roll number in the selection list PDF",
+      "Verify category and remarks",
+      "Save a copy of the result PDF for future reference"
     ],
     "checklist_hi": [
-      "चयन सूची पीडीएफ में अपना रोल नंबर जांचें",
-      "अपने आवेदन विवरण तैयार रखें"
+      "चयन सूची पीडीएफ में रोल नंबर जांचें",
+      "श्रेणी और टिप्पणियों की पुष्टि करें",
+      "भविष्य के संदर्भ के लिए रिज़ल्ट पीडीएफ की एक प्रति सहेजें"
     ],
     "conducted_by_en": "Chhattisgarh Public Service Commission (CGPSC)",
     "conducted_by_hi": "छत्तीसगढ़ लोक सेवा आयोग (सीजीपीएससी)",
     "dates": [
       {
-        "label_en": "Selection list declaration date",
-        "label_hi": "चयन सूची घोषणा की तिथि",
+        "label_en": "Notification Date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "08 Sep 2026",
+        "value_hi": "08 सितंबर 2026"
+      },
+      {
+        "label_en": "Document Verification",
+        "label_hi": "दस्तावेज सत्यापन",
+        "value_en": "25 Nov 2026 to 26 Nov 2026",
+        "value_hi": "25 नवंबर 2026 से 26 नवंबर 2026"
+      },
+      {
+        "label_en": "Interview Date",
+        "label_hi": "साक्षात्कार तिथि",
         "value_en": "29 Dec 2026",
-        "value_hi": "29 दिसं 2026"
+        "value_hi": "29 दिसंबर 2026"
+      },
+      {
+        "label_en": "Result Declaration Date",
+        "label_hi": "रिज़ल्ट घोषणा तिथि",
+        "value_en": "29 Dec 2026",
+        "value_hi": "29 दिसंबर 2026"
       }
     ],
     "documents_en": [
-      "CGPSC Scorecard",
-      "Valid ID Proof",
-      "Educational Certificates"
+      "CGPSC Interview Call Letter",
+      "Valid Photo ID Proof",
+      "Educational Qualification Certificates",
+      "Document Verification Slips"
     ],
     "documents_hi": [
-      "सीजीपीएससी स्कोरकार्ड",
-      "वैध पहचान पत्र",
-      "शैक्षणिक प्रमाण पत्र"
+      "सीजीपीएससी साक्षात्कार बुलावा पत्र",
+      "वैध फोटो पहचान पत्र",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "दस्तावेज सत्यापन पर्ची"
     ],
     "eligibility": [],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the official list of candidates selected for the post of Microbiologist in the Food Laboratory through the CGPSC examination process.",
-        "a_hi": "यह सीजीपीएससी परीक्षा प्रक्रिया के माध्यम से खाद्य प्रयोगशाला में माइक्रोबायोलॉजिस्ट के पद के लिए चयनित उम्मीदवारों की आधिकारिक सूची है।",
+        "a_en": "The CGPSC Microbiologist Selection List is the official declaration of selected candidates for the Microbiologist posts in the Food Laboratory based on document verification and interview performance.",
+        "a_hi": "सीजीपीएससी माइक्रोबायोलॉजिस्ट चयन सूची दस्तावेज सत्यापन और साक्षात्कार प्रदर्शन के आधार पर खाद्य प्रयोगशाला में माइक्रोबायोलॉजिस्ट पदों के लिए चयनित उम्मीदवारों की आधिकारिक घोषणा है।",
         "q_en": "What is CGPSC Microbiologist Selection List?",
         "q_hi": "सीजीपीएससी माइक्रोबायोलॉजिस्ट चयन सूची क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Department",
+        "label_hi": "विभाग",
+        "value_en": "Public Health and Family Welfare Department, Government of Chhattisgarh",
+        "value_hi": "लोक स्वास्थ्य एवं परिवार कल्याण विभाग, छत्तीसगढ़ शासन"
+      }
+    ],
     "faq": [
       {
         "a_en": "The selection list was released on 29 December 2026.",
@@ -95,10 +122,16 @@
         "q_hi": "सीजीपीएससी माइक्रोबायोलॉजिस्ट चयन सूची 2026 कब जारी की गई थी?"
       },
       {
-        "a_en": "You can download it from the official CGPSC website at psc.cg.gov.in.",
-        "a_hi": "आप इसे सीजीपीएससी की आधिकारिक वेबसाइट psc.cg.gov.in से डाउनलोड कर सकते हैं।",
-        "q_en": "Where can I download the CGPSC Microbiologist Selection List PDF?",
-        "q_hi": "मैं सीजीपीएससी माइक्रोबायोलॉजिस्ट चयन सूची पीडीएफ कहां से डाउनलोड कर सकता हूं?"
+        "a_en": "A total of 3 vacancies were advertised for the Microbiologist (Food Laboratory) post.",
+        "a_hi": "माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) पद के लिए कुल 3 रिक्तियां विज्ञापित की गई थीं।",
+        "q_en": "How many vacancies were advertised for Microbiologist (Food Laboratory)?",
+        "q_hi": "माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) के लिए कुल कितनी रिक्तियां विज्ञापित की गई थीं?"
+      },
+      {
+        "a_en": "You can download the selection list from the official CGPSC website at psc.cg.gov.in.",
+        "a_hi": "आप सीजीपीएससी की आधिकारिक वेबसाइट psc.cg.gov.in से चयन सूची डाउनलोड कर सकते हैं।",
+        "q_en": "Where can I download the CGPSC Microbiologist Selection List?",
+        "q_hi": "मैं सीजीपीएससी माइक्रोबायोलॉजिस्ट चयन सूची कहां से डाउनलोड कर सकता हूं?"
       }
     ],
     "fees": [],
@@ -106,19 +139,19 @@
     "h1_hi": "छत्तीसगढ़ लोक सेवा आयोग माइक्रोबायोलॉजिस्ट चयन सूची 2026 – खाद्य प्रयोगशाला रिज़ल्ट",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official CGPSC website at psc.cg.gov.in",
-      "Click on the Result section",
-      "Download the Microbiologist Food Laboratory Selection List 2026 PDF",
-      "Check your roll number and name in the list"
+      "Go to the official CGPSC website at psc.cg.gov.in.",
+      "Click on the 'Result' section from the main menu.",
+      "Download the Microbiologist Food Laboratory Selection List PDF.",
+      "Check your roll number and name in the main list and waiting list."
     ],
     "how_hi": [
-      "छत्तीसगढ़ लोक सेवा आयोग की आधिकारिक वेबसाइट psc.cg.gov.in पर जाएं",
-      "रिज़ल्ट सेक्शन पर क्लिक करें",
-      "माइक्रोबायोलॉजिस्ट खाद्य प्रयोगशाला चयन सूची 2026 पीडीएफ डाउनलोड करें",
-      "सूची में अपना रोल नंबर और नाम जांचें"
+      "सीजीपीएससी की आधिकारिक वेबसाइट psc.cg.gov.in पर जाएं।",
+      "मुख्य मेनू से 'रिज़ल्ट' सेक्शन पर क्लिक करें।",
+      "माइक्रोबायोलॉजिस्ट खाद्य प्रयोगशाला चयन सूची पीडीएफ डाउनलोड करें।",
+      "मुख्य सूची और प्रतीक्षा सूची में अपना रोल नंबर और नाम जांचें।"
     ],
-    "intro_en": "Chhattisgarh Public Service Commission (CGPSC) has announced the selection list for the Microbiologist (Food Laboratory) Examination 2026. The notice includes the roll numbers, names, and categories of the selected candidates and those in the waiting list. Candidates can view the official notification for complete details regarding the selection status.",
-    "intro_hi": "छत्तीसगढ़ लोक सेवा आयोग (सीजीपीएससी) ने माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) परीक्षा 2026 के लिए चयन सूची घोषित कर दी है। इस नोटिस में चयनित और प्रतीक्षा सूची के उम्मीदवारों के रोल नंबर, नाम और श्रेणियां शामिल हैं। उम्मीदवार चयन स्थिति से संबंधित पूरी जानकारी के लिए आधिकारिक अधिसूचना देख सकते हैं।",
+    "intro_en": "Chhattisgarh Public Service Commission (CGPSC) has announced the final selection result for the Microbiologist (Food Laboratory) under the Public Health and Family Welfare Department. The advertisement was issued under Advt. No. 05/2026/Exam. Document verification and interviews were conducted for eligible candidates, and the selection list along with the waiting list has now been published on the official CGPSC website.",
+    "intro_hi": "छत्तीसगढ़ लोक सेवा आयोग (सीजीपीएससी) ने लोक स्वास्थ्य एवं परिवार कल्याण विभाग के अंतर्गत माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) पद के लिए अंतिम चयन परिणाम घोषित कर दिया है। यह विज्ञापन विज्ञापन क्रमांक 05/2026/परीक्षा के तहत जारी किया गया था। योग्य उम्मीदवारों के लिए दस्तावेज सत्यापन और साक्षात्कार आयोजित किए गए थे, और अब चयन सूची तथा प्रतीक्षा सूची सीजीपीएससी की आधिकारिक वेबसाइट पर प्रकाशित कर दी गई है।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
@@ -130,32 +163,40 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post Name",
-        "label_hi": "पद का नाम",
-        "value_en": "Microbiologist (Food Laboratory)",
-        "value_hi": "माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला)"
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Microbiologist (Food Laboratory & Drug Laboratory)",
+        "value_hi": "माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला एवं औषधि प्रयोगशाला)"
       },
       {
-        "label_en": "Result Status",
-        "label_hi": "रिज़ल्ट स्थिति",
-        "value_en": "Selection List Released",
-        "value_hi": "चयन सूची जारी"
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "5 (Food Lab: 3, Drug Lab: 2)",
+        "value_hi": "5 (खाद्य प्रयोगशाला: 3, औषधि प्रयोगशाला: 2)"
+      },
+      {
+        "label_en": "Interview Date",
+        "label_hi": "साक्षात्कार तिथि",
+        "value_en": "29 Dec 2026",
+        "value_hi": "29 दिसंबर 2026"
       },
       {
         "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
-        "value_en": "05/2026/exam/date 08/09/2026",
-        "value_hi": "05/2026/परीक्षा/दिनांक 08/09/2026"
+        "value_en": "05/2026/Exam",
+        "value_hi": "05/2026/परीक्षा"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Exam / Interview",
-      "Selection List & Waiting List"
+      "Online Application",
+      "Document Verification",
+      "Interview"
     ],
     "selection_hi": [
-      "लिखित परीक्षा / साक्षात्कार",
-      "चयन सूची और प्रतीक्षा सूची"
+      "ऑनलाइन आवेदन",
+      "दस्तावेज सत्यापन",
+      "साक्षात्कार"
     ],
     "share_card": {
       "headline_en": "Selection List 2026",
@@ -163,27 +204,34 @@
       "kind": "result",
       "line_en": "Microbiologist Food Lab",
       "line_hi": "माइक्रोबायोलॉजिस्ट खाद्य लैब",
-      "posts": null
+      "posts": 3
     },
     "status_en": "Selection list and waiting list declared",
     "status_hi": "चयन सूची और प्रतीक्षा सूची घोषित",
-    "summary_en": "Chhattisgarh Public Service Commission (CGPSC) has released the final selection list and waiting list for the Microbiologist Food Laboratory Examination 2026. Candidates who appeared for the exam can check their results on the official website.",
-    "summary_hi": "छत्तीसगढ़ लोक सेवा आयोग ने खाद्य प्रयोगशाला माइक्रोबायोलॉजिस्ट परीक्षा 2026 के लिए अंतिम चयन सूची और प्रतीक्षा सूची जारी कर दी है। परीक्षा में शामिल होने वाले उम्मीदवार आधिकारिक वेबसाइट पर अपना रिज़ल्ट देख सकते हैं।",
+    "summary_en": "Chhattisgarh Public Service Commission (CGPSC) has released the final selection list and waiting list for the Microbiologist (Food Laboratory) Examination 2026. Candidates who appeared for the interview can check their results on the official website.",
+    "summary_hi": "छत्तीसगढ़ लोक सेवा आयोग ने माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) परीक्षा 2026 के लिए अंतिम चयन सूची और प्रतीक्षा सूची जारी कर दी है। साक्षात्कार में शामिल होने वाले उम्मीदवार आधिकारिक वेबसाइट पर अपना रिज़ल्ट देख सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Selection list and waiting list released",
-        "detail_hi": "चयन सूची और प्रतीक्षा सूची जारी",
+        "detail_en": "Advertised: 3, Selected: 2",
+        "detail_hi": "विज्ञापित: 3, चयनित: 2",
         "post_en": "Microbiologist (Food Laboratory)",
         "post_hi": "माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला)",
-        "total": ""
+        "total": "3"
+      },
+      {
+        "detail_en": "Advertised: 2",
+        "detail_hi": "विज्ञापित: 2",
+        "post_en": "Microbiologist (Drug Laboratory)",
+        "post_hi": "माइक्रोबायोलॉजिस्ट (औषधि प्रयोगशाला)",
+        "total": "2"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the CGPSC Microbiologist Food Laboratory Exam 2026"
+      "Candidates who applied for CGPSC Microbiologist (Food Laboratory) Exam 2026 and appeared for the interview."
     ],
     "who_hi": [
-      "वे उम्मीदवार जो सीजीपीएससी माइक्रोबायोलॉजिस्ट खाद्य प्रयोगशाला परीक्षा 2026 में शामिल हुए थे"
+      "वे उम्मीदवार जिन्होंने सीजीपीएससी माइक्रोबायोलॉजिस्ट (खाद्य प्रयोगशाला) परीक्षा 2026 के लिए आवेदन किया था और साक्षात्कार में शामिल हुए थे।"
     ]
   },
   "pdf": {
@@ -193,10 +241,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-29T14:42:10Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "cgpsc-microbiologist-selection-list-2026-food-laboratory-result",
   "source_id": "cgpsc-results",
   "status": "approved",

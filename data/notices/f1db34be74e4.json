@@ -1,6 +1,20 @@
 {
   "board_url": "https://esb.mp.gov.in/e_default.html",
-  "card": null,
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Police Constable (Driver)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Court case specific online application notice for a few petitioners, not for general aspirants",
+    "summary_en": "Notice regarding online application submission for specific petitioners based on High Court interim orders for the Police Constable Driver Recruitment Test 2026.",
+    "summary_hi": "पुलिस आरक्षक चालक भर्ती परीक्षा 2026 के संबंध में माननीय उच्च न्यायालय के अंतरिम आदेशानुसार याचिकाकर्ताओं के लिए ऑनलाइन आवेदन जमा करने की सूचना।",
+    "title_en": "MPESB Police Constable Driver Exam 2026 Court Case Form Notice",
+    "title_hi": "मप्र कर्मचारी चयन मण्डल पुलिस आरक्षक चालक परीक्षा न्यायालय प्रकरण आवेदन सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -16,7 +30,7 @@
     "text_kind": "ocr-legacy-font"
   },
   "source_id": "mpesb-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Online Form Only For Courtcase- Police Constable (Driver) Recruitment Test - 2026 Notice",
   "url": "https://esb.mp.gov.in/Rulebooks/RB_2026/PCRT_DRIVER_2026_CourtcaseForm_Notice_29122026.pdf"
 }
