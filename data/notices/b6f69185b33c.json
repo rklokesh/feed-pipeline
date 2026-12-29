@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://bpsc.bihar.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-04-24",
+    "last_date": null,
+    "list": true,
+    "posts": "TRE 4.0, Assistant Education Development Officer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Bihar Public Service Commission has released updated tentative examination dates for TRE 4.0 and Assistant Education Development Officer posts. Check the schedule and prepare accordingly.",
+    "summary_hi": "बिहार लोक सेवा आयोग ने टीआरई 4.0 और सहायक शिक्षा विकास अधिकारी पदों के लिए संशोधित संभावित परीक्षा तिथियां जारी कर दी हैं। शेड्यूल देखें और तैयारी करें।",
+    "title_en": "BPSC TRE 4.0 and AEDO Examination Schedule 2027",
+    "title_hi": "बिहार लोक सेवा आयोग टीआरई 4.0 और एईडीओ परीक्षा कार्यक्रम 2027",
+    "type": "Update",
+    "vacancies": 4255
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -34,6 +51,8 @@
   },
   "first_seen": "2026-12-29T17:12:10+00:00",
   "id": "b6f69185b33c",
+  "issue": 3286,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "BPSC",
   "pdf": {
@@ -42,8 +61,13 @@
     "sha256": "b8922b523cf5c03d207b3b7c9c19f388d8751643bee7c8219ecaca98d8ecfc19",
     "text_kind": "ocr"
   },
+  "published_at": "2026-12-29T17:15:56Z",
+  "qual": [
+    "graduate",
+    "postgraduate"
+  ],
   "source_id": "bpsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf"
 }
