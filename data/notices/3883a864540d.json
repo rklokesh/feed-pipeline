@@ -1,0 +1,71 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "09/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "सीईएन सं. 09/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "भारत सरकार रेल मंत्रालय रेल भती बोर्ड : https://rrb.indianrailways.gov.in वेबसाइट आवेदन स्थिति सूचना सीईएन सं. 09/2026 के अंिर्गि आइसोलेटेड कोतटयो के तवत",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.rrbapply.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.rrbapply.gov.in पर लॉग-इन करके"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "आइसोलेटेड कोटियो के विभिन्न पदों"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "सीईएन सं. 09/2026 के अंिर्गि आइसोलेटेड कोतटयो के तवतिन्न पदो ंपर ििी"
+      }
+    }
+  },
+  "first_seen": "2026-12-29T15:58:09+00:00",
+  "id": "3883a864540d",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 232619,
+    "pages": 1,
+    "sha256": "7b58461e465326403e081c7530a5b96b9c5d1262f588886feadd21441acf9a40",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 09/2026: Notice on Application Status CEN-09 2026 (h)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798559194669Notice_on_Application_Status_CEN-09_2026_(h).pdf/examsDocuments"
+}

@@ -1,0 +1,71 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No. 09/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN No. 09/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": ", MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARDS Website: https://rrb.indianrailways.gov.in Notice on Application Status Recruitment for various posts Isolated Category un",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.rrbapply.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.rrbapply.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "various posts Isolated Category"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Recruitment for various posts Isolated Category"
+      }
+    }
+  },
+  "first_seen": "2026-12-29T15:58:09+00:00",
+  "id": "1cf18daa3a44",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 363080,
+    "pages": 1,
+    "sha256": "fc0bdb38572874152da13cdea41b51d6121bd3aae1043c8c384c21ee1fd29ed9",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 09/2026: Notice on Application Status CEN-09 2026 (English)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798559061608Notice_on_Application_Status_CEN-09_2026_(English).pdf/examsDocuments"
+}
