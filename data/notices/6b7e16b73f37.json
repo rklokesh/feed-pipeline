@@ -1,0 +1,53 @@
+{
+  "board_url": "https://kvs.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_last": {
+      "conflict": {
+        "evidence": "23.01.2027 (Saturday)",
+        "provider": "gemini/gemini-flash-lite-latest",
+        "source": "ai",
+        "value": "2027-01-23"
+      },
+      "evidence": "ay) कOा-XI को छोडकर अ<य सभी कOाओ ंके !वेश कV अिं तम ितिथ। 8 Last date of admission for all classes except class XI 30.06.2027 (Wednesday) 30 जनू के बाद भी सीटA ^र_ रहने पर, िनधा]^रत सीमा अथा]त 40 तक, ‘वीकृत !ाथिमक",
+      "source": "rule",
+      "value": "2027-06-30"
+    },
+    "apply_start": {
+      "evidence": "04.01.2027 (Monday)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-04"
+    },
+    "post_names": {
+      "evidence": "बालवािटका-1 (,वेश /तर): उन के<=ीय िव>ालय? म,A जहाँ बालवािटका-1, 2 एव ं 3 तीन? पहले स े संचािलत ह/M Balvatika-1 (Entry Level): In KVs where all Balvatika 1, 2 and 3 are already functional",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Balvatika-1",
+        "Balvatika-2",
+        "Balvatika-3",
+        "Class I",
+        "Class II to V",
+        "Class II to X and XII",
+        "Class XI"
+      ]
+    }
+  },
+  "first_seen": "2026-12-29T14:36:09+00:00",
+  "id": "6b7e16b73f37",
+  "kind": "notification",
+  "org": "KVS",
+  "pdf": {
+    "bytes": 462450,
+    "pages": 3,
+    "sha256": "6e84eebffd1df46cbfcc8e5b206c93eb9b6a0a547cd808a51dba1b08fb6a7bac",
+    "text_kind": "text"
+  },
+  "source_id": "kvs-home",
+  "status": "pending_review",
+  "title": "केन्द्रीय विद्यालय संगठन – प्रवेश समय-सारिणी 2027-28. नई",
+  "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122991.pdf"
+}

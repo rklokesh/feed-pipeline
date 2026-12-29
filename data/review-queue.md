@@ -1,20 +1,11 @@
-# Review queue — 19 pending
+# Review queue — 10 pending
 
-_Updated 2026-12-29T14:06:10+00:00_
+_Updated 2026-12-29T14:36:09+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | CGPSC | result | MICRO_BIOLOGIST-2026_FOOD_LABORATORY_STATEMENT_OF_MARKS_FINAL_SELECTION (29-12-2026) | — | — | — | — | [open](https://psc.cg.gov.in/PDFs/Result/MICRO_BIOLOGIST-2026_FOOD_LABORATORY_STATEMENT_OF_MARKS_FINAL_SELECTION (29-12-2026).pdf) |
-| 2026-12-29 | CGPSC | other | MICRO_BIOLOGIST-2026_DRUG_LABORATORY_SELECTION_LIST (29-12-2026) | — | — | — | — | [open](https://psc.cg.gov.in/PDFs/Result/MICRO_BIOLOGIST-2026_DRUG_LABORATORY_SELECTION_LIST (29-12-2026).pdf) |
-| 2026-12-29 | UPSSSC | notification | विज्ञापन संख्या-16 (4)/2016, अनुदेशक (सामान्य चयन) भर्ती 2016 के अंतर्गत निदेशक,... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?MGeSExURA7OxYUI6LwwcsyZXN7ktzbNNoxDtyqy3ijc=) |
-| 2026-12-29 | CGPSC | result | MICRO_BIOLOGIST-2026_DRUG_LABORATORY_STATEMENT_OF_MARKS_FINAL_SELECTION (29-12-2026) | — | — | — | — | [open](https://psc.cg.gov.in/PDFs/Result/MICRO_BIOLOGIST-2026_DRUG_LABORATORY_STATEMENT_OF_MARKS_FINAL_SELECTION (29-12-2026).pdf) |
-| 2026-12-29 | UPSSSC | notification | विज्ञापन संख्या-20 (7)/2015, अनुदेशक (सामान्य चयन) भर्ती 2015 के अंतर्गत निदेशक,... | — | — | — | — | [open](https://upsssc.gov.in/ViewPdf.aspx?TmCShoDtAk91j+Cfwh5R+lrYjh55PZFzrY4hb28cK24=) |
+| 2026-12-29 | KVS | notification | केन्द्रीय विद्यालय संगठन – प्रवेश समय-सारिणी 2027-28. नई | 2027-06-30 ⚠ | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122991.pdf) |
 | 2026-12-29 | CGPSC | other | MICRO_BIOLOGIST-2026_FOOD_LABORATORY_SELECTION_LIST (29-12-2026) | — | — | — | — | [open](https://psc.cg.gov.in/PDFs/Result/MICRO_BIOLOGIST-2026_FOOD_LABORATORY_SELECTION_LIST (29-12-2026).pdf) |
-| 2026-12-29 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | 2027-01-01 (AI) | — | — | — | [open](https://psc.wb.gov.in/Download?param1=202612291545_Provisional_AK_SESSION_I_Clerkship_Preli_2024.pdf&param2=advertisement) |
-| 2026-12-29 | RRC Western Railway | update | to view/download Corrigendum to Notice dated 25-12-2026 - Uploaded on 29-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/78aea1a0-effc-4c9d-bab6-a333f8440cd0.pdf) |
-| 2026-12-29 | DSSSB | result | Notice for release of marks and calling of e-dossiers for the post of Junior Radiographer  | 2026-03-28 | — | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/10-26.pdf) |
-| 2026-12-29 | RPSC | result | 29/12/2026 Result Preamble against rejected candidate for Asst. Prof., Librarian And PTI ( | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/B9124C62F1E14F03A2B458AB14279991.pdf) |
-| 2026-12-29 | KVS | other | शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122986.pdf) |
 | 2026-12-29 | KVS | other | शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf) |
 | 2026-12-29 | WBPSC | notification | INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, | — | — | — | — | [open](https://psc.wb.gov.in/Download?param1=202612291547_Provisional_AK_SESSION_III_Clerkship_Preli_2024.pdf&param2=advertisement) |
 | 2026-12-29 | RPSC | result | 29/12/2026 Result Preamble against rejected candidates for Asst. Prof., Librarian And PTI  | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/218904D1C683491BA981A20044256A15.pdf) |
