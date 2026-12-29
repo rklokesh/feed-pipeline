@@ -1,0 +1,71 @@
+{
+  "board_url": "https://cisfrectt.cisf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "innntttooo CCIISSFF RReeccrruuiittmmeenntt WWeebbssiittee ((https://cisfrectt.cisf.gov.in)) wwiitthh tthheeiirr rreeggiisstteerreedd ccrreeddeennttiiaallss.. IInn cccaaa",
+      "source": "rule",
+      "value": "https://cisfrectt.cisf.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://cisfrectt.cisf.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "CISF Recruitment Website (https://cisfrectt.cisf.gov.in)"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-26"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "Computer Based Examination (CBE) conducted on 26.12.2026"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Paramedical Staff in CISF – 2026"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "RECRUITMENT OF PARAMEDICAL STAFF IN CISF – 2026"
+      }
+    }
+  },
+  "first_seen": "2026-12-29T12:19:51+00:00",
+  "id": "8aacfdf707e1",
+  "kind": "notification",
+  "org": "CISF",
+  "pdf": {
+    "bytes": 245286,
+    "pages": 1,
+    "sha256": "734b83fdb010f4eb212c2c1393e7f462cc1900d14a3544a203ee8ac213274d86",
+    "text_kind": "text"
+  },
+  "source_id": "cisf-recruitment",
+  "status": "pending_review",
+  "title": "29 Dec Recruitment of Paramedical Staff in CISF - 2026 : Objection management portal for Computer Based Examination (CBE) held on 26.12.2026 - Reg NEW 29 Dec 2026 PDF",
+  "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=oK9g_dTDPFqP34TMlEUXpdukXXOs4NVEzeShgz6psF6xRVNEpCp5cB-RJNGRWj2vtpuIh9jPVm_mhzwRlOxV9duLD_o4GA1jD5OQrPeWTF8"
+}

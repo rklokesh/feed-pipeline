@@ -1,0 +1,83 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "INATION (PART-I), 2024 SESSION-II DATE OF EXAM : 26.12.2026 ADVT NO. : 13/2024 Q A B C D Q A B C D Q A B C D Q A B C D 1 A B D D 26 B B A B 51 D C B A 76 A A",
+      "source": "rule",
+      "value": "13/2024"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "ADVT NO. : 13/2024"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": ", to the notice of the Commission, by accessing the link at https://wbpsc.gov.in and populating the relevant details between 30.12.2026 and 01.01.2027. Any inco",
+      "source": "rule",
+      "value": "https://wbpsc.gov.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://wbpsc.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://wbpsc.gov.in"
+      }
+    },
+    "exam_date": {
+      "evidence": "considered. CLERKSHIP EXAMINATION (PART-I), 2024 SESSION-II DATE OF EXAM : 26.12.2026 ADVT NO. : 13/2024 Q A B C D Q A B C D Q A B C D Q A B C D 1 A B D D 26 B B A B 51 D C B A 76 A A D A 2 A C B A 27 D A A A 52",
+      "source": "rule",
+      "value": "2026-12-26"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "CLERKSHIP EXAMINATION (PART-I), 2024 SESSION-II DATE OF EXAM : 26.12.2026"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Clerk"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Clerkship(Part-I), 2024"
+      }
+    }
+  },
+  "first_seen": "2026-12-29T12:19:51+00:00",
+  "id": "4d6601284a00",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 270545,
+    "pages": 1,
+    "sha256": "aa14605699166ce0f74ebd5f23e86490c493dcacf1077b78ce4380348c490412",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING WEST BENGAL CIVIL SERVICE(EXE) ET",
+  "url": "https://psc.wb.gov.in/Download?param1=202612291546_Provisional_AK_SESSION_II_Clerkship_Preli_2024.pdf&param2=advertisement"
+}

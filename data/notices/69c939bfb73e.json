@@ -1,0 +1,30 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Clerk"
+      ]
+    }
+  },
+  "first_seen": "2026-12-29T12:19:51+00:00",
+  "id": "69c939bfb73e",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 13478937,
+    "pages": 96,
+    "sha256": "40f6731435bf20bd81c4c1601a0834981e83f1f42bd4356de94b7bb4638e9ad8",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING WEST BENGAL CIVIL SERVICE(EXE) ET",
+  "url": "https://psc.wb.gov.in/Download?param1=20261229161030_Third_Session_compressed.pdf&param2=advertisement"
+}

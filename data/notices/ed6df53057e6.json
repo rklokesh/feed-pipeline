@@ -1,0 +1,128 @@
+{
+  "board_url": "https://psc.cg.gov.in/Advertisement.php",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "06/2026/परीक्षा/दिनांक 29/12/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "विज्ञापन क्रमांक 06/2026/परीक्षा/दिनांक 29/12/2026"
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-02"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "दिनांक 02/02/2027 रात्रि 11:59 बजे तक"
+      }
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-04"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "ऑनलाइन आवेदन दिनांक 04/01/2027 को मध्याह्न 12:00 बजे"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.psc.cg.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "www.psc.cg.gov.in पर उपलब्ध लिंक के माध्यम से"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-25"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "प्रारंभिक परीक्षा की तिथि 25/04/2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "उप जिलाधीश",
+        "उप पुलिस अधीक्षक",
+        "छत्तीसगढ़ राज्य वित्त सेवा अधिकारी",
+        "राज्य कर सहायक आयुक्त",
+        "जिला आबकारी अधिकारी",
+        "सहायक संचालक",
+        "सहायक संचालक/जिला महिला एवं बाल विकास अधिकारी",
+        "छ.ग. अधीनस्थ लेखा सेवा अधिकारी",
+        "मुख्य नगर पालिका अधिकारी वर्ग ‘ग’",
+        "बाल विकास परियोजना अधिकारी",
+        "नायब तहसीलदार",
+        "सहायक अधीक्षक, भू-अभिलेख",
+        "उप पंजीयक",
+        "राज्य कर निरीक्षक",
+        "सहायक जेल अधीक्षक"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 143
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "कुल योग 60 16 46 21 143"
+      }
+    }
+  },
+  "first_seen": "2026-12-29T12:19:51+00:00",
+  "id": "ed6df53057e6",
+  "kind": "notification",
+  "org": "CGPSC",
+  "pdf": {
+    "bytes": 3892506,
+    "pages": 42,
+    "sha256": "48f2aef65218756da943a565587824766828ec7c0aa4448b89569236b9ba0824",
+    "text_kind": "text"
+  },
+  "source_id": "cgpsc-adverts",
+  "status": "pending_review",
+  "title": "STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT (29-12-2026)",
+  "url": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT (29-12-2026).pdf"
+}

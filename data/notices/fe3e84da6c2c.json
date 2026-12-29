@@ -1,0 +1,73 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": "Not exceeding 45 Years for Senior Residents and 69 years for faculty.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-12-31",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_url": {
+      "evidence": "www.esic.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": "Date & Time: 31.12.2026 Reporting time: From 9 AM to 10 AM",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-31"
+    },
+    "fee": {
+      "evidence": "SC/ST/ESIC Regular Employee/ Female Candidate, & PH Candidate | Nil\nAll Other categories | Rs. 500/-",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obb": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "post_names": {
+      "evidence": "Walk-in Interview on 31.12.2026 for recruitment of Faculty and Senior Residents",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor",
+        "Senior Resident"
+      ]
+    },
+    "qualification": {
+      "evidence": "Educational Qualifications: In accordance with the latest guidelines of the National Medical Commission (NMC/MCI).",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "In accordance with the latest guidelines of the National Medical Commission (NMC/MCI)."
+    }
+  },
+  "first_seen": "2026-12-29T12:19:51+00:00",
+  "id": "fe3e84da6c2c",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 604186,
+    "pages": 7,
+    "sha256": "13e38fc21ffed4fd804208232e75ee9aa9004c7c9283ca4d99947073312251a4",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College and Hospital, Haridwar, Uttarakhand Walk-in Interview on 31.12.2026 for recruitment of Faculty and Senior Residents on a contract basis at ESIC Medical College & Hospital, Haridwar.- PDF size:(590.03 KB) . Vetting of Advertisement Note- PDF size:(571.16 KB) . 2026-12-29 Interv",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_31_12_2026_for_recruitment_of_Faculty_and_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_amp_Hospital_Haridwar_1798533280.pdf"
+}
