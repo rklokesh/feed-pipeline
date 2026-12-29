@@ -1,5 +1,26 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "आइसोलेटेड कोटियो के विभिन्न पद",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "RRB has released the application status for CEN 09/2026 isolated categories. Candidates can check their status by logging in with their credentials.",
+    "summary_hi": "आरआरबी ने सीईएन 09/2026 आइसोलेटेड कोटियो के लिए आवेदन स्थिति जारी कर दी है। उम्मीदवार अपने क्रेडेंशियल के साथ लॉगिन करके स्थिति देख सकते हैं।",
+    "title_en": "RRB CEN 09/2026 Application Status Notice",
+    "title_hi": "आरआरबी सीईएन 09/2026 आवेदन स्थिति सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
+  "exam": {
+    "key": "rrb-cen-09-2026-isolated-categories",
+    "name_en": "RRB Isolated Categories (CEN 09/2026)",
+    "name_hi": "आरआरबी आइसोलेटेड श्रेणियाँ (CEN 09/2026)"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -56,6 +77,8 @@
   },
   "first_seen": "2026-12-29T15:58:09+00:00",
   "id": "3883a864540d",
+  "issue": 3284,
+  "issue_tidy": true,
   "kind": "notification",
   "org": "RRB",
   "pdf": {
@@ -64,8 +87,10 @@
     "sha256": "7b58461e465326403e081c7530a5b96b9c5d1262f588886feadd21441acf9a40",
     "text_kind": "text"
   },
+  "published_at": "2026-12-29T16:06:20Z",
+  "qual": [],
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 09/2026: Notice on Application Status CEN-09 2026 (h)",
   "url": "https://rrb.indianrailways.gov.in/-/image/1798559194669Notice_on_Application_Status_CEN-09_2026_(h).pdf/examsDocuments"
 }
