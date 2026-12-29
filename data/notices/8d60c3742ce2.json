@@ -42,12 +42,12 @@
   "org": "DSSSB",
   "page": {
     "after_en": [
-      "Verification of uploaded e-dossier documents by the board",
-      "Final selection and declaration of final results based on merit and eligibility"
+      "Verification of uploaded e-dossier documents by the board.",
+      "Final selection and declaration of final results based on merit."
     ],
     "after_hi": [
-      "बोर्ड द्वारा अपलोड किए गए ई-ड dossier दस्तावेजों का सत्यापन",
-      "योग्यता और पात्रता के आधार पर अंतिम चयन और अंतिम परिणाम की घोषणा"
+      "बोर्ड द्वारा अपलोड किए गए ई-ड dossier दस्तावेजों का सत्यापन।",
+      "मेधा के आधार पर अंतिम चयन और अंतिम परिणाम की घोषणा।"
     ],
     "age": [],
     "apply_start": null,
@@ -55,56 +55,60 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your Tier-II marks on the OARS portal",
-      "Keep all educational and category documents ready",
-      "Upload e-dossier within 31.12.2026 to 14.01.2027"
+      "Check your Tier-II marks on the OARS portal.",
+      "Verify if your name/roll number is in the shortlisted candidates list.",
+      "Keep scanned copies of all required certificates ready before 14 Jan 2027."
     ],
     "checklist_hi": [
-      "ओएआरएस पोर्टल पर अपने टियर-II अंक जांचें",
-      "सभी शैक्षिक और श्रेणी के दस्तावेज तैयार रखें",
-      "31.12.2026 से 14.01.2027 के बीच ई-ड dossier अपलोड करें"
+      "ओएआरएस पोर्टल पर अपने टियर-2 अंक जांचें।",
+      "सत्यापित करें कि आपका नाम/रोल नंबर शॉर्टलिस्ट किए गए उम्मीदवारों की सूची में है या नहीं।",
+      "14 जनवरी 2027 से पहले सभी आवश्यक प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें।"
     ],
     "conducted_by_en": "Delhi Subordinate Services Selection Board (DSSSB)",
     "conducted_by_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)",
     "dates": [
       {
         "label_en": "Tier-I Exam Date",
-        "label_hi": "टियर-I परीक्षा तिथि",
+        "label_hi": "टियर-1 परीक्षा तिथि",
         "value_en": "30 Jun 2025",
         "value_hi": "30 जून 2025"
       },
       {
         "label_en": "Tier-II Exam Date",
-        "label_hi": "टियर-II परीक्षा तिथि",
+        "label_hi": "टियर-2 परीक्षा तिथि",
         "value_en": "21 Jul 2026",
         "value_hi": "21 जुलाई 2026"
       },
       {
-        "label_en": "E-Dossier Link Activation Date",
-        "label_hi": "ई-ड dossier लिंक सक्रिय होने की तिथि",
+        "label_en": "Notice Date",
+        "label_hi": "नोटिस तिथि",
+        "value_en": "28 Dec 2026",
+        "value_hi": "28 दिसंबर 2026"
+      },
+      {
+        "label_en": "E-Dossier Link Start Date",
+        "label_hi": "ई-ड dossier लिंक शुरू होने की तिथि",
         "value_en": "31 Dec 2026",
         "value_hi": "31 दिसंबर 2026"
       },
       {
-        "label_en": "E-Dossier Last Date",
-        "label_hi": "ई-ड dossier की अंतिम तिथि",
+        "label_en": "E-Dossier Link Last Date",
+        "label_hi": "ई-ड dossier लिंक अंतिम तिथि",
         "value_en": "14 Jan 2027",
         "value_hi": "14 जनवरी 2027"
       }
     ],
     "documents_en": [
       "Educational and professional certificates and mark sheets",
-      "Caste certificate, if applicable",
-      "Disability certificate, if applicable",
-      "Proof of government servant / ex-servicemen, if applicable",
+      "Caste / Disability certificate (if applicable)",
+      "Proof of Government Servant / Ex-Servicemen status (if applicable)",
       "First page of admit card duly signed by the invigilator at the examination centre"
     ],
     "documents_hi": [
-      "शैक्षिक और व्यावसायिक प्रमाण पत्र और अंक पत्र",
-      "जाति प्रमाण पत्र, यदि लागू हो",
-      "विकलांगता प्रमाण पत्र, यदि लागू हो",
-      "सरकारी कर्मचारी / भूतपूर्व सैनिक का प्रमाण, यदि लागू हो",
-      "परीक्षा केंद्र पर आवेक्षक द्वारा विधिवत हस्ताक्षरित प्रवेश पत्र का पहला पृष्ठ"
+      "शैक्षणिक और पेशेवर प्रमाण पत्र और अंक तालिकाएं",
+      "जाति / विकलांगता प्रमाण पत्र (यदि लागू हो)",
+      "सरकारी सेवक / भूतपूर्व सैनिक स्थिति का प्रमाण (यदि लागू हो)",
+      "परीक्षा केंद्र पर कक्ष निरीक्षक द्वारा हस्ताक्षरित प्रवेश पत्र का पहला पृष्ठ"
     ],
     "eligibility": [
       {
@@ -118,37 +122,56 @@
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a recruitment process conducted by the Delhi Subordinate Services Selection Board for filling Assistant Director (Horticulture) vacancies in the Municipal Corporation of Delhi.",
-        "a_hi": "यह नगर निगम दिल्ली में सहायक निदेशक (बागवानी) रिक्तियों को भरने के लिए दिल्ली अधीनस्थ सेवा चयन बोर्ड द्वारा आयोजित एक भर्ती प्रक्रिया है।",
-        "q_en": "What is DSSSB Assistant Director Horticulture Post Code 28/24?",
-        "q_hi": "DSSSB सहायक निदेशक बागवानी पोस्ट कोड 28/24 क्या है?"
+        "a_en": "Shortlisted candidates based on their Tier-II exam performance must upload their digital copies of educational, professional, and category documents to the OARS module within the stipulated timeframe to prove their eligibility for final selection.",
+        "a_hi": "टियर-2 परीक्षा प्रदर्शन के आधार पर शॉर्टलिस्ट किए गए उम्मीदवारों को अंतिम चयन के लिए अपनी पात्रता साबित करने के लिए निर्धारित समय सीमा के भीतर ओएआरएस मॉड्यूल में अपने शैक्षणिक, पेशेवर और श्रेणी दस्तावेजों की डिजिटल प्रतियां अपलोड करनी होंगी।",
+        "q_en": "What is the DSSSB Assistant Director Horticulture e-dossier process?",
+        "q_hi": "DSSSB सहायक निदेशक बागवानी ई-ड dossier प्रक्रिया क्या है?"
       }
     ],
-    "extra": [],
-    "faq": [
+    "extra": [
       {
-        "a_en": "The Tier-II exam was held on 21.07.2026.",
-        "a_hi": "टियर-II परीक्षा 21.07.2026 को आयोजित की गई थी।",
-        "q_en": "When was the DSSSB Assistant Director Horticulture Tier-II exam held?",
-        "q_hi": "DSSSB सहायक निदेशक बागवानी टियर-II परीक्षा कब आयोजित की गई थी?"
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "05/2024",
+        "value_hi": "05/2024"
       },
       {
+        "label_en": "Post Code",
+        "label_hi": "पोस्ट कोड",
+        "value_en": "28/24",
+        "value_hi": "28/24"
+      }
+    ],
+    "faq": [
+      {
         "a_en": "You can check your marks by logging into your account in the OARS module on the official website www.dsssbonline.nic.in.",
-        "a_hi": "आप आधिकारिक वेबसाइट www.dsssbonline.nic.in पर OARS मॉड्यूल में अपने खाते में लॉगिन करके अपने अंक देख सकते हैं।",
-        "q_en": "How can I check my DSSSB Tier-II marks?",
-        "q_hi": "मैं अपने DSSSB टियर-II अंक कैसे देख सकता हूँ?"
+        "a_hi": "आप आधिकारिक वेबसाइट www.dsssbonline.nic.in पर ओएआरएस मॉड्यूल में अपने खाते में लॉगिन करके अपने अंक देख سکتے हैं।",
+        "q_en": "When can I check my DSSSB Assistant Director Horticulture Tier-II marks?",
+        "q_hi": "मैं अपने DSSSB सहायक निदेशक बागवानी टियर-2 अंक कब देख सकता हूँ?"
       },
       {
         "a_en": "The e-dossier link is active from 31.12.2026 to 14.01.2027.",
         "a_hi": "ई-ड dossier लिंक 31.12.2026 से 14.01.2027 तक सक्रिय है।",
-        "q_en": "What are the dates for uploading the e-dossier?",
-        "q_hi": "ई-ड dossier अपलोड करने की तिथियां क्या हैं?"
+        "q_en": "What are the dates for uploading e-dossiers for Post Code 28/24?",
+        "q_hi": "पोस्ट कोड 28/24 के लिए ई-ड dossier अपलोड करने की तिथियां क्या हैं?"
       },
       {
-        "a_en": "There are a total of 13 vacancies advertised for this post.",
-        "a_hi": "इस पद के लिए कुल 13 रिक्तियां विज्ञापित की गई हैं।",
-        "q_en": "What is the total number of vacancies for Assistant Director Horticulture under Post Code 28/24?",
-        "q_hi": "पोस्ट कोड 28/24 के तहत सहायक निदेशक बागवानी के लिए कुल रिक्तियां कितनी हैं?"
+        "a_en": "A total of 26 candidates have been provisionally shortlisted to upload their e-dossiers.",
+        "a_hi": "ई-ड dossier अपलोड करने के लिए कुल 26 उम्मीदवारों को अस्थायी रूप से शॉर्टलिस्ट किया गया है।",
+        "q_en": "How many candidates are shortlisted for e-dossier submission?",
+        "q_hi": "ई-ड dossier जमा करने के लिए कुल कितने उम्मीदवारों को शॉर्टलिस्ट किया गया है?"
+      },
+      {
+        "a_en": "The cutoff date for eligibility is 17.04.2024 as per Advertisement No. 05/2024.",
+        "a_hi": "विज्ञापन संख्या 05/2024 के अनुसार पात्रता के लिए कटऑफ तिथि 17.04.2024 है।",
+        "q_en": "What is the cutoff date for determining eligibility?",
+        "q_hi": "पात्रता निर्धारित करने के लिए कटऑफ तिथि क्या है?"
+      },
+      {
+        "a_en": "If you fail to upload the e-dossier within the stipulated time, your candidature will be cancelled, and no further opportunity will be given.",
+        "a_hi": "यदि आप निर्धारित समय के भीतर ई-ड dossier अपलोड करने में विफल रहते हैं, तो आपकी उम्मीदवारी रद्द कर दी जाएगी और कोई अन्य अवसर नहीं दिया जाएगा।",
+        "q_en": "What happens if I fail to upload the e-dossier by 14 January 2027?",
+        "q_hi": "यदि मैं 14 जनवरी 2027 तक ई-ड dossier अपलोड करने में विफल रहता हूँ तो क्या होगा?"
       }
     ],
     "fees": [],
@@ -156,32 +179,34 @@
     "h1_hi": "DSSSB सहायक निदेशक बागवानी रिज़ल्ट 2026 – टियर 2 अंक जारी",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official DSSSB OARS portal at www.dsssbonline.nic.in.",
-      "Log in using your credentials to access your account.",
-      "Check your Tier-II marks in the dashboard.",
-      "If shortlisted, go to the e-dossier module and upload all required educational, professional, and category certificates.",
-      "Submit the e-dossier within the stipulated timeline between 31.12.2026 and 14.01.2027."
+      "Go to the official DSSSB OARS portal at www.dsssbonline.nic.in.",
+      "Log in using your credentials to view your Tier-II marks.",
+      "If shortlisted, navigate to the e-dossier module and upload all required educational, professional, and category certificates.",
+      "Submit the documents between 31.12.2026 and 14.01.2027."
     ],
     "how_hi": [
       "आधिकारिक डीएसएसएसबी ओएआरएस पोर्टल www.dsssbonline.nic.in पर जाएं।",
-      "अपने खाते तक पहुंचने के लिए अपने क्रेडेंशियल्स का उपयोग करके लॉगिन करें।",
-      "डैशबोर्ड में अपने टियर-II अंक जांचें।",
-      "यदि शॉर्टलिस्ट किए गए हैं, तो ई-ड dossier मॉड्यूल में जाएं और सभी आवश्यक शैक्षिक, पेशेवर और श्रेणी प्रमाण पत्र अपलोड करें।",
-      "31.12.2026 से 14.01.2027 के बीच निर्धारित समय सीमा के भीतर ई-ड dossier जमा करें।"
+      "अपने टियर-2 अंक देखने के लिए अपने क्रेडेंशियल का उपयोग करके लॉगिन करें।",
+      "यदि शॉर्टलिस्ट किया गया है, तो ई-ड dossier मॉड्यूल पर जाएं और सभी आवश्यक शैक्षणिक, पेशेवर और श्रेणी प्रमाण पत्र अपलोड करें।",
+      "31.12.2026 से 14.01.2027 के बीच दस्तावेज जमा करें।"
     ],
-    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released the marks for the Tier-II online examination held on 21.07.2026 for the post of Assistant Director (Horticulture) under Post Code 28/24 in the Municipal Corporation of Delhi. Candidates who appeared for the exam can view their marks by logging into the OARS module on the official website. Based on the performance in the Tier-II examination, candidates have been provisionally shortlisted to upload their e-dossiers. The e-dossier link will remain active from 31.12.2026 to 14.01.2027.",
-    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने नगर निगम दिल्ली में पोस्ट कोड 28/24 के तहत सहायक निदेशक (बागवानी) पद के लिए 21.07.2026 को आयोजित टियर-II ऑनलाइन परीक्षा के अंक जारी कर दिए हैं। परीक्षा में शामिल होने वाले उम्मीदवार आधिकारिक वेबसाइट पर ओएआरएस मॉड्यूल में लॉगिन करके अपने अंक देख सकते हैं। टियर-II परीक्षा में प्रदर्शन के आधार पर उम्मीदवारों को ई-ड dossier अपलोड करने के लिए अनंतिम रूप से शॉर्टलिस्ट किया गया है। ई-ड dossier लिंक 31.12.2026 से 14.01.2027 तक सक्रिय रहेगा।",
+    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released the marks for the Tier-II online examination held on 21.07.2026 for the post of Assistant Director (Horticulture) under Post Code 28/24 in the Municipal Corporation of Delhi. Candidates who appeared for the exam can check their marks by logging into the OARS module. Based on performance, 26 candidates have been shortlisted to upload their e-dossiers. The e-dossier link will remain active from 31.12.2026 to 14.01.2027.",
+    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने नगर निगम दिल्ली के अंतर्गत सहायक निदेशक (बागवानी) पद कोड 28/24 के लिए 21.07.2026 को आयोजित टियर-2 ऑनलाइन परीक्षा के अंक जारी कर दिए हैं। परीक्षा में शामिल होने वाले उम्मीदवार ओएआरएस मॉड्यूल में लॉगिन करके अपने अंक देख सकते हैं। प्रदर्शन के आधार पर, 26 उम्मीदवारों को ई-ड dossier अपलोड करने के लिए शॉर्टलिस्ट किया गया है। ई-ड dossier लिंक 31.12.2026 से 14.01.2027 तक सक्रिय रहेगा।",
     "last_date": null,
     "mistakes_en": [
-      "Do not miss the e-dossier uploading window ending on 14.01.2027.",
-      "Ensure all required certificates and signed admit card pages are uploaded correctly to avoid rejection."
+      "Do not miss the e-dossier upload window ending on 14.01.2027; extensions will not be granted.",
+      "Ensure all uploaded documents are valid and meet the eligibility cutoff date of 17.04.2024."
     ],
     "mistakes_hi": [
-      "14.01.2027 को समाप्त होने वाली ई-ड dossier अपलोड करने की अवधि को न चूकें।",
-      "अस्वीकृति से बचने के लिए सुनिश्चित करें कि सभी आवश्यक प्रमाण पत्र और हस्ताक्षरित प्रवेश पत्र पृष्ठ सही ढंग से अपलोड किए गए हैं।"
+      "14.01.2027 को समाप्त होने वाले ई-ड dossier अपलोड विंडो को न चूकें; कोई विस्तार नहीं दिया जाएगा।",
+      "सुनिश्चित करें कि सभी अपलोड किए गए दस्तावेज वैध हैं और 17.04.2024 की पात्रता कटऑफ तिथि को पूरा करते हैं।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who failed to secure the minimum qualifying marks or are not in the consideration zone cannot upload e-dossiers."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जो न्यूनतम अर्हक अंक प्राप्त करने में विफल रहे हैं या विचार क्षेत्र में नहीं हैं, वे ई-ड dossier अपलोड नहीं कर सकते हैं।"
+    ],
     "notice_date": "2026-12-28",
     "official_site": "https://dsssb.delhi.gov.in",
     "physical": [],
@@ -200,14 +225,20 @@
         "value_hi": "28/24"
       },
       {
+        "label_en": "Department",
+        "label_hi": "विभाग",
+        "value_en": "Municipal Corporation of Delhi",
+        "value_hi": "नगर निगम दिल्ली"
+      },
+      {
         "label_en": "Total Vacancies",
-        "label_hi": "कुल रिक्तियां",
+        "label_hi": "कुल वैकेंसी",
         "value_en": "13",
         "value_hi": "13"
       },
       {
         "label_en": "Tier-II Exam Date",
-        "label_hi": "टियर-II परीक्षा तिथि",
+        "label_hi": "टियर-2 परीक्षा तिथि",
         "value_en": "21 Jul 2026",
         "value_hi": "21 जुलाई 2026"
       },
@@ -221,30 +252,30 @@
     "salary": [],
     "selection_en": [
       "Tier-I (MCQ) Examination",
-      "Tier-II Descriptive Test (English Language)",
-      "E-Dossier Upload and Document Verification"
+      "Tier-II Descriptive Test",
+      "E-Dossier Verification & Final Selection"
     ],
     "selection_hi": [
-      "टियर-I (एमसीक्यू) परीक्षा",
-      "टियर-II वर्णनात्मक परीक्षा (अंग्रेजी भाषा)",
-      "ई-ड dossier अपलोड और दस्तावेज़ सत्यापन"
+      "टियर-1 (बहुविकल्पीय) परीक्षा",
+      "टियर-2 वर्णनात्मक परीक्षा",
+      "ई-ड dossier सत्यापन और अंतिम चयन"
     ],
     "share_card": {
-      "headline_en": "Tier-II Marks & E-Dossier",
-      "headline_hi": "टियर-2 अंक और ई-ड dossier",
+      "headline_en": "Tier 2 Marks Out",
+      "headline_hi": "टियर 2 अंक जारी",
       "kind": "result",
       "line_en": "Assistant Director Hort.",
       "line_hi": "सहायक निदेशक बागवानी",
       "posts": 13
     },
-    "status_en": "Tier-II marks declared and e-dossier uploading dates announced",
-    "status_hi": "टियर-II अंक घोषित और ई-ड dossier अपलोड करने की तिथियां घोषित",
-    "summary_en": "Delhi Subordinate Services Selection Board (DSSSB) has declared the Tier-II exam marks and shortlisted candidates for e-dossier upload for the post of Assistant Director (Horticulture) under Post Code 28/24. Shortlisted candidates must upload their e-dossiers from 31.12.2026 to 14.01.2027.",
-    "summary_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने पोस्ट कोड 28/24 के तहत सहायक निदेशक (बागवानी) पद के लिए टियर-II परीक्षा के अंक घोषित कर दिए हैं और ई-ड dossier अपलोड करने के लिए उम्मीदवारों को शॉर्टलिस्ट किया है। शॉर्टलिस्ट किए गए उम्मीदवार 31.12.2026 से 14.01.2027 तक अपना ई-ड dossier अपलोड कर सकते हैं।",
+    "status_en": "Tier-II marks released and e-dossier uploading open from 31 Dec 2026 to 14 Jan 2027",
+    "status_hi": "टियर-2 अंक जारी और ई-ड dossier अपलोड करने की तिथि 31 दिसंबर 2026 से 14 जनवरी 2027 तक",
+    "summary_en": "DSSSB has declared the Tier-II exam marks for Assistant Director Horticulture (Post Code 28/24) and called shortlisted candidates to upload e-dossiers from 31.12.2026 to 14.01.2027.",
+    "summary_hi": "DSSSB ने सहायक निदेशक बागवानी (पोस्ट कोड 28/24) के लिए टियर-2 परीक्षा के अंक घोषित कर दिए हैं और 31.12.2026 से 14.01.2027 तक ई-ड dossier अपलोड करने के लिए शॉर्टलिस्ट किए गए उम्मीदवारों को बुलाया है।",
     "vacancies": [
       {
-        "detail_en": "UR 08, EWS 01, OBC 03, SC 01, ST 0",
-        "detail_hi": "सामान्य 08, ईडब्ल्यूएस 01, अन्य पिछड़ा वर्ग 03, एससी 01, एसटी 0",
+        "detail_en": "UR 08, EWS 01, OBC 03, SC 01, ST Nil",
+        "detail_hi": "सामान्य 08, ईडब्ल्यूएस 01, ओबीसी 03, एससी 01, एसटी शून्य",
         "post_en": "Assistant Director (Horticulture)",
         "post_hi": "सहायक निदेशक (बागवानी)",
         "total": "13"
@@ -252,10 +283,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the Assistant Director (Horticulture) Tier-II exam held on 21.07.2026"
+      "Candidates who appeared for the Assistant Director (Horticulture) Tier-II exam under Post Code 28/24."
     ],
     "who_hi": [
-      "वे उम्मीदवार जो 21.07.2026 को आयोजित सहायक निदेशक (बागवानी) टियर-II परीक्षा में शामिल हुए थे"
+      "वे उम्मीदवार जो पोस्ट कोड 28/24 के तहत सहायक निदेशक (बागवानी) टियर-2 परीक्षा में शामिल हुए थे।"
     ]
   },
   "pdf": {
@@ -265,10 +296,6 @@
     "text_kind": "text"
   },
   "published_at": "2026-12-29T13:10:46Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "dsssb-assistant-director-horticulture-result-2026-tier-2-marks-o",
   "source_id": "dsssb-home",
   "status": "approved",

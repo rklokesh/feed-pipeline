@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "low",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "अनुदेशक",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Missing PDF text and incomplete details for an old recruitment notice.",
+    "summary_en": "Update regarding UPSSSC Instructor recruitment 2015. Please check the official portal for details.",
+    "summary_hi": "उप्र अधीनस्थ सेवा चयन आयोग अनुदेशक भर्ती २०१५ के संबंध में अपडेट। कृपया विवरण के लिए आधिकारिक पोर्टल देखें।",
+    "title_en": "UPSSSC Instructor Recruitment 2015 Update",
+    "title_hi": "उप्र अधीनस्थ सेवा चयन आयोग अनुदेशक भर्ती २०१५ अपडेट",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-20 (7)/2015, अनुदेशक (सामान्य चयन) भर्ती 2015 के अंतर्गत निदेशक,...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?TmCShoDtAk91j+Cfwh5R+lrYjh55PZFzrY4hb28cK24="
 }

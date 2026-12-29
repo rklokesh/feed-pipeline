@@ -1,5 +1,20 @@
 {
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "अनुदेशक",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Notice refers to an old recruitment from 2016 with no PDF text or actionable job application details",
+    "summary_en": "An update notice regarding the 2016 instructor recruitment by UPSSSC.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग द्वारा २०१६ अनुदेशक भर्ती के संबंध में एक अपडेट नोटिस।",
+    "title_en": "UPSSSC Instructor Recruitment 2016 Update",
+    "title_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग अनुदेशक भर्ती २०१६ अपडेट",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "scanned"
   },
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "विज्ञापन संख्या-16 (4)/2016, अनुदेशक (सामान्य चयन) भर्ती 2016 के अंतर्गत निदेशक,...",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?MGeSExURA7OxYUI6LwwcsyZXN7ktzbNNoxDtyqy3ijc="
 }
