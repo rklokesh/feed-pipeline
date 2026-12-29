@@ -1,0 +1,49 @@
+{
+  "board_url": "https://bpsc.bihar.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "15/2026, 16/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "15/2026, 16/2026"
+    },
+    "exam_date": {
+      "evidence": "24-04-2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-24"
+    },
+    "post_names": {
+      "evidence": "15/2026 TRE 4.0 ... 16/2026 Assistant Education Development Officer",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "TRE 4.0",
+        "Assistant Education Development Officer"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "3320 + 935 = 4255",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 4255
+    }
+  },
+  "first_seen": "2026-12-29T17:12:10+00:00",
+  "id": "b6f69185b33c",
+  "kind": "notification",
+  "org": "BPSC",
+  "pdf": {
+    "bytes": 17266,
+    "pages": 1,
+    "sha256": "b8922b523cf5c03d207b3b7c9c19f388d8751643bee7c8219ecaca98d8ecfc19",
+    "text_kind": "ocr"
+  },
+  "source_id": "bpsc-home",
+  "status": "pending_review",
+  "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
+  "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf"
+}
