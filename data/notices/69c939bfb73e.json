@@ -1,5 +1,20 @@
 {
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "Clerk",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "This is an old exam question paper booklet, not a job notice or recruitment advertisement.",
+    "summary_en": "This is a past exam test booklet for the Clerkship Examination containing multiple-choice questions.",
+    "summary_hi": "यह क्लर्क परीक्षा के लिए एक पिछला परीक्षा प्रश्न पत्र है जिसमें बहुविकल्पीय प्रश्न शामिल हैं।",
+    "title_en": "WBPSC Clerkship Examination Question Paper",
+    "title_hi": "पश्चिम बंगाल लोक सेवा आयोग लिपिक परीक्षा प्रश्न पत्र",
+    "type": "Job",
+    "vacancies": null
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -24,7 +39,7 @@
     "text_kind": "text"
   },
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 IMPORTANT ANNOUNCEMENT REGARDING WEST BENGAL CIVIL SERVICE(EXE) ET",
   "url": "https://psc.wb.gov.in/Download?param1=20261229161030_Third_Session_compressed.pdf&param2=advertisement"
 }
