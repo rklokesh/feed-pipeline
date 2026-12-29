@@ -4,15 +4,15 @@
   "card": {
     "confidence": "high",
     "exam_date": "2027-02-07",
-    "last_date": null,
+    "last_date": "2027-01-08",
     "list": true,
     "posts": "राज्य सेवा एवं राज्य वन सेवा",
     "provider": "gemini/gemini-flash-lite-latest",
     "skip_reason": "",
     "summary_en": "MPPSC has released a special notice regarding the State Service and State Forest Service Preliminary Examination 2027 scheduled for 07.02.2027. Read the notice for details.",
     "summary_hi": "मध्य प्रदेश लोक सेवा आयोग द्वारा 07.02.2027 को आयोजित होने वाली राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 के संबंध में विशेष सूचना जारी की गई है। विवरण के लिए सूचना पढ़ें।",
-    "title_en": "MPPSC State Service and Forest Service Prelims Exam 2027 Notice",
-    "title_hi": "मध्य प्रदेश राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 सूचना",
+    "title_en": "MPPSC State Service and Forest Service Prelims Exam Notice 2027",
+    "title_hi": "एमपीपीएससी राज्य सेवा और वन सेवा प्रारंभिक परीक्षा नोटिस 2027",
     "type": "Update",
     "vacancies": null
   },
@@ -41,34 +41,52 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Declaration of preliminary exam result",
-      "Main examination for qualified candidates"
+      "Candidates qualifying the preliminary exam will be eligible to appear for the Main Examination."
     ],
     "after_hi": [
-      "प्रारंभिक परीक्षा परिणाम की घोषणा",
-      "योग्य उम्मीदवारों के लिए मुख्य परीक्षा"
+      "प्रारंभिक परीक्षा में सफल होने वाले अभ्यर्थी मुख्य परीक्षा में शामिल होने के पात्र होंगे।"
     ],
     "age": [],
-    "apply_start": null,
-    "apply_url": null,
+    "apply_start": "2026-12-26",
+    "apply_url": "https://mppsc.mp.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check exam shift timings",
-      "Keep admit card and ID ready"
+      "Ensure application is submitted by 08 Jan 2027",
+      "Note the exam date as 07 Feb 2027",
+      "Prepare to reach the center 90 minutes before exam time"
     ],
     "checklist_hi": [
-      "परीक्षा पाली के समय की जाँच करें",
-      "प्रवेश पत्र और आईडी तैयार रखें"
+      "सुनिश्चित करें कि आवेदन 08 जनवरी 2027 तक जमा हो जाए",
+      "परीक्षा तिथि 07 फरवरी 2027 ध्यान रखें",
+      "परीक्षा समय से 90 मिनट पहले केंद्र पर पहुंचने की तैयारी रखें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
     "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "24 Dec 2026",
+        "value_hi": "24 दिसंबर 2026"
+      },
       {
         "label_en": "Notice date",
         "label_hi": "सूचना तिथि",
         "value_en": "28 Dec 2026",
         "value_hi": "28 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
+        "value_en": "26 Dec 2026",
+        "value_hi": "26 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "08 Jan 2027",
+        "value_hi": "08 जनवरी 2027"
       },
       {
         "label_en": "Exam date",
@@ -78,76 +96,95 @@
       }
     ],
     "documents_en": [
-      "Admit card",
-      "Valid photo ID proof"
+      "Valid photo ID proof",
+      "Admit card"
     ],
     "documents_hi": [
-      "प्रवेश पत्र",
-      "वैध फोटो पहचान पत्र"
+      "वैध फोटो पहचान पत्र",
+      "प्रवेश पत्र"
     ],
-    "eligibility": [],
-    "exam_date": "2027-02-07",
-    "exam_pattern": [
+    "eligibility": [
       {
-        "marks": "",
-        "part_en": "Paper I - General Studies",
-        "part_hi": "प्रश्न पत्र I - सामान्य अध्ययन",
-        "questions": "",
-        "time": "10:30 AM to 12:30 PM"
-      },
-      {
-        "marks": "",
-        "part_en": "Paper II - General Aptitude Test",
-        "part_hi": "प्रश्न पत्र II - सामान्य अभिरुचि परीक्षण",
-        "questions": "",
-        "time": "02:45 PM to 04:45 PM"
+        "label_en": "Domicile",
+        "label_hi": "मूल निवासी",
+        "value_en": "Madhya Pradesh domicile candidates will be allotted exam centers in their home districts.",
+        "value_hi": "मध्य प्रदेश के मूल निवासी अभ्यर्थियों को उनके गृह जिले का परीक्षा केंद्र आवंटित किया जाएगा।"
       }
     ],
+    "exam_date": "2027-02-07",
+    "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a combined preliminary examination conducted by the Madhya Pradesh Public Service Commission to shortlist candidates for administrative and forest services in the state.",
-        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य में प्रशासनिक और वन सेवाओं के लिए उम्मीदवारों को शॉर्टलिस्ट करने के लिए आयोजित की जाने वाली एक संयुक्त प्रारंभिक परीक्षा है।",
-        "q_en": "What is the MPPSC State Service and Forest Service Prelims Exam 2027?",
-        "q_hi": "मध्य प्रदेश राज्य सेवा एवं वन सेवा प्रारंभिक परीक्षा 2027 क्या है?"
+        "a_en": "It is a combined competitive examination conducted by the Madhya Pradesh Public Service Commission for recruitment to administrative and forest services in the state.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य में प्रशासनिक और वन सेवाओं में भर्ती के लिए आयोजित की जाने वाली एक संयुक्त प्रतियोगी परीक्षा है।",
+        "q_en": "What is MPPSC State Service and Forest Service Exam?",
+        "q_hi": "एमपीपीएससी राज्य सेवा और वन सेवा परीक्षा क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Exam Shifts",
+        "label_hi": "परीक्षा सत्र",
+        "value_en": "First Shift: 10:30 AM to 12:30 PM, Second Shift: 02:45 PM to 04:45 PM",
+        "value_hi": "प्रथम सत्र: सुबह 10:30 से 12:30 बजे तक, द्वितीय सत्र: दोपहर 02:45 से 04:45 बजे तक"
+      },
+      {
+        "label_en": "Exam Centers",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Across 55 division/district headquarters",
+        "value_hi": "प्रदेश के 55 संभाग/जिला मुख्यालयों पर"
+      }
+    ],
     "faq": [
       {
         "a_en": "The exam is scheduled for 07 February 2027.",
-        "a_hi": "परीक्षा 07 फरवरी 2027 को निर्धारित है।",
-        "q_en": "When is the MPPSC State Service Prelims Exam 2027 scheduled?",
-        "q_hi": "मध्य प्रदेश लोक सेवा आयोग राज्य सेवा प्रारंभिक परीक्षा 2027 कब निर्धारित है?"
+        "a_hi": "परीक्षा 07 फरवरी 2027 को आयोजित होगी।",
+        "q_en": "When is the MPPSC Prelims Exam 2027 scheduled?",
+        "q_hi": "एमपीपीएससी प्रारंभिक परीक्षा 2027 कब आयोजित होगी?"
       },
       {
-        "a_en": "Shift 1 is from 10:30 AM to 12:30 PM and Shift 2 is from 02:45 PM to 04:45 PM.",
-        "a_hi": "प्रथम पाली सुबह 10:30 से दोपहर 12:30 और द्वितीय पाली दोपहर 02:45 से शाम 04:45 तक है।",
-        "q_en": "What are the timings for the exam shifts?",
-        "q_hi": "परीक्षा की पालियों का समय क्या है?"
+        "a_en": "The last date to submit the online application is 08 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 08 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply online?",
+        "q_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Madhya Pradesh domicile candidates will be allotted exam centers in their respective home districts.",
+        "a_hi": "मध्य प्रदेश के मूल निवासी अभ्यर्थियों को उनके गृह जिले का परीक्षा केंद्र आवंटित किया जाएगा।",
+        "q_en": "Where will the exam centers be located for MP domicile candidates?",
+        "q_hi": "मध्य प्रदेश के मूल निवासी अभ्यर्थियों के लिए परीक्षा केंद्र कहाँ होंगे?"
+      },
+      {
+        "a_en": "The exam will be held in two shifts: the first shift from 10:30 AM to 12:30 PM and the second shift from 02:45 PM to 04:45 PM.",
+        "a_hi": "परीक्षा दो सत्रों में होगी: प्रथम सत्र सुबह 10:30 से 12:30 बजे तक और द्वितीय सत्र दोपहर 02:45 से 04:45 बजे तक।",
+        "q_en": "What are the exam timings?",
+        "q_hi": "परीक्षा का समय क्या है?"
       }
     ],
     "fees": [],
-    "h1_en": "MPPSC State Service and Forest Service Prelims Exam 2027 Notice",
-    "h1_hi": "मध्य प्रदेश राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 सूचना",
+    "h1_en": "MPPSC State Service and Forest Service Prelims Exam Notice 2027",
+    "h1_hi": "एमपीपीएससी राज्य सेवा और वन सेवा प्रारंभिक परीक्षा नोटिस 2027",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website.",
-      "Click on the notification or notice section regarding the State Service and State Forest Service Preliminary Examination 2027.",
-      "Read the notice carefully for exam timings and guidelines."
+      "Visit the official MPPSC website at https://mppsc.mp.gov.in",
+      "Submit the online application form before 08 Jan 2027",
+      "Reach the exam center 90 minutes prior to the exam for frisking and biometric verification"
     ],
     "how_hi": [
-      "आधिकारिक मध्य प्रदेश लोक सेवा आयोग की वेबसाइट पर जाएं।",
-      "राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 से संबंधित सूचना पर क्लिक करें।",
-      "परीक्षा के समय और दिशा-निर्देशों के लिए सूचना को ध्यान से पढ़ें।"
+      "एमपीपीएससी की आधिकारिक वेबसाइट https://mppsc.mp.gov.in पर जाएं",
+      "08 जनवरी 2027 से पहले ऑनलाइन आवेदन पत्र जमा करें",
+      "फ्रिस्किंग और बायोमेट्रिक सत्यापन के लिए परीक्षा के 90 मिनट पूर्व परीक्षा केंद्र पर उपस्थित हों"
     ],
-    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has issued a special notice for candidates appearing in the State Service and State Forest Service Preliminary Examination 2027. The examination is scheduled to be held on 07 February 2027 in two shifts. Candidates should review the official notice for complete exam day guidelines and schedule details.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 में शामिल होने वाले परीक्षार्थियों के लिए विशेष सूचना जारी की है। परीक्षा 07 फरवरी 2027 को दो पालियों में आयोजित होने निर्धारित है। उम्मीदवार परीक्षा के दिन के दिशा-निर्देशों और कार्यक्रम के विवरण के लिए आधिकारिक सूचना देख सकते हैं।",
-    "last_date": null,
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has issued a special notice for candidates appearing in the State Service and State Forest Service Preliminary Examination 2027. According to the notice, the examination will be conducted on 07 February 2027 in two shifts across 55 district headquarters in the state. Candidates must note that online applications are open until 08 January 2027. The notice also highlights important instructions regarding biometric verification and exam center allocation for Madhya Pradesh domicile candidates.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने राज्य सेवा और राज्य वन सेवा प्रारंभिक परीक्षा 2027 में शामिल होने वाले अभ्यर्थियों के लिए विशेष सूचना जारी की है। सूचना के अनुसार, परीक्षा 07 फरवरी 2027 को राज्य के 55 जिला मुख्यालयों पर दो सत्रों में आयोजित की जाएगी। ऑनलाइन आवेदन 08 जनवरी 2027 तक स्वीकार किए जाएंगे। इस सूचना में बायोमेट्रिक सत्यापन और मध्य प्रदेश के मूल निवासी अभ्यर्थियों के लिए परीक्षा केंद्र आबंटन से जुड़े महत्वपूर्ण निर्देश भी दिए गए हैं।",
+    "last_date": "2027-01-08",
     "mistakes_en": [
-      "Reaching the exam centre late"
+      "Do not wait for the last date to submit the online application form.",
+      "Do not reach late; candidates must report 90 minutes before the exam for biometric checks."
     ],
     "mistakes_hi": [
-      "परीक्षा केंद्र पर देर से पहुँचना"
+      "ऑनलाइन आवेदन पत्र जमा करने के लिए अंतिम तिथि का इंतजार न करें।",
+      "देर से न पहुंचें; बायोमेट्रिक जांच के लिए परीक्षार्थियों को परीक्षा से 90 मिनट पहले पहुंचना अनिवार्य है।"
     ],
     "not_en": [],
     "not_hi": [],
@@ -163,10 +200,16 @@
         "value_hi": "07 फरवरी 2027"
       },
       {
-        "label_en": "Exam shifts",
-        "label_hi": "परीक्षा पारियां",
-        "value_en": "Shift 1: 10:30 AM to 12:30 PM, Shift 2: 02:45 PM to 04:45 PM",
-        "value_hi": "प्रथम पाली: सुबह 10:30 से दोपहर 12:30, द्वितीय पाली: दोपहर 02:45 से शाम 04:45"
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "08 Jan 2027",
+        "value_hi": "08 जनवरी 2027"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन क्रमांक",
+        "value_en": "15/2026",
+        "value_hi": "15/2026"
       }
     ],
     "salary": [],
@@ -181,24 +224,32 @@
       "साक्षात्कार"
     ],
     "share_card": {
-      "headline_en": "Exam Notice Released",
-      "headline_hi": "परीक्षा सूचना जारी",
-      "kind": "exam",
+      "headline_en": "Exam Notice",
+      "headline_hi": "परीक्षा सूचना",
+      "kind": "job",
       "line_en": "State Service Prelims 2027",
-      "line_hi": "राज्य सेवा प्रारंभिक 2027",
+      "line_hi": "राज्य सेवा प्रारंभिक परीक्षा 2027",
       "posts": null
     },
-    "status_en": "Exam notice released",
-    "status_hi": "परीक्षा सूचना जारी",
-    "summary_en": "MPPSC has released an important notice regarding the State Service and State Forest Service Preliminary Examination 2027, scheduled for 07 Feb 2027. Candidates can check the exam schedule and details on the official website.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने 07 फरवरी 2027 को आयोजित होने वाली राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 के संबंध में महत्वपूर्ण सूचना जारी की है। उम्मीदवार आधिकारिक वेबसाइट पर परीक्षा कार्यक्रम और विवरण देख सकते हैं।",
-    "vacancies": [],
+    "status_en": "Special notice released regarding exam timings, biometric verification, and home district allotment",
+    "status_hi": "परीक्षा समय, बायोमेट्रिक सत्यापन और गृह जिला आबंटन के संबंध में विशेष सूचना जारी",
+    "summary_en": "MPPSC has released an important notice for the State Service and State Forest Service Preliminary Examination 2027. The exam is scheduled for 07 Feb 2027 across 55 district headquarters.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य सेवा और राज्य वन सेवा प्रारंभिक परीक्षा 2027 के लिए महत्वपूर्ण सूचना जारी की है। परीक्षा 07 फरवरी 2027 को 55 जिला मुख्यालयों पर आयोजित होगी।",
+    "vacancies": [
+      {
+        "detail_en": "Refer to the main advertisement for detailed category-wise vacancies.",
+        "detail_hi": "श्रेणीवार रिक्तियों के विस्तृत विवरण के लिए मुख्य विज्ञापन देखें।",
+        "post_en": "State Service and State Forest Service",
+        "post_hi": "राज्य सेवा एवं राज्य वन सेवा",
+        "total": ""
+      }
+    ],
     "video_url": null,
     "who_en": [
-      "Candidates registered for the MPPSC State Service and State Forest Service Preliminary Examination 2027"
+      "Candidates who want to apply for MPPSC State Service and State Forest Service Examination 2027"
     ],
     "who_hi": [
-      "मध्य प्रदेश लोक सेवा आयोग राज्य सेवा एवं राज्य वन सेवा प्रारंभिक परीक्षा 2027 के लिए पंजीकृत उम्मीदवार"
+      "जो उम्मीदवार एमपीपीएससी राज्य सेवा और राज्य वन सेवा परीक्षा 2027 के लिए आवेदन करना चाहते हैं"
     ]
   },
   "pdf": {
@@ -208,10 +259,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-28T12:44:04Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-state-service-and-forest-service-prelims-exam-2027-notice",
   "source_id": "mppsc-home",
   "status": "approved",
