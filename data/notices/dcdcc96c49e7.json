@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://kvs.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-23",
+    "list": true,
+    "posts": "Class 1 and Balvatika Admission",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Online registration for admission to Class 1 and Balvatika in Kendriya Vidyalayas for the academic session 2027-28 is open from 04.01.2027 to 23.01.2027.",
+    "summary_hi": "शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में कक्षा 1 और बालवाटिका में प्रवेश हेतु ऑनलाइन पंजीकरण 04.01.2027 से 23.01.2027 तक खुला है।",
+    "title_en": "Kendriya Vidyalaya Admission 2027-28 – Apply Online Class 1 Balvatika",
+    "title_hi": "केंद्रीय विद्यालय प्रवेश 2027-28 – कक्षा 1 और बालवाटिका ऑनलाइन फॉर्म",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": "2027-03-31",
+    "domicile": null,
+    "qual": null,
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": null
   },
@@ -12,16 +38,245 @@
   },
   "first_seen": "2026-12-29T12:19:51+00:00",
   "id": "dcdcc96c49e7",
+  "issue": 3275,
+  "issue_tidy": true,
   "kind": "other",
+  "notice_date": "2026-12-29",
   "org": "KVS",
+  "page": {
+    "after_en": [
+      "Scrutiny of applications by KV",
+      "Admission based on KVS guidelines and schedule"
+    ],
+    "after_hi": [
+      "केन्द्रीय विद्यालय द्वारा आवेदनों की संवीक्षा",
+      "के.वी.सं. दिशा-निर्देशों और अनुसूची के आधार पर प्रवेश"
+    ],
+    "age": [
+      {
+        "label_en": "Class 1",
+        "label_hi": "कक्षा 1",
+        "value_en": "Minimum 6 years as on 31.03.2027",
+        "value_hi": "31.03.2027 के अनुसार न्यूनतम 6 वर्ष"
+      },
+      {
+        "label_en": "Balvatika-1",
+        "label_hi": "बालवाटिका-1",
+        "value_en": "3 to 4 years as on 31.03.2027",
+        "value_hi": "31.03.2027 के अनुसार 3 से 4 वर्ष"
+      },
+      {
+        "label_en": "Balvatika-2",
+        "label_hi": "बालवाटिका-2",
+        "value_en": "4 to 5 years as on 31.03.2027",
+        "value_hi": "31.03.2027 के अनुसार 4 से 5 वर्ष"
+      },
+      {
+        "label_en": "Balvatika-3",
+        "label_hi": "बालवाटिका-3",
+        "value_en": "5 to 6 years as on 31.03.2027",
+        "value_hi": "31.03.2027 के अनुसार 5 से 6 वर्ष"
+      }
+    ],
+    "apply_start": "2027-01-04",
+    "apply_url": "https://admission.kvs.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check age eligibility as on 31.03.2027",
+      "Complete online registration before 23 Jan 2027",
+      "Keep accurate information ready"
+    ],
+    "checklist_hi": [
+      "31.03.2027 के अनुसार आयु पात्रता की जांच करें",
+      "23 जनवरी 2027 से पहले ऑनलाइन पंजीकरण पूरा करें",
+      "सटीक जानकारी तैयार रखें"
+    ],
+    "conducted_by_en": "Kendriya Vidyalaya Sangathan (KVS)",
+    "conducted_by_hi": "केन्द्रीय विद्यालय संगठन (के.वी.सं.)",
+    "dates": [
+      {
+        "label_en": "Class 1 & Balvatika online registration starts",
+        "label_hi": "कक्षा 1 और बालवाटिका ऑनलाइन पंजीकरण प्रारंभ",
+        "value_en": "04 Jan 2027",
+        "value_hi": "04 जन 2027"
+      },
+      {
+        "label_en": "Class 1 & Balvatika online registration closes",
+        "label_hi": "कक्षा 1 और बालवाटिका ऑनलाइन पंजीकरण अंतिम तिथि",
+        "value_en": "23 Jan 2027",
+        "value_hi": "23 जन 2027"
+      },
+      {
+        "label_en": "Balvatika 2-3 & Class 2+ registration (if vacancies exist)",
+        "label_hi": "बालवाटिका 2-3 और कक्षा 2+ पंजीकरण (रिक्तियां होने पर)",
+        "value_en": "02 Apr 2027 to 08 Apr 2027",
+        "value_hi": "02 अप्रे 2027 से 08 अप्रे 2027"
+      }
+    ],
+    "documents_en": [
+      "Details required for online registration form as per KVS guidelines"
+    ],
+    "documents_hi": [
+      "के.वी.सं. दिशा-निर्देशों के अनुसार ऑनलाइन पंजीकरण फॉर्म के लिए आवश्यक विवरण"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Age and Class Criteria",
+        "label_hi": "आयु और कक्षा मानदंड",
+        "value_en": "Must meet the specified age limits as on 31.03.2027 for respective classes.",
+        "value_hi": "संबंधित कक्षाओं के लिए 31.03.2027 के अनुसार निर्धारित आयु सीमा पूरी होनी चाहिए।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "Kendriya Vidyalaya Admission is the annual process through which eligible children are enrolled in Class 1 and Balvatika across Kendriya Vidyalayas in India for the academic session.",
+        "a_hi": "केंद्रीय विद्यालय प्रवेश वह वार्षिक प्रक्रिया है जिसके माध्यम से शैक्षणिक सत्र के लिए भारत भर के केंद्रीय विद्यालयों में कक्षा 1 और बालवाटिका में योग्य बच्चों का नामांकन किया जाता है।",
+        "q_en": "What is Kendriya Vidyalaya Admission?",
+        "q_hi": "केंद्रीय विद्यालय प्रवेश क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "Online registration starts on 04.01.2027 at 10:00 AM.",
+        "a_hi": "ऑनलाइन पंजीकरण 04.01.2027 को सुबह 10:00 बजे शुरू होता है।",
+        "q_en": "When does online registration for KVS Class 1 admission 2027-28 start?",
+        "q_hi": "केवीएस कक्षा 1 प्रवेश 2027-28 के लिए ऑनलाइन पंजीकरण कब शुरू होता है?"
+      },
+      {
+        "a_en": "The last date to apply is 23.01.2027.",
+        "a_hi": "आवेदन करने की अंतिम तिथि 23.01.2027 है।",
+        "q_en": "What is the last date to apply for KVS Class 1 admission 2027-28?",
+        "q_hi": "केवीएस कक्षा 1 प्रवेश 2027-28 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The official link to apply online is https://admission.kvs.gov.in.",
+        "a_hi": "ऑनलाइन आवेदन करने का आधिकारिक लिंक https://admission.kvs.gov.in है।",
+        "q_en": "What is the official website to apply online for KVS Class 1 and Balvatika?",
+        "q_hi": "केवीएस कक्षा 1 और बालवाटिका के लिए ऑनलाइन आवेदन करने की आधिकारिक वेबसाइट क्या है?"
+      },
+      {
+        "a_en": "The minimum age for Class 1 admission is 6 years as on 31.03.2027.",
+        "a_hi": "31.03.2027 के अनुसार कक्षा 1 में प्रवेश के लिए न्यूनतम आयु 6 वर्ष है।",
+        "q_en": "What is the minimum age for Class 1 admission in KVS for 2027-28?",
+        "q_hi": "2027-28 के लिए केवीएस में कक्षा 1 में प्रवेश के लिए न्यूनतम आयु क्या है?"
+      },
+      {
+        "a_en": "The age limit for Balvatika-1 is 3 to 4 years as on 31.03.2027.",
+        "a_hi": "31.03.2027 के अनुसार बालवाटिका-1 के लिए आयु सीमा 3 से 4 वर्ष है।",
+        "q_en": "What is the age limit for Balvatika-1 in KVS?",
+        "q_hi": "केवीएस में बालवाटिका-1 के लिए आयु सीमा क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "Kendriya Vidyalaya Admission 2027-28 – Apply Online Class 1 Balvatika",
+    "h1_hi": "केंद्रीय विद्यालय प्रवेश 2027-28 – कक्षा 1 और बालवाटिका ऑनलाइन फॉर्म",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official KVS website at kvs.gov.in or the admission portal at admission.kvs.gov.in.",
+      "Fill out the online registration form for Class 1 or Balvatika during the open dates.",
+      "Ensure all details provided are correct to avoid rejection during scrutiny."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट kvs.gov.in या प्रवेश पोर्टल admission.kvs.gov.in पर जाएं।",
+      "निर्धारित तिथियों के दौरान कक्षा 1 या बालवाटिका के लिए ऑनलाइन पंजीकरण फॉर्म भरें।",
+      "जांच के दौरान अस्वीकृति से बचने के लिए सुनिश्चित करें कि दी गई सभी जानकारी सही है।"
+    ],
+    "intro_en": "Kendriya Vidyalaya Sangathan (KVS) has released the admission notice for the academic session 2027-28. Online registration for Class 1 and Balvatika (in selected KVs) starts on 04 January 2027 and closes on 23 January 2027. Parents and guardians seeking admission for their wards can apply online through the official portal. Age limits apply as on 31 March 2027.",
+    "intro_hi": "केन्द्रीय विद्यालय संगठन (के.वी.सं.) ने शैक्षणिक सत्र 2027-28 के लिए प्रवेश सूचना जारी कर दी है। केंद्रीय विद्यालयों में कक्षा 1 और बालवाटिका (चयनित विद्यालयों) में प्रवेश के लिए ऑनलाइन पंजीकरण 04 जनवरी 2027 से 23 जनवरी 2027 तक किया जाएगा। पात्र बच्चों के माता-पिता आधिकारिक पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं। आयु की गणना 31 मार्च 2027 के अनुसार की जाएगी।",
+    "last_date": "2027-01-23",
+    "mistakes_en": [
+      "Providing wrong or misleading information, which leads to cancellation of admission during or after the process."
+    ],
+    "mistakes_hi": [
+      "गलत या भ्रामक जानकारी प्रदान करना, जिससे प्रवेश प्रक्रिया के दौरान या पश्चात प्रवेश निरस्त हो सकता है।"
+    ],
+    "not_en": [
+      "Candidates whose age does not meet the specified criteria as on 31.03.2027.",
+      "Applicants providing wrong or misleading information."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जिनकी आयु 31.03.2027 के अनुसार निर्धारित मानदंडों को पूरा नहीं करती है।",
+      "गलत या भ्रामक जानकारी प्रदान करने वाले आवेदक।"
+    ],
+    "notice_date": null,
+    "official_site": "https://kvs.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Class 1 and Balvatika Admission",
+        "value_hi": "कक्षा 1 और बालवाटिका प्रवेश"
+      },
+      {
+        "label_en": "Apply Online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "04 Jan 2027 to 23 Jan 2027",
+        "value_hi": "04 जन 2027 से 23 जन 2027"
+      },
+      {
+        "label_en": "Age Limit (Class 1)",
+        "label_hi": "आयु सीमा (कक्षा 1)",
+        "value_en": "Minimum 6 years as on 31.03.2027",
+        "value_hi": "31.03.2027 के अनुसार न्यूनतम 6 वर्ष"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Online registration via official portal",
+      "Scrutiny of application forms by KV",
+      "Reservation of seats as per KVS Admission Guidelines 2027-28"
+    ],
+    "selection_hi": [
+      "आधिकारिक पोर्टल के माध्यम से ऑनलाइन पंजीकरण",
+      "केन्द्रीय विद्यालय द्वारा आवेदन पत्रों की संवीक्षा",
+      "के.वी.सं. प्रवेश दिशा-निर्देश 2027-28 के अनुसार सीटों का आरक्षण"
+    ],
+    "share_card": {
+      "headline_en": "Admission 2027-28",
+      "headline_hi": "प्रवेश 2027-28",
+      "kind": "job",
+      "line_en": "Class 1 & Balvatika Admission",
+      "line_hi": "कक्षा 1 और बालवाटिका प्रवेश",
+      "posts": null
+    },
+    "status_en": "Admission registration open for Class 1 and Balvatika 2027-28",
+    "status_hi": "कक्षा 1 और बालवाटिका 2027-28 के लिए प्रवेश पंजीकरण खुला है",
+    "summary_en": "Online registration for admission to Class 1 and Balvatika in Kendriya Vidyalayas for the academic session 2027-28 is open from 04.01.2027 to 23.01.2027.",
+    "summary_hi": "शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में कक्षा 1 और बालवाटिका में प्रवेश हेतु ऑनलाइन पंजीकरण 04.01.2027 से 23.01.2027 तक खुला है।",
+    "vacancies": [
+      {
+        "detail_en": "As per selected Kendriya Vidyalayas",
+        "detail_hi": "चयनित केंद्रीय विद्यालयों के अनुसार",
+        "post_en": "Class 1 and Balvatika",
+        "post_hi": "कक्षा 1 और बालवाटिका",
+        "total": null
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Parents seeking admission for children in Class 1 or Balvatika in Kendriya Vidyalayas for session 2027-28."
+    ],
+    "who_hi": [
+      "सत्र 2027-28 के लिए केंद्रीय विद्यालयों में कक्षा 1 या बालवाटिका में प्रवेश चाहने वाले माता-पिता।"
+    ]
+  },
   "pdf": {
     "bytes": 316879,
     "pages": 1,
     "sha256": "7b0b3614acf788dda05342999c6ae7f6ac4d68937fde5cacf46fe3723cd4f729",
     "text_kind": "text"
   },
+  "published_at": "2026-12-29T14:42:17Z",
+  "qual": [],
+  "slug": "kendriya-vidyalaya-admission-2027-28-apply-online-class-1-balvat",
   "source_id": "kvs-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "शैक्षणिक सत्र 2027-28 के लिए केंद्रीय विद्यालयों में नए प्रवेश संबंधी सूचना। नई",
   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122980.pdf"
 }
