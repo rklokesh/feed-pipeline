@@ -1,15 +1,11 @@
-# Review queue — 9 pending
+# Review queue — 5 pending
 
-_Updated 2026-12-30T11:49:33+00:00_
+_Updated 2026-12-30T12:19:36+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-30 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 30-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1506605718.pdf) |
-| 2026-12-30 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 30-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1036785175.pdf) |
-| 2026-12-30 | UKPSC | result | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 30-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1992550619.pdf) |
-| 2026-12-30 | UKPSC | other | 2 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/682832099.pdf) |
-| 2026-12-30 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 30-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/257668977.pdf) |
-| 2026-12-30 | UKPSC | other | 2 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1670149651.pdf) |
-| 2026-12-30 | UKPSC | other | 1 {"meta_value":"Uttarakhand Public Service Commission"} 30-12-2026 30-12-2026 30-12-2026  | — | — | — | — | [open](https://psc.uk.gov.in/public/uploads/results/1785730080.pdf) |
-| 2026-12-30 | MPPSC | other | सहायक प्राध्‍यापक (प्राणीशास्‍त्र) परीक्षा 2025 परीक्षा तिथि आयोजन के संबंध में सूचना, दिन | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Corrigendum_AP_Zoology_Exam_2025_Dated_30_12_2026.pdf) |
-| 2026-12-30 | HSSC | notification | NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND M | — | — | — | — | [open](https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c6c316cd003e/publicNotice) |
+| 2026-12-30 | UKSSSC | other | Accessible Version : View (873 KB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612301577490226.pdf) |
+| 2026-12-30 | RPSC | answer_key | 30/12/2026 Final Answer Key for Deputy Commandant (Home Guard Deptt.) Exam - 2025 (G.K and | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/AnswerKeys/E656894C-28A7-4A04-91F2-57079A59B6DD.pdf) |
+| 2026-12-30 | Central Warehousing Corporation | other | Engagement of Advisor(EXIM) Click here to know more | — | — | — | — | [open](https://cwceportal.com/careers/Guidelines/47/47_Notice%20for%20Engagement%20of%20Advisor_EXIM_00cabd86-e740-4284-95bb-7eef71310dce.pdf) |
+| 2026-12-30 | UKSSSC | other | Accessible Version : View (2 MB) | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612301427566926.pdf) |
+| 2026-12-30 | RPSC | result | 30/12/2026 Main Merit List for Deputy Commandant - 2025 | — | — | — | — | [open](https://rpsc.rajasthan.gov.in/Static/Result/127A6AADB4B446BCB4317A9BED70C002.pdf) |
