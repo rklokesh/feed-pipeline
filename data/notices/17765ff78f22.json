@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://rrb.indianrailways.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-02-03",
+    "list": true,
+    "posts": "Various Posts in Level 1 of 7th CPC Pay Matrix",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Railway Recruitment Board (RRB) has released an indicative notice for Level 1 posts. Eligible candidates can apply online starting from 05-01-2027.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने लेवल 1 के पदों के लिए सांकेतिक सूचना जारी की है। योग्य अभ्यर्थी 05-01-2027 से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "RRB Level 1 Recruitment 2026 – Apply Online for 35,600 Posts",
+    "title_hi": "रेलवे भर्ती बोर्ड लेवल 1 भर्ती 2026 – 35,600 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 35600
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": "2027-01-01",
+    "domicile": null,
+    "qual": null,
+    "relax": {}
+  },
+  "exam": {
+    "key": "rrb-cen-10-2026",
+    "name_en": "RRB CEN 10 2026",
+    "name_hi": "आरआरबी सीईएन 10 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -128,16 +158,266 @@
   },
   "first_seen": "2026-12-30T06:43:46+00:00",
   "id": "17765ff78f22",
+  "issue": 3298,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-30",
   "org": "RRB",
+  "page": {
+    "after_en": [
+      "Detailed CEN publication on official websites",
+      "Subsequent stages of recruitment as per detailed notification"
+    ],
+    "after_hi": [
+      "आधिकारिक वेबसाइटों पर विस्तृत केन्द्रीयकृत रोजगार सूचना का प्रकाशन",
+      "विस्तृत अधिसूचना के अनुसार भर्ती के अगले चरण"
+    ],
+    "age": [
+      {
+        "label_en": "Age limit as-on date",
+        "label_hi": "आयु सीमा की गणना तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      }
+    ],
+    "apply_start": "2027-01-05",
+    "apply_url": "https://www.rrbapply.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Update Aadhaar name, date of birth, photo, and biometrics to match 10th certificate",
+      "Check eligibility criteria in detailed CEN before applying"
+    ],
+    "checklist_hi": [
+      "10वीं के प्रमाण-पत्र के अनुसार आधार में नाम, जन्म तिथि, फोटो और बायोमेट्रिक्स अपडेट करें",
+      "आवेदन करने से पहले विस्तृत अधिसूचना में पात्रता मानदंड की जांच करें"
+    ],
+    "conducted_by_en": "Railway Recruitment Boards (RRBs)",
+    "conducted_by_hi": "रेलवे भर्ती बोर्ड (RRB)",
+    "dates": [
+      {
+        "label_en": "Notice date",
+        "label_hi": "सूचना की तिथि",
+        "value_en": "30 Dec 2026",
+        "value_hi": "30 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts (Tentative)",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ (संभावित)",
+        "value_en": "05 Jan 2027",
+        "value_hi": "05 जनवरी 2027"
+      },
+      {
+        "label_en": "Last date to apply (Tentative)",
+        "label_hi": "आवेदन की अंतिम तिथि (संभावित)",
+        "value_en": "03 Feb 2027",
+        "value_hi": "03 फरवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "10th Class Pass Certificate",
+      "Aadhaar Card with updated photo and biometrics matching 10th certificate"
+    ],
+    "documents_hi": [
+      "10वीं कक्षा का प्रमाण-पत्र",
+      "10वीं के प्रमाण-पत्र से मेल खाता अद्यतन फोटो और बायोमेट्रिक्स वाला आधार कार्ड"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "As per detailed CEN",
+        "value_hi": "विस्तृत केन्द्रीयकृत रोजगार सूचना के अनुसार"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a centralized recruitment drive conducted by Railway Recruitment Boards to fill various Group D and Level 1 positions across Indian Railways.",
+        "a_hi": "यह भारतीय रेलवे में विभिन्न ग्रुप डी और लेवल 1 पदों को भरने के लिए रेलवे भर्ती बोर्डों द्वारा आयोजित एक केन्द्रीयकृत भर्ती अभियान है।",
+        "q_en": "What is RRB Level 1 Recruitment?",
+        "q_hi": "आरआरबी लेवल 1 भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Initial Pay",
+        "label_hi": "प्रारंभिक वेतन",
+        "value_en": "₹18,000",
+        "value_hi": "₹18,000"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "Approximately 35,600 vacancies have been announced in the indicative notice.",
+        "a_hi": "सांकेतिक सूचना में लगभग 35,600 रिक्तियों की घोषणा की गई है।",
+        "q_en": "What is the total number of vacancies for RRB Level 1 Recruitment 2026?",
+        "q_hi": "आरआरबी लेवल 1 भर्ती 2026 के लिए कुल वैकेंसी कितनी हैं?"
+      },
+      {
+        "a_en": "Online applications are tentatively scheduled to start from 05 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन 05 जनवरी 2027 से संभावित रूप से शुरू होने हैं।",
+        "q_en": "When does the online application start for CEN 10/2026?",
+        "q_hi": "CEN 10/2026 के लिए ऑनलाइन आवेदन कब शुरू होगा?"
+      },
+      {
+        "a_en": "The tentative last date to submit online applications is 03 February 2027 (23:59 hrs).",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की संभावित अंतिम तिथि 03 फरवरी 2027 (23:59 बजे तक) है।",
+        "q_en": "What is the last date to apply for RRB Level 1 Posts?",
+        "q_hi": "आरआरबी लेवल 1 पदों के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "You can apply online at the official application website: https://www.rrbapply.gov.in",
+        "a_hi": "आप आधिकारिक आवेदन वेबसाइट https://www.rrbapply.gov.in पर ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "Where can I apply online for RRB CEN 10/2026?",
+        "q_hi": "मैं आरआरबी CEN 10/2026 के लिए ऑनलाइन आवेदन कहाँ कर सकता हूँ?"
+      },
+      {
+        "a_en": "The initial pay is ₹18,000 as per the 7th CPC Pay Matrix Level 1.",
+        "a_hi": "सातवें सीपीसी वेतन मैट्रिक्स लेवल 1 के अनुसार प्रारंभिक वेतन ₹18,000 है।",
+        "q_en": "What is the initial pay for RRB Level 1 posts?",
+        "q_hi": "आरआरबी लेवल 1 पदों के लिए प्रारंभिक वेतन क्या है?"
+      },
+      {
+        "a_en": "The age limit is reckoned as on 01 January 2027.",
+        "a_hi": "आयु सीमा की गणना 01 जनवरी 2027 के अनुसार की जाएगी।",
+        "q_en": "What is the age limit as-on date for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा की गणना किस तिथि से की जाएगी?"
+      },
+      {
+        "a_en": "The detailed CEN will be published exclusively on the common website of all RRBs: https://rrb.indianrailways.gov.in",
+        "a_hi": "विस्तृत सूचना सभी आरआरबी की सामान्य वेबसाइट https://rrb.indianrailways.gov.in पर प्रकाशित की जाएगी।",
+        "q_en": "Where will the detailed CEN be published?",
+        "q_hi": "विस्तृत केन्द्रीयकृत रोजगार सूचना कहाँ प्रकाशित की जाएगी?"
+      },
+      {
+        "a_en": "Verifying primary details via Aadhaar helps avoid inconvenience and delays during detailed scrutiny at every stage of the recruitment process.",
+        "a_hi": "आधार के माध्यम से प्राथमिक विवरण सत्यापित करने से भर्ती प्रक्रिया के प्रत्येक चरण में होने वाली विस्तृत जाँच के दौरान असुविधा और विलंब से बचा जा सकता है।",
+        "q_en": "Why is Aadhaar verification important during the application?",
+        "q_hi": "आवेदन के दौरान आधार सत्यापन क्यों महत्वपूर्ण है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "RRB Level 1 Recruitment 2026 – Apply Online for 35,600 Posts",
+    "h1_hi": "रेलवे भर्ती बोर्ड लेवल 1 भर्ती 2026 – 35,600 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official application website: https://www.rrbapply.gov.in",
+      "Ensure Aadhaar details match 100% with your 10th class certificate (Name and Date of Birth).",
+      "Fill out the online application form during the active application dates."
+    ],
+    "how_hi": [
+      "आधिकारिक आवेदन वेबसाइट पर जाएं: https://www.rrbapply.gov.in",
+      "सुनिश्चित करें कि आधार में नाम और जन्म तिथि 10वीं कक्षा के प्रमाण-पत्र से 100% मेल खाती हो।",
+      "सक्रिय आवेदन तिथियों के दौरान ऑनलाइन आवेदन पत्र भरें।"
+    ],
+    "intro_en": "The Railway Recruitment Boards (RRBs) have issued an indicative employment notice for recruitment to various posts in Level 1 of the 7th CPC Pay Matrix. Approximately 35,600 vacancies are to be filled across all RRBs. Online applications are tentatively scheduled to open on 05 January 2027 and close on 03 February 2027. Prospective applicants are advised to keep their documents and Aadhaar details updated in advance according to 10th class certificates.",
+    "intro_hi": "रेलवे भर्ती बोर्ड ने सातवें सीपीसी वेतन मैट्रिक्स के लेवल-1 में विभिन्न पदों पर भर्ती के लिए एक सांकेतिक रोजगार सूचना जारी की है। इसके तहत सभी आरआरबी में लगभग 35,600 पदों पर भर्ती की जाएगी। ऑनलाइन आवेदन 05 जनवरी 2027 से शुरू होकर 03 फरवरी 2027 तक (संभावित) स्वीकार किए जाएंगे। भावी अभ्यर्थियों को सलाह दी जाती है कि वे 10वीं कक्षा के प्रमाण-पत्र के अनुसार अपने दस्तावेज और आधार विवरण पहले से अपडेट रखें।",
+    "last_date": "2027-02-03",
+    "mistakes_en": [
+      "Failing to verify primary details using Aadhaar during application",
+      "Mismatched name or date of birth between Aadhaar and 10th certificate"
+    ],
+    "mistakes_hi": [
+      "आवेदन के दौरान आधार का उपयोग करके प्राथमिक विवरण सत्यापित करने में विफल रहना",
+      "आधार और 10वीं के प्रमाण-पत्र के बीच नाम या जन्म तिथि का मेल न खाना"
+    ],
+    "not_en": [
+      "Candidates whose Aadhaar details do not match their 10th class certificate until updated"
+    ],
+    "not_hi": [
+      "वे अभ्यर्थी जिनके आधार का विवरण 10वीं के प्रमाण-पत्र से मेल नहीं खाता है"
+    ],
+    "notice_date": "2026-12-30",
+    "official_site": "https://rrb.indianrailways.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Various Posts in Level 1 of 7th CPC Pay Matrix",
+        "value_hi": "सातवें सीपीसी वेतन मैट्रिक्स के लेवल-1 में विभिन्न पद"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "35,600 (Approx)",
+        "value_hi": "35,600 (लगभग)"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "05 Jan 2027 to 03 Feb 2027",
+        "value_hi": "05 जनवरी 2027 से 03 फरवरी 2027"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "CEN No. 10/2026",
+        "value_hi": "केन्द्रीयकृत रोजगार सूचना संख्या 10/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Initial pay",
+        "label_hi": "प्रारंभिक वेतन",
+        "value_en": "₹18,000 (7th CPC Pay Matrix Level 1)",
+        "value_hi": "₹18,000 (सातवां सीपीसी वेतन मैट्रिक्स लेवल-1)"
+      }
+    ],
+    "selection_en": [
+      "Online Application",
+      "Detailed CEN process to be notified"
+    ],
+    "selection_hi": [
+      "ऑनलाइन आवेदन",
+      "विस्तृत प्रक्रिया बाद में अधिसूचित की जाएगी"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "RRB Level 1",
+      "line_hi": "आरआरबी लेवल 1",
+      "posts": 35600
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Railway Recruitment Board (RRB) has released an indicative notice for Level 1 posts under CEN 10/2026. Eligible candidates can apply online from 05-01-2027 to 03-02-2027. Read the details for qualifications, age limits, and Aadhaar verification instructions.",
+    "summary_hi": "रेलवे भर्ती बोर्ड ने CEN 10/2026 के तहत लेवल 1 के पदों के लिए सांकेतिक सूचना जारी की है। योग्य अभ्यर्थी 05-01-2027 से 03-02-2027 तक ऑनलाइन आवेदन कर सकते हैं। योग्यता, आयु सीमा और आधार सत्यापन के निर्देश देखें।",
+    "vacancies": [
+      {
+        "detail_en": "As per detailed CEN",
+        "detail_hi": "विस्तृत केन्द्रीयकृत रोजगार सूचना के अनुसार",
+        "post_en": "Various Posts in Level 1 of 7th CPC Pay Matrix",
+        "post_hi": "सातवें सीपीसी वेतन मैट्रिक्स के लेवल-1 में विभिन्न पद",
+        "total": "35600"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Eligible candidates seeking a railway job in Level 1 posts"
+    ],
+    "who_hi": [
+      "लेवल 1 पदों पर रेलवे नौकरी चाहने वाले योग्य अभ्यर्थी"
+    ]
+  },
   "pdf": {
     "bytes": 262173,
     "pages": 2,
     "sha256": "e94a0150b26906a89d942c0cf5896c8e2030442edde18b98fe94fa01e6c297a5",
     "text_kind": "text"
   },
+  "published_at": "2026-12-30T06:53:14Z",
+  "qual": [
+    "10th",
+    "iti"
+  ],
+  "slug": "rrb-level-1-recruitment-2026-apply-online-for-35-600-posts",
   "source_id": "rrb-unified",
-  "status": "pending_review",
+  "status": "approved",
   "title": "RRB CEN 10/2026: Level1-IndicativeNotice",
   "url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments"
 }
