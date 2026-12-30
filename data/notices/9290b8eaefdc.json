@@ -143,12 +143,10 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Candidates who qualify the written examination will be called for the interview round.",
-      "Final selection will be based on written exam and interview scores followed by document verification."
+      "Candidates who qualify the written examination will be called for an interview and document verification before final selection."
     ],
     "after_hi": [
-      "लिखित परीक्षा में सफल होने वाले उम्मीदवारों को साक्षात्कार दौर के लिए बुलाया जाएगा।",
-      "अंतिम चयन लिखित परीक्षा और साक्षात्कार के अंकों के बाद दस्तावेज़ सत्यापन के आधार पर होगा।"
+      "लिखित परीक्षा में सफल होने वाले उम्मीदवारों को अंतिम चयन से पहले साक्षात्कार और दस्तावेज़ सत्यापन के लिए बुलाया जाएगा।"
     ],
     "age": [
       {
@@ -164,25 +162,27 @@
         "value_hi": "40 वर्ष"
       },
       {
-        "label_en": "As on date",
+        "label_en": "As-on date",
         "label_hi": "आयु गणना तिथि",
         "value_en": "01 Jan 2027",
         "value_hi": "01 जनवरी 2027"
       }
     ],
     "apply_start": "2027-03-19",
-    "apply_url": "www.mppsc.mp.gov.in",
+    "apply_url": "https://mppsc.mp.gov.in/",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria including age and qualification.",
-      "Keep scanned copies of photo, signature, and certificates ready.",
-      "Apply well before the last date to avoid server issues."
+      "Check eligibility and age limit before applying",
+      "Keep 10th marksheet ready",
+      "Verify fee payment status",
+      "Note down application number"
     ],
     "checklist_hi": [
-      "आयु और योग्यता सहित पात्रता मापदंडों की जांच करें।",
-      "फोटो, हस्ताक्षर और प्रमाण पत्रों की स्कैन की गई प्रतियां तैयार रखें।",
-      "सर्वर समस्याओं से बचने के लिए अंतिम तिथि से पहले आवेदन करें।"
+      "आवेदन करने से पहले पात्रता और आयु सीमा जांच लें",
+      "10वीं की अंकसूची तैयार रखें",
+      "शुल्क भुगतान की स्थिति सत्यापित करें",
+      "आवेदन संख्या नोट कर लें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC)",
@@ -195,31 +195,37 @@
       },
       {
         "label_en": "Online application starts",
-        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
         "value_en": "19 Mar 2027",
         "value_hi": "19 मार्च 2027"
       },
       {
         "label_en": "Last date to apply",
-        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "label_hi": "आवेदन की अंतिम तिथि",
         "value_en": "18 Apr 2027",
         "value_hi": "18 अप्रैल 2027"
       },
       {
-        "label_en": "Correction window starts",
-        "label_hi": "सुधार विंडो शुरू",
-        "value_en": "23 Mar 2027",
-        "value_hi": "23 मार्च 2027"
+        "label_en": "Late fee application (Phase 1)",
+        "label_hi": "विलम्ब शुल्क आवेदन (चरण 1)",
+        "value_en": "19 Apr 2027 to 25 Apr 2027",
+        "value_hi": "19 अप्रैल 2027 से 25 अप्रैल 2027"
       },
       {
-        "label_en": "Correction window ends",
-        "label_hi": "सुधार विंडो समाप्त",
-        "value_en": "20 Apr 2027",
-        "value_hi": "20 अप्रैल 2027"
+        "label_en": "Late fee application (Phase 2)",
+        "label_hi": "विलम्ब शुल्क आवेदन (चरण 2)",
+        "value_en": "26 Apr 2027 to 01 Jul 2027",
+        "value_hi": "26 अप्रैल 2027 से 01 जुलाई 2027"
       },
       {
-        "label_en": "Admit card release date",
-        "label_hi": "प्रवेश पत्र जारी होने की तिथि",
+        "label_en": "Correction window",
+        "label_hi": "त्रुटि सुधार अवधि",
+        "value_en": "23 Mar 2027 to 20 Apr 2027 (and up to 01 Jul 2027 for late fee forms)",
+        "value_hi": "23 मार्च 2027 से 20 अप्रैल 2027 (विलम्ब शुल्क फॉर्म के लिए 01 जुलाई 2027 तक)"
+      },
+      {
+        "label_en": "Admit card availability",
+        "label_hi": "प्रवेश पत्र उपलब्धता",
         "value_en": "16 Jul 2027",
         "value_hi": "16 जुलाई 2027"
       },
@@ -231,126 +237,146 @@
       }
     ],
     "documents_en": [
-      "Educational certificates",
-      "Proof of date of birth",
-      "Category certificate (if applicable)",
-      "Photograph and signature"
+      "10th marksheet for date of birth verification",
+      "Educational qualification certificates",
+      "Caste / Category certificate (if applicable)",
+      "Domicile certificate (if applicable)",
+      "Live employment registration certificate (for MP residents, at interview stage)"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
-      "जन्म तिथि का प्रमाण",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)",
-      "फोटो और हस्ताक्षर"
+      "जन्म तिथि सत्यापन के लिए 10वीं की अंकसूची",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "मूल निवासी प्रमाण पत्र (यदि लागू हो)",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (म.प्र. के मूल निवासियों के लिए, साक्षात्कार के समय)"
     ],
     "eligibility": [
       {
         "label_en": "Education",
-        "label_hi": "शिक्षा",
-        "value_en": "Diploma in Mining Engineering from a recognized institution.",
-        "value_hi": "मान्यता प्राप्त संस्थान से माइनिंग इंजीनियरिंग में डिप्लोमा।"
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Degree in Science with Geology from a recognized university OR Diploma in Mining Engineering from a recognized institution.",
+        "value_hi": "किसी मान्यता प्राप्त विश्वविद्यालय से भू-गर्भ विज्ञान के साथ विज्ञान में स्नातक उपाधि अथवा किसी मान्यता प्राप्त संस्था से माइनिंग इंजीनियरिंग में पत्रोपाधि।"
+      },
+      {
+        "label_en": "Employment Registration",
+        "label_hi": "रोजगार पंजीयन",
+        "value_en": "Candidates from outside Madhya Pradesh are exempt. MP residents need not have live registration at the time of application, but must present a live employment registration certificate during document verification at the interview stage.",
+        "value_hi": "अन्य प्रदेशों के अभ्यर्थियों को पंजीयन से मुक्त रखा गया है। म.प्र. के मूल निवासियों का जीवित रोजगार पंजीयन आवेदन के समय आवश्यक नहीं है, किंतु साक्षात्कार के समय प्रस्तुत करना अनिवार्य है।"
       }
     ],
     "exam_date": "2027-07-25",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a direct recruitment process conducted by the Madhya Pradesh Public Service Commission to select eligible candidates for the post of Mining Inspector in the state.",
-        "a_hi": "यह राज्य में माइनिंग इंस्पेक्टर के पद के लिए योग्य उम्मीदवारों का चयन करने के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक सीधी भर्ती प्रक्रिया है।",
-        "q_en": "What is MPPSC Mining Inspector Recruitment?",
-        "q_hi": "MPPSC माइनिंग इंस्पेक्टर भर्ती क्या है?"
+        "a_en": "It is a state-level competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for Mining Inspector posts under the Mineral Resources Department.",
+        "a_hi": "यह खनिज साधन विभाग के अंतर्गत माइनिंग इंस्पेक्टर के पदों पर योग्य उम्मीदवारों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक राज्य स्तरीय परीक्षा है।",
+        "q_en": "What is MPPSC Mining Inspector Exam?",
+        "q_hi": "MPPSC माइनिंग इंस्पेक्टर परीक्षा क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "₹28,700–91,300 (Pay Level 7)",
-        "value_hi": "₹28,700–91,300 (वेतन स्तर 7)"
+        "label_en": "Exam Centres",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Bhopal, Indore, Jabalpur, and Gwalior",
+        "value_hi": "भोपाल, इंदौर, जबलपुर और ग्वालियर"
       }
     ],
     "faq": [
       {
+        "a_en": "There are a total of 72 vacancies.",
+        "a_hi": "कुल 72 पद हैं।",
+        "q_en": "What is the total number of vacancies for MPPSC Mining Inspector Recruitment 2027?",
+        "q_hi": "MPPSC माइनिंग इंस्पेक्टर भर्ती 2027 के लिए कुल कितने पद हैं?"
+      },
+      {
         "a_en": "The last date to apply online is 18 April 2027.",
         "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 18 अप्रैल 2027 है।",
-        "q_en": "What is the last date to apply for MPPSC Mining Inspector 2027?",
-        "q_hi": "MPPSC माइनिंग इंस्पेक्टर 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+        "q_en": "What is the last date to apply online?",
+        "q_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 72 vacancies have been announced.",
-        "a_hi": "कुल 72 रिक्तियों की घोषणा की गई है।",
-        "q_en": "How many vacancies are announced for MPPSC Mining Inspector Recruitment 2027?",
-        "q_hi": "MPPSC माइनिंग इंस्पेक्टर भर्ती 2027 के लिए कुल कितनी रिक्तियों की घोषणा की गई है?"
+        "a_en": "The exam is scheduled to be held on 25 July 2027.",
+        "a_hi": "परीक्षा 25 जुलाई 2027 को आयोजित होने तय है।",
+        "q_en": "When is the MPPSC Mining Inspector Exam 2027 scheduled?",
+        "q_hi": "MPPSC माइनिंग इंस्पेक्टर परीक्षा 2027 कब आयोजित होगी?"
       },
       {
-        "a_en": "Candidates must possess a Diploma in Mining Engineering.",
-        "a_hi": "उम्मीदवार के पास माइनिंग इंजीनियरिंग में डिप्लोमा होना चाहिए।",
+        "a_en": "Candidates must have a Degree in Science with Geology or a Diploma in Mining Engineering.",
+        "a_hi": "उम्मीदवार के पास भू-गर्भ विज्ञान के साथ विज्ञान में स्नातक या माइनिंग इंजीनियरिंग में डिप्लोमा होना चाहिए।",
         "q_en": "What is the educational qualification required?",
         "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
       },
       {
         "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
-        "a_hi": "उम्मीदवार की आयु 01 जनवरी 2027 के अनुसार 21 से 40 वर्ष के बीच होनी चाहिए।",
-        "q_en": "What is the age limit for MPPSC Mining Inspector?",
-        "q_hi": "MPPSC माइनिंग इंस्पेक्टर के लिए आयु सीमा क्या है?"
+        "a_hi": "01 जनवरी 2027 के अनुसार उम्मीदवारों की आयु 21 से 40 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
       },
       {
-        "a_en": "The exam is scheduled to be held on 25 July 2027.",
-        "a_hi": "परीक्षा 25 जुलाई 2027 को आयोजित होने scheduled है।",
-        "q_en": "When is the MPPSC Mining Inspector Exam 2027 scheduled?",
-        "q_hi": "MPPSC माइनिंग इंस्पेक्टर परीक्षा 2027 कब आयोजित होगी?"
+        "a_en": "The application fee is ₹500 for General and other state candidates.",
+        "a_hi": "सामान्य और अन्य राज्यों के उम्मीदवारों के लिए आवेदन शुल्क ₹500 है।",
+        "q_en": "What is the application fee for General category candidates?",
+        "q_hi": "सामान्य वर्ग के उम्मीदवारों के लिए आवेदन शुल्क कितना है?"
       },
       {
-        "a_en": "The application fee is ₹500 for general candidates and candidates from outside MP.",
-        "a_hi": "सामान्य और मप्र से बाहर के उम्मीदवारों के लिए आवेदन शुल्क ₹500 है।",
-        "q_en": "What is the application fee for general candidates?",
-        "q_hi": "सामान्य उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
+        "a_en": "Admit cards will be available for download from 16 July 2027.",
+        "a_hi": "प्रवेश पत्र 16 जुलाई 2027 से डाउनलोड के लिए उपलब्ध होंगे।",
+        "q_en": "When will the admit cards be available?",
+        "q_hi": "प्रवेश पत्र कब उपलब्ध होंगे?"
+      },
+      {
+        "a_en": "Candidates can apply through the official website www.mppsc.mp.gov.in.",
+        "a_hi": "उम्मीदवार आधिकारिक वेबसाइट www.mppsc.mp.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी है?"
       }
     ],
     "fees": [
       {
         "amount": "₹500",
-        "cat_en": "General / Unreserved (Outside MP)",
-        "cat_hi": "सामान्य / अनारक्षित (मध्य प्रदेश से बाहर)"
+        "cat_en": "General / Other States",
+        "cat_hi": "सामान्य / अन्य राज्य"
       },
       {
         "amount": "₹250",
-        "cat_en": "SC / ST / OBC / PwD / Female of MP State",
-        "cat_hi": "मप्र राज्य के एससी / एसटी / ओबीसी / दिव्यांग / महिला"
+        "cat_en": "MP SC / ST / OBC / PwD / Female",
+        "cat_hi": "म.प्र. एससी / एसटी / ओबीसी / दिव्यांग / महिला"
       }
     ],
     "h1_en": "MPPSC Mining Inspector Recruitment 2027 – Apply Online for 72 Posts",
     "h1_hi": "MPPSC माइनिंग इंस्पेक्टर भर्ती 2027 – 72 पदों के लिए ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website at www.mppsc.mp.gov.in",
-      "Click on the apply online link for Mining Inspector Recruitment 2027.",
-      "Fill in the required details and upload necessary documents.",
-      "Pay the application fee and submit the form.",
-      "Take a printout of the final application form for future reference."
+      "Visit the official website mppsc.mp.gov.in.",
+      "Click on apply online for Mining Inspector Recruitment 2027.",
+      "Fill out the application form with correct personal and educational details.",
+      "Upload necessary documents and pay the exam fee via credit card, debit card, net banking, or MP Online kiosk.",
+      "Take a printout of the final submitted application form for future reference."
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट www.mppsc.mp.gov.in पर जाएं",
-      "माइनिंग इंस्पेक्टर भर्ती 2027 के लिए ऑनलाइन आवेदन लिंक पर क्लिक करें।",
-      "आवश्यक विवरण भरें और आवश्यक दस्तावेज अपलोड करें।",
-      "आवेदन शुल्क का भुगतान करें और फॉर्म जमा करें।",
-      "भविष्य के संदर्भ के लिए अंतिम आवेदन पत्र का प्रिंटआउट लें।"
+      "आधिकारिक वेबसाइट mppsc.mp.gov.in पर जाएं।",
+      "माइनिंग इंस्पेक्टर भर्ती 2027 के लिए ऑनलाइन आवेदन पर क्लिक करें।",
+      "सही व्यक्तिगत और शैक्षणिक विवरण के साथ आवेदन पत्र भरें।",
+      "आवश्यक दस्तावेज अपलोड करें और क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग या एमपी ऑनलाइन कियोस्क के माध्यम से परीक्षा शुल्क का भुगतान करें।",
+      "भरे हुए आवेदन पत्र का प्रिंटआउट सुरक्षित रख लें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the recruitment notification for Mining Inspector posts under Advt. No. 19/2026. A total of 72 vacancies are available. Online applications will be accepted from 19 March 2027 to 18 April 2027. The written examination is scheduled to be held on 25 July 2027. Eligible and interested candidates should review the official notification and apply online before the last date.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने विज्ञापन संख्या 19/2026 के तहत माइनिंग इंस्पेक्टर के पदों के लिए भर्ती अधिसूचना जारी की है। कुल 72 रिक्तियां उपलब्ध हैं। ऑनलाइन आवेदन 19 मार्च 2027 से 18 अप्रैल 2027 तक स्वीकार किए जाएंगे। लिखित परीक्षा 25 जुलाई 2027 को आयोजित होने scheduled है। योग्य और इच्छुक उम्मीदवार आधिकारिक अधिसूचना की जांच करें और अंतिम तिथि से पहले ऑनलाइन आवेदन करें।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released Recruitment Advertisement No. 19/2026 for Mining Inspector posts under the Mineral Resources Department. A total of 72 vacancies are to be filled through an OMR-based written examination. Online applications can be submitted from 19 March 2027 to 18 Apr 2027 on the official website. The written exam is scheduled for 25 July 2027.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने खनिज साधन विभाग के अंतर्गत खनि निरीक्षक के पदों के लिए विज्ञापन क्रमांक 19/2026 जारी किया है। ओएमआर-आधारित लिखित परीक्षा के माध्यम से कुल 72 पदों को भरा जाना है। ऑनलाइन आवेदन 19 मार्च 2027 से 18 अप्रैल 2027 तक आधिकारिक वेबसाइट पर भरे जा सकते हैं। लिखित परीक्षा 25 जुलाई 2027 को आयोजित होगी।",
     "last_date": "2027-04-18",
     "mistakes_en": [
-      "Failing to submit the application before the last date 18 April 2027.",
-      "Incorrect details filled in the application form."
+      "Do not make mistakes in name, parent's name, and date of birth which must match your 10th marksheet.",
+      "Ensure fee payment is successfully reflected as 'Payment Done' before submitting."
     ],
     "mistakes_hi": [
-      "18 अप्रैल 2027 की अंतिम तिथि से पहले आवेदन जमा करने में विफलता।",
-      "आवेदन पत्र में गलत विवरण भरना।"
+      "नाम, पिता का नाम और जन्म तिथि में गलती न करें, जो 10वीं की अंकसूची के अनुसार होनी चाहिए।",
+      "जमा करने से पहले सुनिश्चित करें कि शुल्क भुगतान 'Payment Done' के रूप में स्पष्ट रूप से दिखाई दे रहा है।"
     ],
     "not_en": [
-      "Candidates without the required educational qualification or outside the specified age limits."
+      "Candidates who do not possess the required educational qualifications by the last date of application."
     ],
     "not_hi": [
-      "आवश्यक शैक्षणिक योग्यता के बिना या निर्धारित आयु सीमा से बाहर के उम्मीदवार।"
+      "वे उम्मीदवार जिनके पास आवेदन की अंतिम तिथि तक आवश्यक शैक्षणिक योग्यता नहीं है।"
     ],
     "notice_date": "2026-12-30",
     "official_site": "https://mppsc.mp.gov.in/",
@@ -361,11 +387,11 @@
         "label_en": "Posts",
         "label_hi": "पद",
         "value_en": "Mining Inspector",
-        "value_hi": "माइनिंग इंस्पेक्टर"
+        "value_hi": "खनि निरीक्षक"
       },
       {
         "label_en": "Total vacancies",
-        "label_hi": "कुल वैकेंसी",
+        "label_hi": "कुल पद",
         "value_en": "72",
         "value_hi": "72"
       },
@@ -376,6 +402,12 @@
         "value_hi": "19 मार्च 2027 से 18 अप्रैल 2027"
       },
       {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क भुगतान की अंतिम तिथि",
+        "value_en": "18 Apr 2027",
+        "value_hi": "18 अप्रैल 2027"
+      },
+      {
         "label_en": "Exam date",
         "label_hi": "परीक्षा तिथि",
         "value_en": "25 Jul 2027",
@@ -384,37 +416,32 @@
       {
         "label_en": "Educational qualification",
         "label_hi": "शैक्षणिक योग्यता",
-        "value_en": "Diploma in Mining Engineering",
-        "value_hi": "माइनिंग इंजीनियरिंग में डिप्लोमा"
+        "value_en": "Degree in Science with Geology or Diploma in Mining Engineering",
+        "value_hi": "भू-गर्भ विज्ञान के साथ विज्ञान में स्नातक या माइनिंग इंजीनियरिंग में पत्रोपाधि"
       },
       {
         "label_en": "Age limit",
         "label_hi": "आयु सीमा",
-        "value_en": "21 to 40 years as on 01 Jan 2027",
-        "value_hi": "21 से 40 वर्ष 01 जनवरी 2027 के अनुसार"
+        "value_en": "21–40 years (as on 01 Jan 2027)",
+        "value_hi": "21–40 वर्ष (01 जनवरी 2027 के अनुसार)"
       },
       {
         "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
+        "label_hi": "विज्ञापन क्रमांक",
         "value_en": "19/2026",
         "value_hi": "19/2026"
       }
     ],
-    "salary": [
-      {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "₹28,700–91,300 (Level 7)",
-        "value_hi": "₹28,700–91,300 (स्तर 7)"
-      }
-    ],
+    "salary": [],
     "selection_en": [
-      "Written Examination",
-      "Interview"
+      "Written Examination (OMR-based)",
+      "Interview",
+      "Document Verification"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
-      "साक्षात्कार"
+      "लिखित परीक्षा (ओएमआर आधारित)",
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
@@ -422,27 +449,27 @@
       "kind": "job",
       "line_en": "Mining Inspector",
       "line_hi": "माइनिंग इंस्पेक्टर",
-      "posts": 72
+      "posts": "72"
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has invited online applications for 72 Mining Inspector posts. Eligible candidates with a Diploma in Mining Engineering can apply through the official website between 19 March 2027 and 18 April 2027.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने 72 माइनिंग इंस्पेक्टर के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। माइनिंग इंजीनियरिंग में डिप्लोमा धारक योग्य उम्मीदवार 19 मार्च 2027 से 18 अप्रैल 2027 तक आधिकारिक वेबसाइट के माध्यम से आवेदन कर सकते हैं।",
+    "summary_en": "Madhya Pradesh Public Service Commission has invited online applications for Mining Inspector posts. Eligible candidates with a diploma in mining engineering can apply through the official website.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने माइनिंग इंस्पेक्टर के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। माइनिंग इंजीनियरिंग में डिप्लोमा धारक योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "UR 30, SC 11, ST 15, OBC 10, EWS 6",
-        "detail_hi": "अनारक्षित 30, एससी 11, एसटी 15, ओबीसी 10, ईडब्ल्यूएस 6",
+        "detail_en": "Refer to official notification for category-wise breakdown",
+        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक विज्ञापन देखें",
         "post_en": "Mining Inspector",
-        "post_hi": "माइनिंग इंस्पेक्टर",
+        "post_hi": "खनि निरीक्षक",
         "total": "72"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates holding a Diploma in Mining Engineering aged between 21 and 40 years."
+      "Candidates holding a degree in Science with Geology or a Diploma in Mining Engineering aged 21-40."
     ],
     "who_hi": [
-      "21 से 40 वर्ष की आयु के माइनिंग इंजीनियरिंग में डिप्लोमा धारक उम्मीदवार।"
+      "भू-गर्भ विज्ञान के साथ विज्ञान में स्नातक या माइनिंग इंजीनियरिंग में डिप्लोमा धारक 21-40 वर्ष के उम्मीदवार।"
     ]
   },
   "pdf": {
@@ -452,10 +479,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-30T17:27:25Z",
-  "qual": [
-    "diploma"
-  ],
-  "rewrite": true,
   "slug": "mppsc-mining-inspector-recruitment-2027-apply-online-for-72-post",
   "source_id": "mppsc-home",
   "status": "approved",

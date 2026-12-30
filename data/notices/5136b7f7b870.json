@@ -4,7 +4,7 @@
   "card": {
     "confidence": "high",
     "exam_date": null,
-    "last_date": null,
+    "last_date": "2027-05-15",
     "list": true,
     "posts": "Assistant Registrar",
     "provider": "gemini/gemini-flash-lite-latest",
@@ -20,9 +20,9 @@
   "elig": {
     "age_max": null,
     "age_min": null,
-    "age_on": null,
+    "age_on": "2027-01-01",
     "domicile": null,
-    "qual": null,
+    "qual": "postgraduate",
     "relax": {}
   },
   "exam": {
@@ -43,70 +43,162 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Written exam followed by interview and document verification."
+      "Written examination conducted at designated exam centres",
+      "Announcement of results and call for interview",
+      "Document verification and final appointment by the department"
     ],
     "after_hi": [
-      "लिखित परीक्षा के बाद साक्षात्कार और दस्तावेज सत्यापन।"
+      "निर्धारित परीक्षा केंद्रों पर लिखित परीक्षा का आयोजन",
+      "परिणाम घोषणा और साक्षात्कार के लिए बुलावा",
+      "संबंधित विभाग द्वारा दस्तावेज़ सत्यापन और अंतिम नियुक्ति"
     ],
-    "age": [],
-    "apply_start": null,
-    "apply_url": "https://mppsc.mp.gov.in/",
+    "age": [
+      {
+        "label_en": "Calculation as on",
+        "label_hi": "आयु गणना संदर्भ",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      }
+    ],
+    "apply_start": "2027-04-16",
+    "apply_url": "https://www.mppsc.mp.gov.in",
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check educational qualifications",
-      "Keep scanned documents ready",
-      "Visit official website to apply"
+      "Check eligibility criteria and age calculation date",
+      "Keep scanned photograph, signature, and documents ready",
+      "Verify all entries before final submission",
+      "Save a printout of the application form and payment receipt"
     ],
     "checklist_hi": [
-      "शैक्षणिक योग्यता की जांच करें",
-      "स्कैन किए गए दस्तावेज तैयार रखें",
-      "आवेदन करने के लिए आधिकारिक वेबसाइट पर जाएं"
+      "पात्रता मापदंड और आयु गणना तिथि की जाँच करें",
+      "स्कैन की गई फोटो, हस्ताक्षर और दस्तावेज़ तैयार रखें",
+      "अंतिम रूप से जमा करने से पहले सभी प्रविष्टियों को सत्यापित करें",
+      "आवेदन पत्र और भुगतान रसीद का प्रिंटआउट सुरक्षित रखें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
     "dates": [
       {
-        "label_en": "Notification date",
+        "label_en": "Notification Date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "30 Dec 2026",
-        "value_hi": "30 दिसं 2026"
+        "value_hi": "30 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "16 Apr 2027",
+        "value_hi": "16 अप्रैल 2027"
+      },
+      {
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "15 May 2027",
+        "value_hi": "15 मई 2027"
+      },
+      {
+        "label_en": "Apply with late fee starts",
+        "label_hi": "विलम्ब शुल्क के साथ आवेदन शुरू",
+        "value_en": "16 May 2027",
+        "value_hi": "16 मई 2027"
+      },
+      {
+        "label_en": "Apply with late fee last date",
+        "label_hi": "विलम्ब शुल्क के साथ आवेदन की अंतिम तिथि",
+        "value_en": "22 May 2027",
+        "value_hi": "22 मई 2027"
+      },
+      {
+        "label_en": "Correction window last date",
+        "label_hi": "त्रुटि सुधार की अंतिम तिथि",
+        "value_en": "24 May 2027",
+        "value_hi": "24 मई 2027"
       }
     ],
     "documents_en": [
-      "Educational certificates",
-      "Identity proof",
-      "Category certificate (if applicable)"
+      "10th Marksheet for Date of Birth verification",
+      "Postgraduate Degree certificate and marksheets",
+      "Caste / Category certificate (if applicable)",
+      "MP Domicile certificate (if applicable)",
+      "Live Employment Registration certificate (for MP natives, if applicable)",
+      "NOC / Service certificate for employed candidates"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
-      "पहचान प्रमाण",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)"
+      "जन्म तिथि सत्यापन के लिए 10वीं की अंकसूची",
+      "स्नातकोत्तर डिग्री प्रमाण पत्र और अंकसूचियां",
+      "जाति / श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "मध्य प्रदेश मूल निवासी प्रमाण पत्र (यदि लागू हो)",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (मप्र के मूल निवासियों हेतु, यदि लागू हो)",
+      "कार्यरत उम्मीदवारों हेतु अनापत्ति प्रमाण पत्र / सेवा प्रमाण पत्र"
     ],
-    "eligibility": [],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Postgraduate degree or equivalent from a recognized university with minimum 55% marks/grade/scale.",
+        "value_hi": "किसी भी मान्यता प्राप्त विश्वविद्यालय से न्यूनतम 55 प्रतिशत अंकों/ग्रेड/स्केल के साथ स्नातकोत्तर उपाधि या समकक्ष उपाधि।"
+      },
+      {
+        "label_en": "Employment Registration",
+        "label_hi": "रोजगार पंजीयन",
+        "value_en": "Out-of-state candidates are exempted from employment registration as per court orders. MP native candidates do not need live registration at the time of application, but must submit it before interview documents submission if not working in government/private service with NOC/certificate.",
+        "value_hi": "अन्य प्रदेशों के अभ्यर्थियों को रोजगार कार्यालय में पंजीयन से मुक्त रखा गया है। मध्यप्रदेश के मूल निवासियों को आवेदन के समय जीवित पंजीयन आवश्यक नहीं है, किंतु साक्षात्कार के पूर्व वांछित दस्तावेज भेजते समय प्रस्तुत करना अनिवार्य होगा (शासकीय/अशासकीय सेवकों हेतु छूट के नियम लागू)।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for the post of Assistant Registrar in universities and higher education institutions.",
-        "a_hi": "यह विश्वविद्यालयों और उच्च शिक्षा संस्थानों में सहायक रजिस्ट्रार के पद पर योग्य उम्मीदवारों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
-        "q_en": "What is the MPPSC Assistant Registrar Examination?",
-        "q_hi": "एमपीपीएससी सहायक रजिस्ट्रार परीक्षा क्या है?"
+        "a_en": "It is a direct recruitment process conducted by the Madhya Pradesh Public Service Commission to fill Assistant Registrar posts in the Higher Education Department, Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा उच्च शिक्षा विभाग के अंतर्गत सहायक कुलसचिव के पदों को भरने के लिए आयोजित की जाने वाली एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is the MPPSC Assistant Registrar Recruitment?",
+        "q_hi": "एमपीपीएससी सहायक रजिस्ट्रार भर्ती क्या है?"
       }
     ],
     "extra": [],
     "faq": [
       {
-        "a_en": "The examination is conducted by the Madhya Pradesh Public Service Commission (MPPSC).",
-        "a_hi": "यह परीक्षा मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) द्वारा आयोजित की जाती है।",
-        "q_en": "Who conducts the Assistant Registrar Examination 2027?",
-        "q_hi": "सहायक रजिस्ट्रार परीक्षा 2027 कौन आयोजित करता है?"
+        "a_en": "The last date to submit the online application without a late fee is 15 May 2027. Applications with a late fee can be submitted up to 22 May 2027.",
+        "a_hi": "बिना विलम्ब शुल्क के ऑनलाइन आवेदन जमा करने की अंतिम तिथि 15 मई 2027 है। विलम्ब शुल्क के साथ आवेदन 22 मई 2027 तक जमा किए जा सकते हैं।",
+        "q_en": "What is the last date to apply for MPPSC Assistant Registrar Recruitment 2027?",
+        "q_hi": "एमपीपीएससी सहायक रजिस्ट्रार भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The advertisement number is Advt. No. 21/2026, dated 30 December 2026.",
-        "a_hi": "विज्ञापन संख्या Advt. No. 21/2026 है, जो 30 दिसंबर 2026 को जारी हुई।",
-        "q_en": "What is the advertisement number for MPPSC Assistant Registrar 2027?",
-        "q_hi": "एमपीपीएससी सहायक रजिस्ट्रार 2027 के लिए विज्ञापन संख्या क्या है?"
+        "a_en": "Online applications start on 16 April 2027.",
+        "a_hi": "ऑनलाइन आवेदन 16 अप्रैल 2027 से शुरू होंगे।",
+        "q_en": "When does the online application process start?",
+        "q_hi": "ऑनलाइन आवेदन प्रक्रिया कब शुरू होती है?"
+      },
+      {
+        "a_en": "Candidates must hold a postgraduate degree or equivalent from a recognized university with a minimum of 55% marks, grade, or scale.",
+        "a_hi": "उम्मीदवार के पास किसी मान्यता प्राप्त विश्वविद्यालय से न्यूनतम 55% अंकों, ग्रेड या स्केल के साथ स्नातकोत्तर उपाधि या समकक्ष उपाधि होनी चाहिए।",
+        "q_en": "What is the educational qualification required for Assistant Registrar?",
+        "q_hi": "सहायक कुलसचिव के लिए आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "The correction window is open up to 24 May 2027.",
+        "a_hi": "त्रुटि सुधार 24 मई 2027 तक किया जा सकता है।",
+        "q_en": "What is the correction window date for the application form?",
+        "q_hi": "आवेदन पत्र के लिए त्रुटि सुधार की तिथि क्या है?"
+      },
+      {
+        "a_en": "The age of candidates is calculated as on 01 January 2027.",
+        "a_hi": "उम्मीदवारों की आयु की गणना 01 जनवरी 2027 के संदर्भ में की जाती है।",
+        "q_en": "What is the age calculation reference date?",
+        "q_hi": "आयु गणना की संदर्भ तिथि क्या है?"
+      },
+      {
+        "a_en": "Live employment registration is not required at the time of online application for MP native residents, but it must be submitted before the interview document submission stage (unless exempted by service rules).",
+        "a_hi": "ऑनलाइन आवेदन के समय जीवित रोजगार पंजीयन आवश्यक नहीं है, किंतु साक्षात्कार के पूर्व दस्तावेजों के साथ प्रस्तुत करना अनिवार्य होगा (सेवा नियमों के तहत छूट प्राप्त लोगों को छोड़कर)।",
+        "q_en": "Is employment registration mandatory for MP residents?",
+        "q_hi": "क्या मध्य प्रदेश के निवासियों के लिए रोजगार पंजीयन अनिवार्य है?"
+      },
+      {
+        "a_en": "You can apply online through the official website mppsc.mp.gov.in.",
+        "a_hi": "आप आधिकारिक वेबसाइट mppsc.mp.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "Where can I apply online for this recruitment?",
+        "q_hi": "मैं इस भर्ती के लिए ऑनलाइन आवेदन कहाँ कर सकता हूँ?"
       }
     ],
     "fees": [],
@@ -114,82 +206,118 @@
     "h1_hi": "एमपीपीएससी सहायक रजिस्ट्रार भर्ती 2027 – नोटिफिकेशन ऑनलाइन फॉर्म",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official MPPSC website.",
-      "Read the detailed Assistant Registrar 2027 notification carefully.",
-      "Fill out the online application form as per instructions."
+      "Visit the official website mppsc.mp.gov.in",
+      "Read the detailed advertisement and instructions carefully",
+      "Fill out the online application form with correct details matching your 10th marksheet",
+      "Pay the required examination fee and late fee if applicable",
+      "Take a printout of the final submitted application form with 'Payment Done' clearly indicated"
     ],
     "how_hi": [
-      "आधिकारिक एमपीपीएससी वेबसाइट पर जाएं।",
-      "सहायक रजिस्ट्रार 2027 की विस्तृत अधिसूचना को ध्यान से पढ़ें।",
-      "निर्देशों के अनुसार ऑनलाइन आवेदन पत्र भरें।"
+      "आधिकारिक वेबसाइट mppsc.mp.gov.in पर जाएं",
+      "विस्तृत विज्ञापन और निर्देशों को ध्यान से पढ़ें",
+      "10वीं की अंकसूची के अनुसार सही विवरण भरकर ऑनलाइन आवेदन पत्र भरें",
+      "आवश्यक परीक्षा शुल्क और यदि लागू हो तो विलम्ब शुल्क का भुगतान करें",
+      "अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें जिसमें 'Payment Done' स्पष्ट रूप से अंकित हो"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the official recruitment advertisement for the Assistant Registrar Examination 2027, dated 30 December 2026. This notice outlines the essential details regarding the post, eligibility, and recruitment rules. Interested candidates should review the official notification thoroughly before proceeding.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने सहायक रजिस्ट्रार परीक्षा 2027 के लिए 30 दिसंबर 2026 को आधिकारिक भर्ती विज्ञापन जारी किया है। यह नोटिस पद, पात्रता और भर्ती नियमों से संबंधित आवश्यक विवरण प्रदान करता है। इच्छुक उम्मीदवारों को आगे बढ़ने से पहले आधिकारिक अधिसूचना की पूरी तरह से समीक्षा करनी चाहिए।",
-    "last_date": null,
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the recruitment notification for Assistant Registrar posts under the Higher Education Department, Madhya Pradesh (Advt. No. 21/2026). Eligible and interested candidates can submit their online applications through the official website from 16 April 2027 to 15 May 2027. Candidates must ensure they meet all educational and other qualifications by the last date of application. Read the full notification carefully regarding age limits, fee details, correction windows, and selection procedures before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग के अंतर्गत सहायक कुलसचिव के पदों पर भर्ती के लिए विज्ञापन (विज्ञापन क्रमांक 21/2026) जारी कर दिया है। योग्य और इच्छुक उम्मीदवार 16 अप्रैल 2027 से 15 मई 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं। उम्मीदवारों को सलाह दी जाती है कि वे आवेदन करने से पहले आयु सीमा, शुल्क विवरण, त्रुटि सुधार और चयन प्रक्रिया से संबंधित सभी जानकारियों के लिए आधिकारिक अधिसूचना को ध्यान से पढ़ें।",
+    "last_date": "2027-05-15",
     "mistakes_en": [
-      "Entering incorrect details in the application form.",
-      "Failing to check eligibility criteria before applying."
+      "Do not enter details differing from your 10th marksheet (Name, Father's Name, Date of Birth).",
+      "Ensure the application form clearly displays 'Payment Done' after fee submission.",
+      "Do not miss the final date of eligibility qualification which is 15 May 2027."
     ],
     "mistakes_hi": [
-      "आवेदन पत्र में गलत विवरण दर्ज करना।",
-      "आवेदन करने से पहले पात्रता मापदंडों की जांच न करना।"
+      "10वीं की अंकसूची से भिन्न नाम, पिता का नाम या जन्मतिथि दर्ज न करें।",
+      "शुल्क भुगतान के बाद यह सुनिश्चित करें कि आवेदन पत्र पर 'Payment Done' स्पष्ट रूप से प्रदर्शित हो रहा है।",
+      "योग्यता प्राप्त करने की अंतिम तिथि 15 मई 2027 को न भूलें।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who do not possess the required educational qualifications by the last date of application (15 May 2027)"
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जो आवेदन की अंतिम तिथि (15 मई 2027) तक आवश्यक शैक्षणिक योग्यताएं पूरी नहीं करते हैं"
+    ],
     "notice_date": "2026-12-30",
-    "official_site": "https://mppsc.mp.gov.in/",
+    "official_site": "https://mppsc.mp.gov.in",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Posts",
+        "label_en": "Post",
         "label_hi": "पद",
         "value_en": "Assistant Registrar",
-        "value_hi": "सहायक रजिस्ट्रार"
+        "value_hi": "सहायक कुलसचिव"
       },
       {
         "label_en": "Advertisement Number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "Advt. No. 21/2026",
-        "value_hi": "विज्ञापन सं. 21/2026"
+        "label_hi": "विज्ञापन क्रमांक",
+        "value_en": "21/2026",
+        "value_hi": "21/2026"
+      },
+      {
+        "label_en": "Apply Online Dates",
+        "label_hi": "ऑनलाइन आवेदन तिथियां",
+        "value_en": "16 Apr 2027 to 15 May 2027",
+        "value_hi": "16 अप्रैल 2027 से 15 मई 2027"
+      },
+      {
+        "label_en": "Late Fee Dates",
+        "label_hi": "विलम्ब शुल्क के साथ तिथियां",
+        "value_en": "16 May 2027 to 22 May 2027",
+        "value_hi": "16 मई 2027 से 22 मई 2027"
+      },
+      {
+        "label_en": "Educational Qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Postgraduate Degree with minimum 55% marks",
+        "value_hi": "न्यूनतम 55 प्रतिशत अंकों के साथ स्नातकोत्तर उपाधि"
+      },
+      {
+        "label_en": "Age Calculation As On",
+        "label_hi": "आयु की गणना",
+        "value_en": "01 January 2027",
+        "value_hi": "01 जनवरी 2027"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Examination",
-      "Interview"
+      "Written Examination (OMR based)",
+      "Interview",
+      "Document Verification"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
-      "साक्षात्कार"
+      "लिखित परीक्षा (ओ.एम.आर. आधारित)",
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
       "headline_hi": "भर्ती 2027",
       "kind": "job",
       "line_en": "Assistant Registrar",
-      "line_hi": "सहायक रजिस्ट्रार",
+      "line_hi": "सहायक कुलसचिव",
       "posts": null
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission has released the recruitment advertisement for Assistant Registrar 2027 under Advt. No. 21/2026. Eligible candidates can check the notification details for the examination and recruitment process.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने विज्ञापन संख्या 21/2026 के तहत सहायक रजिस्ट्रार 2027 के लिए भर्ती विज्ञापन जारी कर दिया है। योग्य उम्मीदवार परीक्षा और भर्ती प्रक्रिया के लिए अधिसूचना विवरण देख सकते हैं।",
+    "summary_en": "Madhya Pradesh Public Service Commission has released the recruitment advertisement for Assistant Registrar 2027. Eligible candidates can apply online from 16 April 2027 to 15 May 2027. Check the official notification for details on eligibility, age limit, and application.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक रजिस्ट्रार 2027 के लिए भर्ती विज्ञापन जारी कर दिया है। योग्य उम्मीदवार 16 अप्रैल 2027 से 15 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं। पात्रता, आयु सीमा और आवेदन की जानकारी के लिए आधिकारिक अधिसूचना देखें।",
     "vacancies": [
       {
-        "detail_en": "Refer to official notification",
-        "detail_hi": "आधिकारिक अधिसूचना देखें",
+        "detail_en": "Refer to official notification for category-wise distribution.",
+        "detail_hi": "श्रेणीवार विवरण के लिए आधिकारिक अधिसूचना देखें।",
         "post_en": "Assistant Registrar",
-        "post_hi": "सहायक रजिस्ट्रार",
-        "total": null
+        "post_hi": "सहायक कुलसचिव",
+        "total": ""
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible candidates aspiring for a gazetted administrative role in Madhya Pradesh higher education institutions."
+      "Postgraduates with minimum 55% marks who want a higher education department job in Madhya Pradesh"
     ],
     "who_hi": [
-      "मध्य प्रदेश के उच्च शिक्षा संस्थानों में राजपत्रित प्रशासनिक पद के इच्छुक योग्य उम्मीदवार।"
+      "न्यूनतम 55% अंकों के साथ स्नातकोत्तर पास उम्मीदवार जो मध्य प्रदेश में उच्च शिक्षा विभाग में नौकरी चाहते हैं"
     ]
   },
   "pdf": {
@@ -199,10 +327,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-30T17:56:13Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-registrar-recruitment-2027-notification-online-f",
   "source_id": "mppsc-home",
   "status": "approved",

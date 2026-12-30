@@ -22,7 +22,7 @@
     "age_min": null,
     "age_on": null,
     "domicile": null,
-    "qual": null,
+    "qual": "diploma",
     "relax": {}
   },
   "exam": {
@@ -44,13 +44,13 @@
   "page": {
     "after_en": [
       "Appearance in the written examination",
-      "Result declaration",
-      "Document verification for shortlisted candidates"
+      "Document verification for qualified candidates",
+      "Final selection and appointment"
     ],
     "after_hi": [
       "लिखित परीक्षा में शामिल होना",
-      "परिणाम घोषणा",
-      "शॉर्टलिस्ट किए गए उम्मीदवारों के लिए दस्तावेज़ सत्यापन"
+      "योग्य उम्मीदवारों के लिए दस्तावेज़ सत्यापन",
+      "अंतिम चयन और नियुक्ति"
     ],
     "age": [],
     "apply_start": "2026-12-30",
@@ -58,22 +58,20 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria",
-      "Keep documents ready",
-      "Verify fee payment status",
-      "Save the final submitted application copy"
+      "Check eligibility criteria from the detailed notification",
+      "Keep scanned documents ready",
+      "Complete fee payment before 19 January 2027"
     ],
     "checklist_hi": [
-      "पात्रता मापदंड की जांच करें",
-      "दस्तावेज़ तैयार रखें",
-      "शुल्क भुगतान की स्थिति सत्यापित करें",
-      "अंतिम जमा किए गए आवेदन की प्रति सहेजें"
+      "विस्तृत विज्ञापन से पात्रता मापदंडों की जांच करें",
+      "स्कैन किए गए दस्तावेज तैयार रखें",
+      "19 जनवरी 2027 से पहले शुल्क भुगतान पूरा करें"
     ],
     "conducted_by_en": "Uttarakhand Public Service Commission (UKPSC)",
     "conducted_by_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी)",
     "dates": [
       {
-        "label_en": "Notification date",
+        "label_en": "Notification publication date",
         "label_hi": "विज्ञापन प्रकाशन की तिथि",
         "value_en": "30 Dec 2026",
         "value_hi": "30 दिसंबर 2026"
@@ -85,8 +83,8 @@
         "value_hi": "30 दिसंबर 2026"
       },
       {
-        "label_en": "Last date to apply",
-        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "label_en": "Last date to apply online",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
         "value_en": "19 Jan 2027",
         "value_hi": "19 जनवरी 2027"
       },
@@ -98,61 +96,54 @@
       }
     ],
     "documents_en": [
-      "Educational certificates",
+      "Educational qualification certificates",
       "Identity proof",
       "Passport size photograph",
       "Signature"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
       "पहचान प्रमाण",
       "पासपोर्ट साइज फोटोग्राफ",
       "हस्ताक्षर"
     ],
     "eligibility": [
       {
-        "label_en": "General Eligibility",
-        "label_hi": "सामान्य पात्रता",
-        "value_en": "Refer to the detailed notification on the official website for educational qualifications and age limits.",
-        "value_hi": "शैक्षणिक योग्यता और आयु सीमा के लिए आधिकारिक वेबसाइट पर विस्तृत विज्ञापन देखें।"
+        "label_en": "Detailed eligibility",
+        "label_hi": "विस्तृत पात्रता",
+        "value_en": "Refer to the official detailed notification on the UKPSC website.",
+        "value_hi": "यूकेपीएससी की वेबसाइट पर विस्तृत विज्ञापन देखें।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "The UKPSC Junior Engineer Examination is a state-level competitive exam conducted by the Uttarakhand Public Service Commission to recruit eligible candidates for Junior Engineer positions in various departments across the state.",
-        "a_hi": "यूकेपीएससी कनिष्ठ अभियंता परीक्षा राज्य के विभिन्न विभागों में कनिष्ठ अभियंता के पदों के लिए योग्य उम्मीदवारों की भर्ती हेतु उत्तराखंड लोक सेवा आयोग द्वारा आयोजित एक राज्य स्तरीय प्रतियोगी परीक्षा है।",
-        "q_en": "What is the UKPSC Junior Engineer Examination?",
-        "q_hi": "यूकेपीएससी कनिष्ठ अभियंता परीक्षा क्या है?"
+        "a_en": "It is a direct recruitment process conducted by the Uttarakhand Public Service Commission to fill 289 Junior Engineer vacancies through the Combined State Junior Engineer Service Examination 2026.",
+        "a_hi": "यह उत्तराखंड सम्मिलित राज्य कनिष्ठ अभियंता सेवा परीक्षा 2026 के माध्यम से 289 कनिष्ठ अभियंता रिक्तियों को भरने के लिए उत्तराखंड लोक सेवा आयोग द्वारा आयोजित एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is UKPSC Junior Engineer Recruitment 2026?",
+        "q_hi": "यूकेपीएससी कनिष्ठ अभियंता भर्ती 2026 क्या है?"
       }
     ],
-    "extra": [
-      {
-        "label_en": "Exam Name",
-        "label_hi": "परीक्षा का नाम",
-        "value_en": "Uttarakhand Combined State Junior Engineer Service Examination 2026",
-        "value_hi": "उत्तराखंड सम्मिलित राज्य कनिष्ठ अभियंता सेवा परीक्षा 2026"
-      }
-    ],
+    "extra": [],
     "faq": [
       {
         "a_en": "The last date to submit the online application is 19 January 2027 up to 11:59:59 PM.",
-        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 19 जनवरी 2027 रात 11:59:59 बजे तक है।",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 19 जनवरी 2027 रात्रि 11:59:59 बजे तक है।",
         "q_en": "What is the last date to apply for UKPSC Junior Engineer Recruitment 2026?",
         "q_hi": "यूकेपीएससी कनिष्ठ अभियंता भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 289 Junior Engineer vacancies have been announced.",
-        "a_hi": "कनिष्ठ अभियंता के कुल 289 पदों की रिक्तियों की घोषणा की गई है।",
-        "q_en": "How many vacancies are announced in this notification?",
-        "q_hi": "इस अधिसूचना में कुल कितनी रिक्तियों की घोषणा की गई है?"
+        "a_en": "A total of 289 vacancies have been announced for the Junior Engineer post.",
+        "a_hi": "कनिष्ठ अभियंता पद के लिए कुल 289 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced for UKPSC JE Recruitment 2026?",
+        "q_hi": "यूकेपीएससी जेई भर्ती 2026 के लिए कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
-        "a_en": "Candidates can apply online through the official website psc.uk.gov.in.",
-        "a_hi": "उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
-        "q_en": "What is the official website to apply for UKPSC JE Recruitment?",
-        "q_hi": "यूकेपीएससी जेई भर्ती के लिए आवेदन करने की आधिकारिक वेबसाइट क्या है?"
+        "a_en": "Candidates can apply through the official UKPSC website at psc.uk.gov.in.",
+        "a_hi": "उम्मीदवार आधिकारिक यूकेपीएससी वेबसाइट psc.uk.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply for UKPSC Junior Engineer?",
+        "q_hi": "यूकेपीएससी कनिष्ठ अभियंता के लिए आवेदन करने की आधिकारिक वेबसाइट क्या है?"
       }
     ],
     "fees": [],
@@ -161,31 +152,35 @@
     "hindi_notice_url": null,
     "how_en": [
       "Visit the official UKPSC website at psc.uk.gov.in.",
-      "Read the detailed advertisement carefully before applying.",
+      "Read the detailed advertisement carefully to ensure eligibility.",
       "Fill out the online application form with required details.",
-      "Pay the examination fee through Net Banking, Debit Card, Credit Card, or UPI.",
-      "Submit the application and take a printout for future reference."
+      "Pay the examination fee via Net Banking, Debit Card, Credit Card, or UPI.",
+      "Submit the application form before 19 January 2027 and take a printout for future reference."
     ],
     "how_hi": [
       "यूकेपीएससी की आधिकारिक वेबसाइट psc.uk.gov.in पर जाएं।",
-      "आवेदन करने से पहले विस्तृत विज्ञापन को ध्यान से पढ़ें।",
+      "पात्रता सुनिश्चित करने के लिए विस्तृत विज्ञापन को ध्यान से पढ़ें।",
       "आवश्यक विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
       "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से परीक्षा शुल्क का भुगतान करें।",
-      "आवेदन जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें।"
+      "19 जनवरी 2027 से पहले आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें।"
     ],
-    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has issued the notification for the Uttarakhand Combined State Junior Engineer Service Examination 2026. A total of 289 vacancies for Junior Engineer posts have been announced. Interested and eligible candidates can submit their online applications through the official website psc.uk.gov.in. The online application process starts on 30 December 2026 and will close on 19 January 2027.",
-    "intro_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी) ने उत्तराखंड सम्मिलित राज्य कनिष्ठ अभियंता सेवा परीक्षा 2026 के लिए विज्ञापन जारी किया है। कनिष्ठ अभियंता के पदों के कुल 289 रिक्तियों की घोषणा की गई है। इच्छुक और योग्य उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से अपने ऑनलाइन आवेदन जमा कर सकते हैं। ऑनलाइन आवेदन प्रक्रिया 30 दिसंबर 2026 से शुरू होगी और 19 जनवरी 2027 को समाप्त होगी।",
+    "intro_en": "The Uttarakhand Public Service Commission (UKPSC) has published the official notification for the Combined State Junior Engineer Service Examination 2026. A total of 289 Junior Engineer vacancies are available through this recruitment process. Interested and eligible candidates can submit their online applications from 30 December 2026 until 19 January 2027. Candidates should carefully read the detailed advertisement on the commission website before applying.",
+    "intro_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी) ने उत्तराखंड सम्मिलित राज्य कनिष्ठ अभियंता सेवा परीक्षा 2026 के लिए आधिकारिक विज्ञापन जारी कर दिया है। इस भर्ती प्रक्रिया के माध्यम से कुल 289 कनिष्ठ अभियंता रिक्तियां भरी जानी हैं। इच्छुक और योग्य उम्मीदवार 30 दिसंबर 2026 से 19 जनवरी 2027 तक अपने ऑनलाइन आवेदन जमा कर सकते हैं। आवेदन करने से पहले उम्मीदवारों को आयोग की वेबसाइट पर दिए गए विस्तृत विज्ञापन को ध्यान से पढ़ना चाहिए।",
     "last_date": "2027-01-19",
     "mistakes_en": [
-      "Do not wait until the last day to apply to avoid network congestion.",
-      "Ensure all details filled in the application form match your original documents."
+      "Failing to submit the application before the last date of 19 January 2027",
+      "Incomplete fee payment through Net Banking, Debit Card, Credit Card, or UPI"
     ],
     "mistakes_hi": [
-      "नेटवर्क की भीड़ से बचने के लिए अंतिम दिन तक प्रतीक्षा न करें।",
-      "सुनिश्चित करें कि आवेदन पत्र में भरे गए सभी विवरण आपके मूल दस्तावेजों से मेल खाते हों।"
+      "19 जनवरी 2027 की अंतिम तिथि से पहले आवेदन जमा करने में विफल रहना",
+      "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से अधूरा शुल्क भुगतान"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who do not meet the educational and age criteria specified in the detailed notification"
+    ],
+    "not_hi": [
+      "उम्मीदवार जो विस्तृत विज्ञापन में निर्दिष्ट शैक्षिक और आयु मापदंडों को पूरा नहीं करते हैं"
+    ],
     "notice_date": "2026-12-30",
     "official_site": "https://psc.uk.gov.in",
     "physical": [],
@@ -241,11 +236,11 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Uttarakhand Public Service Commission has released the notification for 289 Junior Engineer vacancies. Eligible candidates can apply online through the official website by 19 January 2027.",
-    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने 289 कनिष्ठ अभियंता रिक्तियों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 19 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Uttarakhand Public Service Commission has released the notification for 289 Junior Engineer vacancies under the Combined State Junior Engineer Service Examination 2026. Eligible candidates can apply online through the official website by 19 January 2027.",
+    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने उत्तराखंड सम्मिलित राज्य कनिष्ठ अभियंता सेवा परीक्षा 2026 के अंतर्गत 289 कनिष्ठ अभियंता रिक्तियों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 19 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "As per the detailed notification",
+        "detail_en": "As per detailed notification",
         "detail_hi": "विस्तृत विज्ञापन के अनुसार",
         "post_en": "Junior Engineer",
         "post_hi": "कनिष्ठ अभियंता",
@@ -254,10 +249,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Engineering diploma or degree holders aspiring for a government job in Uttarakhand"
+      "Engineering diploma holders aspiring for a government job in Uttarakhand"
     ],
     "who_hi": [
-      "उत्तराखंड में सरकारी नौकरी की इच्छा रखने वाले इंजीनियरिंग डिप्लोमा या डिग्री धारक"
+      "उत्तराखंड में सरकारी नौकरी की इच्छा रखने वाले इंजीनियरिंग डिप्लोमा धारक"
     ]
   },
   "pdf": {
@@ -267,10 +262,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-30T07:18:49Z",
-  "qual": [
-    "diploma"
-  ],
-  "rewrite": true,
   "slug": "ukpsc-junior-engineer-recruitment-2026-apply-online-for-289-post",
   "source_id": "ukpsc-home",
   "status": "approved",
