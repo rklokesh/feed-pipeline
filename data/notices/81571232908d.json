@@ -1,0 +1,65 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "admit_card": {
+      "evidence": "eduled for DV will get an email and SMS to download their e-call letter from RRB Website. Block date for absentee candidate will be 08.02.2027. Failure to report for document verification tantamount to rejection",
+      "source": "rule",
+      "value": "2027-02-08"
+    },
+    "advt_no": {
+      "evidence": {
+        "advt_no": "Document verification for the post of Technician Gr. I against CEN No. 02/2026- Technician Gr. I"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No. 02/2026"
+    },
+    "apply_or_official_url": {
+      "evidence": "and fill up the 2 mark of identifications on the portal of https://oirms-ir.gov.in/rrbdv. For DV, candidate should produce all the original documents along with 2 set of",
+      "source": "rule",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "The shortlisted candidates are advise to upload their documents, photo and signature and fill up the 2 mark of identifications on the portal of https://oirms-ir.gov.in/rrbdv."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "fee_amounts": {
+      "evidence": "to four days. Candidates have to pay the prescribed medical fee of Rs.24/-. Accordingly, candidates have to come prepared for DV and medical examination. 4.0: The shortlisted candidates are advise to upload their documents, photo and signature and fill up the 2 mark of identifications on the portal of https://oirms-ir.gov.in/rrbdv. For DV",
+      "source": "rule",
+      "value": [
+        24
+      ]
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Document verification for the post of Technician Gr. I against CEN No. 02/2026- Technician Gr. I"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Technician Gr. I"
+      ]
+    }
+  },
+  "first_seen": "2026-12-30T13:19:39+00:00",
+  "id": "81571232908d",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 841982,
+    "pages": 2,
+    "sha256": "d271d245534bb2f1cb0af94ea0022e4727f7194a7d3a067388c7d3c62e9497a3",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 02/2026: Main DV Publishing",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798635690872Main_DV_Publishing.pdf/examsDocuments"
+}

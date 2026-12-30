@@ -1,0 +1,95 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-09"
+    },
+    "apply_or_official_url": {
+      "evidence": "t ^ra1%T ¥fRcr «inctj|(^ni, Tj^arr nqr mswrr ^qrarw afratrr http://www.mpp5c.mp.g0v.in/■>?? UcplRlcl utlU'll I ^ : x[ZF trftPlFT qehllijld ^ ^ ^ ^ ^/ [^Itlctjlq ^ atH ^",
+      "source": "rule",
+      "value": "http://www.mpp5c.mp.g0v.in/■"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-10"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mppsc.mp.gov.in"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-03-07"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": null,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-09"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant engineer (Civil)",
+        "Assistant engineer (Electrical)",
+        "Assistant Engineer (mechanical)"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Degree in Engineering"
+    }
+  },
+  "first_seen": "2026-12-30T13:19:39+00:00",
+  "id": "fa3f043a9253",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1131480,
+    "pages": 23,
+    "sha256": "ca440e2d29778b83c4a26635ed885b25e9d3400989d65b7f786335f8016edd7f",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement for State Engineering Service Exam 2026 (Advt. No./18/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Engineering_Service_Exam_2026_Dated_30_12_2026.pdf"
+}
