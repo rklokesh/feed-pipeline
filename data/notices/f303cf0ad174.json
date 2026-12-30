@@ -1,0 +1,27 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest:503"
+  },
+  "fields": {
+    "apply_or_official_url": {
+      "evidence": "aWr ^ ^fraf^icT ^aw xsnwiM. q^an cf^ir qrewR nifRmzr 3n#T ^ http://www.nippsc.mp.gov.in/' T? WflRld WRTTI ^: Wf MP'tuim ^4>lRld ^^ ^ qfe^ ^/ l^f^cblq ^s qn ^ 3ff^ t^ -sf",
+      "source": "rule",
+      "value": "http://www.nippsc.mp.gov.in/'"
+    }
+  },
+  "first_seen": "2026-12-30T15:36:25+00:00",
+  "id": "f303cf0ad174",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1158744,
+    "pages": 23,
+    "sha256": "525d9f08d1f3d9145d15ca2a15230ba5c8d0c2df42669d73bc562af3946ce96f",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement for State Engineering Service Exam 2027 (Advt. No./18/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Engineering_Service_Exam_2027_Dated_30_12_2026.pdf"
+}

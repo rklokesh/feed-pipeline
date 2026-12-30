@@ -1,0 +1,105 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "17/2026"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-17"
+    },
+    "apply_or_official_url": {
+      "evidence": "it WRd WR*fl, trffw %5rt MKMSPH ^ttJRRR aiiql'l ^ Sd'dl^c; http://www.mpp5c.mp.g0v.in/tR WctJlRld R)dl «1R'II I (1) a(fj^^^^CTqftg(Rt5i7?M^>ar«itffa(#TiFTynifit^5w^^^w5",
+      "source": "rule",
+      "value": "http://www.mpp5c.mp.g0v.in/tR"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-03-18"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mppsc.mp.gov.in"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-09-01"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-17"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Taxation Assistant"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduation degree from a recognized university"
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 6
+    }
+  },
+  "first_seen": "2026-12-30T15:36:25+00:00",
+  "id": "fe794e74242b",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1086874,
+    "pages": 21,
+    "sha256": "0f662ff5ebb4b6f4a7f15de25f9a0700d6405f13ab411f1f3914bdac892e16fc",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement for Taxation Assistant 2027 (Advt. No./17/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_Taxation_Assistant_2027_Dated_30_12_2026.pdf"
+}
