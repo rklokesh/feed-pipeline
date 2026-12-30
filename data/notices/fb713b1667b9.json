@@ -1,0 +1,54 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "CEN 02/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 02/2026"
+    },
+    "apply_or_official_url": {
+      "evidence": "उ(cid:224)मीदवार(cid:585) को अपने डीवी स ेपहल ेपोट(cid:91)ल https://oirms-ir.gov.in/rrbdv के मा(cid:218)यम स ेसभी आव(cid:230)यक द(cid:232)तावेज(cid:585) (जैसे श(cid:162)",
+      "source": "rule",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://oirms-ir.gov.in/rrbdv"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "06/10/2026, 07/10/2026, 08/10/2026 and 09/10/2026"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "TECHNICIAN GRADE III",
+        "तकनीशियन ग्रेड III"
+      ]
+    }
+  },
+  "first_seen": "2026-12-30T10:03:15+00:00",
+  "id": "fb713b1667b9",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 860551,
+    "pages": 2,
+    "sha256": "bdb981377f0ad65c1bf4897e91a735718001c437cab4f65fc62e6ed6ac26513f",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 02/2026: Publishing Tech 3 numbers",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798622657014Publishing_Tech_3_numbers.pdf/examsDocuments"
+}

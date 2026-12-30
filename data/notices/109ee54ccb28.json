@@ -1,0 +1,53 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Senior Resident",
+        "Senior Resident against GDMO"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Application for the post of Senior Resident/Senior Resident against GDMO."
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "MBBS, PG Diploma, PG Degree, DNB"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "MBBS / PG Diploma / PG Degree / DNB"
+      }
+    }
+  },
+  "first_seen": "2026-12-30T10:03:15+00:00",
+  "id": "109ee54ccb28",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 997179,
+    "pages": 2,
+    "sha256": "3578ebf910757abb31dcaa3001fba86ebf9bdddb122ee15006afed56df2902a3",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College and Hospital, Haridwar, Uttarakhand Walk-in Interview on 31.12.2026 for recruitment of Faculty and Senior Residents on a contract basis at ESIC Medical College & Hospital, Haridwar.- PDF size:(590.03 KB) . Vetting of Advertisement Note- PDF size:(571.16 KB) . Senior Resident A",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Senior_Resident_Application_Form_1798623499.pdf"
+}
