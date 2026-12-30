@@ -1,0 +1,119 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "20/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "20/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "age_limit": "21 अभ्यर्थियों की आयु गणना 01.01.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "08.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-08"
+    },
+    "apply_or_official_url": {
+      "evidence": "te upm uppppM, pftap Pter ppt prewppprapp -spriprit ^d-Hl^d http://www.mppsc.mp.gov.in/PIPPPterisPTPPPPTI (1) -siteRri ri prispp % pspp Tri-sfjptff ari PTP pprit teef ^ ri niaiWR -sppte",
+      "source": "rule",
+      "value": "http://www.mppsc.mp.gov.in/PIPPPterisPTPPPPTI"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "09.04.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-09"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.mppsc.mp.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mppsc.mp.gov.in"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "3000/-"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "08.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-08"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Assistant Director Gramodyog (Handloom)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Director Gramodyog (Handloom)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Graduate Degree in relevant field"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduate Degree in relevant field as per rules"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "UR SC ST OBC EWS Total\n3 1 0 0 1 5"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 5
+    }
+  },
+  "first_seen": "2026-12-30T17:19:36+00:00",
+  "id": "21dbf46fe5e0",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1089923,
+    "pages": 21,
+    "sha256": "4d1ae8c1cfef93caccfd1e4c1c6db252adcf1db7a6a5ec64b8a649611bd46c21",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement for Assistant Director Gramodhyog (Handloom) 2027 (Advt. No./20/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_Assistant_Director_Gramodhyog(Handloom)_2027_Dated_30_12_2026.pdf"
+}
