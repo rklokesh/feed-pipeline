@@ -1,0 +1,85 @@
+{
+  "board_url": "https://hssc.gov.in/publicNotice",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "(GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. In continuation of the P",
+      "source": "rule",
+      "value": "01/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "01/2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "nloaded by visiting the link for respective advertisements: https://adv012026.hryssc.com/ 2. The notice is available on the website of HSSC i.e. www.hssc.gov.in --Sd/--",
+      "source": "rule",
+      "value": "https://adv012026.hryssc.com/"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://adv012026.hryssc.com/"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://adv012026.hryssc.com/"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "02-01-2027 to 07-01-2027"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "02-01-2027... 07-01-2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "MALE CONSTABLE (GD)",
+        "MALE CONSTABLE (GOVERNMENT RAILWAY POLICE)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE)"
+      }
+    }
+  },
+  "first_seen": "2026-12-30T11:49:33+00:00",
+  "id": "c92afa7d65ca",
+  "kind": "notification",
+  "org": "HSSC",
+  "pdf": {
+    "bytes": 291078,
+    "pages": 1,
+    "sha256": "e4e4be6c9487046755a51334ce5c0a88263c93045a599f41719d7cdc4ed4f2e2",
+    "text_kind": "text"
+  },
+  "source_id": "hssc-notices",
+  "status": "pending_review",
+  "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. 01/2026 01 & 03 2026-12-30",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c6c316cd003e/publicNotice"
+}
