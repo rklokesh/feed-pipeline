@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "legal affidavit filed in the supreme court, not a job notice or recruitment update",
+    "summary_en": "This is a court affidavit related to a writ petition in the Supreme Court concerning the National Testing Agency.",
+    "summary_hi": "यह राष्ट्रीय परीक्षण एजेंसी से संबंधित सर्वोच्च न्यायालय में एक रिट याचिका से जुड़ा न्यायालय का हलफनामा है।",
+    "title_en": "Supreme Court Affidavit in Writ Petition regarding NTA",
+    "title_hi": "राष्ट्रीय परीक्षण एजेंसी से संबंधित रिट याचिका में सर्वोच्च न्यायालय का हलफनामा",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -23,7 +38,7 @@
     "text_kind": "text"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Affidavit Dated 28.05.2026 of Dr. K. Radhakrishnan in WPC No.651 of 2026 before Supreme Court Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf"
 }

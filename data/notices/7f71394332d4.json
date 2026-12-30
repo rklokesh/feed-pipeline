@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Court case affidavit document, not a job, result, or exam notice",
+    "summary_en": "This is a court affidavit notice related to a Supreme Court writ petition and is not required for the main job listing.",
+    "summary_hi": "यह उच्चतम न्यायालय की याचिका से संबंधित एक शपथ पत्र सूचना है।",
+    "title_en": "NTA DOPT Affidavit in Supreme Court WPC 651 of 2026",
+    "title_hi": "एनटीए डोपर्ट शपथ पत्र उच्चतम न्यायालय",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "ocr"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "DOPT Affidavit Dated 05.10.2026 in WPC No. 651 of 2026 before Supreme Court. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261230211053.pdf"
 }

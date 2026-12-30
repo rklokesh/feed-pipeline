@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "legal court document/affidavit submission, not a job notice or recruitment update",
+    "summary_en": "This is a legal court filing and affidavit submitted by the National Testing Agency in the Supreme Court of India.",
+    "summary_hi": "यह राष्ट्रीय परीक्षण एजेंसी द्वारा भारत के उच्चतम न्यायालय में प्रस्तुत एक कानूनी अदालत का हलफनामा है।",
+    "title_en": "NTA Affidavit in Supreme Court PIL Writ Petition",
+    "title_hi": "एनटीए हलफनामा उच्चतम न्यायालय जनहित याचिका",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -23,7 +38,7 @@
     "text_kind": "text"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Affidavit Dated 28.05.2026 of NTA in WPC No.651 of 2026 before Supreme Court Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf"
 }
