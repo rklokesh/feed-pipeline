@@ -1,0 +1,83 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ecruitment/ESICHMC-2025 (cid:9)(cid:9)ददननाांकंक:30-12-2026 Advertisement No. 06/2026 Recruitment of Teaching Faculty on contract basis at ESIC Medical College & Hos",
+      "source": "rule",
+      "value": "06/2026"
+    },
+    "age_limit": {
+      "evidence": "Age Limit as on 01.01.2027: 69 Years (Not Exceeding) for Teaching faculty",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_url": {
+      "evidence": "Result will be displayed in Website: www.esic.gov.inand Offer of Appointment will be sent through E-mail.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": "Date of Interview:12.01.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-12"
+    },
+    "fee": {
+      "evidence": "All Other categories ₹ 500/-",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obc": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "post_names": {
+      "evidence": "Total 10 16 08",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor"
+      ]
+    },
+    "qualification": {
+      "evidence": "Educational Qualifications: As per NMC (MCI) guidelines as stipulated in Gazzete Notification NO-CG-DL-E-05072025-264399 dated 30.06.2025.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per NMC (MCI) guidelines as stipulated in Gazzete Notification NO-CG-DL-E-05072025-264399 dated 30.06.2025."
+    },
+    "total_vacancies": {
+      "evidence": "Total 10 16 08",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 34
+    }
+  },
+  "first_seen": "2026-12-30T11:19:41+00:00",
+  "id": "3c8f8ed42f29",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 300939,
+    "pages": 5,
+    "sha256": "e8f161def57d6d389a054788b8137ca84aa250a32ac6358d605cdbb730e8fa27",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "3 ESIC Medical College & Hospital, Varanasi Recruitment of Teaching Faculty on contract basis at ESIC Medical College & Hospital, Pandeypur, Varanasi- PDF size:(293.89 KB) . 2026-12-30 Interview (2027-01-12) 12902/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628330.pdf"
+}

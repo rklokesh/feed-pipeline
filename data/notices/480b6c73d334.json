@@ -1,0 +1,112 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ecruitment/ESICHMC-2025 (cid:9)(cid:9)ददननाांकंक:30-12-2026 Advertisement No. 07/2026 Recruitment of Teaching Faculty in Super Speciality Departments on contract bas",
+      "source": "rule",
+      "value": "07/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "age_limit": "Not exceeding 69 years as on date of interview"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-13",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "Date of Interview: 13.01.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-13"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "Result will be displayed in Website: www.esic.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "Date of Interview: 13.01.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-13"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "All Other categories ₹ 500/-"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obc": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "Date of Interview: 13.01.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-13"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Recruitment of Teaching Faculty in Super Speciality Departments on contract basis at ESIC Medical College & Hospital, Pandeypur, Varanasi."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor",
+        "Full-Time Super Specialist",
+        "Part-Time Super Specialist"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "As per latest NMC (National Medical Commission) guidelines."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per latest NMC guidelines for Faculty; DM/MCh/DNB in the concerned subject for Super Specialists."
+    },
+    "total_vacancies": {
+      "evidence": "Date for Eligibility of Qualifying Degree/ Experience:01/01/2027 VACANCIES IN SUPER SPECIALITY DEPARTMENTS Associate Assistant Sl. Department Professor Pr",
+      "source": "rule",
+      "value": 2027
+    }
+  },
+  "first_seen": "2026-12-30T11:19:41+00:00",
+  "id": "480b6c73d334",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 303534,
+    "pages": 5,
+    "sha256": "d0e907ed18765b0ec47dd275b87d6b5e4ce6b0f7edbb0bac53236fb5668cff03",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 ESIC Medical College & Hospital, Varanasi Recruitment of Teaching Faculty in Super Speciality Departments on contract basis at ESIC Medical College & Hospital, Pandeypur, Varanasi.- PDF size:(296.42 KB) . 2026-12-30 Interview (2027-01-13) 12903/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_in_Super_Speciality_Departments_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Pandeypur_Varanasi_1798628416.pdf"
+}
