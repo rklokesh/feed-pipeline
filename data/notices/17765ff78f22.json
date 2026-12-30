@@ -1,0 +1,143 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No. 10 /2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN No. 10 /2026"
+      }
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": null,
+        "min": null
+      }
+    },
+    "age_limit_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "age_limit": "As per detailed CEN"
+      }
+    },
+    "apply_last": {
+      "evidence": "v.in). Opening date of Application : 05-01-2027 (Tentative) Closing date of submission of Application : 03-02-2027 (23:59 hrs.) (Tentative) Educational Qualification Tentative Initial pay Age Post and Medical Standards Vacanci",
+      "source": "rule",
+      "value": "2027-02-03"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "03-02-2027 (23:59 hrs.) (Tentative)"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "आवेदन-पत्र के वल ऑनलाइन माध्यम से ही स्वीकार ट्कए जाएँगे। (https://www.rrbapply.gov.in) आवेदन प्रारम्भ ह ने की ट्तट्थ : 05-01-2027 (सोंिाट्वत) आवेदन जमा करने की अोंट्",
+      "source": "rule",
+      "value": "https://www.rrbapply.gov.in"
+    },
+    "apply_start": {
+      "evidence": "ted THROUGH ONLINE MODE ONLY (https://www.rrbapply.gov.in). Opening date of Application : 05-01-2027 (Tentative) Closing date of submission of Application : 03-02-2027 (23:59 hrs.) (Tentative) Educational Qualification Tentativ",
+      "source": "rule",
+      "value": "2027-01-05"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "05-01-2027 (Tentative)"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.rrbapply.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://www.rrbapply.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Various Posts in Level 1 of 7th CPC Pay Matrix"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Various Posts in Level-1"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per detailed CEN"
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "As per detailed CEN"
+      }
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 35600
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "35600 (Approx)"
+      }
+    }
+  },
+  "first_seen": "2026-12-30T06:43:46+00:00",
+  "id": "17765ff78f22",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 262173,
+    "pages": 2,
+    "sha256": "e94a0150b26906a89d942c0cf5896c8e2030442edde18b98fe94fa01e6c297a5",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 10/2026: Level1-IndicativeNotice",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments"
+}

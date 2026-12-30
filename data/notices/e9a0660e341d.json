@@ -1,0 +1,65 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN 01/2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "CEN 01/2026(ASSISTANT LOCO PILOT)"
+      }
+    },
+    "exam_date": {
+      "evidence": "r the CEN 01/2026 (ALP) is as under. Sl. No CEN POST CBT -2 Exam Date 1 CEN 01/2026 Assistant Loco Pilot (ALP) 02.02.2027 & 03.02.2027 2. The LINK for viewing the Exam City & Date and downloading of Travel Aut",
+      "source": "rule",
+      "value": "2027-02-02"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "02.02.2027 & 03.02.2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Loco Pilot"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "CEN 01/2026 Assistant Loco Pilot (ALP)"
+      }
+    }
+  },
+  "first_seen": "2026-12-30T06:43:46+00:00",
+  "id": "e9a0660e341d",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 139507,
+    "pages": 1,
+    "sha256": "710fbd9d31d11a06e79d2262e2bcaeb53c38f54a4f6d6360754833e4c9e9527c",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 01/2026: cbt2 schedule Eng",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798612438578cbt2_schedule_Eng.pdf/examsDocuments"
+}
