@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-05-24",
+    "list": true,
+    "posts": "Assistant Professor (Sanskrit Prachya)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Madhya Pradesh Public Service Commission has invited online applications for Assistant Professor Sanskrit Prachya Exam 2027. Eligible candidates can apply online through the MPOnline website.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक प्राध्यापक संस्कृत प्राच्य परीक्षा 2027 के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार एमपीऑनलाइन वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "MPPSC Assistant Professor Recruitment 2027 – Apply Online for Sanskrit Prachya",
+    "title_hi": "एमपीपीएससी सहायक प्राध्यापक संस्कृत प्राच्य भर्ती 2027 – ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 1
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 40,
+    "age_min": 21,
+    "age_on": "2027-01-01",
+    "domicile": null,
+    "qual": "postgraduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -73,16 +99,310 @@
   },
   "first_seen": "2026-12-31T15:35:27+00:00",
   "id": "d18910cbb8bf",
+  "issue": 3413,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-31",
   "org": "MPPSC",
+  "page": {
+    "after_en": [
+      "Written examination",
+      "Interview stage for qualified candidates",
+      "Document verification and final appointment"
+    ],
+    "after_hi": [
+      "लिखित परीक्षा",
+      "योग्य उम्मीदवारों के लिए साक्षात्कार चरण",
+      "दस्तावेज़ सत्यापन और अंतिम नियुक्ति"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "21 years",
+        "value_hi": "21 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "40 years",
+        "value_hi": "40 वर्ष"
+      },
+      {
+        "label_en": "Age calculated as on",
+        "label_hi": "आयु की गणना",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      }
+    ],
+    "apply_start": "2027-04-25",
+    "apply_url": "https://www.mponline.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check your age as on 01 Jan 2027.",
+      "Verify your educational eligibility including NET/SLET/SET.",
+      "Keep scanned documents, photo, and signature ready.",
+      "Submit the online application and fee well before the last date."
+    ],
+    "checklist_hi": [
+      "01 जनवरी 2027 के अनुसार अपनी आयु की जांच करें।",
+      "नेट/स्लैत/सेट सहित अपनी शैक्षणिक पात्रता सत्यापित करें।",
+      "स्कैन किए गए दस्तावेज, फोटो और हस्ताक्षर तैयार रखें।",
+      "अंतिम तिथि से काफी पहले ऑनलाइन आवेदन और शुल्क जमा करें।"
+    ],
+    "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
+    "dates": [
+      {
+        "label_en": "Date of Notification",
+        "label_hi": "अधिसूचना की तिथि",
+        "value_en": "31 Dec 2026",
+        "value_hi": "31 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "25 Apr 2027",
+        "value_hi": "25 अप्रैल 2027"
+      },
+      {
+        "label_en": "Last date to apply online",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "24 May 2027",
+        "value_hi": "24 मई 2027"
+      },
+      {
+        "label_en": "Correction window starts",
+        "label_hi": "त्रुटि सुधार विंडो शुरू",
+        "value_en": "28 Apr 2027",
+        "value_hi": "28 अप्रैल 2027"
+      },
+      {
+        "label_en": "Correction window ends",
+        "label_hi": "त्रुटि सुधार विंडो समाप्त",
+        "value_en": "27 May 2027",
+        "value_hi": "27 मई 2027"
+      }
+    ],
+    "documents_en": [
+      "Educational mark sheets and certificates",
+      "Postgraduate degree certificate",
+      "NET/SLET/SET scorecard",
+      "Category / Caste certificate (if applicable)",
+      "Aadhaar card or valid photo ID proof",
+      "Passport size photograph and signature"
+    ],
+    "documents_hi": [
+      "शैक्षणिक अंकसूची और प्रमाण पत्र",
+      "स्नातकोत्तर डिग्री प्रमाण पत्र",
+      "नेट/स्लैत/सेट स्कोरकार्ड",
+      "श्रेणी / जाति प्रमाण पत्र (यदि लागू हो)",
+      "आधार कार्ड या वैध फोटो पहचान प्रमाण",
+      "पासपोर्ट साइज फोटोग्राफ और हस्ताक्षर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Post Graduation in relevant subject with minimum 55% marks and qualified in NET / SLET / SET.",
+        "value_hi": "संबंधित विषय में न्यूनतम 55% अंकों के साथ स्नातकोत्तर और नेट / स्लैत / सेट उत्तीर्ण।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "The Madhya Pradesh Public Service Commission conducts this examination to recruit qualified candidates for Assistant Professor positions in various subjects across government colleges in Madhya Pradesh.",
+        "a_hi": "मध्य प्रदेश लोक सेवा आयोग मध्य प्रदेश के सरकारी कॉलेजों में विभिन्न विषयों में सहायक प्राध्यापक के पदों पर योग्य उम्मीदवारों की भर्ती के लिए यह परीक्षा आयोजित करता है।",
+        "q_en": "What is MPPSC Assistant Professor Exam?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक परीक्षा क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "₹57,700 (Level 10)",
+        "value_hi": "₹57,700 (लेवल 10)"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to apply online is 24 May 2027.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
+        "q_en": "What is the last date to apply for MPPSC Assistant Professor Sanskrit Prachya Exam 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक संस्कृत प्राच्य परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The application fee for General and out-of-state candidates is ₹500.",
+        "a_hi": "सामान्य और अन्य राज्य के उम्मीदवारों के लिए आवेदन शुल्क ₹500 है।",
+        "q_en": "What is the application fee for General category candidates?",
+        "q_hi": "सामान्य श्रेणी के उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
+        "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 के अनुसार 21 से 40 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Candidates must possess a Post Graduation degree in the relevant subject with at least 55% marks along with NET, SLET, or SET qualification.",
+        "a_hi": "उम्मीदवार के पास संबंधित विषय में कम से कम 55% अंकों के साथ स्नातकोत्तर की डिग्री और नेट, स्लैत या सेट की योग्यता होनी चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹250",
+        "cat_en": "MP State SC / ST / OBC / PwD / Female",
+        "cat_hi": "मप्र राज्य के एससी / एसटी / ओबीसी / दिव्यांग / महिला"
+      },
+      {
+        "amount": "₹500",
+        "cat_en": "Others / General (All other states and General)",
+        "cat_hi": "अन्य / सामान्य (अन्य सभी राज्य और सामान्य)"
+      }
+    ],
+    "h1_en": "MPPSC Assistant Professor Recruitment 2027 – Apply Online for Sanskrit Prachya",
+    "h1_hi": "एमपीपीएससी सहायक प्राध्यापक संस्कृत प्राच्य भर्ती 2027 – ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official MPOnline or MPPSC website.",
+      "Click on the apply online link for Assistant Professor Sanskrit Prachya Exam 2027.",
+      "Fill in the required personal and educational details accurately.",
+      "Upload scanned documents and photograph/signature as per specifications.",
+      "Pay the requisite application fee and submit the form.",
+      "Take a printout of the final submitted application form for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक एमपीऑनलाइन या एमपीपीएससी वेबसाइट पर जाएं।",
+      "सहायक प्राध्यापक संस्कृत प्राच्य परीक्षा 2027 के लिए ऑनलाइन आवेदन लिंक पर क्लिक करें।",
+      "आवश्यक व्यक्तिगत और शैक्षणिक विवरण सही-सही भरें।",
+      "निर्दिष्ट विनिर्देशों के अनुसार स्कैन किए गए दस्तावेज़ और फोटो/हस्ताक्षर अपलोड करें।",
+      "आवश्यक आवेदन शुल्क का भुगतान करें और फॉर्म जमा करें।",
+      "भविष्य के संदर्भ के लिए अंतिम रूप से सबमिट किए गए आवेदन पत्र का प्रिंटआउट लें।"
+    ],
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released Advertisement No. 35/2026 for the recruitment of Assistant Professor (Sanskrit Prachya) under the Higher Education Department, Government of Madhya Pradesh. The online application process begins on 25 April 2027 and will conclude on 24 May 2027. Candidates who possess the required postgraduate qualification along with NET, SLET, or SET can apply online through the official MPOnline portal. Interested applicants should carefully review the eligibility criteria, age limits, and important instructions before submitting their applications.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक (संस्कृत प्राच्य) के पदों पर भर्ती के लिए विज्ञापन क्रमांक 35/2026 जारी किया है। ऑनलाइन आवेदन प्रक्रिया 25 अप्रैल 2027 से शुरू होगी और 24 मई 2027 को समाप्त होगी। जिन उम्मीदवारों के पास आवश्यक स्नातकोत्तर योग्यता के साथ नेट, स्लैत या सेट है, वे आधिकारिक एमपीऑनलाइन पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "last_date": "2027-05-24",
+    "mistakes_en": [
+      "Entering incorrect category or personal details during online submission.",
+      "Failing to complete payment before the final deadline.",
+      "Not uploading clear scanned copies of required documents."
+    ],
+    "mistakes_hi": [
+      "ऑनलाइन आवेदन के दौरान गलत श्रेणी या व्यक्तिगत विवरण दर्ज करना।",
+      "अंतिम समय सीमा से पहले भुगतान पूरा करने में विफल रहना।",
+      "आवश्यक दस्तावेजों की स्पष्ट स्कैन की गई प्रतियां अपलोड न करना।"
+    ],
+    "not_en": [
+      "Candidates lacking the mandatory postgraduate percentage or NET/SLET/SET qualifications."
+    ],
+    "not_hi": [
+      "अनिवार्य स्नातकोत्तर प्रतिशत या नेट/स्लैत/सेट योग्यता न रखने वाले उम्मीदवार।"
+    ],
+    "notice_date": "2026-12-31",
+    "official_site": "https://www.mppsc.mp.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post",
+        "label_hi": "पद",
+        "value_en": "Assistant Professor (Sanskrit Prachya)",
+        "value_hi": "सहायक प्राध्यापक (संस्कृत प्राच्य)"
+      },
+      {
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल पद",
+        "value_en": "1",
+        "value_hi": "1"
+      },
+      {
+        "label_en": "Apply Online Dates",
+        "label_hi": "ऑनलाइन आवेदन तिथियां",
+        "value_en": "25 Apr 2027 – 24 May 2027",
+        "value_hi": "25 अप्रैल 2027 – 24 मई 2027"
+      },
+      {
+        "label_en": "Age Limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "21–40 years (as on 01 Jan 2027)",
+        "value_hi": "21–40 वर्ष (01 जनवरी 2027 के अनुसार)"
+      },
+      {
+        "label_en": "Educational Qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Post Graduation in relevant subject with 55% marks and NET/SLET/SET",
+        "value_hi": "संबंधित विषय में 55% अंकों के साथ स्नातकोत्तर और नेट/स्लैत/सेट"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "35/2026",
+        "value_hi": "35/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "₹57,700 (Level 10)",
+        "value_hi": "₹57,700 (लेवल 10)"
+      }
+    ],
+    "selection_en": [
+      "Written Examination",
+      "Interview"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा",
+      "साक्षात्कार"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Assistant Professor Sanskrit",
+      "line_hi": "सहायक प्राध्यापक संस्कृत",
+      "posts": "1"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Madhya Pradesh Public Service Commission has invited online applications for Assistant Professor (Sanskrit Prachya) Exam 2027 under the Higher Education Department. Eligible candidates can apply online from 25 April 2027 to 24 May 2027 through the MPOnline website.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने उच्च शिक्षा विभाग के अंतर्गत सहायक प्राध्यापक (संस्कृत प्राच्य) परीक्षा 2027 के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार एमपीऑनलाइन वेबसाइट के माध्यम से 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Total Vacancy: 1",
+        "detail_hi": "कुल पद: 1",
+        "post_en": "Assistant Professor (Sanskrit Prachya)",
+        "post_hi": "सहायक प्राध्यापक (संस्कृत प्राच्य)",
+        "total": "1"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Postgraduates in Sanskrit Prachya with NET/SLET/SET and aged between 21 and 40 years."
+    ],
+    "who_hi": [
+      "संस्कृत प्राच्य में स्नातकोत्तर और नेट/स्लैत/सेट पास तथा 21 से 40 वर्ष की आयु के उम्मीदवार।"
+    ]
+  },
   "pdf": {
     "bytes": 1375937,
     "pages": 29,
     "sha256": "e4ad5763b1eb43c7f24aedaa82004ef501ab8d1bd7c53b55a3685ab3cc08950b",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T15:43:21Z",
+  "qual": [
+    "postgraduate"
+  ],
+  "slug": "mppsc-assistant-professor-recruitment-2027-apply-online-for-sans",
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Recruitment Advertisement For Assistant Professor (Sanskrit Prachya) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./35/2026), Dated 31/12/2026",
   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Sanskrit_Prachya_Exam_2027_Dated_31_12_2026.pdf"
 }
