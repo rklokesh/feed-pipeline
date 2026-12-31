@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://hssc.gov.in/advertisement",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-23",
+    "list": true,
+    "posts": "Group-C posts",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Haryana Staff Selection Commission has invited online applications for direct recruitment to various Group-C posts. Eligible candidates who qualified in CET Phase-II can apply online from January 11, 2027, to January 23, 2027.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग ने विभिन्न ग्रुप-सी पदों पर सीधी भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। सीईटी उत्तीर्ण योग्य उम्मीदवार 11 जनवरी 2027 से 23 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "HSSC Group-C Recruitment 2027 – Apply Online for Advt. No. 04/2027",
+    "title_hi": "हरियाणा कर्मचारी चयन आयोग ग्रुप-सी भर्ती 2027 – ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": null,
+    "relax": {}
+  },
+  "exam": {
+    "key": "hssc-group-c-2027",
+    "name_en": "HSSC Group C 2027",
+    "name_hi": "एचएसएससी ग्रुप सी 2027"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -67,16 +97,303 @@
   },
   "first_seen": "2026-12-31T21:05:43+00:00",
   "id": "bd728c1a9ea8",
+  "issue": 3425,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2027-01-01",
   "org": "HSSC",
+  "page": {
+    "after_en": [
+      "Shortlisting of candidates for written/skill examination based on CET marks.",
+      "Conduct of written examination / skill test.",
+      "Document verification and final selection list."
+    ],
+    "after_hi": [
+      "सीईटी अंकों के आधार पर लिखित/कौशल परीक्षा के लिए उम्मीदवारों की शॉर्टलिस्टिंग।",
+      "लिखित परीक्षा / कौशल परीक्षा का आयोजन।",
+      "दस्तावेज़ सत्यापन और अंतिम चयन सूची।"
+    ],
+    "age": [],
+    "apply_start": "2027-01-11",
+    "apply_url": "https://adv042027.hryssc.com",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Verify your CET Phase-II qualification status.",
+      "Check the required essential qualifications for the specific post in Appendix-A.",
+      "Keep valid category and supporting certificates ready if claiming reservation.",
+      "Complete the online application and correction within the stipulated dates."
+    ],
+    "checklist_hi": [
+      "अपनी सीईटी फेज-II योग्यता स्थिति की जाँच करें।",
+      "परिशिष्ट-ए में विशिष्ट पद के लिए आवश्यक शैक्षणिक योग्यता की जांच करें।",
+      "आरक्षण का दावा करने पर वैध श्रेणी और सहायक प्रमाण पत्र तैयार रखें।",
+      "निर्धारित तिथियों के भीतर ऑनलाइन आवेदन और सुधार पूरा करें।"
+    ],
+    "conducted_by_en": "Haryana Staff Selection Commission (HSSC)",
+    "conducted_by_hi": "हरियाणा कर्मचारी चयन आयोग (HSSC)",
+    "dates": [
+      {
+        "label_en": "Date of Publication",
+        "label_hi": "प्रकाशन तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "11 Jan 2027",
+        "value_hi": "11 जनवरी 2027"
+      },
+      {
+        "label_en": "Closing date for online application",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "23 Jan 2027 (11:59 PM)",
+        "value_hi": "23 जनवरी 2027 (रात्रि 11:59 बजे)"
+      },
+      {
+        "label_en": "Correction/Edit in Application form",
+        "label_hi": "आवेदन पत्र में सुधार",
+        "value_en": "24 Jan 2027 to 26 Jan 2027 (11:59 PM)",
+        "value_hi": "24 जनवरी 2027 से 26 जनवरी 2027 (रात्रि 11:59 बजे)"
+      },
+      {
+        "label_en": "Admit Card Download",
+        "label_hi": "एडमिट कार्ड डाउनलोड",
+        "value_en": "To be communicated separately",
+        "value_hi": "बाद में सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Date of Examination",
+        "label_hi": "परीक्षा की तिथि",
+        "value_en": "To be communicated separately",
+        "value_hi": "बाद में सूचित किया जाएगा"
+      }
+    ],
+    "documents_en": [
+      "CET Phase-II Scorecard",
+      "Educational qualification certificates",
+      "Category certificate (BCA/BCB/EWS/DSC/OSC/ESM) issued within the prescribed validity dates if claiming reservation",
+      "Scanned photograph and signature"
+    ],
+    "documents_hi": [
+      "सीईटी फेज-II स्कोरकार्ड",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "आरक्षण का दावा करने पर निर्धारित वैधता तिथियों के भीतर जारी श्रेणी प्रमाण पत्र (BCA/BCB/EWS/DSC/OSC/ESM)",
+      "स्कैन की गई फोटो और हस्ताक्षर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Essential Qualification",
+        "label_hi": "आवश्यक योग्यता",
+        "value_en": "Qualified in CET Phase-II (Advt. No. 01/2025 Group-C) and must possess the minimum essential qualifications specified for respective posts in Appendix-A.",
+        "value_hi": "सीईटी फेज-II (विज्ञापन संख्या 01/2025 ग्रुप-सी) उत्तीर्ण होना चाहिए तथा परिशिष्ट-ए में संबंधित पदों के लिए निर्धारित न्यूनतम आवश्यक योग्यता होनी चाहिए।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [
+      {
+        "marks": "100",
+        "part_en": "Total Written Examination",
+        "part_hi": "कुल लिखित परीक्षा",
+        "questions": "100",
+        "time": "1 Hour 45 Minutes"
+      },
+      {
+        "marks": "Minus 1 mark for every un-attempted question (failure to fill the 5th circle). No negative marking for wrong attempts.",
+        "part_en": "Negative marking rule",
+        "part_hi": "नकारात्मक अंकन नियम",
+        "questions": "",
+        "time": ""
+      }
+    ],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment process conducted by the Haryana Staff Selection Commission for various Group-C posts in different departments, boards, and corporations of Haryana for candidates who have qualified in CET Phase-II.",
+        "a_hi": "यह हरियाणा कर्मचारी चयन आयोग द्वारा हरियाणा के विभिन्न विभागों, बोर्डों और निगमों में विभिन्न ग्रुप-सी पदों के लिए सीईटी फेज-II उत्तीर्ण उम्मीदवारों के वास्ते आयोजित की जाने वाली एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is HSSC Group-C Recruitment 2027?",
+        "q_hi": "हरियाणा कर्मचारी चयन आयोग ग्रुप-सी भर्ती 2027 क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Exam Pattern",
+        "label_hi": "परीक्षा पैटर्न",
+        "value_en": "100 Multiple Choice Questions (MCQs) for 100 marks. Duration: 1 Hour 45 Minutes. Bilingual (English & Hindi).",
+        "value_hi": "100 बहुविकल्पीय प्रश्न (MCQ) 100 अंकों के लिए। अवधि: 1 घंटा 45 मिनट। द्विभाषी (अंग्रेजी और हिंदी)।"
+      },
+      {
+        "label_en": "Negative Marking",
+        "label_hi": "नकारात्मक अंकन",
+        "value_en": "No negative marking for incorrect answers. However, leaving a question un-attempted without filling the fifth circle/bubble will result in a deduction of 1 mark.",
+        "value_hi": "गलत उत्तरों के लिए कोई नकारात्मक अंकन नहीं है। हालांकि, पांचवें गोले/बबल को भरे बिना प्रश्न अनुत्तरित छोड़ने पर 1 अंक की कटौती की जाएगी।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to submit the online application is January 23, 2027, up to 11:59 PM.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 23 जनवरी 2027 रात्रि 11:59 बजे तक है।",
+        "q_en": "What is the last date to apply for HSSC Group-C Recruitment 2027?",
+        "q_hi": "HSSC ग्रुप-सी भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "No, no application fee is required to be deposited by any candidate for applying against any post.",
+        "a_hi": "नहीं, किसी भी पद के लिए आवेदन करने हेतु किसी भी उम्मीदवार को कोई आवेदन शुल्क जमा करने की आवश्यकता नहीं है।",
+        "q_en": "Is there any application fee for HSSC Group-C Advt. No. 04/2027?",
+        "q_hi": "क्या HSSC ग्रुप-सी विज्ञापन संख्या 04/2027 के लिए कोई आवेदन शुल्क है?"
+      },
+      {
+        "a_en": "Candidates who have qualified in the CET Phase-II (Advt. No. 01/2025 Group-C) and meet the essential qualifications for the respective posts are eligible.",
+        "a_hi": "वे उम्मीदवार जो सीईटी फेज-II (विज्ञापन संख्या 01/2025 ग्रुप-सी) उत्तीर्ण कर चुके हैं और संबंधित पदों के लिए आवश्यक योग्यता रखते हैं, पात्र हैं।",
+        "q_en": "Who is eligible to apply for HSSC Group-C posts under Advt. No. 04/2027?",
+        "q_hi": "विज्ञापन संख्या 04/2027 के तहत HSSC ग्रुप-सी पदों के लिए आवेदन करने के लिए कौन पात्र है?"
+      },
+      {
+        "a_en": "Corrections or edits in the application form can be made from January 24, 2027, to January 26, 2027 (up to 11:59 PM).",
+        "a_hi": "आवेदन पत्र में सुधार 24 जनवरी 2027 से 26 जनवरी 2027 (रात्रि 11:59 बजे तक) किया जा सकता है।",
+        "q_en": "What are the dates for online application correction?",
+        "q_hi": "ऑनलाइन आवेदन में सुधार की तिथियां क्या हैं?"
+      },
+      {
+        "a_en": "Candidates can apply online through the official portal: https://adv042027.hryssc.com",
+        "a_hi": "उम्मीदवार आधिकारिक पोर्टल https://adv042027.hryssc.com के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply online?",
+        "q_hi": "ऑनलाइन आवेदन करने के लिए आधिकारिक वेबसाइट क्या है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0",
+        "cat_en": "All Categories",
+        "cat_hi": "सभी श्रेणियां"
+      }
+    ],
+    "h1_en": "HSSC Group-C Recruitment 2027 – Apply Online for Advt. No. 04/2027",
+    "h1_hi": "हरियाणा कर्मचारी चयन आयोग ग्रुप-सी भर्ती 2027 – ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official application website: https://adv042027.hryssc.com",
+      "Read all instructions carefully before filling out the application form.",
+      "Fill in the required details and upload mandatory documents.",
+      "Submit the application form before the closing date and take a printout for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक आवेदन वेबसाइट पर जाएं: https://adv042027.hryssc.com",
+      "आवेदन पत्र भरने से पहले सभी निर्देश ध्यान से पढ़ें।",
+      "आवश्यक विवरण भरें और अनिवार्य दस्तावेज अपलोड करें।",
+      "अंतिम तिथि से पहले आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें।"
+    ],
+    "intro_en": "Haryana Staff Selection Commission (HSSC) has released Advertisement No. 04/2027 for the recruitment of various Group-C posts. Candidates who have qualified in the Common Eligibility Test (CET) Phase-II are eligible to apply. Online applications can be submitted from January 11, 2027, up to January 23, 2027. No application fee is required to be deposited by any candidate. Read the official notification carefully for details on educational qualifications, reservation, and category-wise bifurcation.",
+    "intro_hi": "हरियाणा कर्मचारी चयन आयोग (HSSC) ने विभिन्न ग्रुप-सी पदों की भर्ती के लिए विज्ञापन संख्या 04/2027 जारी किया है। कॉमन एलिजिबिलिटी टेस्ट (CET) फेज-II उत्तीर्ण करने वाले उम्मीदवार आवेदन करने के पात्र हैं। ऑनलाइन आवेदन 11 जनवरी 2027 से 23 जनवरी 2027 तक जमा किए जा सकते हैं। किसी भी उम्मीदवार के लिए कोई आवेदन शुल्क देय नहीं है। शैक्षणिक योग्यता, आरक्षण और श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना ध्यान से पढ़ें।",
+    "last_date": "2027-01-23",
+    "mistakes_en": [
+      "Failing to fill the fifth circle/bubble for un-attempted questions, which leads to negative marking.",
+      "Submitting category certificates issued outside the valid date range specified in the notification.",
+      "Applying without qualifying in CET Phase-II."
+    ],
+    "mistakes_hi": [
+      "अनुत्तरित प्रश्नों के लिए पांचवां गोला/बबल न भरना, जिससे नकारात्मक अंकन होता है।",
+      "अधिसूचना में निर्दिष्ट वैध तिथि सीमा के बाहर जारी श्रेणी प्रमाण पत्र जमा करना।",
+      "सीईटी फेज-II उत्तीर्ण किए बिना आवेदन करना।"
+    ],
+    "not_en": [
+      "Candidates who have not qualified in CET Phase-II.",
+      "Reserved category candidates from states other than Haryana who claim reservation benefits (they will be considered under General category only)."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जिन्होंने सीईटी फेज-II उत्तीर्ण नहीं किया है।",
+      "हरियाणा के अलावा अन्य राज्यों के आरक्षित श्रेणी के उम्मीदवार जो आरक्षण का दावा करते हैं ( उन्हें केवल सामान्य श्रेणी के तहत माना जाएगा)।"
+    ],
+    "notice_date": "2027-01-01",
+    "official_site": "https://hssc.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post",
+        "label_hi": "पद",
+        "value_en": "Group-C Posts",
+        "value_hi": "ग्रुप-सी पद"
+      },
+      {
+        "label_en": "Apply Online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "11 Jan 2027 to 23 Jan 2027",
+        "value_hi": "11 जनवरी 2027 से 23 जनवरी 2027"
+      },
+      {
+        "label_en": "Application Fee",
+        "label_hi": "आवेदन शुल्क",
+        "value_en": "Nil (No fee required)",
+        "value_hi": "शून्य (कोई शुल्क नहीं)"
+      },
+      {
+        "label_en": "Exam Date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "To be communicated separately",
+        "value_hi": "बाद में सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Advertisement No.",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "04/2027",
+        "value_hi": "04/2027"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Shortlisting of candidates based on CET Phase-II marks (up to 10 times the number of vacancies, except for police and teaching posts).",
+      "Written Examination (Offline OMR-based) or Skill Examination.",
+      "Scrutiny of Documents."
+    ],
+    "selection_hi": [
+      "सीईटी फेज-II के अंकों के आधार पर उम्मीदवारों की शॉर्टलिस्टिंग (रिक्तियों की संख्या का अधिकतम 10 गुना, पुलिस और शिक्षण पदों को छोड़कर)।",
+      "लिखित परीक्षा (ऑफ़लाइन ओएमआर आधारित) या कौशल परीक्षा।",
+      "दस्तावेजों की जांच।"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Group-C Posts",
+      "line_hi": "ग्रुप-सी पद",
+      "posts": null
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Haryana Staff Selection Commission invites online applications for direct recruitment to various Group-C posts under Advt. No. 04/2027. Eligible candidates who qualified in CET Phase-II can apply online from January 11, 2027, to January 23, 2027.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग ने विज्ञापन संख्या 04/2027 के तहत विभिन्न ग्रुप-सी पदों पर सीधी भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। सीईटी फेज-II उत्तीर्ण योग्य उम्मीदवार 11 जनवरी 2027 से 23 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Refer to Appendix-A of the official notification for category-wise bifurcation and pay scales.",
+        "detail_hi": "श्रेणी-वार विवरण और वेतनमान के लिए आधिकारिक अधिसूचना का परिशिष्ट-ए (Appendix-A) देखें।",
+        "post_en": "Group-C Posts",
+        "post_hi": "ग्रुप-सी पद",
+        "total": "Various"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates who have qualified in CET Phase-II (Advt. No. 01/2025 Group-C) and fulfill the required educational qualifications for specific Group-C posts."
+    ],
+    "who_hi": [
+      "वे उम्मीदवार जिन्होंने सीईटी फेज-II (विज्ञापन संख्या 01/2025 ग्रुप-सी) उत्तीर्ण किया है और विशिष्ट ग्रुप-सी पदों के लिए आवश्यक शैक्षणिक योग्यता पूरी करते हैं।"
+    ]
+  },
   "pdf": {
     "bytes": 8228515,
     "pages": 101,
     "sha256": "34c3baccd4320e57a4b99f21af55f94cf6660398928db3c62e52931b3deb41f9",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T21:13:28Z",
+  "qual": [
+    "12th",
+    "graduate"
+  ],
+  "slug": "hssc-group-c-recruitment-2027-apply-online-for-advt-no-04-2027",
   "source_id": "hssc-adverts",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Advt. No. 04/2027 2027-01-01",
   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cddf31f90048/advertisements"
 }
