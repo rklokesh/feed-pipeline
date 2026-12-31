@@ -1,0 +1,84 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "्या:2 82- FacultyRecruitment/ESICHMC-2025 दिनांक:30-12-2026 Advertisement No. 07/2026 Recruitment of Teaching Faculty in Super Speciality Departments on contract bas",
+      "source": "rule",
+      "value": "07/2026"
+    },
+    "age_limit": {
+      "evidence": "Not exceeding 69 years as on date of interview",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-13",
+        "max": 69,
+        "min": null
+      }
+    },
+    "apply_url": {
+      "evidence": "वेबसाइट/ Website:w ww.esic.gov.in.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": "Date of Interview: 13.01.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "13.01.2027"
+    },
+    "fee": {
+      "evidence": "All Other categories ₹500/-",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 500,
+        "obc": 500,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "post_names": {
+      "evidence": "Recruitment of Teaching Faculty in Super Speciality Departments on contract basis at ESIC Medical College & Hospital, Pandeypur, Varanasi.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor",
+        "Full Time Super Specialist",
+        "Part-Time Super Specialist"
+      ]
+    },
+    "qualification": {
+      "evidence": "As per latest NMC (National Medical Commission) guidelines.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "As per latest NMC guidelines / DM/MCh/DNB in the concerned subject"
+    },
+    "total_vacancies": {
+      "evidence": "Date for Eligibility of Qualifying Degree/ Experience:01/01/2027 VACANCIES IN SUPER SPECIALITY DEPARTMENTS Associate Assistant SI. Department Professor Pr",
+      "source": "rule",
+      "value": 2027
+    }
+  },
+  "first_seen": "2026-12-31T10:05:27+00:00",
+  "id": "344ac83da3e7",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 1620982,
+    "pages": 10,
+    "sha256": "8d9f74a3446f8acb858f55899e499381d5cdc696cf3788097ca0b40a1a504c03",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Medical College & Hospital, Varanasi Recruitment for teaching faculty (Super Speciality) on contractual basis at ESIC Medical College and Hospital, Pandeypur, Varanasi- PDF size:(1.55 MB) . 2026-12-31 Interview (2027-01-13) 12909/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_for_teaching_faculty_Super_Speciality_on_contractual_basis_at_ESIC_Medical_College_and_Hospital_Pandeypur_Varanasi_1798711073.pdf"
+}
