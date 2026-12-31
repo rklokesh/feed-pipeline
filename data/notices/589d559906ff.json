@@ -1,5 +1,22 @@
 {
+  "auto_published": true,
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Miscellaneous Services",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "The Public Service Commission, West Bengal has released the list of candidates whose OMR sheets for the Miscellaneous Services Recruitment Preliminary Examination, 2024 have been rejected due to errors.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने विविध सेवाएं भर्ती प्रारंभिक परीक्षा 2024 के लिए उन उम्मीदवारों की सूची जारी कर दी है जिनकी ओएमआर शीट त्रुटियों के कारण अस्वीकार कर दी गई हैं।",
+    "title_en": "WBPSC Miscellaneous Services Exam OMR Rejection List 2024",
+    "title_hi": "पश्चिम बंगाल लोक सेवा आयोग विविध सेवाएं परीक्षा ओएमआर अस्वीकृति सूची 2024",
+    "type": "Update",
+    "vacancies": null
+  },
+  "editor_notes": [],
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -26,16 +43,176 @@
   },
   "first_seen": "2026-12-31T11:35:31+00:00",
   "id": "589d559906ff",
+  "issue": 3382,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-31",
   "org": "WBPSC",
+  "page": {
+    "after_en": [
+      "Candidates whose OMR sheets are listed as rejected are considered ineligible for further stages of the examination process."
+    ],
+    "after_hi": [
+      "जिन उम्मीदवारों की ओएमआर शीट अस्वीकार के रूप में सूचीबद्ध हैं, उन्हें परीक्षा प्रक्रिया के अगले चरणों के लिए अयोग्य माना जाता है।"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": null,
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check your roll number against the listed rejection grounds in the official PDF."
+    ],
+    "checklist_hi": [
+      "आधिकारिक पीडीएफ में सूचीबद्ध अस्वीकृति आधारों के मुकाबले अपने रोल नंबर की जांच करें।"
+    ],
+    "conducted_by_en": "Public Service Commission, West Bengal (WBPSC)",
+    "conducted_by_hi": "पश्चिम बंगाल लोक सेवा आयोग (डब्ल्यूबीपीएससी)",
+    "dates": [
+      {
+        "label_en": "Notice Date",
+        "label_hi": "सूचना तिथि",
+        "value_en": "31 Dec 2026",
+        "value_hi": "31 दिस 2026"
+      }
+    ],
+    "documents_en": [],
+    "documents_hi": [],
+    "eligibility": [],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is an official notification containing the roll numbers of candidates whose OMR sheets for the Miscellaneous Services Preliminary Examination have been rejected due to filling errors such as missing signatures or wrong roll numbers.",
+        "a_hi": "यह एक आधिकारिक अधिसूचना है जिसमें उन उम्मीदवारों के रोल नंबर शामिल हैं जिनकी विविध सेवाएं प्रारंभिक परीक्षा के लिए ओएमआर शीट हस्ताक्षर गायब होने या गलत रोल नंबर जैसी भरने की त्रुटियों के कारण अस्वीकार कर दी गई हैं।",
+        "q_en": "What is the WBPSC Miscellaneous Services OMR Rejection List?",
+        "q_hi": "डब्ल्यूबीपीएससी विविध सेवाएं ओएमआर अस्वीकृति सूची क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Rejection Grounds",
+        "label_hi": "अस्वीकृति के आधार",
+        "value_en": "Missing signature, missing/wrong roll number, blank booklet series, mismatched booklet series, and multiple enrollments.",
+        "value_hi": "हस्ताक्षर गायब होना, रोल नंबर गायब/गलत होना, खाली पुस्तिका श्रृंखला, बेमेल पुस्तिका श्रृंखला, और एकाधिक नामांकन।"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "A total of 210 candidates' OMR sheets have been rejected by the Commission.",
+        "a_hi": "आयोग द्वारा कुल 210 उम्मीदवारों की ओएमआर शीट अस्वीकार कर दी गई हैं।",
+        "q_en": "How many candidates' OMR sheets have been rejected?",
+        "q_hi": "कितने उम्मीदवारों की ओएमआर शीट अस्वीकार की गई हैं?"
+      },
+      {
+        "a_en": "The grounds include missing signatures, missing or wrong roll numbers, blank booklet series, mismatched booklet series between candidate and invigilator, and multiple enrollments.",
+        "a_hi": "आधारों में हस्ताक्षर गायब होना, गायब या गलत रोल नंबर, खाली पुस्तिका श्रृंखला, उम्मीदवार और कक्ष निरीक्षक के बीच बेमेल पुस्तिका श्रृंखला, और एकाधिक नामांकन शामिल हैं।",
+        "q_en": "What are the common grounds for OMR rejection?",
+        "q_hi": "ओएमआर अस्वीकृति के सामान्य आधार क्या हैं?"
+      },
+      {
+        "a_en": "This list belongs to the Miscellaneous Services Recruitment (Preliminary) Examination, 2024 under Advertisement No. 13/2024.",
+        "a_hi": "यह सूची विज्ञापन संख्या 13/2024 के तहत विविध सेवाएं भर्ती (प्रारंभिक) परीक्षा, 2024 से संबंधित है।",
+        "q_en": "Which examination does this rejection list belong to?",
+        "q_hi": "यह अस्वीकृति सूची किस परीक्षा से संबंधित है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "WBPSC Miscellaneous Services Exam OMR Rejection List 2024",
+    "h1_hi": "पश्चिम बंगाल लोक सेवा आयोग विविध सेवाएं परीक्षा ओएमआर अस्वीकृति सूची 2024",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website of the Public Service Commission, West Bengal.",
+      "Check the latest announcements or download the OMR rejection list PDF for the Miscellaneous Services Recruitment Preliminary Examination, 2024.",
+      "Search for your Roll Number in the PDF to verify if your OMR has been affected."
+    ],
+    "how_hi": [
+      "पश्चिम बंगाल लोक सेवा आयोग की आधिकारिक वेबसाइट पर जाएं।",
+      "नवीनतम घोषणाओं की जांच करें या विविध सेवाएं भर्ती प्रारंभिक परीक्षा 2024 के लिए ओएमआर अस्वीकृति सूची पीडीएफ डाउनलोड करें।",
+      "यह सत्यापित करने के लिए कि आपकी ओएमआर प्रभावित हुई है या नहीं, पीडीएफ में अपने रोल नंबर की खोज करें।"
+    ],
+    "intro_en": "The Public Service Commission, West Bengal (WBPSC) has published an important notice regarding the Miscellaneous Services Recruitment (Preliminary) Examination, 2024 under Advertisement No. 13/2024. The Commission has released the roll numbers of 210 candidates whose OMR answer sheets have been rejected due to various discrepancies like absence of signature, incorrect roll number entry, blank booklet series, or multiple enrollments. Candidates who appeared for this preliminary examination should check the official rejection list to verify their candidature status.",
+    "intro_hi": "पश्चिम बंगाल लोक सेवा आयोग (डब्ल्यूबीपीएससी) ने विज्ञापन संख्या 13/2024 के तहत विविध सेवाएं भर्ती (प्रारंभिक) परीक्षा 2024 के संबंध में एक महत्वपूर्ण सूचना प्रकाशित की है। आयोग ने उन 210 उम्मीदवारों के रोल नंबर जारी कर दिए हैं जिनकी ओएमआर उत्तर पुस्तिकाएं हस्ताक्षर न होने, गलत रोल नंबर प्रविष्टि, खाली पुस्तिका श्रृंखला या एकाधिक नामांकन जैसी विभिन्न विसंगतियों के कारण अस्वीकार कर दी गई हैं। इस प्रारंभिक परीक्षा में शामिल होने वाले उम्मीदवारों को अपनी उम्मीदवारी स्थिति की जांच के लिए आधिकारिक अस्वीकृति सूची देखनी चाहिए।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to sign on the OMR sheet.",
+      "Not entering or incorrectly encoding the Roll Number.",
+      "Leaving the booklet series blank or creating mismatches."
+    ],
+    "mistakes_hi": [
+      "ओएमआर शीट पर हस्ताक्षर करने में विफल होना।",
+      "रोल नंबर दर्ज न करना या गलत तरीके से एनकोड करना।",
+      "पुस्तिका श्रृंखला को खाली छोड़ना या बेमेल करना।"
+    ],
+    "not_en": [],
+    "not_hi": [],
+    "notice_date": "2026-12-31",
+    "official_site": "https://psc.wb.gov.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Post Name",
+        "label_hi": "पद का नाम",
+        "value_en": "Miscellaneous Services",
+        "value_hi": "विविध सेवाएं"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "13/2024",
+        "value_hi": "13/2024"
+      },
+      {
+        "label_en": "Total Rejected Candidates",
+        "label_hi": "कुल अस्वीकृत उम्मीदवार",
+        "value_en": "210",
+        "value_hi": "210"
+      },
+      {
+        "label_en": "Notice Date",
+        "label_hi": "सूचना तिथि",
+        "value_en": "31 Dec 2026",
+        "value_hi": "31 दिस 2026"
+      }
+    ],
+    "salary": [],
+    "selection_en": [],
+    "selection_hi": [],
+    "share_card": {
+      "headline_en": "OMR Rejection List",
+      "headline_hi": "ओएमआर अस्वीकृति सूची",
+      "kind": "result",
+      "line_en": "Miscellaneous Services Exam",
+      "line_hi": "विविध सेवाएं परीक्षा",
+      "posts": null
+    },
+    "status_en": "OMR rejection list released for 210 candidates",
+    "status_hi": "210 उम्मीदवारों के लिए ओएमआर अस्वीकृति सूची जारी",
+    "summary_en": "The Public Service Commission, West Bengal has released the list of OMR rejection candidates for the Miscellaneous Services Recruitment Preliminary Examination, 2024. A total of 210 candidates have had their OMR sheets rejected due to various errors such as missing signatures, incorrect roll numbers, or blank booklet series.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने विविध सेवाएं भर्ती प्रारंभिक परीक्षा 2024 के लिए ओएमआर अस्वीकृति सूची जारी कर दी है। हस्ताक्षर न होने, गलत रोल नंबर या खाली पुस्तिका श्रृंखला जैसी विभिन्न त्रुटियों के कारण कुल 210 उम्मीदवारों की ओएमआर शीट अस्वीकार कर दी गई हैं।",
+    "vacancies": [],
+    "video_url": null,
+    "who_en": [
+      "Candidates who appeared for the WBPSC Miscellaneous Services Preliminary Examination, 2024 under Advertisement No. 13/2024."
+    ],
+    "who_hi": [
+      "विज्ञापन संख्या 13/2024 के तहत डब्ल्यूबीपीएससी विविध सेवाएं प्रारंभिक परीक्षा 2024 में बैठने वाले उम्मीदवार।"
+    ]
+  },
   "pdf": {
     "bytes": 184944,
     "pages": 1,
     "sha256": "4d55aa7735f1ff4b790cee1f0cdb3bdefc079c1e3279a11284ab734b846eaaf9",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T11:40:59Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "wbpsc-miscellaneous-services-exam-omr-rejection-list-2024",
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 LIST OF CANDIDATES RECOMMENDED FOR APPOINTMENT TO THE POST OF TECH",
   "url": "https://psc.wb.gov.in/Download?param1=20261231165758_RejectedListMSRE24.pdf&param2=advertisement"
 }
