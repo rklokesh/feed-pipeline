@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://www.esic.gov.in/recruitments",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-12",
+    "last_date": null,
+    "list": true,
+    "posts": "Specialists and Senior Resident",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "ESIC Hospital Kota is conducting a walk-in interview for contractual Specialists and Senior Resident posts on 12 January 2027. Eligible candidates should appear for the interview with required documents.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम अस्पताल कोटा में संविदा आधारित विशेषज्ञ और सीनियर रेजिडेंट पदों के लिए 12 जनवरी 2027 को वॉक-इन साक्षात्कार आयोजित किया जाएगा। योग्य उम्मीदवार आवश्यक दस्तावेजों के साथ साक्षात्कार में उपस्थित हों।",
+    "title_en": "ESIC Hospital Kota Walk-In Interview 2027 – Specialists and Senior Resident Posts",
+    "title_hi": "ईएसआई अस्पताल कोटा वॉक-इन साक्षात्कार 2027 – विशेषज्ञ और सीनियर रेजिडेंट पद",
+    "type": "Job",
+    "vacancies": 19
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 69,
+    "age_min": null,
+    "age_on": "2027-01-12",
+    "domicile": null,
+    "qual": "diploma",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -61,16 +87,336 @@
   },
   "first_seen": "2026-12-31T08:35:15+00:00",
   "id": "d123590d2d95",
+  "issue": 3369,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-31",
   "org": "ESIC",
+  "page": {
+    "after_en": [
+      "Selected candidates must join immediately or by the date specified in the offer letter, submit a security deposit of ₹25,000, and provide a medical fitness certificate."
+    ],
+    "after_hi": [
+      "चयनित उम्मीदवारों को तुरंत या प्रस्ताव पत्र में निर्दिष्ट तिथि तक शामिल होना होगा, ₹25,000 की सुरक्षा जमा राशि जमा करनी होगी और एक चिकित्सा फिटनेस प्रमाण पत्र प्रदान करना होगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Senior Resident upper age limit",
+        "label_hi": "सीनियर रेजिडेंट ऊपरी आयु सीमा",
+        "value_en": "45 years as on 12 Jan 2027",
+        "value_hi": "12 जनवरी 2027 के अनुसार 45 वर्ष"
+      },
+      {
+        "label_en": "Specialists upper age limit",
+        "label_hi": "विशेषज्ञों की ऊपरी आयु सीमा",
+        "value_en": "69 years as on 12 Jan 2027",
+        "value_hi": "12 जनवरी 2027 के अनुसार 69 वर्ष"
+      }
+    ],
+    "apply_start": null,
+    "apply_url": "https://www.esic.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility criteria for age and medical qualifications before attending.",
+      "Fill out Annexure-A application form completely.",
+      "Keep originals and self-attested photocopies of all required documents ready.",
+      "Reach the interview venue at ESIC Hospital Kota before 11:00 AM on 12 January 2027."
+    ],
+    "checklist_hi": [
+      "उपस्थित होने से पहले आयु और चिकित्सा योग्यताओं के लिए पात्रता मानदंडों की जांच करें।",
+      "संलग्नक-ए आवेदन पत्र को पूरी तरह से भरें।",
+      "सभी आवश्यक दस्तावेजों के मूल और स्व-सत्यापित फोटोकॉपी तैयार रखें।",
+      "12 जनवरी 2027 को प्रातः 11:00 बजे से पहले ईएसआई अस्पताल कोटा में साक्षात्कार स्थल पर पहुंचें।"
+    ],
+    "conducted_by_en": "Employees' State Insurance Corporation Hospital, Kota (ESIC Hospital Kota)",
+    "conducted_by_hi": "कर्मचारी राज्य बीमा निगम अस्पताल, कोटा",
+    "dates": [
+      {
+        "label_en": "Date of walk-in interview",
+        "label_hi": "वॉक-इन साक्षात्कार की तिथि",
+        "value_en": "12 Jan 2027",
+        "value_hi": "12 जनवरी 2027"
+      },
+      {
+        "label_en": "Reporting & Document submission time",
+        "label_hi": "रिपोर्टिंग और दस्तावेज जमा करने का समय",
+        "value_en": "12 Jan 2027 (9:00 AM to 11:00 AM)",
+        "value_hi": "12 जनवरी 2027 (प्रातः 9:00 से 11:00 बजे तक)"
+      }
+    ],
+    "documents_en": [
+      "Two passport size photographs",
+      "Proof of Date of Birth / SSC Matriculation Certificate",
+      "Certificate of Qualifications & Mark sheets",
+      "MBBS Mark sheet & Degree Certificate",
+      "PG Degree / Diploma Certificate",
+      "Caste / Category Certificate (SC/ST/OBC non-creamy layer / EWS) with self-undertaking",
+      "UID (Aadhaar card) and PAN card",
+      "Experience Certificate",
+      "MCI / State Medical Council Registration Copy",
+      "NOC from present employer (if applicable)",
+      "Bond period completion certificate and NOC from Medical College Principal (if original documents deposited elsewhere)"
+    ],
+    "documents_hi": [
+      "दो पासपोर्ट आकार के फोटोग्राफ",
+      "जन्म तिथि का प्रमाण / एसएससी मैट्रिकुलेशन प्रमाण पत्र",
+      "योग्यता और अंक पत्र का प्रमाण पत्र",
+      "एमबीबीएस अंक पत्र और डिग्री प्रमाण पत्र",
+      "पीजी डिग्री / डिप्लोमा प्रमाण पत्र",
+      "जाति / श्रेणी प्रमाण पत्र (अजा/अजजा/अ पिछड़ा नॉन-क्रीमी लेयर / आर्थिक कमजोर वर्ग) स्व-घोषणा पत्र के साथ",
+      "यूआईडी (आधार कार्ड) और पैन कार्ड",
+      "अनुभव प्रमाण पत्र",
+      "भारतीय आयुर्विज्ञान परिषद / राज्य चिकित्सा परिषद पंजीकरण प्रति",
+      "वर्तमान नियोक्ता से अनापत्ति प्रमाण पत्र (यदि लागू हो)",
+      "मेडिकल कॉलेज के प्रिंसिपल से बॉन्ड अवधि पूर्णता प्रमाण पत्र और अनापत्ति प्रमाण पत्र (यदि मूल दस्तावेज कहीं और जमा हैं)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Senior Resident Qualification",
+        "label_hi": "सीनियर रेजिडेंट योग्यता",
+        "value_en": "PG Degree or diploma / DNB in concerned specialty from recognized university with valid registration from MCI / State Medical Council.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से संबंधित विषय में पीजी डिग्री या डिप्लोमा / डीएनबी और भारतीय आयुर्विज्ञान परिषद / राज्य चिकित्सा परिषद का वैध पंजीकरण।"
+      },
+      {
+        "label_en": "Specialists Qualification",
+        "label_hi": "विशेषज्ञ योग्यता",
+        "value_en": "PG Degree or equivalent with 3-year post PG experience or PG Diploma with 5-year post PG experience in respective specialty with valid MCI / State Medical Council registration.",
+        "value_hi": "संबंधित विषय में 3 वर्ष के अनुभव के साथ पीजी डिग्री या समकक्ष अथवा 5 वर्ष के अनुभव के साथ पीजी डिप्लोमा और वैध पंजीकरण।"
+      }
+    ],
+    "exam_date": "2027-01-12",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment process through a walk-in interview to fill contractual positions of Specialists and Senior Residents at ESIC Hospital, Kota, Rajasthan.",
+        "a_hi": "यह ईएसआई अस्पताल, कोटा (राजस्थान) में विशेषज्ञों और सीनियर रेजिडेंट्स के संविदा पदों को भरने के लिए वॉक-इन साक्षात्कार के माध्यम से एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is the ESIC Hospital Kota Walk-In Interview?",
+        "q_hi": "ईएसआई अस्पताल कोटा वॉक-इन साक्षात्कार क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Security deposit",
+        "label_hi": "सुरक्षा जमा",
+        "value_en": "₹25,000 as Demand Draft in favour of 'ESI Fund Account No. 1' payable at Kota (refundable after successful contract completion)",
+        "value_hi": "कोटा में देय 'ईएसआई फंड अकाउंट नंबर 1' के पक्ष में ₹25,000 का डिमांड ड्राफ्ट (सफल अनुबंध समाप्ति के बाद वापसी योग्य)"
+      },
+      {
+        "label_en": "Agreement bond",
+        "label_hi": "अनुबंध बॉन्ड",
+        "value_en": "Selected candidates must sign terms and conditions on ₹500 non-judicial stamp paper prior to joining",
+        "value_hi": "चयनित उम्मीदवारों को शामिल होने से पहले ₹500 के गैर-न्यायिक स्टांप पेपर पर नियम और शर्तों पर हस्ताक्षर करने होंगे"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The walk-in interview is scheduled for 12 January 2027.",
+        "a_hi": "वॉक-इन साक्षात्कार 12 जनवरी 2027 को निर्धारित है।",
+        "q_en": "When is the ESIC Hospital Kota walk-in interview 2027?",
+        "q_hi": "ईएसआई अस्पताल कोटा वॉक-इन साक्षात्कार 2027 कब है?"
+      },
+      {
+        "a_en": "Reporting and document submission time is from 9:00 AM to 11:00 AM on 12 January 2027.",
+        "a_hi": "12 जनवरी 2027 को प्रातः 9:00 बजे से 11:00 बजे तक रिपोर्टिंग और दस्तावेज जमा करने का समय है।",
+        "q_en": "What is the reporting time for the interview?",
+        "q_hi": "साक्षात्कार के लिए रिपोर्टिंग का समय क्या है?"
+      },
+      {
+        "a_en": "The interview will be held at Room No. 47, ESIC Hospital, Jhalawar Road, Kota (Rajasthan).",
+        "a_hi": "साक्षात्कार कमरा नंबर 47, ईएसआई अस्पताल, झालावाड़ रोड, कोटा (राजस्थान) में आयोजित किया जाएगा।",
+        "q_en": "What is the venue for the ESIC Kota walk-in interview?",
+        "q_hi": "ईएसआई कोटा वॉक-इन साक्षात्कार का स्थान क्या है?"
+      },
+      {
+        "a_en": "There are a total of 19 vacancies for Specialists and Senior Residents combined.",
+        "a_hi": "विशेषज्ञों और सीनियर रेजिडेंट्स को मिलाकर कुल 19 रिक्तियां हैं।",
+        "q_en": "What are the total vacancies available?",
+        "q_hi": "कुल कितनी रिक्तियां उपलब्ध हैं?"
+      },
+      {
+        "a_en": "The upper age limit for Senior Resident is 45 years as on the date of interview.",
+        "a_hi": "साक्षात्कार की तिथि के अनुसार सीनियर रेजिडेंट के लिए ऊपरी आयु सीमा 45 वर्ष है।",
+        "q_en": "What is the age limit for Senior Resident posts?",
+        "q_hi": "सीनियर रेजिडेंट पदों के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The age for Specialists should not exceed 69 years as on the date of interview.",
+        "a_hi": "साक्षात्कार की तिथि के अनुसार विशेषज्ञों की आयु 69 वर्ष से अधिक नहीं होनी चाहिए।",
+        "q_en": "What is the age limit for Specialists?",
+        "q_hi": "विशेषज्ञों के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Candidates must have a PG Degree or diploma / DNB in the concerned specialty along with valid registration from MCI or State Medical Council.",
+        "a_hi": "उम्मीदवारों के पास संबंधित विषय में पीजी डिग्री या डिप्लोमा / डीएनबी और भारतीय आयुर्विज्ञान परिषद या राज्य चिकित्सा परिषद का वैध पंजीकरण होना चाहिए।",
+        "q_en": "What is the qualification required for Senior Resident?",
+        "q_hi": "सीनियर रेजिडेंट के लिए आवश्यक योग्यता क्या है?"
+      },
+      {
+        "a_en": "The notification does not mention any application fee for the walk-in interview.",
+        "a_hi": "अधिष्ठापन में वॉक-इन साक्षात्कार के लिए किसी आवेदन शुल्क का उल्लेख नहीं है।",
+        "q_en": "Do I need to pay any application fee?",
+        "q_hi": "क्या मुझे कोई आवेदन शुल्क देना होगा?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "ESIC Hospital Kota Walk-In Interview 2027 – Specialists and Senior Resident Posts",
+    "h1_hi": "ईएसआई अस्पताल कोटा वॉक-इन साक्षात्कार 2027 – विशेषज्ञ और सीनियर रेजिडेंट पद",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Download the notification and application format (Annexure-A) from the official website.",
+      "Fill out the application form properly and attach required self-attested photocopies of testimonials along with two passport-size photographs.",
+      "Report for the walk-in interview on 12 January 2027 between 9:00 AM and 11:00 AM at ESIC Hospital, Jhalawar Road, Kota (Raj.) with original documents."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट से अधिसूचना और आवेदन पत्र (संलग्नक-ए) डाउनलोड करें।",
+      "आवेदन पत्र को ठीक से भरें और दो पासपोर्ट साइज फोटोग्राफ के साथ प्रमाण पत्रों की सत्यापित प्रतियों को संलग्न करें।",
+      "मूल दस्तावेजों के साथ 12 जनवरी 2027 को प्रातः 9:00 से 11:00 बजे के बीच ईएसआई अस्पताल, झालावाड़ रोड, कोटा (राज.) में वॉक-इन साक्षात्कार के लिए उपस्थित हों।"
+    ],
+    "intro_en": "ESIC Hospital, Kota has released a notification for the walk-in interview to engage Specialists (Full Time) and Senior Residents on a purely contractual basis. There are a total of 19 vacancies across various departments. Eligible medical professionals should report for document verification and interview on 12 January 2027 between 9:00 AM and 11:00 AM at the hospital premises in Kota. Candidates must bring a properly filled application form along with original and attested copies of testimonials.",
+    "intro_hi": "कर्मचारी राज्य बीमा निगम अस्पताल, कोटा ने पूरी तरह से संविदा के आधार पर पूर्णकालिक विशेषज्ञों और सीनियर रेजिडेंट्स को नियुक्त करने के लिए वॉक-इन साक्षात्कार की अधिसूचना जारी की है। विभिन्न विभागों में कुल 19 रिक्तियां हैं। योग्य चिकित्सा पेशेवर 12 जनवरी 2027 को प्रातः 9:00 बजे से 11:00 बजे के बीच कोटा स्थित अस्पताल परिसर में दस्तावेज सत्यापन और साक्षात्कार के लिए उपस्थित हों। उम्मीदवारों को ठीक से भरा हुआ आवेदन पत्र और प्रमाण पत्र की मूल एवं सत्यापित प्रतियों के साथ आना होगा।",
+    "last_date": null,
+    "mistakes_en": [
+      "Reporting after 11:00 AM on the day of the interview",
+      "Failing to bring original certificates along with attested photocopies",
+      "Not carrying valid MCI or State Medical Council registration"
+    ],
+    "mistakes_hi": [
+      "साक्षात्कार के दिन प्रातः 11:00 बजे के बाद रिपोर्ट करना",
+      "सत्यापित प्रतियों के साथ मूल प्रमाण पत्र न लाना",
+      "मान्य भारतीय आयुर्विज्ञान परिषद या राज्य चिकित्सा परिषद पंजीकरण न होना"
+    ],
+    "not_en": [
+      "Candidates reporting after 11:00 AM on the interview date will not be considered"
+    ],
+    "not_hi": [
+      "साक्षात्कार की तिथि को प्रातः 11:00 बजे के बाद रिपोर्ट करने वाले उम्मीदवारों पर विचार नहीं किया जाएगा"
+    ],
+    "notice_date": "2026-12-31",
+    "official_site": "https://www.esic.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Specialists & Senior Resident",
+        "value_hi": "विशेषज्ञ और सीनियर रेजिडेंट"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "19",
+        "value_hi": "19"
+      },
+      {
+        "label_en": "Interview date",
+        "label_hi": "साक्षात्कार की तिथि",
+        "value_en": "12 Jan 2027",
+        "value_hi": "12 जनवरी 2027"
+      },
+      {
+        "label_en": "Reporting time",
+        "label_hi": "रिपोर्टिंग समय",
+        "value_en": "9:00 AM to 11:00 AM",
+        "value_hi": "प्रातः 9:00 से 11:00 बजे तक"
+      },
+      {
+        "label_en": "Venue",
+        "label_hi": "स्थान",
+        "value_en": "Room no. 47, ESIC Hospital, Jhalawar Road, Kota (Rajasthan)",
+        "value_hi": "कमरा नंबर 47, ईएसआई अस्पताल, झालावाड़ रोड, कोटा (राजस्थान)"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "PG Degree / Diploma / DNB in concerned specialty with required experience",
+        "value_hi": "संबंधित विषय में पीजी डिग्री / डिप्लोमा / डीएनबी और आवश्यक अनुभव"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Max 45 years for Senior Resident, Max 69 years for Specialists as on 12 Jan 2027",
+        "value_hi": "सीनियर रेजिडेंट के लिए अधिकतम 45 वर्ष, विशेषज्ञों के लिए अधिकतम 69 वर्ष (12 जनवरी 2027 के अनुसार)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "623/admin/interview/SR/kota I/4803521/2026",
+        "value_hi": "623/admin/interview/SR/kota I/4803521/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Senior Resident Emoluments",
+        "label_hi": "सीनियर रेजिडेंट वेतन",
+        "value_en": "As per 7th CPC Level 11",
+        "value_hi": "सातवें वेतन आयोग के लेवल 11 के अनुसार"
+      },
+      {
+        "label_en": "Specialists Emoluments",
+        "label_hi": "विशेषज्ञ वेतन",
+        "value_en": "₹1,21,408 per month consolidated remuneration",
+        "value_hi": "₹1,21,408 प्रति माह समेकित पारिश्रमिक"
+      }
+    ],
+    "selection_en": [
+      "Document verification",
+      "Walk-in Interview (Minimum 50% marks in interview is compulsory for selection)"
+    ],
+    "selection_hi": [
+      "दस्तावेज़ सत्यापन",
+      "वॉक-इन साक्षात्कार (चयन के लिए साक्षात्कार में न्यूनतम 50% अंक अनिवार्य हैं)"
+    ],
+    "share_card": {
+      "headline_en": "Walk-In Interview 2027",
+      "headline_hi": "वॉक-इन साक्षात्कार 2027",
+      "kind": "job",
+      "line_en": "Specialists & Senior Resident",
+      "line_hi": "विशेषज्ञ और सीनियर रेजिडेंट",
+      "posts": 19
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "ESIC Hospital, Kota is conducting a walk-in interview for contractual Specialists and Senior Resident posts on 12 January 2027. Eligible candidates with required medical qualifications must appear for the interview along with their application and original documents.",
+    "summary_hi": "कर्मचारी राज्य बीमा निगम अस्पताल, कोटा संविदा आधारित विशेषज्ञ और सीनियर रेजिडेंट पदों के लिए 12 जनवरी 2027 को वॉक-इन साक्षात्कार आयोजित कर रहा है। आवश्यक चिकित्सा योग्यता वाले योग्य उम्मीदवार अपने आवेदन और मूल दस्तावेजों के साथ साक्षात्कार में उपस्थित हों।",
+    "vacancies": [
+      {
+        "detail_en": "General Medicine 1 (UR), Pulmonology 1 (SC), Orthopedics 1 (OBC), Dental Specialist 1 (OBC), Radiology 1 (OBC), Accident & Emergency Deptt. 1 (EWS)",
+        "detail_hi": "जनरल मेडिसिन 1 (अनारक्षित), पल्मोनोलॉजी 1 (अजा), ऑर्थोपेडिक्स 1 (अ पिछड़ा), डेंटल स्पेशलिस्ट 1 (अ पिछड़ा), रेडियोलॉजी 1 (अ पिछड़ा), एक्सीडेंट एंड इमरजेंसी विभाग 1 (आर्थिक कमजोर वर्ग)",
+        "post_en": "Full Time Specialists",
+        "post_hi": "पूर्णकालिक विशेषज्ञ",
+        "total": "6"
+      },
+      {
+        "detail_en": "Paediatrics 1 (UR), Anaesthesia 2 (UR 1, SC 1), Dermatology 1 (OBC), ENT 1 (EWS), General Medicine 2 (UR 1, OBC 1), OBG 2 (UR 1, OBC 1), General Surgery 2 (UR 1, OBC 1)",
+        "detail_hi": "पीडियाट्रिक्स 1 (अनारक्षित), एनेस्थीसिया 2 (अनारक्षित 1, अजा 1), डर्मेटोलॉजी 1 (अ पिछड़ा), ईएनटी 1 (आर्थिक कमजोर वर्ग), जनरल मेडिसिन 2 (अनारक्षित 1, अ पिछड़ा 1), ओबीजी 2 (अनारक्षित 1, अ पिछड़ा 1), जनरल सर्जरी 2 (अनारक्षित 1, अ पिछड़ा 1)",
+        "post_en": "Senior Resident",
+        "post_hi": "सीनियर रेजिडेंट",
+        "total": "13"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Medical professionals with a PG Degree, Diploma, or DNB looking for contractual positions at ESIC Hospital Kota"
+    ],
+    "who_hi": [
+      "पीजी डिग्री, डिप्लोमा या डीएनबी धारक चिकित्सा पेशेवर जो ईएसआई अस्पताल कोटा में संविदा पदों की तलाश कर रहे हैं"
+    ]
+  },
   "pdf": {
     "bytes": 1298701,
     "pages": 6,
     "sha256": "0d4e8bb07e31bc2e987c19e1be81bc01c949a85bee07b8eadd5060cbe67a4455",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T08:42:47Z",
+  "qual": [
+    "postgraduate"
+  ],
+  "slug": "esic-hospital-kota-walk-in-interview-2027-specialists-and-senior",
   "source_id": "esic-recruitment",
-  "status": "pending_review",
+  "status": "approved",
   "title": "1 E.S.I.C. Hospital, Kota WALK-IN INTERVIEW NOTIFICATION regarding Appointment Of Specialists & Senior Resident on Contract Basis- PDF size:(1.24 MB) . 2026-12-31 Interview (2027-01-12) 12905/2026",
   "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_NOTIFICATION_regarding_Appointment_Of_Specialists_amp_Senior_Resident_on_Contract_Basis_1798706444.pdf"
 }
