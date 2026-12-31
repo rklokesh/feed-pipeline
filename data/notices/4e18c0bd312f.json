@@ -1,0 +1,125 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "21/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "21/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": "01.01.2027",
+        "max": "21 qf^q^q^ >3fTgT^qR^^f^40q^q^",
+        "min": "21 qf^q^q^ >3fTgT^qR^^f^40q^q^"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "15.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-15"
+    },
+    "apply_or_official_url": {
+      "evidence": "^BTRcf ulHdjlRdi, t^tafT %RT cRff 4lt5Kd)H ETtiRRR 3nqtTT^ http://www.mppsc.inp.gov.in/ tR WchlRld WnI (1) 3(fi(ft;^ ^ ■gaFT ^5(W ^ tTKR uff SfWftJf 3(^ tnir uiiifil '",
+      "source": "rule",
+      "value": "http://www.mppsc.inp.gov.in/"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "3fT^ toq? 16.04.2027 ^ toq^"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-16"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.mppsc.mp.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mppsc.mp.gov.in"
+    },
+    "fee": {
+      "evidence": {
+        "female": "250",
+        "general": "500",
+        "obc": "250",
+        "pwd": "250",
+        "sc_st": "250"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "15.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-15"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "3f^TCT qfq qft wq qM ffi w >3f#cf qrio ... (Assistant Registrar)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Registrar"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Tfiasfl X?trR Tfisfil T J# TfiT ^ tngfltg) grcR-^^ 3fTgtTT gi ig^mg"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduate Degree"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "UR SC ST OBC EWS Total UR SC ST OBC EWS LD VH HH MD\n1 0 0 0 0 1 0 0 0 0 0 0 0 1 0"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 1
+    }
+  },
+  "first_seen": "2026-12-31T08:05:14+00:00",
+  "id": "4e18c0bd312f",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1059315,
+    "pages": 21,
+    "sha256": "b92e5ab0afc89891b122f75319cf516f9317cedaf718ce9776d28aa9e67e3f94",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Registrar 2027 (Advt. No./21/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_Assistant_Registrar_Examination_2027_Dated_30_12_2026.pdf"
+}

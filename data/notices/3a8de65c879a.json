@@ -1,0 +1,99 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "20/2026"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-08"
+    },
+    "apply_or_official_url": {
+      "evidence": "mRg raraggftgi, gliaiT giragr ggr grewg ggRwg gngig^ l gm^ http://www.mppsc.nip.gov.in/ g^ gggtor Wgr rarggr 1 (1) ^ gftaiw ^ gang gfr dfgtff dd gR rarkf liggr ml It m",
+      "source": "rule",
+      "value": "http://www.mppsc.nip.gov.in/"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-09"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mppsc.mp.gov.in"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": null,
+        "general": 500,
+        "obc": null,
+        "pwd": null,
+        "sc_st": null
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-08"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Director Gramodyog (Handloom)"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Degree in Handloom and Textile Technology or equivalent"
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 5
+    }
+  },
+  "first_seen": "2026-12-31T08:05:14+00:00",
+  "id": "3a8de65c879a",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1108900,
+    "pages": 21,
+    "sha256": "c6b1383de5f01306b77bc9d21df8978e4ebbc0066b2b578c0972edf58fd31e19",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement for Assistant Director Gramodhyog (Handloom) 2027 (Advt. No./20/2026), Dated 30/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/files/Advt_Assistant_Director_Gramodhyog_(Handloom)_2027_Dated_30_12_2026.pdf"
+}
