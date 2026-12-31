@@ -1,0 +1,85 @@
+{
+  "board_url": "https://www.allahabadhighcourt.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "01/Private Secretary Grade-I/ 2026"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "Adv. No. 01/Private Secretary Grade-I/ 2026 Dated: 12 th March 2026"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "and hosted on the official website(s) of this Hon'ble Court http://www.allahabadhighcourt.in The Stage-II Examination (i.e. Shorthand Dictation Test) for the Private Secret",
+      "source": "rule",
+      "value": "http://www.allahabadhighcourt.in"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://cdn.digialm.com//EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://cdn.digialm.com//EForms/configuredHtml/970/103300/0y8mziEd1Eo3Ftg5pK/login.html"
+      }
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-03"
+    },
+    "exam_date_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "exam_date": "The Stage-II Examination (i.e. Shorthand Dictation Test) for the Private Secretary Grade-I Recruitment Examination-2026 is scheduled on 03 rd January, 2027"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Private Secretary Grade-I"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "PRIVATE SECRETARY GRADE-I RECRUITMENT EXAMINATION- 2026"
+      }
+    }
+  },
+  "first_seen": "2026-12-31T05:36:58+00:00",
+  "id": "423a6ce088c9",
+  "kind": "notification",
+  "org": "Allahabad High Court",
+  "pdf": {
+    "bytes": 64869,
+    "pages": 1,
+    "sha256": "976b4798b9c5534a15fa5833e9376d5440a57fe963cf0daea8beb9e63a1a94d9",
+    "text_kind": "text"
+  },
+  "source_id": "allahabad-hc",
+  "status": "pending_review",
+  "title": "Notice regarding Stage-II Examination for the Private Secretary Grade-I Recruitment Examination - 2026",
+  "url": "https://www.allahabadhighcourt.in/event/event_28046_31-12-2026.pdf"
+}
