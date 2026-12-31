@@ -1,0 +1,33 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "post_names": {
+      "evidence": "Name of Post... Professor... Associate Professor... Assistant Professor... Senior Resident",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Associate Professor",
+        "Assistant Professor",
+        "Senior Resident"
+      ]
+    }
+  },
+  "first_seen": "2026-12-31T04:34:26+00:00",
+  "id": "1956bfc129cd",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 412693,
+    "pages": 1,
+    "sha256": "c63e6c0457d0d8993c62439bca7a10fdc82c519bd2282d3183ea81c8ac45fe99",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "6 ESIC Medical College and Hospital, Haridwar, Uttarakhand Walk-in Interview on 31.12.2026 for recruitment of Faculty and Senior Residents on a contract basis at ESIC Medical College & Hospital, Haridwar.- PDF size:(590.03 KB) . Vetting of Advertisement Note- PDF size:(571.16 KB) . Senior Resident A",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Corrigendum_to_Recruitment_Advertisement_dated_31_12_2026_1798691971.pdf"
+}
