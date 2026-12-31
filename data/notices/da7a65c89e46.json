@@ -1,0 +1,77 @@
+{
+  "board_url": "https://hssc.gov.in/advertisement",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "`1 Advt. No. 03/2027 HARYANA STAFF SELECTION COMMISSION BAYS NO.67-70, SECTOR-2, PANCHKULA – 134151",
+      "source": "rule",
+      "value": "03/2027"
+    },
+    "apply_last": {
+      "evidence": "pening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 23.01.2027 (11:59 PM) Closing date for deposit of fee 25.01.2027 (11:59 PM) Correction/Edit in Application form 26.01",
+      "source": "rule",
+      "value": "2027-01-23"
+    },
+    "apply_or_official_url": {
+      "evidence": "nd Mewat Cadre Posts (Group-C) through the URL address i.e. https://adv032027.hryssc.com from 11.01.2027 to 23.01.2027 till 11.59 P.M. Thereafter, the website link will",
+      "source": "rule",
+      "value": "https://adv032027.hryssc.com"
+    },
+    "apply_start": {
+      "evidence": "AT A GLANCE Item(s) Timeline Date of Publication 01.01.2027 Opening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 23.01.2027 (11:59 PM) Closing date for deposit of fee 25",
+      "source": "rule",
+      "value": "2027-01-11"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "https://adv032027.hryssc.com"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://adv032027.hryssc.com"
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "Closing date for deposit of fee 25.01.2027 (11:59 PM)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-25"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Applications are invited for direct recruitment for the post of Trained Graduate Teacher (TGT) Rest of Haryana (ROH) Cadre Posts and Mewat Cadre Posts (Group-C)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Trained Graduate Teacher (TGT) Rest of Haryana (ROH) Cadre Posts",
+        "Trained Graduate Teacher (TGT) Mewat Cadre Posts"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Details of various posts with category wise Bifurcation, age and minimum essential qualification for the TGT (Group-C) posts of Elementary Education, Haryana is attached at Appendix-A."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Trained Graduate Teacher (TGT) with Professional Training Diploma or Certificate/Diploma or Degree in teacher education recognized by NCTE or RCI (for Special Education), along with STET/HTET qualification."
+    }
+  },
+  "first_seen": "2026-12-31T20:35:41+00:00",
+  "id": "da7a65c89e46",
+  "kind": "notification",
+  "org": "HSSC",
+  "pdf": {
+    "bytes": 3218456,
+    "pages": 110,
+    "sha256": "10500f67264c6c0f0261d3a6ec82323b1ad16db27c2a115fc3a8d4b5a4de3518",
+    "text_kind": "text"
+  },
+  "source_id": "hssc-adverts",
+  "status": "pending_review",
+  "title": "Advt. No. 03/2027 2027-01-01",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements"
+}
