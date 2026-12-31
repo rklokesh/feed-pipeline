@@ -1,0 +1,38 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Project Technical Support-III"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Application for the post of: (Project Technical Support-III)"
+      }
+    }
+  },
+  "first_seen": "2026-12-31T09:05:18+00:00",
+  "id": "80271af2d6e6",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 445095,
+    "pages": 4,
+    "sha256": "358b24a6f55c9028fee33e13c2430ff8134d2af3bf3e1ad1fcce79ccfd2962da",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "2 क. रा. बी. नि. चि. महाविद्यालय एवं अस्पताल सनतनगर, हैदराबाद / ESIC Medical College & Hospital Sanathnagar, Hyderabad RECRUITMENT OF Project Technical Support Position-III- PDF size:(650.37 KB) . APPLICATION FORM- PDF size:(434.66 KB) . 2026-12-31 Last Date (2026-12-31) 12906/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/APPLICATION_FORM_1798706609.pdf"
+}

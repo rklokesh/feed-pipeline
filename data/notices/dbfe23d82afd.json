@@ -1,0 +1,67 @@
+{
+  "board_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "Lka[;k % 97@01@bZ&3@Mh0vkj0¼vkj0vks0@,0vkj0vks0@2026&27",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "97/01/e-3/DR/RO/ARO/2026-27"
+    },
+    "apply_last": {
+      "evidence": "vkWuykbu vkosnu i= Hkjus dh vfUre frfFk %% 20 tuojh] 2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-20"
+    },
+    "apply_start": {
+      "evidence": "fnukad 31 fnlEcj 2026 ls vkWuykbu vkosnu i=",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-31"
+    },
+    "apply_url": {
+      "evidence": "vk;ksx dh osclkbV psc.uk.gov.in dk voyksdu djsa",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "psc.uk.gov.in"
+    },
+    "fee_last": {
+      "evidence": "ijh{kk “kqYd& Net Banking/Debit Card/ Credit Card/UPI }kjk tek dju s dh vafre frfFk %% 20 tuojh] 2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-20"
+    },
+    "post_names": {
+      "evidence": "leh{kk vf/kdkjh@lgk;d leh{kk vf/kdkjh ds fjDr dqy 74 inksa",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "leh{kk vf/kdkjh",
+        "lgk;d leh{kk vf/kdkjh"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "fjDr dqy 74 inksa",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 74
+    }
+  },
+  "first_seen": "2026-12-31T09:05:18+00:00",
+  "id": "dbfe23d82afd",
+  "kind": "notification",
+  "org": "UKPSC",
+  "pdf": {
+    "bytes": 725751,
+    "pages": 1,
+    "sha256": "1d618bbb7c8823ce398e99c831e34518c4cb3164d1323677897ca5a92b0efde4",
+    "text_kind": "text"
+  },
+  "source_id": "ukpsc-home",
+  "status": "pending_review",
+  "title": "1 {\"meta_value\":\"Uttarakhand Public Service Commission\"} 31-12-2026 31-12-2026 20-01-2027 20-01-2027",
+  "url": "https://psc.uk.gov.in/public/uploads/recruitment/551869669.pdf"
+}
