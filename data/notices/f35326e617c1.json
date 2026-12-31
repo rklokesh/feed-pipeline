@@ -1,0 +1,100 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "22/2027"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-05-24"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-04-25"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-07-04"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2025-05-24"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "BIOTECHNOLOGY"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduate Degree in Biotechnology"
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 275
+    }
+  },
+  "first_seen": "2026-12-31T13:05:21+00:00",
+  "id": "f35326e617c1",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1371583,
+    "pages": 29,
+    "sha256": "c9ac381e435b6437a50afb7f045bb68b82a23dbdc6a528e9bae9a3e42c5170af",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Biotechnology) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./22/2027), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Biotechnology_Exam_2027_Dated_31_12_2026.pdf"
+}

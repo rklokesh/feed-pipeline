@@ -1,0 +1,100 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "23/2027"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-06-24"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-25"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-07-04"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-06-24"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Professor (BOTANY)"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduation in relevant subject with NET/SET/SLET or Ph.D."
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 11
+    }
+  },
+  "first_seen": "2026-12-31T13:05:21+00:00",
+  "id": "3445180d145f",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1382540,
+    "pages": 29,
+    "sha256": "b1f834c274257e8d09e17a7fe838daf0c6c1d5a596767ca2e5146a222b041d36",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Botany) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./23/2027), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Botany_Exam_2027_Dated_31_12_2026.pdf"
+}

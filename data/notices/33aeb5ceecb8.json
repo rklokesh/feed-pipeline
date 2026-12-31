@@ -1,0 +1,59 @@
+{
+  "board_url": "https://rrb.indianrailways.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "CEN No. 06/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "CEN No. 06/2026"
+    },
+    "apply_or_official_url": {
+      "evidence": ", MINISTRY OF RAILWAYS, RAILWAY RECRUITMENT BOARDS Website: https://rrb.indianrailways.gov.in CEN No. 06/2026 [Various Posts of Non-Technical Popular Categories (Graduate)]",
+      "source": "rule",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "apply_url": {
+      "evidence": "https://rrb.indianrailways.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rrb.indianrailways.gov.in"
+    },
+    "exam_date": {
+      "evidence": "last week of April 2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Last week of April 2027"
+    },
+    "post_names": {
+      "evidence": "various posts of Non-Technical Popular Categories (Graduate)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Various Posts of Non-Technical Popular Categories (Graduate)"
+      ]
+    },
+    "qualification": {
+      "evidence": "Graduate",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduate"
+    }
+  },
+  "first_seen": "2026-12-31T13:05:21+00:00",
+  "id": "33aeb5ceecb8",
+  "kind": "notification",
+  "org": "RRB",
+  "pdf": {
+    "bytes": 589294,
+    "pages": 1,
+    "sha256": "4b23a4c879488fe6dd558aea697a9d1513cbf960b7517768d2b3f7c88c4475bc",
+    "text_kind": "text"
+  },
+  "source_id": "rrb-unified",
+  "status": "pending_review",
+  "title": "RRB CEN 06/2026: Notice regarding tentative schedule of CBT-2 exam under CEN 06 2026 (Eng)",
+  "url": "https://rrb.indianrailways.gov.in/-/image/1798719598527Notice_regarding_tentative_schedule_of_CBT-2_exam_under_CEN_06_2026_(Eng).pdf/examsDocuments"
+}
