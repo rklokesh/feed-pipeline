@@ -1,0 +1,37 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "NEOUS SERVICES RECRUITMENT (PRELIMINARY) EXAMINATION, 2024 (ADVT. NO.- 13/2024) List (Roll no.-wise) of the 2001 candidates who are being called for Final writ",
+      "source": "rule",
+      "value": "13/2024)"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "MISCELLANEOUS SERVICES RECRUITMENT (PRELIMINARY) EXAMINATION, 2024"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Miscellaneous Services"
+      ]
+    }
+  },
+  "first_seen": "2026-12-31T11:35:31+00:00",
+  "id": "692a8fdf5154",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 2328402,
+    "pages": 43,
+    "sha256": "eafe984cc87ce38a6f94bb34db39d1996f3992425d2b2d4f3bae17a2ff8bb1d9",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 LIST OF CANDIDATES RECOMMENDED FOR APPOINTMENT TO THE POST OF TECH",
+  "url": "https://psc.wb.gov.in/Download?param1=20261231165643_QualifiedMSRE2024.pdf&param2=advertisement"
+}

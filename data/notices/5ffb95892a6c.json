@@ -1,0 +1,51 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "rvice Commission, West Bengal. Clerkship Examination, 2023 (Advertisement No. 13/2023) IMPORTANT ANNOUNCEMENT No. 446-PSC/CON Dated: Kolkata, the 31st December, 2026",
+      "source": "rule",
+      "value": "13/2023)"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "(Advertisement No. 13/2023)"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Clerk"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Clerkship Examination, 2023"
+      }
+    }
+  },
+  "first_seen": "2026-12-31T11:35:31+00:00",
+  "id": "5ffb95892a6c",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 2209589,
+    "pages": 37,
+    "sha256": "0f50dd490bb6c346433c452aa46691cd74f501d362e4edaa5ea3ecf27a70e504",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 LIST OF CANDIDATES RECOMMENDED FOR APPOINTMENT TO THE POST OF TECH",
+  "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231164528_PSCWB_Clerkship_2023_List_of_qualified_CandidatesforComputer_Type_Test_Website_Copy.pdf&param2=advertisement"
+}
