@@ -1,0 +1,113 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "34/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "34/2026"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": null,
+        "min": null
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "25.04.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-25"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.inponline.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.inponline.gov.in"
+    },
+    "fee": {
+      "evidence": {
+        "general": "3000/-",
+        "obc": "25000/-"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 2500,
+        "general": 3000,
+        "obc": 2500,
+        "pwd": 2500,
+        "sc_st": 2500
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "i"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor (SANSKRIT GRAMMER)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "f^MFT^ ^ ^r^ W?^"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduation and Ph.D. with relevant teaching experience"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 1
+    }
+  },
+  "first_seen": "2026-12-31T15:35:27+00:00",
+  "id": "1eb061b50df0",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1378150,
+    "pages": 29,
+    "sha256": "6373e7876a7420b3c4c31bfe6df2cd6a99ddf6cad24d5783f23eeeba975efb72",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Sanskrit Grammer) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./34/2026), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Sanskrit_Grammer_Exam_2027_Dated_31_12_2026.pdf"
+}
