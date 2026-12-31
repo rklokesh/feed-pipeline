@@ -1,5 +1,31 @@
 {
+  "auto_published": true,
   "board_url": "https://hssc.gov.in/advertisement",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-25",
+    "list": true,
+    "posts": "Sub-Inspector (Male)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Haryana Staff Selection Commission has invited online applications for 374 Sub-Inspector posts. Eligible candidates can apply online through the official website.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग ने 374 उप निरीक्षक पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "HSSC Haryana Police Sub-Inspector Recruitment 2027 – Apply Online for 374 Posts",
+    "title_hi": "हरियाणा कर्मचारी चयन आयोग पुलिस उप निरीक्षक भर्ती 2027 – 374 पदों के लिए ऑनलाइन आवेदन करें",
+    "type": "Job",
+    "vacancies": 374
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 27,
+    "age_min": 21,
+    "age_on": "2027-01-01",
+    "domicile": "Haryana",
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -79,16 +105,363 @@
   },
   "first_seen": "2026-12-31T21:35:44+00:00",
   "id": "e87ec298ce4e",
+  "issue": 3428,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2027-01-01",
   "org": "HSSC",
+  "page": {
+    "after_en": [
+      "Physical Measurement and Screening Tests",
+      "Knowledge Test",
+      "Document Verification and Medical Examination"
+    ],
+    "after_hi": [
+      "शारीरिक माप और स्क्रीनिंग परीक्षण",
+      "ज्ञान परीक्षण",
+      "दस्तावेज़ सत्यापन और चिकित्सा परीक्षा"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "21 years",
+        "value_hi": "21 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "27 years",
+        "value_hi": "27 वर्ष"
+      },
+      {
+        "label_en": "As on date",
+        "label_hi": "आयु की गणना तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      }
+    ],
+    "apply_start": "2027-01-11",
+    "apply_url": "https://adv092027.hryssc.com",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility criteria",
+      "Keep documents ready",
+      "Apply online before the last date"
+    ],
+    "checklist_hi": [
+      "पात्रता मापदंडों की जांच करें",
+      "दस्तावेज तैयार रखें",
+      "अंतिम तिथि से पहले ऑनलाइन आवेदन करें"
+    ],
+    "conducted_by_en": "Haryana Staff Selection Commission (HSSC)",
+    "conducted_by_hi": "हरियाणा कर्मचारी चयन आयोग (एचएसएससी)",
+    "dates": [
+      {
+        "label_en": "Date of Publication",
+        "label_hi": "प्रकाशन तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "11 Jan 2027",
+        "value_hi": "11 जनवरी 2027"
+      },
+      {
+        "label_en": "Closing Date for Submission",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "25 Jan 2027",
+        "value_hi": "25 जनवरी 2027"
+      },
+      {
+        "label_en": "Correction/Edit in Application form",
+        "label_hi": "आवेदन पत्र में सुधार",
+        "value_en": "26 Jan 2027 to 28 Jan 2027",
+        "value_hi": "26 जनवरी 2027 से 28 जनवरी 2027"
+      },
+      {
+        "label_en": "Downloading of Admit Cards",
+        "label_hi": "एडमिट कार्ड डाउनलोड",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Date of Examination",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      }
+    ],
+    "documents_en": [
+      "Scanned copy of Graduation degree",
+      "Matric certificate showing Hindi/Sanskrit",
+      "Category certificate if claiming reservation",
+      "CET Scorecard"
+    ],
+    "documents_hi": [
+      "स्नातक डिग्री की स्कैन की गई प्रति",
+      "मैट्रिक प्रमाण पत्र जिसमें हिंदी/संस्कृत दर्शाया गया हो",
+      "श्रेणी प्रमाण पत्र यदि आरक्षण का दावा किया जा रहा है",
+      "सीईटी स्कोरकार्ड"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Graduation from any recognized University or its equivalent.",
+        "value_hi": "किसी भी मान्यता प्राप्त विश्वविद्यालय या इसके समकक्ष से स्नातक।"
+      },
+      {
+        "label_en": "Language",
+        "label_hi": "भाषा",
+        "value_en": "Hindi/Sanskrit up to Matric standard or higher education.",
+        "value_hi": "मैट्रिक स्तर तक या उच्च शिक्षा में हिंदी/संस्कृत।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment process conducted by the Haryana Staff Selection Commission for filling Sub-Inspector (Male) vacancies in the Haryana Police Department from CET qualified candidates.",
+        "a_hi": "यह सीईटी योग्य उम्मीदवारों से हरियाणा पुलिस विभाग में उप निरीक्षक (पुरुष) रिक्तियों को भरने के लिए हरियाणा कर्मचारी चयन आयोग द्वारा आयोजित एक सीधी भर्ती प्रक्रिया है।",
+        "q_en": "What is HSSC Sub-Inspector Recruitment?",
+        "q_hi": "एचएसएससी उप निरीक्षक भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Rs. 35400 Level: 6 Cell-1",
+        "value_hi": "रु. 35400 लेवल: 6 सेल-1"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to apply online is 25 January 2027 up to 11:59 PM.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 25 जनवरी 2027 रात 11:59 बजे तक है।",
+        "q_en": "What is the last date to apply for HSSC Sub-Inspector Recruitment 2027?",
+        "q_hi": "एचएसएससी उप निरीक्षक भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "A total of 374 vacancies have been announced for Sub-Inspector (Male) posts.",
+        "a_hi": "उप निरीक्षक (पुरुष) के पदों के लिए कुल 374 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced for HSSC Sub-Inspector?",
+        "q_hi": "एचएसएससी उप निरीक्षक के लिए कितनी रिक्तियों की घोषणा की गई है?"
+      },
+      {
+        "a_en": "No fee is required to be deposited by any candidate for applying against any post.",
+        "a_hi": "किसी भी पद के लिए आवेदन करने के लिए किसी भी उम्मीदवार को कोई शुल्क जमा करने की आवश्यकता नहीं है।",
+        "q_en": "What is the application fee for HSSC SI Recruitment?",
+        "q_hi": "एचएसएससी एसआई भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Candidates must be between 21 and 27 years of age as on 01.01.2027.",
+        "a_hi": "उम्मीदवारों की आयु 01.01.2027 को 21 से 27 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for HSSC Sub-Inspector?",
+        "q_hi": "एचएसएससी उप निरीक्षक के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Candidates must have Graduation from a recognized University and Hindi/Sanskrit up to Matric standard.",
+        "a_hi": "उम्मीदवार के पास किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक और मैट्रिक स्तर तक हिंदी/संस्कृत होनी चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0",
+        "cat_en": "All Categories",
+        "cat_hi": "सभी श्रेणियां"
+      }
+    ],
+    "h1_en": "HSSC Haryana Police Sub-Inspector Recruitment 2027 – Apply Online for 374 Posts",
+    "h1_hi": "हरियाणा कर्मचारी चयन आयोग पुलिस उप निरीक्षक भर्ती 2027 – 374 पदों के लिए ऑनलाइन आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Go to the official website at https://adv092027.hryssc.com",
+      "Register and fill out the online application form with required details",
+      "Upload necessary documents and certificates",
+      "Submit the application form before the closing date and take a printout"
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट https://adv092027.hryssc.com पर जाएं",
+      "पंजीकरण करें और आवश्यक विवरण के साथ ऑनलाइन आवेदन पत्र भरें",
+      "आवश्यक दस्तावेज और प्रमाण पत्र अपलोड करें",
+      "अंतिम तिथि से पहले आवेदन पत्र जमा करें और प्रिंटआउट लें"
+    ],
+    "intro_en": "Haryana Staff Selection Commission (HSSC) has released the official notification for the recruitment of 374 Sub-Inspector (Male) posts in the Haryana Police Department under Advt. No. 09/2027. Candidates who are qualified in the Common Eligibility Test (CET) for Group-C can apply online. The online application process starts on 11 January 2027 and will close on 25 January 2027. Eligible candidates should review the essential qualifications, age limit, physical standards, and selection process before applying.",
+    "intro_hi": "हरियाणा कर्मचारी चयन आयोग (एचएसएससी) ने विज्ञापन संख्या 09/2027 के तहत हरियाणा पुलिस विभाग में 374 उप निरीक्षक (पुरुष) पदों की भर्ती के लिए आधिकारिक अधिसूचना जारी की है। ग्रुप-सी के लिए कॉमन एलिजिबिलिटी टेस्ट (CET) में उत्तीर्ण उम्मीदवार ऑनलाइन आवेदन कर सकते हैं। ऑनलाइन आवेदन प्रक्रिया 11 जनवरी 2027 से शुरू होगी और 25 जनवरी 2027 को समाप्त होगी।",
+    "last_date": "2027-01-25",
+    "mistakes_en": [
+      "Submitting incomplete application forms",
+      "Uploading outdated or invalid category certificates"
+    ],
+    "mistakes_hi": [
+      "अधूरे आवेदन पत्र जमा करना",
+      "पुराने या अमान्य श्रेणी प्रमाण पत्र अपलोड करना"
+    ],
+    "not_en": [
+      "Candidates who have not qualified CET Group-C",
+      "Candidates not meeting the age and physical standards"
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जो CET ग्रुप-सी में उत्तीर्ण नहीं हैं",
+      "जो उम्मीदवार आयु और शारीरिक मानकों को पूरा नहीं करते हैं"
+    ],
+    "notice_date": "2027-01-01",
+    "official_site": "https://hssc.gov.in",
+    "physical": [
+      {
+        "label_en": "Height (Male General)",
+        "label_hi": "लंबाई (पुरुष सामान्य)",
+        "value_en": "170 cm",
+        "value_hi": "170 सेमी"
+      },
+      {
+        "label_en": "Chest (Male General)",
+        "label_hi": "छाती (पुरुष सामान्य)",
+        "value_en": "83 cm un-expanded with min 4 cm expansion",
+        "value_hi": "83 सेमी बिना फुलाए न्यूनतम 4 सेमी फुलाव के साथ"
+      },
+      {
+        "label_en": "Height (Male Reserve Categories)",
+        "label_hi": "लंबाई (पुरुष आरक्षित श्रेणियां)",
+        "value_en": "168 cm",
+        "value_hi": "168 सेमी"
+      },
+      {
+        "label_en": "Chest (Male Reserve Categories)",
+        "label_hi": "छाती (पुरुष आरक्षित श्रेणियां)",
+        "value_en": "81 cm un-expanded with min 4 cm expansion",
+        "value_hi": "81 सेमी बिना फुलाए न्यूनतम 4 सेमी फुलाव के साथ"
+      },
+      {
+        "label_en": "Race (Male)",
+        "label_hi": "दौड़ (पुरुष)",
+        "value_en": "2.5 Kilometer in 12 Minutes",
+        "value_hi": "12 मिनट में 2.5 किलोमीटर"
+      }
+    ],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Sub-Inspector (Male)",
+        "value_hi": "उप निरीक्षक (पुरुष)"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "374",
+        "value_hi": "374"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "11 Jan 2027 to 25 Jan 2027",
+        "value_hi": "11 जनवरी 2027 से 25 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Graduation from a recognized university and Hindi/Sanskrit up to Matric",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक और मैट्रिक तक हिंदी/संस्कृत"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "21-27 years as on 01.01.2027",
+        "value_hi": "01.01.2027 को 21-27 वर्ष"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "Advt. No. 09/2027",
+        "value_hi": "विज्ञापन संख्या 09/2027"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Rs. 35400 Level 6",
+        "value_hi": "रु. 35400 लेवल 6"
+      }
+    ],
+    "selection_en": [
+      "Common Eligibility Test (CET) Group-C qualification",
+      "Physical Measurement Test (PMT) - Qualifying",
+      "Physical Screening Test (PST) - Qualifying",
+      "Knowledge Test (97% weightage)",
+      "Additional Weightage (maximum 03 marks for NCC)"
+    ],
+    "selection_hi": [
+      "कॉमन एलिजिबिलिटी टेस्ट (CET) ग्रुप-सी योग्यता",
+      "शारीरिक माप परीक्षण (PMT) - अर्हकारी",
+      "शारीरिक स्क्रीनिंग टेस्ट (PST) - अर्हकारी",
+      "ज्ञान परीक्षण (97% वेटेज)",
+      "अतिरिक्त वेटेज (एनसीसी के लिए अधिकतम 03 अंक)"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Sub-Inspector (Male)",
+      "line_hi": "उप निरीक्षक (पुरुष)",
+      "posts": 374
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Haryana Staff Selection Commission has invited online applications for 374 Sub-Inspector posts. Eligible candidates can apply online through the official website. The application window is open from 11 January 2027 to 25 January 2027.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग ने 374 उप निरीक्षक पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं। आवेदन की प्रक्रिया 11 जनवरी 2027 से 25 जनवरी 2027 तक खुली है।",
+    "vacancies": [
+      {
+        "detail_en": "Gen 133, DSC 30, OSC 30, BCA 52, BCB 37, EWS 34, ESM-Gen 11, ESM-DSC 3, ESM-OSC 3, ESM-BCA 2, ESM-BCB 1, Ex-Agv-Gen 9, Ex-Agv-DSC 2, Ex-Agv-OSC 2, Ex-Agv-BCA 2, Ex-Agv-BCB 1, Ex-Agv-EWS 1",
+        "detail_hi": "",
+        "post_en": "Sub-Inspector (Male)",
+        "post_hi": "उप निरीक्षक (पुरुष)",
+        "total": "353"
+      },
+      {
+        "detail_en": "Gen 9, DSC 2, OSC 1, BCA 2, BCB 2, EWS 1, ESM-Gen 2, ESM-OSC 1, ESM-BCA 1",
+        "detail_hi": "",
+        "post_en": "Sub-Inspector (Male) (GRP Cadre)",
+        "post_hi": "उप निरीक्षक (पुरुष) (जीआरपी कैडर)",
+        "total": "21"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "CET Group-C qualified male graduates aged 21-27 years looking for a police job in Haryana"
+    ],
+    "who_hi": [
+      "हरियाणा में पुलिस की नौकरी चाहने वाले 21-27 वर्ष की आयु के सीईटी ग्रुप-सी योग्य पुरुष स्नातक"
+    ]
+  },
   "pdf": {
     "bytes": 6083344,
     "pages": 109,
     "sha256": "ccb357f0d33cd8a019cef2f76dbc2188f26b6ebdf82eafc06f51c11309bd8eeb",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T21:42:41Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "hssc-haryana-police-sub-inspector-recruitment-2027-apply-online",
   "source_id": "hssc-adverts",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Advt. No. 09/2027 2027-01-01",
   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements"
 }
