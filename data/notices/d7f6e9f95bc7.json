@@ -1,0 +1,90 @@
+{
+  "board_url": "https://hssc.gov.in/advertisement",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "1 Advt. No. 05/2027 HARYANA STAFF SELECTION COMMISSION BAYS NO.67-70, SECTOR-2, PANCHKULA – 134151",
+      "source": "rule",
+      "value": "05/2027"
+    },
+    "apply_last": {
+      "evidence": "pening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 23.01.2027 (11:59 PM) Correction/Edit in Application form 24.01.2027 to 26.01.2027 (11:59 PM) Fee detail No fee is re",
+      "source": "rule",
+      "value": "2027-01-23"
+    },
+    "apply_or_official_url": {
+      "evidence": "CET) Advt. No. 01/2025 Group-C through the URL address i.e. https://adv052027.hryssc.com from 11.01.2027 to 23.01.2027 till 11.59 P.M. Thereafter, the website link will",
+      "source": "rule",
+      "value": "https://adv052027.hryssc.com"
+    },
+    "apply_start": {
+      "evidence": "AT A GLANCE Item(s) Timeline Date of Publication 01.01.2027 Opening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 23.01.2027 (11:59 PM) Correction/Edit in Application for",
+      "source": "rule",
+      "value": "2027-01-11"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "https://adv052027.hryssc.com"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://adv052027.hryssc.com"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "Will be communicated Separately"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Will be communicated Separately"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "No fee is required to be deposited by any candidate for applying against any post(s)."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 0,
+        "obc": 0,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "ADVERTISEMENT FOR CET Phase-II FOR GROUP-C POSTS"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Group-C Posts"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Details of various groups, posts with category wise Bifurcation, age and minimum essential qualification for the Group-C posts of various Department/Board/Corporation/ Commission etc. are attached at Appendix-A."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Details of various groups, posts with category wise Bifurcation, age and minimum essential qualification for the Group-C posts of various Department/Board/Corporation/ Commission etc. are attached at Appendix-A."
+    }
+  },
+  "first_seen": "2026-12-31T21:05:43+00:00",
+  "id": "d7f6e9f95bc7",
+  "kind": "notification",
+  "org": "HSSC",
+  "pdf": {
+    "bytes": 8373787,
+    "pages": 115,
+    "sha256": "fd45726a67b30c847fc2b1bdcf2fb37753b24dd9a4c54c57eee54abf27637180",
+    "text_kind": "text"
+  },
+  "source_id": "hssc-adverts",
+  "status": "pending_review",
+  "title": "Advt. No. 05/2027 2027-01-01",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements"
+}
