@@ -35,10 +35,10 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Final selection and recommendation for appointment based on interview performance."
+      "Final selection and recommendation for appointment based on written exam and interview performance."
     ],
     "after_hi": [
-      "साक्षात्कार के प्रदर्शन के आधार पर अंतिम चयन और नियुक्ति की सिफारिश।"
+      "लिखित परीक्षा और साक्षात्कार के प्रदर्शन के आधार पर अंतिम चयन और नियुक्ति की सिफारिश।"
     ],
     "age": [],
     "apply_start": null,
@@ -46,58 +46,70 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Download admit card from 13 January 2027",
-      "Check interview venue and reporting time",
-      "Keep all original documents ready"
+      "Download your interview letter starting 13 Jan 2027",
+      "Check reporting time and venue details",
+      "Keep all required documents ready"
     ],
     "checklist_hi": [
-      "13 जनवरी 2027 से प्रवेश पत्र डाउनलोड करें",
-      "साक्षात्कार स्थल और रिपोर्टिंग समय की जांच करें",
-      "सभी मूल दस्तावेज तैयार रखें"
+      "13 जनवरी 2027 से अपना साक्षात्कार पत्र डाउनलोड करें",
+      "रिपोर्टिंग समय और स्थान के विवरण की जांच करें",
+      "सभी आवश्यक दस्तावेज तैयार रखें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीएससी)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग",
     "dates": [
       {
-        "label_en": "Interview Date",
+        "label_en": "Written exam date",
+        "label_hi": "लिखित परीक्षा तिथि",
+        "value_en": "12 Jul 2026",
+        "value_hi": "12 जुलाई 2026"
+      },
+      {
+        "label_en": "Written exam result date",
+        "label_hi": "लिखित परीक्षा परिणाम तिथि",
+        "value_en": "24 Aug 2026",
+        "value_hi": "24 अगस्त 2026"
+      },
+      {
+        "label_en": "Interview letter download starts",
+        "label_hi": "साक्षात्कार पत्र डाउनलोड प्रारंभ",
+        "value_en": "13 Jan 2027",
+        "value_hi": "13 जनवरी 2027"
+      },
+      {
+        "label_en": "Interview date",
         "label_hi": "साक्षात्कार तिथि",
         "value_en": "21 Jan 2027",
         "value_hi": "21 जनवरी 2027"
-      },
-      {
-        "label_en": "Admit Card Download Date",
-        "label_hi": "प्रवेश पत्र डाउनलोड तिथि",
-        "value_en": "13 Jan 2027",
-        "value_hi": "13 जनवरी 2027"
       }
     ],
     "documents_en": [
-      "Interview Admit Card",
-      "Photo ID Proof",
-      "Original educational and category certificates"
+      "Interview letter",
+      "Identity proof",
+      "All original documents and certificates as specified in the instructions"
     ],
     "documents_hi": [
-      "साक्षात्कार प्रवेश पत्र",
-      "फोटो पहचान पत्र",
-      "मूल शैक्षणिक और श्रेणी प्रमाण पत्र"
+      "साक्षात्कार पत्र",
+      "पहचान पत्र",
+      "निर्देशों में बताए गए सभी मूल दस्तावेज और प्रमाण पत्र"
     ],
     "eligibility": [],
     "exam_date": "2027-01-21",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the official notification by MPPSC announcing the dates and instructions for the interview round of the Assistant Professor Geography Exam 2025.",
-        "a_hi": "यह सहायक प्राध्यापक भूगोल परीक्षा 2025 के साक्षात्कार दौर के लिए तिथियों और निर्देशों की घोषणा करने वाली एमपीपीएससी की आधिकारिक अधिसूचना है।",
-        "q_en": "What is the MPPSC Assistant Professor Geography Interview Schedule?",
-        "q_hi": "एमपीपीएससी सहायक प्राध्यापक भूगोल साक्षात्कार शेड्यूल क्या है?"
+        "a_en": "It is the final stage of the recruitment process for candidates who qualified the written examination for the post of Assistant Professor in Geography under the Higher Education Department of Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश शासन उच्च शिक्षा विभाग के अंतर्गत सहायक प्राध्यापक भूगोल के पद के लिए लिखित परीक्षा में सफल होने वाले उम्मीदवारों के लिए चयन प्रक्रिया का अंतिम चरण है।",
+        "q_en": "What is the MPPSC Assistant Professor Geography Interview?",
+        "q_hi": "मध्य प्रदेश लोक सेवा आयोग सहायक प्राध्यापक भूगोल साक्षात्कार क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Reporting Time",
-        "label_hi": "रिपोर्टिंग समय",
-        "value_en": "9:30 AM",
-        "value_hi": "सुबह 9:30 बजे"
+        "label_en": "Venue",
+        "label_hi": "स्थान",
+        "value_en": "MPPSC Office",
+        "value_hi": "आयोग कार्यालय"
       }
     ],
     "faq": [
@@ -105,114 +117,126 @@
         "a_en": "The interviews will start from 21 January 2027.",
         "a_hi": "साक्षात्कार 21 जनवरी 2027 से शुरू होंगे।",
         "q_en": "When will the MPPSC Assistant Professor Geography interviews start?",
-        "q_hi": "एमपीपीएससी सहायक प्राध्यापक भूगोल के साक्षात्कार कब शुरू होंगे?"
+        "q_hi": "मध्य प्रदेश लोक सेवा आयोग सहायक प्राध्यापक भूगोल के साक्षात्कार कब से शुरू होंगे?"
       },
       {
-        "a_en": "Admit cards can be downloaded from the official website www.mppsc.mp.gov.in starting from 13 January 2027.",
-        "a_hi": "प्रवेश पत्र 13 जनवरी 2027 से आधिकारिक वेबसाइट www.mppsc.mp.gov.in से डाउनलोड किए जा सकते हैं।",
+        "a_en": "You can download the interview letter from 13 January 2027 onwards.",
+        "a_hi": "आप 13 जनवरी 2027 से साक्षात्कार पत्र डाउनलोड कर सकते हैं।",
         "q_en": "When can I download the interview admit card?",
         "q_hi": "मैं साक्षात्कार प्रवेश पत्र कब डाउनलोड कर सकता हूँ?"
       },
       {
-        "a_en": "The reporting time for the interview is 9:30 AM.",
-        "a_hi": "साक्षात्कार के लिए रिपोर्टिंग का समय सुबह 9:30 बजे है।",
+        "a_en": "Candidates must report at the MPPSC office by 09:30 AM on the interview day.",
+        "a_hi": "उम्मीदवारों को साक्षात्कार के दिन प्रातः 09:30 बजे आयोग कार्यालय में उपस्थित होना अनिवार्य है।",
         "q_en": "What is the reporting time for the interview?",
-        "q_hi": "साक्षात्कार के लिए रिपोर्टिंग समय क्या है?"
+        "q_hi": "साक्षात्कार के लिए रिपोर्टिंग का समय क्या है?"
+      },
+      {
+        "a_en": "The interviews will be conducted at the MPPSC office.",
+        "a_hi": "साक्षात्कार आयोग कार्यालय में आयोजित किए जाएंगे।",
+        "q_en": "Where will the interviews be conducted?",
+        "q_hi": "साक्षात्कार कहाँ आयोजित किए जाएंगे?"
+      },
+      {
+        "a_en": "The official website is www.mppsc.mp.gov.in.",
+        "a_hi": "आधिकारिक वेबसाइट www.mppsc.mp.gov.in है।",
+        "q_en": "What is the official website to download the admit card?",
+        "q_hi": "प्रवेश पत्र डाउनलोड करने के लिए आधिकारिक वेबसाइट कौन सी है?"
       }
     ],
     "fees": [],
     "h1_en": "MPPSC Assistant Professor Geography Interview Schedule 2027 – Dates Out",
     "h1_hi": "मध्य प्रदेश लोक सेवा आयोग सहायक प्राध्यापक भूगोल साक्षात्कार शेड्यूल 2027",
-    "hindi_notice_url": null,
+    "hindi_notice_url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_AP_Geography_Exam_2025_Dated_31_12_2026.pdf",
     "how_en": [
       "Visit the official MPPSC website at www.mppsc.mp.gov.in.",
-      "Click on the link to download the admit card for Assistant Professor Geography Exam 2025 starting from 13 January 2027.",
-      "Enter your login credentials to download and print your interview admit card.",
-      "Report to the interview venue as per the date and time mentioned in the admit card."
+      "Click on the link to download the interview letter for Assistant Professor (Geography) Exam 2025.",
+      "Enter your login credentials to view and download the admit card/interview letter.",
+      "Print the interview letter and read all instructions carefully before attending."
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट www.mppsc.mp.gov.in पर जाएं।",
-      "13 जनवरी 2027 से शुरू होने वाले सहायक प्राध्यापक भूगोल परीक्षा 2025 के प्रवेश पत्र को डाउनलोड करने के लिए लिंक पर क्लिक करें।",
-      "अपना साक्षात्कार प्रवेश पत्र डाउनलोड करने और प्रिंट करने के लिए अपने लॉगिन विवरण दर्ज करें।",
-      "प्रवेश पत्र में उल्लिखित तिथि और समय के अनुसार साक्षात्कार स्थल पर रिपोर्ट करें।"
+      "मध्य प्रदेश लोक सेवा आयोग की आधिकारिक वेबसाइट www.mppsc.mp.gov.in पर जाएं।",
+      "सहायक प्राध्यापक (भूगोल) परीक्षा-2025 के साक्षात्कार पत्र डाउनलोड करने के लिंक पर क्लिक करें।",
+      "अपना प्रवेश पत्र देखने और डाउनलोड करने के लिए लॉगिन विवरण दर्ज करें।",
+      "साक्षात्कार पत्र का प्रिंट आउट लें और उपस्थित होने से पहले सभी निर्देशों को ध्यान से पढ़ें।"
     ],
-    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has released the interview schedule for the Assistant Professor (Geography) Exam 2025. The interviews are scheduled to commence on 21 January 2027. Candidates who qualified for the interview round can download their admit cards from the official website starting 13 January 2027. Detailed instructions regarding the interview timings and venue are mentioned in the official notice.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीएससी) ने सहायक प्राध्यापक (भूगोल) परीक्षा 2025 के लिए साक्षात्कार कार्यक्रम जारी कर दिया है। साक्षात्कार 21 जनवरी 2027 से शुरू होने वाले हैं। साक्षात्कार दौर के लिए अर्हता प्राप्त करने वाले उम्मीदवार 13 जनवरी 2027 से आधिकारिक वेबसाइट से अपने प्रवेश पत्र डाउनलोड कर सकते हैं। साक्षात्कार के समय और स्थान से संबंधित विस्तृत निर्देश आधिकारिक सूचना में दिए गए हैं।",
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has released the interview schedule for the Assistant Professor (Geography) Examination 2025. The written exam was conducted on 12 July 2026 and results were declared on 24 August 2026. Qualified candidates can now check their interview dates and download their interview letters from the official website starting 13 January 2027. The interviews are scheduled to begin on 21 January 2027 at the commission office.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने सहायक प्राध्यापक (भूगोल) परीक्षा-2025 के साक्षात्कार का कार्यक्रम जारी कर दिया है। लिखित परीक्षा 12 जुलाई 2026 को आयोजित की गई थी और परिणाम 24 अगस्त 2026 को घोषित किया गया था। योग्य उम्मीदवार 13 जनवरी 2027 से आधिकारिक वेबसाइट से अपने साक्षात्कार पत्र डाउनलोड कर सकते हैं। साक्षात्कार 21 जनवरी 2027 से आयोग कार्यालय में शुरू होने तय किए गए हैं।",
     "last_date": null,
     "mistakes_en": [
-      "Do not forget to download the admit card before the interview date.",
-      "Ensure you reach the interview venue on time (9:30 AM)."
+      "Do not forget to report at the MPPSC office by 09:30 AM on the interview day.",
+      "Ensure you thoroughly read and follow all conditions mentioned in the interview letter."
     ],
     "mistakes_hi": [
-      "साक्षात्कार की तिथि से पहले प्रवेश पत्र डाउनलोड करना न भूलें।",
-      "सुनिश्चित करें कि आप समय पर (सुबह 9:30 बजे) साक्षात्कार स्थल पर पहुंचें।"
+      "साक्षात्कार के दिन प्रातः 09:30 बजे तक आयोग कार्यालय में उपस्थिति दर्ज करना न भूलें।",
+      "साक्षात्कार पत्र में दी गई सभी शर्तों का गहनता से परीक्षण कर उनका पालन करना सुनिश्चित करें।"
     ],
     "not_en": [],
     "not_hi": [],
     "notice_date": "2026-12-31",
-    "official_site": "https://www.mppsc.mp.gov.in",
+    "official_site": "https://mppsc.mp.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post Name",
+        "label_en": "Post name",
         "label_hi": "पद का नाम",
         "value_en": "Assistant Professor (Geography)",
         "value_hi": "सहायक प्राध्यापक (भूगोल)"
       },
       {
-        "label_en": "Exam Year",
+        "label_en": "Exam year",
         "label_hi": "परीक्षा वर्ष",
         "value_en": "2025",
         "value_hi": "2025"
       },
       {
-        "label_en": "Interview Date",
-        "label_hi": "साक्षात्कार तिथि",
+        "label_en": "Interview start date",
+        "label_hi": "साक्षात्कार प्रारंभ तिथि",
         "value_en": "21 Jan 2027",
         "value_hi": "21 जनवरी 2027"
       },
       {
-        "label_en": "Admit Card Download Date",
+        "label_en": "Admit card download date",
         "label_hi": "प्रवेश पत्र डाउनलोड तिथि",
         "value_en": "13 Jan 2027",
         "value_hi": "13 जनवरी 2027"
+      },
+      {
+        "label_en": "Reporting time",
+        "label_hi": "रिपोर्टिंग समय",
+        "value_en": "09:30 AM",
+        "value_hi": "प्रातः 09:30 बजे"
       }
     ],
     "salary": [],
     "selection_en": [
+      "Written Examination",
       "Interview"
     ],
     "selection_hi": [
+      "लिखित परीक्षा",
       "साक्षात्कार"
     ],
     "share_card": {
-      "headline_en": "Interview Schedule 2027",
-      "headline_hi": "साक्षात्कार शेड्यूल 2027",
+      "headline_en": "Interview Schedule",
+      "headline_hi": "साक्षात्कार कार्यक्रम",
       "kind": "sched",
-      "line_en": "Asst Professor Geography",
-      "line_hi": "सहायक प्राध्यापक भूगोल",
+      "line_en": "AP Geography Exam 2025",
+      "line_hi": "सहायक प्राध्यापक भूगोल परीक्षा 2025",
       "posts": null
     },
-    "status_en": "Interview schedule released, admit card available from 13 Jan 2027",
-    "status_hi": "साक्षात्कार कार्यक्रम जारी, प्रवेश पत्र 13 जनवरी 2027 से उपलब्ध",
-    "summary_en": "MPPSC has announced the interview schedule for Assistant Professor Geography Exam 2025. Interviews will be held from 21 January 2027. Candidates can download their admit cards from 13 January 2027.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक प्राध्यापक भूगोल परीक्षा 2025 के साक्षात्कार का कार्यक्रम जारी कर दिया है। साक्षात्कार 21 जनवरी 2027 से आयोजित किए जाएंगे। उम्मीदवार 13 जनवरी 2027 से प्रवेश पत्र डाउनलोड कर सकते हैं।",
-    "vacancies": [
-      {
-        "detail_en": "Refer to original advertisement",
-        "detail_hi": "मूल विज्ञापन देखें",
-        "post_en": "Assistant Professor (Geography)",
-        "post_hi": "सहायक प्राध्यापक (भूगोल)",
-        "total": "Not Specified"
-      }
-    ],
+    "status_en": "Interview schedule released",
+    "status_hi": "साक्षात्कार का कार्यक्रम जारी",
+    "summary_en": "MPPSC has announced the interview schedule for Assistant Professor Geography Exam 2025. Interviews will begin from 21 January 2027 and admit cards can be downloaded from 13 January 2027.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक प्राध्यापक भूगोल परीक्षा 2025 के साक्षात्कार का कार्यक्रम जारी कर दिया है। साक्षात्कार 21 जनवरी 2027 से शुरू होंगे और प्रवेश पत्र 13 जनवरी 2027 से डाउनलोड किए जा सकेंगे।",
+    "vacancies": [],
     "video_url": null,
     "who_en": [
-      "Candidates who cleared the written exam for MPPSC Assistant Professor Geography Exam 2025"
+      "Candidates who qualified the Assistant Professor Geography written exam held on 12 July 2026."
     ],
     "who_hi": [
-      "वे उम्मीदवार जिन्होंने एमपीपीएससी सहायक प्राध्यापक भूगोल परीक्षा 2025 की लिखित परीक्षा उत्तीर्ण कर ली है"
+      "वे उम्मीदवार जो 12 जुलाई 2026 को आयोजित सहायक प्राध्यापक भूगोल लिखित परीक्षा में सफल हुए हैं।"
     ]
   },
   "pdf": {
@@ -222,10 +246,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T16:40:30Z",
-  "qual": [
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-professor-geography-interview-schedule-2027-date",
   "source_id": "mppsc-home",
   "status": "approved",

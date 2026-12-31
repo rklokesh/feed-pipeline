@@ -118,16 +118,14 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Written Examination",
-      "Interview",
-      "Document Verification",
-      "Final Appointment"
+      "Written examination results will be declared by MPPSC.",
+      "Qualified candidates will be called for an interview.",
+      "Final selection and document verification will be conducted prior to appointment."
     ],
     "after_hi": [
-      "लिखित परीक्षा",
-      "साक्षात्कार",
-      "दस्तावेज़ सत्यापन",
-      "अंतिम नियुक्ति"
+      "एमपीपीएससी द्वारा लिखित परीक्षा के परिणाम घोषित किए जाएंगे।",
+      "योग्य उम्मीदवारों को साक्षात्कार के लिए बुलाया जाएगा।",
+      "नियुक्ति से पहले अंतिम चयन और दस्तावेज सत्यापन किया जाएगा।"
     ],
     "age": [
       {
@@ -143,8 +141,8 @@
         "value_hi": "40 वर्ष"
       },
       {
-        "label_en": "As on date",
-        "label_hi": "आयु गणना तिथि",
+        "label_en": "Age calculation as on",
+        "label_hi": "आयु की गणना",
         "value_en": "01 Jan 2027",
         "value_hi": "01 जनवरी 2027"
       }
@@ -154,19 +152,19 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify educational eligibility including NET/SET or Ph.D.",
-      "Check age limit as on 01 Jan 2027.",
-      "Keep scanned copies of photo, signature, and certificates ready.",
-      "Submit the application before 24 May 2027."
+      "Check eligibility criteria including age and educational qualifications.",
+      "Keep scanned photo, signature, and certificates ready.",
+      "Apply before 24 May 2027 to avoid late fees.",
+      "Verify all entries before final submission."
     ],
     "checklist_hi": [
-      "एनईटी/सेट या पीएचडी सहित शैक्षणिक पात्रता की जाँच करें।",
-      "01 जनवरी 2027 के अनुसार आयु सीमा की जाँच करें।",
-      "फोटो, हस्ताक्षर और प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें।",
-      "24 मई 2027 से पहले आवेदन जमा करें।"
+      "आयु और शैक्षणिक योग्यता सहित पात्रता मानदंडों की जाँच करें।",
+      "स्कैन की गई फोटो, हस्ताक्षर और प्रमाण पत्र तैयार रखें।",
+      "विलम्ब शुल्क से बचने के लिए 24 मई 2027 से पहले आवेदन करें।",
+      "अंतिम सबमिशन से पहले सभी प्रविष्टियों को सत्यापित करें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
-    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग",
     "dates": [
       {
         "label_en": "Notification date",
@@ -176,43 +174,37 @@
       },
       {
         "label_en": "Online application starts",
-        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
         "value_en": "25 Apr 2027",
         "value_hi": "25 अप्रैल 2027"
       },
       {
-        "label_en": "Last date to apply",
-        "label_hi": "आवेदन की अंतिम तिथि",
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
         "value_en": "24 May 2027",
         "value_hi": "24 मई 2027"
       },
       {
-        "label_en": "Correction window starts",
-        "label_hi": "सुधार विंडो शुरू",
-        "value_en": "28 Apr 2027",
-        "value_hi": "28 अप्रैल 2027"
+        "label_en": "Correction window",
+        "label_hi": "त्रुटि सुधार अवधि",
+        "value_en": "28 Apr 2027 to 27 May 2027",
+        "value_hi": "28 अप्रैल 2027 से 27 मई 2027"
       },
       {
-        "label_en": "Correction window ends",
-        "label_hi": "सुधार विंडो समाप्त",
-        "value_en": "27 May 2027",
-        "value_hi": "27 मई 2027"
+        "label_en": "Late fee period (₹3000)",
+        "label_hi": "विलम्ब शुल्क अवधि (₹3000)",
+        "value_en": "25 May 2027 to 31 May 2027",
+        "value_hi": "25 मई 2027 से 31 मई 2027"
       },
       {
-        "label_en": "Late fee period 1",
-        "label_hi": "विलंब शुल्क अवधि 1",
-        "value_en": "25 May 2027 – 31 May 2027",
-        "value_hi": "25 मई 2027 – 31 मई 2027"
+        "label_en": "Late fee period (₹25000)",
+        "label_hi": "विलम्ब शुल्क अवधि (₹25000)",
+        "value_en": "01 Jun 2027 to 11 Jun 2027",
+        "value_hi": "01 जून 2027 से 11 जून 2027"
       },
       {
-        "label_en": "Late fee period 2",
-        "label_hi": "विलंब शुल्क अवधि 2",
-        "value_en": "01 Jun 2027 – 11 Jun 2027",
-        "value_hi": "01 जून 2027 – 11 जून 2027"
-      },
-      {
-        "label_en": "Admit card release date",
-        "label_hi": "प्रवेश पत्र जारी होने की तिथि",
+        "label_en": "Admit card availability",
+        "label_hi": "प्रवेश पत्र उपलब्धता",
         "value_en": "25 Jun 2027",
         "value_hi": "25 जून 2027"
       },
@@ -224,75 +216,87 @@
       }
     ],
     "documents_en": [
-      "Educational marksheets and certificates",
-      "NET/SLET/SET certificate or Ph.D. proof",
-      "Aadhaar card or ID proof",
-      "Category certificate (if applicable)",
-      "Passport size photograph and signature"
+      "10th marksheet for date of birth verification",
+      "Master's degree marksheet and certificate",
+      "NET / SLET / SET scorecard or Ph.D. documents",
+      "Caste / Category certificate if applicable",
+      "Live employment registration certificate (for MP residents at the time of interview)"
     ],
     "documents_hi": [
-      "शैक्षणिक अंकसूची और प्रमाण पत्र",
-      "एनईटी/एसएलईटी/सेट प्रमाण पत्र या पीएचडी प्रमाण",
-      "आधार कार्ड या पहचान प्रमाण",
-      "श्रेणी प्रमाण पत्र (यदि लागू हो)",
-      "पासपोर्ट साइज फोटो और हस्ताक्षर"
+      "जन्म तिथि सत्यापन के लिए 10वीं की अंकसूची",
+      "स्नातकोत्तर उपाधि की अंकसूची और प्रमाण पत्र",
+      "नेट / स्लेट / सेट स्कोरकार्ड या पीएचडी दस्तावेज",
+      "यदि लागू हो तो जाति / वर्ग प्रमाण पत्र",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (साक्षात्कार के समय मध्य प्रदेश के निवासियों के लिए)"
     ],
     "eligibility": [
       {
         "label_en": "Education",
         "label_hi": "शिक्षा",
-        "value_en": "Master's degree in Statistics with at least 55% marks, along with NET/SLET/SET or Ph.D. as per regulations.",
-        "value_hi": "सांख्यिकी में कम से कम 55% अंकों के साथ स्नातकोत्तर डिग्री, नियमों के अनुसार एनईटी/एसएलईटी/सेट या पीएचडी के साथ।"
+        "value_en": "Master's degree in relevant subject with at least 55% marks along with NET/SLET/SET or Ph.D.",
+        "value_hi": "संबंधित विषय में कम से कम 55% अंकों के साथ स्नातकोत्तर उपाधि तथा नेट/स्लेट/सेट या पीएचडी"
       }
     ],
     "exam_date": "2027-07-04",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for the post of Assistant Professor in Statistics under the Higher Education Department.",
-        "a_hi": "यह उच्च शिक्षा विभाग के अंतर्गत सांख्यिकी में सहायक प्राध्यापक के पद पर योग्य उम्मीदवारों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
+        "a_en": "It is a competitive examination conducted by the Madhya Pradesh Public Service Commission to select eligible candidates for the post of Assistant Professor in Statistics for colleges under the Higher Education Department of Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा मध्य प्रदेश शासन के उच्च शिक्षा विभाग के अंतर्गत कॉलेजों में सांख्यिकी में सहायक प्राध्यापक के पद पर योग्य उम्मीदवारों का चयन करने के लिए आयोजित की जाने वाली एक प्रतियोगी परीक्षा है।",
         "q_en": "What is the MPPSC Assistant Professor Statistics Exam?",
         "q_hi": "एमपीपीएससी सहायक प्राध्यापक सांख्यिकी परीक्षा क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Pay Level 10 (₹57,700)",
-        "value_hi": "वेतन स्तर 10 (₹57,700)"
+        "label_en": "Exam centers",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Indore, Bhopal, Jabalpur, and Gwalior",
+        "value_hi": "इंदौर, भोपाल, जबलपुर और ग्वालियर"
       }
     ],
     "faq": [
       {
-        "a_en": "The last date to apply online is 24 May 2027.",
-        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
-        "q_en": "What is the last date to apply for MPPSC Assistant Professor Statistics Exam 2027?",
-        "q_hi": "एमपीपीएससी सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+        "a_en": "The last date to apply online without late fee is 24 May 2027.",
+        "a_hi": "बिना विलम्ब शुल्क के ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
+        "q_en": "What is the last date to apply for MPPSC Assistant Professor Statistics Recruitment 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक सांख्यिकी भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The exam is scheduled to be held on 04 July 2027.",
-        "a_hi": "परीक्षा 04 जुलाई 2027 को आयोजित होने निर्धारित है।",
-        "q_en": "When will the exam be conducted?",
-        "q_hi": "परीक्षा कब आयोजित की जाएगी?"
+        "a_en": "The written examination is scheduled to be held on 04 July 2027.",
+        "a_hi": "लिखित परीक्षा 04 जुलाई 2027 को आयोजित होने निर्धारित है।",
+        "q_en": "What is the exam date for MPPSC Assistant Professor Statistics 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक सांख्यिकी 2027 के लिए परीक्षा तिथि क्या है?"
       },
       {
         "a_en": "The application fee for General category and candidates from other states is ₹3000.",
         "a_hi": "सामान्य वर्ग और अन्य राज्यों के उम्मीदवारों के लिए आवेदन शुल्क ₹3000 है।",
-        "q_en": "What is the application fee for General category candidates?",
-        "q_hi": "सामान्य वर्ग के उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
+        "q_en": "What is the application fee for General candidates?",
+        "q_hi": "सामान्य उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
       },
       {
-        "a_en": "There is a total of 1 vacancy for Assistant Professor (Statistics).",
-        "a_hi": "सहायक प्राध्यापक (सांख्यिकी) के लिए कुल 1 पद है।",
-        "q_en": "What is the total number of vacancies?",
-        "q_hi": "कुल रिक्तियों की संख्या कितनी है?"
+        "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
+        "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 के अनुसार 21 से 40 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this exam?",
+        "q_hi": "इस परीक्षा के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Admit cards will be available for download from 25 June 2027.",
+        "a_hi": "प्रवेश पत्र 25 जून 2027 से डाउनलोड के लिए उपलब्ध होंगे।",
+        "q_en": "When will the admit cards be available?",
+        "q_hi": "प्रवेश पत्र कब उपलब्ध होंगे?"
+      },
+      {
+        "a_en": "Candidates can apply through www.mponline.gov.in or www.mppsc.mp.gov.in.",
+        "a_hi": "उम्मीदवार www.mponline.gov.in या www.mppsc.mp.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What are the official websites to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी हैं?"
       }
     ],
     "fees": [
       {
         "amount": "₹3000",
-        "cat_en": "General / Other States",
+        "cat_en": "General / Other State",
         "cat_hi": "सामान्य / अन्य राज्य"
       }
     ],
@@ -300,35 +304,35 @@
     "h1_hi": "एमपीपीएससी सहायक प्राध्यापक सांख्यिकी भर्ती 2027 – ऑनलाइन आवेदन करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website at www.mponline.gov.in or www.mppsc.mp.gov.in.",
-      "Click on the apply online link for Assistant Professor Statistics Exam 2027.",
-      "Fill out the application form with required details and upload documents.",
-      "Pay the application fee and submit the form.",
-      "Take a printout of the final submitted application form."
+      "Go to the official website www.mponline.gov.in or www.mppsc.mp.gov.in.",
+      "Click on the recruitment advertisement for Assistant Professor Statistics Exam 2027.",
+      "Fill out the online application form carefully and upload required details.",
+      "Pay the application fee and take a printout of the final submitted application."
     ],
     "how_hi": [
       "आधिकारिक वेबसाइट www.mponline.gov.in या www.mppsc.mp.gov.in पर जाएं।",
-      "सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 के लिए ऑनलाइन आवेदन लिंक पर क्लिक करें।",
-      "आवश्यक विवरण के साथ आवेदन पत्र भरें और दस्तावेज अपलोड करें।",
-      "आवेदन शुल्क का भुगतान करें और फॉर्म जमा करें।",
-      "अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें।"
+      "सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 के भर्ती विज्ञापन पर क्लिक करें।",
+      "ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें और आवश्यक विवरण अपलोड करें।",
+      "आवेदन शुल्क का भुगतान करें और अंतिम रूप से जमा किए गए आवेदन का प्रिंटआउट लें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the notification for Assistant Professor Statistics Exam 2027 under the Higher Education Department (Advt. No. 36/2026). There is a total of 1 vacancy for Assistant Professor (Statistics). Online applications will be accepted from 25 April 2027 to 24 May 2027 on the official portals. Candidates must check their eligibility, age limit, and educational qualifications before applying.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने उच्च शिक्षा विभाग के अंतर्गत सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 के लिए विज्ञापन (विज्ञापन क्र. 36/2026) जारी कर दिया है। सहायक प्राध्यापक (सांख्यिकी) के लिए कुल 1 पद है। ऑनलाइन आवेदन 25 अप्रैल 2027 से 24 मई 2027 तक आधिकारिक पोर्टल पर स्वीकार किए जाएंगे। उम्मीदवारों को आवेदन करने से पहले अपनी पात्रता, आयु सीमा और शैक्षणिक योग्यता की जांच करनी चाहिए।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued a recruitment advertisement for Assistant Professor (Statistics) under the Higher Education Department, Government of Madhya Pradesh. Eligible candidates can submit their online applications from 25 April 2027 to 24 May 2027 through the official websites. The OMR-based written examination is scheduled for 04 July 2027, and admit cards will be available from 25 June 2027. Candidates must ensure they meet all educational and age criteria before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक (सांख्यिकी) के पदों के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार आधिकारिक वेबसाइटों के माध्यम से 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं। ओएमआर आधारित लिखित परीक्षा 04 जुलाई 2027 को आयोजित की जाएगी और प्रवेश पत्र 25 जून 2027 से उपलब्ध होंगे।",
     "last_date": "2027-05-24",
     "mistakes_en": [
-      "Do not miss the application deadline of 24 May 2027.",
-      "Ensure all uploaded documents and details are accurate to avoid rejection."
+      "Entering incorrect name or date of birth different from the 10th marksheet",
+      "Failing to submit the live employment registration certificate before the interview stage for MP residents",
+      "Missing the application deadline of 24 May 2027"
     ],
     "mistakes_hi": [
-      "24 मई 2027 की आवेदन समय सीमा न चूकें।",
-      "अस्वीकृति से बचने ਲਈ सुनिश्चित करें कि सभी अपलोड किए गए दस्तावेज और विवरण सही हैं।"
+      "10वीं की अंकसूची से भिन्न गलत नाम या जन्म तिथि दर्ज करना",
+      "मध्य प्रदेश के निवासियों द्वारा साक्षात्कार के चरण से पहले जीवित रोजगार पंजीयन प्रमाण पत्र जमा करने में विफल रहना",
+      "24 मई 2027 की आवेदन अंतिम तिथि से चूक जाना"
     ],
     "not_en": [
-      "Candidates without the required educational qualifications or exceeding the age limit."
+      "Candidates without the required educational qualifications and passing certificates by the last date"
     ],
     "not_hi": [
-      "आवश्यक शैक्षणिक योग्यता के बिना या आयु सीमा से अधिक उम्मीदवार।"
+      "अपेक्षित शैक्षणिक योग्यता और अंतिम तिथि तक उत्तीर्ण प्रमाण पत्र न रखने वाले उम्मीदवार"
     ],
     "notice_date": "2026-12-31",
     "official_site": "https://mppsc.mp.gov.in",
@@ -350,8 +354,8 @@
       {
         "label_en": "Apply online",
         "label_hi": "ऑनलाइन आवेदन",
-        "value_en": "25 Apr 2027 – 24 May 2027",
-        "value_hi": "25 अप्रैल 2027 – 24 मई 2027"
+        "value_en": "25 Apr 2027 to 24 May 2027",
+        "value_hi": "25 अप्रैल 2027 से 24 मई 2027"
       },
       {
         "label_en": "Exam date",
@@ -363,7 +367,7 @@
         "label_en": "Educational qualification",
         "label_hi": "शैक्षणिक योग्यता",
         "value_en": "Master's degree in relevant subject with NET/SLET/SET or Ph.D.",
-        "value_hi": "संबंधित विषय में स्नातकोत्तर डिग्री एनईटी/एसएलईटी/सेट या पीएचडी के साथ"
+        "value_hi": "संबंधित विषय में स्नातकोत्तर उपाधि तथा नेट/स्लेट/सेट या पीएचडी"
       },
       {
         "label_en": "Age limit",
@@ -373,43 +377,38 @@
       },
       {
         "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
+        "label_hi": "विज्ञापन क्रमांक",
         "value_en": "36/2026",
         "value_hi": "36/2026"
       }
     ],
-    "salary": [
-      {
-        "label_en": "Pay scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Level 10 (₹57,700)",
-        "value_hi": "लेवल 10 (₹57,700)"
-      }
-    ],
+    "salary": [],
     "selection_en": [
-      "Written Examination",
-      "Interview"
+      "Written Examination (OMR based)",
+      "Interview",
+      "Document Verification"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
-      "साक्षात्कार"
+      "लिखित परीक्षा (ओएमआर आधारित)",
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
       "headline_hi": "भर्ती 2027",
       "kind": "job",
-      "line_en": "Assistant Professor Statistics",
-      "line_hi": "सहायक प्राध्यापक सांख्यिकी",
+      "line_en": "Assistant Professor (Statistics)",
+      "line_hi": "सहायक प्राध्यापक (सांख्यिकी)",
       "posts": 1
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the notification for Assistant Professor Statistics Exam 2027. Eligible candidates can apply online from 25 April 2027 to 24 May 2027.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 का विज्ञापन जारी कर दिया है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Madhya Pradesh Public Service Commission has released the notification for Assistant Professor Statistics Exam 2027. Eligible candidates can apply online from 25 April 2027 to 24 May 2027.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक प्राध्यापक सांख्यिकी परीक्षा 2027 का विज्ञापन जारी कर दिया है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Unreserved (UR): 1",
-        "detail_hi": "अनारक्षित (UR): 1",
+        "detail_en": "Higher Education Department",
+        "detail_hi": "उच्च शिक्षा विभाग",
         "post_en": "Assistant Professor (Statistics)",
         "post_hi": "सहायक प्राध्यापक (सांख्यिकी)",
         "total": "1"
@@ -417,10 +416,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Postgraduates in Statistics with NET/SLET/SET or Ph.D. aged 21-40 years."
+      "Postgraduates in Statistics with NET/SET/Ph.D. who want an Assistant Professor job in Madhya Pradesh"
     ],
     "who_hi": [
-      "21-40 वर्ष की आयु के एनईटी/एसएलईटी/सेट या पीएचडी धारक सांख्यिकी में स्नातकोत्तर।"
+      "मध्य प्रदेश में सहायक प्राध्यापक की नौकरी चाहने वाले नेट/सेट/पीएचडी धारक सांख्यिकी में स्नातकोत्तर उम्मीदवार"
     ]
   },
   "pdf": {
@@ -430,10 +429,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T15:43:14Z",
-  "qual": [
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-professor-statistics-recruitment-2027-apply-onli",
   "source_id": "mppsc-home",
   "status": "approved",

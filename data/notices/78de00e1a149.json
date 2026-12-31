@@ -43,31 +43,15 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Written Exam results will be declared on the official website.",
-      "Qualified candidates will be called for an interview.",
-      "Final selection will be based on written exam and interview performance followed by document verification and posting."
+      "Candidates who clear the written examination will be called for an interview and document verification before final selection."
     ],
     "after_hi": [
-      "लिखित परीक्षा के परिणाम आधिकारिक वेबसाइट पर घोषित किए जाएंगे।",
-      "योग्य उम्मीदवारों को साक्षात्कार के लिए बुलाया जाएगा।",
-      "अंतिम चयन लिखित परीक्षा और साक्षात्कार के प्रदर्शन के बाद दस्तावेज सत्यापन और पदस्थापन के आधार पर होगा।"
+      "लिखित परीक्षा उत्तीर्ण करने वाले उम्मीदवारों को अंतिम चयन से पहले साक्षात्कार और दस्तावेज सत्यापन के लिए बुलाया जाएगा।"
     ],
     "age": [
       {
-        "label_en": "Minimum Age",
-        "label_hi": "न्यूनतम आयु",
-        "value_en": "21 years",
-        "value_hi": "21 वर्ष"
-      },
-      {
-        "label_en": "Maximum Age",
-        "label_hi": "अधिकतम आयु",
-        "value_en": "40 years",
-        "value_hi": "40 वर्ष"
-      },
-      {
-        "label_en": "As-on Date",
-        "label_hi": "आयु गणना तिथि",
+        "label_en": "Calculation as on date",
+        "label_hi": "आयु की गणना तिथि",
         "value_en": "01 Jan 2027",
         "value_hi": "01 जनवरी 2027"
       }
@@ -77,187 +61,160 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify educational eligibility including NET/SLET/SET and Master's degree percentage.",
-      "Keep scanned copies of photograph, signature, and certificates ready.",
-      "Note down application number and take a printout of the fee receipt."
+      "Ensure eligibility criteria including educational qualifications and age limits are met.",
+      "Keep all certificates and mark sheets ready before filling out the form.",
+      "Submit the online application and fee well before the last date to avoid heavy late fees."
     ],
     "checklist_hi": [
-      "नेट/स्लेट/सेट और स्नातकोत्तर डिग्री प्रतिशत सहित शैक्षणिक पात्रता सत्यापित करें।",
-      "फोटो, हस्ताक्षर और प्रमाण पत्रों की स्कैन की गई प्रतियां तैयार रखें।",
-      "आवेदन संख्या नोट करें और शुल्क रसीद का प्रिंटआउट लें।"
+      "सुनिश्चित करें कि शैक्षणिक योग्यता और आयु सीमा सहित पात्रता मापदंड पूरे होते हैं।",
+      "फॉर्म भरने से पहले सभी प्रमाण पत्र और अंकसूचियाँ तैयार रखें।",
+      "भारी विलम्ब शुल्क से बचने के लिए अंतिम तिथि से काफी पहले ऑनलाइन आवेदन और शुल्क जमा करें।"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे)",
     "dates": [
       {
-        "label_en": "Notification Date",
+        "label_en": "Notification date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "31 Dec 2026",
         "value_hi": "31 दिसंबर 2026"
       },
       {
-        "label_en": "Online Application Start Date",
-        "label_hi": "ऑनलाइन आवेदन प्रारंभ तिथि",
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
         "value_en": "25 Apr 2027",
         "value_hi": "25 अप्रैल 2027"
       },
       {
-        "label_en": "Online Application Last Date",
+        "label_en": "Online application last date",
         "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
         "value_en": "24 May 2027",
         "value_hi": "24 मई 2027"
       },
       {
-        "label_en": "Application Correction Window",
-        "label_hi": "आवेदन सुधार विंडो",
-        "value_en": "28 Apr 2027 – 27 May 2027",
-        "value_hi": "28 अप्रैल 2027 – 27 मई 2027"
+        "label_en": "Late fee period 1",
+        "label_hi": "विलम्ब शुल्क अवधि 1",
+        "value_en": "25 May 2027 to 31 May 2027 (Late fee ₹3,000)",
+        "value_hi": "25 मई 2027 से 31 मई 2027 (विलम्ब शुल्क ₹3,000)"
       },
       {
-        "label_en": "Exam Date",
-        "label_hi": "परीक्षा तिथि",
-        "value_en": "04 Jul 2027",
-        "value_hi": "04 जुलाई 2027"
+        "label_en": "Late fee period 2",
+        "label_hi": "विलम्ब शुल्क अवधि 2",
+        "value_en": "01 Jun 2027 to 11 Jun 2027 (Late fee ₹25,000)",
+        "value_hi": "01 जून 2027 से 11 जून 2027 (विलम्ब शुल्क ₹25,000)"
       },
       {
-        "label_en": "Admit Card Availability",
+        "label_en": "Error correction window",
+        "label_hi": "त्रुटि सुधार अवधि",
+        "value_en": "28 Apr 2027 to 27 May 2027 (For applications without late fee; up to 11 June 2027 for late fee applications)",
+        "value_hi": "28 अप्रैल 2027 से 27 मई 2027 (बिना विलम्ब शुल्क वाले आवेदनों के लिए; विलम्ब शुल्क वाले आवेदनों हेतु 11 जून 2027 तक)"
+      },
+      {
+        "label_en": "Admit card availability",
         "label_hi": "प्रवेश पत्र उपलब्धता",
         "value_en": "25 Jun 2027",
         "value_hi": "25 जून 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "04 Jul 2027",
+        "value_hi": "04 जुलाई 2027"
       }
     ],
     "documents_en": [
-      "Educational certificates and mark sheets",
-      "Postgraduate degree certificate",
-      "NET / SLET / SET certificate",
-      "Category / Caste certificate (if applicable)",
-      "Domicile certificate of Madhya Pradesh (if applicable)",
-      "Scanned photograph and signature"
+      "Class 10 mark sheet for date of birth verification",
+      "Postgraduate degree and mark sheets",
+      "NET/SLET/SET scorecard or Ph.D. documents",
+      "Caste / Category certificate if applicable",
+      "Live employment registration certificate (for Madhya Pradesh residents, required at the time of interview)"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र और अंक तालिकाएं",
-      "स्नातकोत्तर डिग्री प्रमाण पत्र",
-      "नेट / स्लेट / सेट प्रमाण पत्र",
-      "श्रेणी / जाति प्रमाण पत्र (यदि लागू हो)",
-      "मध्य प्रदेश का मूल निवासी प्रमाण पत्र (यदि लागू हो)",
-      "स्कैन की गई फोटो और हस्ताक्षर"
+      "जन्म तिथि सत्यापन के लिए 10वीं की अंकसूची",
+      "स्नातकोत्तर डिग्री और अंकसूची",
+      "नेट/स्लेट/सेट स्कोरकार्ड या पीएचडी दस्तावेज",
+      "जाति / श्रेणी प्रमाण पत्र यदि लागू हो",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (मध्य प्रदेश के निवासियों के लिए, साक्षात्कार के समय आवश्यक)"
     ],
     "eligibility": [
       {
-        "label_en": "Education",
-        "label_hi": "शिक्षा",
-        "value_en": "Good academic record with at least 55% marks at the Master's degree level in Physics from an Indian University, or an equivalent degree from a foreign University, along with National Eligibility Test (NET) or SLET/SET.",
-        "value_hi": "भौतिकी में स्नातकोत्तर स्तर पर कम से कम 55% अंकों के साथ अच्छा अकादमिक रिकॉर्ड और राष्ट्रीय पात्रता परीक्षा (नेट) या स्लेट/सेट उत्तीर्ण।"
+        "label_en": "Educational Qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Postgraduate degree in the relevant/co-related subject with at least 55% marks (or equivalent grade) from an Indian or accredited foreign university, along with NET/SLET/SET or Ph.D. as per UGC regulations.",
+        "value_hi": "संबंधित विषय में कम से कम 55% अंकों के साथ स्नातकोत्तर उपाधि (या समतुल्य ग्रेड) और यूजीसी नियमों के अनुसार नेट/स्लेट/सेट या पीएचडी।"
       }
     ],
     "exam_date": "2027-07-04",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a state-level competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for the post of Assistant Professor in various subjects in government colleges of Madhya Pradesh.",
-        "a_hi": "यह मध्य प्रदेश के शासकीय महाविद्यालयों में विभिन्न विषयों में सहायक प्राध्यापक के पद पर योग्य उम्मीदवारों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक राज्य स्तरीय प्रतियोगी परीक्षा है।",
-        "q_en": "What is MPPSC Assistant Professor Exam?",
+        "a_en": "It is a state-level competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit eligible candidates for Assistant Professor posts in various subjects in government colleges under the Higher Education Department of Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश शासन के उच्च शिक्षा विभाग के अंतर्गत शासकीय महाविद्यालयों में विभिन्न विषयों में सहायक प्राध्यापक के पदों पर योग्य उम्मीदवारों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक राज्य स्तरीय प्रतियोगी परीक्षा है।",
+        "q_en": "What is the MPPSC Assistant Professor Exam?",
         "q_hi": "मप्रलोसे सहायक प्राध्यापक परीक्षा क्या है?"
       }
     ],
-    "extra": [
-      {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Academic Level 10 (₹57,700)",
-        "value_hi": "शैक्षणिक स्तर 10 (₹57,700)"
-      }
-    ],
+    "extra": [],
     "faq": [
       {
-        "a_en": "The last date to apply online is 24 May 2027.",
-        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
+        "a_en": "The last date to apply online without late fee is 24 May 2027.",
+        "a_hi": "बिना विलम्ब शुल्क के ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
         "q_en": "What is the last date to apply for MPPSC Assistant Professor Physics Exam 2027?",
         "q_hi": "मप्रलोसे सहायक प्राध्यापक भौतिकी परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "The exam is scheduled to be held on 04 July 2027.",
-        "a_hi": "परीक्षा 04 जुलाई 2027 को आयोजित होने निर्धारित है।",
-        "q_en": "When will the exam be conducted?",
-        "q_hi": "परीक्षा कब आयोजित की जाएगी?"
+        "a_en": "The written exam is scheduled to be held on 04 July 2027.",
+        "a_hi": "लिखित परीक्षा 04 जुलाई 2027 को आयोजित होने निर्धारित है।",
+        "q_en": "When is the MPPSC Assistant Professor Physics Exam 2027 scheduled?",
+        "q_hi": "मप्रलोसे सहायक प्राध्यापक भौतिकी परीक्षा 2027 कब आयोजित होगी?"
       },
       {
-        "a_en": "The application fee for general and out-of-state candidates is ₹500 (plus ₹50 portal fee).",
-        "a_hi": "सामान्य और अन्य राज्यों के उम्मीदवारों के लिए आवेदन शुल्क ₹500 (प्लस ₹50 पोर्टल शुल्क) है।",
-        "q_en": "What is the application fee for general candidates?",
-        "q_hi": "सामान्य उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
+        "a_en": "Candidates must have a postgraduate degree in Physics with at least 55% marks along with NET/SLET/SET or Ph.D.",
+        "a_hi": "उम्मीदवारों के पास कम से कम 55% अंकों के साथ भौतिकी में स्नातकोत्तर डिग्री और नेट/स्लेट/सेट या पीएचडी होनी चाहिए।",
+        "q_en": "What is the educational qualification required for this exam?",
+        "q_hi": "इस परीक्षा के लिए आवश्यक शैक्षणिक योग्यता क्या है?"
       },
       {
-        "a_en": "Candidates must be between 21 and 40 years of age as of 01 January 2027.",
-        "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 को 21 से 40 वर्ष के बीच होनी चाहिए।",
-        "q_en": "What is the age limit for this recruitment?",
-        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
-      },
-      {
-        "a_en": "Candidates must possess a Master's degree in Physics with at least 55% marks and must have qualified NET, SLET, or SET.",
-        "a_hi": "उम्मीदवारों के पास कम से कम 55% अंकों के साथ भौतिकी में स्नातकोत्तर डिग्री होनी चाहिए और उन्होंने नेट, स्लेट या सेट उत्तीर्ण किया होना चाहिए।",
-        "q_en": "What is the educational qualification required?",
-        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
-      },
-      {
-        "a_en": "You can apply online through the official websites www.mppsc.mp.gov.in or www.mponline.gov.in.",
-        "a_hi": "आप आधिकारिक वेबसाइटों www.mppsc.mp.gov.in या www.mponline.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
-        "q_en": "Where can I apply online?",
-        "q_hi": "मैं ऑनलाइन कहां आवेदन कर सकता हूं?"
+        "a_en": "Admit cards will be available for download from 25 June 2027.",
+        "a_hi": "प्रवेश पत्र 25 जून 2027 से डाउनलोड के लिए उपलब्ध होंगे।",
+        "q_en": "When will the admit cards be available?",
+        "q_hi": "प्रवेश पत्र कब उपलब्ध होंगे?"
       }
     ],
-    "fees": [
-      {
-        "amount": "₹250",
-        "cat_en": "MP State SC / ST / OBC (Non-Creamy Layer) / PwD / EWS",
-        "cat_hi": "मप्र के मूल निवासी अजा / अजजा / अन्य पिछड़ा वर्ग (गैर मलाईदार परत) / दिव्यांग / आर्थिक रूप से कमजोर वर्ग"
-      },
-      {
-        "amount": "₹500",
-        "cat_en": "All Other Categories and Out-of-State Candidates",
-        "cat_hi": "अन्य सभी श्रेणियां और अन्य राज्यों के उम्मीदवार"
-      },
-      {
-        "amount": "₹50 + GST",
-        "cat_en": "Portal Fee (Extra)",
-        "cat_hi": "पोर्टल शुल्क (अतिरिक्त)"
-      }
-    ],
+    "fees": [],
     "h1_en": "MPPSC Assistant Professor Physics Recruitment 2027 – Apply Online",
     "h1_hi": "मप्रलोसे सहायक प्राध्यापक भौतिकी भर्ती 2027 – ऑनलाइन आवेदन करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website at www.mppsc.mp.gov.in or www.mponline.gov.in.",
-      "Click on the recruitment / apply online link for Assistant Professor (Physics) Exam 2027.",
-      "Fill in the required personal and educational details.",
-      "Upload scanned documents, photograph, and signature.",
-      "Pay the application fee and submit the form.",
-      "Take a printout of the final submitted application form for future reference."
+      "Visit the official website mponline.gov.in or mppsc.mp.gov.in",
+      "Fill out the online application form carefully with correct details",
+      "Pay the required examination fee through credit card, debit card, net banking, or MP Online kiosk",
+      "Take a printout of the final submitted application form for future reference"
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट www.mppsc.mp.gov.in या www.mponline.gov.in पर जाएं।",
-      "सहायक प्राध्यापक (भौतिकी) परीक्षा 2027 के लिए भर्ती / ऑनलाइन आवेदन लिंक पर क्लिक करें।",
-      "आवश्यक व्यक्तिगत और शैक्षणिक विवरण भरें।",
-      "स्कैन किए गए दस्तावेज, फोटोग्राफ और हस्ताक्षर अपलोड करें।",
-      "आवेदन शुल्क का भुगतान करें और फॉर्म जमा करें।",
-      "भविष्य के संदर्भ के लिए अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें।"
+      "आधिकारिक वेबसाइट mponline.gov.in या mppsc.mp.gov.in पर जाएं",
+      "सही विवरण के साथ ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें",
+      "क्रेडिट कार्ड, डेबिट कार्ड, नेट बैंकिंग या एमपी ऑनलाइन कियोस्क के माध्यम से आवश्यक परीक्षा शुल्क का भुगतान करें",
+      "भविष्य के संदर्भ के लिए अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the recruitment advertisement for Assistant Professor (Physics) Exam 2027 under the Higher Education Department, Government of Madhya Pradesh. The online application process starts on 25 April 2027 and will close on 24 May 2027. The written examination is scheduled for 04 July 2027. Candidates who meet the required eligibility criteria should read the official notification carefully before applying.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक (भौतिकी) परीक्षा 2027 के लिए भर्ती विज्ञापन जारी किया है। ऑनलाइन आवेदन प्रक्रिया 25 अप्रैल 2027 से शुरू होगी और 24 मई 2027 को समाप्त होगी। लिखित परीक्षा 04 जुलाई 2027 को आयोजित होने निर्धारित है। आवश्यक पात्रता मानदंडों को पूरा करने वाले उम्मीदवारों को आवेदन करने से पहले आधिकारिक अधिसूचना को ध्यान से पढ़ना चाहिए।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued a recruitment advertisement for Assistant Professor (Physics) Exam 2027 under the Higher Education Department, Government of Madhya Pradesh. Eligible candidates can submit their online applications from 25 April 2027 to 24 May 2027. The written examination is scheduled to be held on 04 July 2027. Candidates must check all educational qualifications, age limits, and guidelines before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक (भौतिकी) परीक्षा 2027 के लिए भर्ती विज्ञापन जारी किया है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं। लिखित परीक्षा 04 जुलाई 2027 को आयोजित की जाएगी। आवेदन करने से पहले उम्मीदवार सभी शैक्षणिक योग्यताओं, आयु सीमा और दिशा-निर्देशों की जांच अवश्य कर लें।",
     "last_date": "2027-05-24",
     "mistakes_en": [
-      "Do not wait until the last date to apply online.",
-      "Ensure all details entered match your official documents before final submission."
+      "Entering incorrect name, father's name, or date of birth differing from the Class 10 mark sheet.",
+      "Failing to verify 'Payment Done' status after fee payment.",
+      "Applying after the due date without accounting for late fee schedules."
     ],
     "mistakes_hi": [
-      "ऑनलाइन आवेदन करने के लिए अंतिम तिथि तक प्रतीक्षा न करें।",
-      "अंतिम रूप से जमा करने से पहले सुनिश्चित करें कि दर्ज किए गए सभी विवरण आपके आधिकारिक दस्तावेजों से मेल खाते हैं।"
+      "10वीं की अंकसूची से भिन्न गलत नाम, पिता का नाम या जन्म तिथि दर्ज करना।",
+      "शुल्क भुगतान के बाद 'Payment Done' स्थिति की जाँच न करना।",
+      "विलम्ब शुल्क अनुसूचियों को ध्यान में रखे बिना नियत तारीख के बाद आवेदन करना।"
     ],
     "not_en": [
-      "Candidates lacking the required Master's degree percentage or qualifying NET/SLET/SET."
+      "Candidates who do not possess the required educational qualifications or age criteria as on the crucial date."
     ],
     "not_hi": [
-      "वे उम्मीदवार जिनके पास आवश्यक स्नातकोत्तर डिग्री प्रतिशत या नेट/स्लेट/सेट अर्हता नहीं है।"
+      "वे उम्मीदवार जिनके पास निर्धारित तिथि पर आवश्यक शैक्षणिक योग्यता या आयु मापदंड नहीं हैं।"
     ],
     "notice_date": "2026-12-31",
     "official_site": "https://mppsc.mp.gov.in",
@@ -265,22 +222,16 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post",
+        "label_en": "Posts",
         "label_hi": "पद",
         "value_en": "Assistant Professor (Physics)",
         "value_hi": "सहायक प्राध्यापक (भौतिकी)"
       },
       {
-        "label_en": "Advertisement Number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "31/2026",
-        "value_hi": "31/2026"
-      },
-      {
-        "label_en": "Apply Online Dates",
-        "label_hi": "ऑनलाइन आवेदन तिथियां",
-        "value_en": "25 Apr 2027 – 24 May 2027",
-        "value_hi": "25 अप्रैल 2027 – 24 मई 2027"
+        "label_en": "Apply Online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "25 Apr 2027 to 24 May 2027",
+        "value_hi": "25 अप्रैल 2027 से 24 मई 2027"
       },
       {
         "label_en": "Exam Date",
@@ -289,44 +240,43 @@
         "value_hi": "04 जुलाई 2027"
       },
       {
-        "label_en": "Selection Process",
-        "label_hi": "चयन प्रक्रिया",
-        "value_en": "Written Exam and Interview",
-        "value_hi": "लिखित परीक्षा और साक्षात्कार"
-      }
-    ],
-    "salary": [
+        "label_en": "Admit Card Date",
+        "label_hi": "प्रवेश पत्र की तिथि",
+        "value_en": "25 Jun 2027",
+        "value_hi": "25 जून 2027"
+      },
       {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Level 10 (₹57,700)",
-        "value_hi": "स्तर 10 (₹57,700)"
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन क्रमांक",
+        "value_en": "31/2026",
+        "value_hi": "31/2026"
       }
     ],
+    "salary": [],
     "selection_en": [
-      "Written Examination",
+      "Written Examination (OMR based)",
       "Interview"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
+      "लिखित परीक्षा (ओएमआर आधारित)",
       "साक्षात्कार"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
       "headline_hi": "भर्ती 2027",
       "kind": "job",
-      "line_en": "Assistant Professor (Physics)",
-      "line_hi": "सहायक प्राध्यापक (भौतिकी)",
+      "line_en": "Assistant Professor Physics",
+      "line_hi": "सहायक प्राध्यापक भौतिकी",
       "posts": null
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the notification for Assistant Professor (Physics) Exam 2027. Eligible candidates can apply online from 25 April 2027 to 24 May 2027. Read the notification for educational qualification, age limit, and selection process.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने सहायक प्राध्यापक (भौतिकी) परीक्षा 2027 के लिए अधिसूचना जारी कर दी है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं। शैक्षणिक योग्यता, आयु सीमा और चयन प्रक्रिया के लिए अधिसूचना पढ़ें।",
+    "summary_en": "Madhya Pradesh Public Service Commission has released a notification for Assistant Professor (Physics) Exam 2027. Eligible candidates can apply online through the official website.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक प्राध्यापक (भौतिकी) परीक्षा 2027 के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Refer to official notification for category-wise break-up.",
-        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना देखें।",
+        "detail_en": "Refer to official notification for category-wise breakdown.",
+        "detail_hi": "श्रेणीवार विवरण के लिए आधिकारिक अधिसूचना देखें।",
         "post_en": "Assistant Professor (Physics)",
         "post_hi": "सहायक प्राध्यापक (भौतिकी)",
         "total": ""
@@ -334,10 +284,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Postgraduates in Physics with NET/SLET/SET who wish to work as Assistant Professors in Madhya Pradesh."
+      "Postgraduates in Physics with NET/SLET/SET or Ph.D. looking for Assistant Professor positions in Madhya Pradesh."
     ],
     "who_hi": [
-      "भौतिकी में स्नातकोत्तर और नेट/स्लेट/सेट पास उम्मीदवार जो मध्य प्रदेश में सहायक प्राध्यापक बनना चाहते हैं।"
+      "मध्य प्रदेश में सहायक प्राध्यापक पदों की तलाश कर रहे नेट/स्लेट/सेट या पीएचडी धारक भौतिकी में स्नातकोत्तर।"
     ]
   },
   "pdf": {
@@ -347,11 +297,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T15:14:33Z",
-  "qual": [
-    "graduate",
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-professor-physics-recruitment-2027-apply-online",
   "source_id": "mppsc-home",
   "status": "approved",
