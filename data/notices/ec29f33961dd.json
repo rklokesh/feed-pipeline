@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-07-04",
+    "last_date": "2027-05-24",
+    "list": true,
+    "posts": "Assistant Professor (English)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "MPPSC has announced the Assistant Professor (English) Exam 2027 for 32 vacancies in the Higher Education Department. Eligible candidates can apply online from 25 April 2027 to 24 May 2027.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने उच्च शिक्षा विभाग में सहायक प्राध्यापक (अंग्रेजी) के 32 पदों के लिए परीक्षा 2027 की अधिसूचना जारी की है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "MPPSC Assistant Professor English Recruitment 2027 – Apply Online",
+    "title_hi": "एमपीपीएससी सहायक प्राध्यापक अंग्रेजी भर्ती 2027 – ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 32
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 40,
+    "age_min": 21,
+    "age_on": "2027-01-01",
+    "domicile": null,
+    "qual": "postgraduate",
+    "relax": {}
+  },
+  "exam": {
+    "key": "mppsc-assistant-professor-english-2027",
+    "name_en": "MPPSC Assistant Professor English 2027",
+    "name_hi": "एमपीपीएससी सहायक प्राध्यापक अंग्रेजी 2027"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -85,16 +115,323 @@
   },
   "first_seen": "2026-12-31T15:05:24+00:00",
   "id": "ec29f33961dd",
+  "issue": 3408,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-31",
   "org": "MPPSC",
+  "page": {
+    "after_en": [
+      "Written Exam Result",
+      "Interview",
+      "Document Verification",
+      "Final Selection and Joining"
+    ],
+    "after_hi": [
+      "लिखित परीक्षा परिणाम",
+      "साक्षात्कार",
+      "दस्तावेज़ सत्यापन",
+      "अंतिम चयन और ज्वाइनिंग"
+    ],
+    "age": [
+      {
+        "label_en": "Minimum age",
+        "label_hi": "न्यूनतम आयु",
+        "value_en": "21 years",
+        "value_hi": "21 वर्ष"
+      },
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "40 years",
+        "value_hi": "40 वर्ष"
+      },
+      {
+        "label_en": "As-on date",
+        "label_hi": "आयु की गणना",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      }
+    ],
+    "apply_start": "2027-04-25",
+    "apply_url": "https://www.mponline.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check your eligibility and age limit",
+      "Keep scanned documents ready",
+      "Apply online before the last date",
+      "Take a printout of the submitted application"
+    ],
+    "checklist_hi": [
+      "अपनी पात्रता और आयु सीमा की जांच करें",
+      "स्कैन किए गए दस्तावेज तैयार रखें",
+      "अंतिम तिथि से पहले ऑनलाइन आवेदन करें",
+      "जमा किए गए आवेदन का प्रिंटआउट लें"
+    ],
+    "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
+    "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "अधिसूचना तिथि",
+        "value_en": "31 Dec 2026",
+        "value_hi": "31 दिसंबर 2026"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "25 Apr 2027",
+        "value_hi": "25 अप्रैल 2027"
+      },
+      {
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "24 May 2027",
+        "value_hi": "24 मई 2027"
+      },
+      {
+        "label_en": "Application correction window",
+        "label_hi": "आवेदन सुधार विंडो",
+        "value_en": "28 Apr 2027 to 27 May 2027",
+        "value_hi": "28 अप्रैल 2027 से 27 मई 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "04 Jul 2027",
+        "value_hi": "04 जुलाई 2027"
+      }
+    ],
+    "documents_en": [
+      "Postgraduate marksheet and degree",
+      "NET/SLET/SET certificate or Ph.D. documents",
+      "Class 10th marksheet for age proof",
+      "Category certificate (if applicable)",
+      "Aadhaar card or identity proof"
+    ],
+    "documents_hi": [
+      "स्नातकोत्तर अंकसूची और डिग्री",
+      "नेट/स्लैट/सेट प्रमाण पत्र या पीएचडी दस्तावेज",
+      "आयु प्रमाण के लिए 10वीं कक्षा की अंकसूची",
+      "श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "आधार कार्ड या पहचान प्रमाण"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Post Graduate Degree in relevant subject with at least 55% marks and NET/SLET/SET or Ph.D.",
+        "value_hi": "संबंधित विषय में कम से कम 55% अंकों के साथ स्नातकोत्तर डिग्री और नेट/स्लैट/सेट या पीएचडी।"
+      }
+    ],
+    "exam_date": "2027-07-04",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a state-level competitive examination conducted by the Madhya Pradesh Public Service Commission to recruit Assistant Professors in various subjects for government colleges in Madhya Pradesh.",
+        "a_hi": "यह मध्य प्रदेश के सरकारी कॉलेजों में विभिन्न विषयों के लिए सहायक प्राध्यापकों की भर्ती के लिए मध्य प्रदेश लोक सेवा आयोग द्वारा आयोजित एक राज्य स्तरीय प्रतियोगी परीक्षा है।",
+        "q_en": "What is the MPPSC Assistant Professor Exam?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक परीक्षा क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "The last date to apply online is 24 May 2027.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
+        "q_en": "What is the last date to apply for MPPSC Assistant Professor English Exam 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक अंग्रेजी परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The application fee for General candidates from outside MP is ₹500.",
+        "a_hi": "मप्र के बाहर के सामान्य उम्मीदवारों के लिए आवेदन शुल्क ₹500 है।",
+        "q_en": "What is the application fee for General candidates?",
+        "q_hi": "सामान्य उम्मीदवारों के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "The exam is scheduled to be held on 04 July 2027.",
+        "a_hi": "परीक्षा 04 जुलाई 2027 को आयोजित होने वाली है।",
+        "q_en": "What is the exam date for MPPSC Assistant Professor English 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक अंग्रेजी 2027 के लिए परीक्षा तिथि क्या है?"
+      },
+      {
+        "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
+        "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 को 21 से 40 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "Candidates must possess a Post Graduate Degree in English with at least 55% marks along with NET/SLET/SET or Ph.D.",
+        "a_hi": "उम्मीदवार के पास अंग्रेजी में कम से कम 55% अंकों के साथ स्नातकोत्तर डिग्री और नेट/स्लैट/सेट या पीएचडी होनी चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "A total of 32 vacancies have been announced for Assistant Professor (English).",
+        "a_hi": "सहायक प्राध्यापक (अंग्रेजी) के लिए कुल 32 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced?",
+        "q_hi": "कितने पदों की घोषणा की गई है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹500",
+        "cat_en": "General (Out of MP State)",
+        "cat_hi": "सामान्य (मध्य प्रदेश राज्य के बाहर के निवासी)"
+      },
+      {
+        "amount": "₹250",
+        "cat_en": "MP State SC / ST / OBC / PwD / Female",
+        "cat_hi": "म.प्र. के मूल निवासी अ.जा. / अ.ज.जा. / अ.पि.व. / दिव्यांग / महिला"
+      }
+    ],
+    "h1_en": "MPPSC Assistant Professor English Recruitment 2027 – Apply Online",
+    "h1_hi": "एमपीपीएससी सहायक प्राध्यापक अंग्रेजी भर्ती 2027 – ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website at www.mppsc.mp.gov.in or www.mponline.gov.in.",
+      "Read the notification carefully before filling out the online application form.",
+      "Fill in all required details, upload necessary documents, and pay the application fee.",
+      "Submit the application form and take a printout for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट www.mppsc.mp.gov.in या www.mponline.gov.in पर जाएं।",
+      "ऑनलाइन आवेदन पत्र भरने से पहले अधिसूचना को ध्यान से पढ़ें।",
+      "सभी आवश्यक विवरण भरें, आवश्यक दस्तावेज अपलोड करें और आवेदन शुल्क का भुगतान करें।",
+      "आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें।"
+    ],
+    "intro_en": "The Madhya Pradesh Public Service Commission (MPPSC) has released the recruitment notification for the Assistant Professor (English) Exam 2027 under the Higher Education Department. There are a total of 32 vacancies available. Eligible and interested candidates can submit their online applications from 25 April 2027 to 24 May 2027 through the official portals. The written examination is scheduled to be held on 04 July 2027. Candidates must review the eligibility criteria, age limits, and required educational qualifications before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग के अंतर्गत सहायक प्राध्यापक (अंग्रेजी) परीक्षा 2027 के लिए भर्ती अधिसूचना जारी की है। कुल 32 रिक्तियां उपलब्ध हैं। योग्य और इच्छुक उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक आधिकारिक पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं। लिखित परीक्षा 04 जुलाई 2027 को आयोजित होने वाली है। उम्मीदवारों को आवेदन करने से पहले पात्रता मानदंड, आयु सीमा और आवश्यक शैक्षणिक योग्यताओं की जांच करनी चाहिए।",
+    "last_date": "2027-05-24",
+    "mistakes_en": [
+      "Submitting applications after the last date",
+      "Failing to pay the required fee before the deadline",
+      "Providing incorrect personal or educational details"
+    ],
+    "mistakes_hi": [
+      "अंतिम तिथि के बाद आवेदन जमा करना",
+      "समय सीमा से पहले आवश्यक शुल्क का भुगतान करने में विफल रहना",
+      "गलत व्यक्तिगत या शैक्षणिक विवरण प्रदान करना"
+    ],
+    "not_en": [
+      "Candidates without the required educational qualifications or those exceeding the age limit."
+    ],
+    "not_hi": [
+      "आवश्यक शैक्षणिक योग्यता के बिना या आयु सीमा से अधिक उम्मीदवार।"
+    ],
+    "notice_date": "2026-12-31",
+    "official_site": "https://mppsc.mp.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Assistant Professor (English)",
+        "value_hi": "सहायक प्राध्यापक (अंग्रेजी)"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल पद",
+        "value_en": "32",
+        "value_hi": "32"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "25 Apr 2027 – 24 May 2027",
+        "value_hi": "25 अप्रैल 2027 – 24 मई 2027"
+      },
+      {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क भुगतान की अंतिम तिथि",
+        "value_en": "27 May 2027",
+        "value_hi": "27 मई 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "04 Jul 2027",
+        "value_hi": "04 जुलाई 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Post Graduate Degree with 55% marks and NET/SLET/SET or Ph.D.",
+        "value_hi": "संबंधित विषय में 55% अंकों के साथ स्नातकोत्तर डिग्री और नेट/स्लैट/सेट या पीएचडी।"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "21 to 40 years as on 01 Jan 2027",
+        "value_hi": "01 जनवरी 2027 को 21 से 40 वर्ष"
+      },
+      {
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Written Examination and Interview",
+        "value_hi": "লিখিত परीक्षा और साक्षात्कार"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "27/2026",
+        "value_hi": "27/2026"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Written Examination",
+      "Interview"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा",
+      "साक्षात्कार"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Assistant Professor (English)",
+      "line_hi": "सहायक प्राध्यापक (अंग्रेजी)",
+      "posts": "32"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "MPPSC has announced the Assistant Professor (English) Exam 2027 for 32 vacancies in the Higher Education Department. Eligible candidates can apply online from 25 April 2027 to 24 May 2027.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने उच्च शिक्षा विभाग में सहायक प्राध्यापक (अंग्रेजी) के 32 पदों के लिए परीक्षा 2027 की अधिसूचना जारी की है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Higher Education Department",
+        "detail_hi": "उच्च शिक्षा विभाग",
+        "post_en": "Assistant Professor (English)",
+        "post_hi": "सहायक प्राध्यापक (अंग्रेजी)",
+        "total": "32"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Postgraduates in English with NET/SLET/SET or Ph.D. aged 21-40 wanting a government teaching job in Madhya Pradesh."
+    ],
+    "who_hi": [
+      "मध्य प्रदेश में सरकारी शिक्षण नौकरी चाहने वाले 21-40 वर्ष की आयु के नेट/स्लैट/सेट या पीएचडी धारक अंग्रेजी में स्नातकोत्तर।"
+    ]
+  },
   "pdf": {
     "bytes": 1377148,
     "pages": 29,
     "sha256": "60e05b57f83f47515042f63cab594c62f3c4371e6bf49c93e3b71668c42071f0",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T15:15:09Z",
+  "qual": [
+    "graduate",
+    "postgraduate"
+  ],
+  "slug": "mppsc-assistant-professor-english-recruitment-2027-apply-online",
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Recruitment Advertisement For Assistant Professor (English) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./27/2026), Dated 31/12/2026",
   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_English_Exam_2027_Dated_31_12_2026.pdf"
 }
