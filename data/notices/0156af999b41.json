@@ -1,5 +1,40 @@
 {
+  "auto_published": true,
   "board_url": "https://psc.wb.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": true,
+    "posts": "Sub-Inspector of Schools",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "West Bengal Public Service Commission invites online applications for recruitment to the post of Sub-Inspector of Schools under the School Education Department. Eligible candidates should apply online through the official website.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने स्कूल शिक्षा विभाग के तहत विद्यालय सब-इंस्पेक्टर के पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से आवेदन करें।",
+    "title_en": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
+    "title_hi": "पश्चिम बंगाल लोक सेवा आयोग विद्यालय सब-इंस्पेक्टर भर्ती 2026 – 296 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 296
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 41,
+    "age_min": null,
+    "age_on": "2026-01-01",
+    "domicile": "West Bengal",
+    "qual": "graduate",
+    "relax": {
+      "OBC": 3,
+      "PwD": 4,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "exam": {
+    "key": "wbpsc-sub-inspector-of-schools-2026",
+    "name_en": "WBPSC Sub-Inspector of Schools 2026",
+    "name_hi": "WBPSC सब-इंस्पेक्टर ऑफ स्कूल्स 2026"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -79,16 +114,285 @@
   },
   "first_seen": "2026-12-31T14:35:23+00:00",
   "id": "0156af999b41",
+  "issue": 3398,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2026-12-31",
   "org": "WBPSC",
+  "page": {
+    "after_en": [
+      "Written examination followed by a personality test for qualified candidates."
+    ],
+    "after_hi": [
+      "लिखित परीक्षा और उसके बाद योग्य उम्मीदवारों के लिए व्यक्तित्व परीक्षण।"
+    ],
+    "age": [
+      {
+        "label_en": "Maximum age",
+        "label_hi": "अधिकतम आयु",
+        "value_en": "41 years as on 01.01.2026",
+        "value_hi": "01.01.2026 के अनुसार 41 वर्ष"
+      },
+      {
+        "label_en": "SC/ST relaxation (West Bengal)",
+        "label_hi": "एससी/एसटी छूट (पश्चिम बंगाल)",
+        "value_en": "5 years",
+        "value_hi": "5 वर्ष"
+      },
+      {
+        "label_en": "OBC relaxation (West Bengal)",
+        "label_hi": "ओबीसी छूट (पश्चिम बंगाल)",
+        "value_en": "3 years",
+        "value_hi": "3 वर्ष"
+      },
+      {
+        "label_en": "PwBD relaxation",
+        "label_hi": "दिव्यांग छूट",
+        "value_en": "Up to 45 years",
+        "value_hi": "45 वर्ष तक"
+      }
+    ],
+    "apply_start": "2027-01-08",
+    "apply_url": "https://psc.wb.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility criteria including age and educational qualifications",
+      "Keep scanned copies of photograph, signature, and certificates ready",
+      "Submit the online application before the deadline"
+    ],
+    "checklist_hi": [
+      "आयु और शैक्षणिक योग्यता सहित पात्रता मानदंडों की जांच करें",
+      "तस्वीर, हस्ताक्षर और प्रमाण पत्र की स्कैन की गई प्रतियां तैयार रखें",
+      "समय सीमा से पहले ऑनलाइन आवेदन जमा करें"
+    ],
+    "conducted_by_en": "Public Service Commission, West Bengal (WBPSC)",
+    "conducted_by_hi": "लोक सेवा आयोग, पश्चिम बंगाल",
+    "dates": [
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "08 Jan 2027",
+        "value_hi": "08 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Photo ID card (Madhyamik certificate, Passport, PAN card, Voter ID, Driving License, etc.)",
+      "Educational certificates and mark sheets",
+      "Category certificate (SC/ST/OBC/EWS/PwBD) if applicable"
+    ],
+    "documents_hi": [
+      "फोटो पहचान पत्र",
+      "शैक्षणिक प्रमाण पत्र और अंक तालिका",
+      "श्रेणी प्रमाण पत्र यदि लागू हो"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "A second class Honours or a second class Master’s Degree of a recognized University or its equivalent; A Bachelor Degree in Teaching or Education from a recognized University or its equivalent.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से द्वितीय श्रेणी ऑनर्स या मास्टर डिग्री; मान्यता प्राप्त विश्वविद्यालय से शिक्षण या शिक्षा में स्नातक डिग्री।"
+      },
+      {
+        "label_en": "Language",
+        "label_hi": "भाषा",
+        "value_en": "Good knowledge in Bengali / Nepali - Spoken and Written (unless mother tongue is Nepali).",
+        "value_hi": "बंगाली / नेपाली बोलने और लिखने का अच्छा ज्ञान।"
+      },
+      {
+        "label_en": "Other",
+        "label_hi": "अन्य",
+        "value_en": "Ability to undertake extensive tour on official duty.",
+        "value_hi": "आधिकारिक कर्तव्य पर व्यापक दौरा करने की क्षमता।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a competitive examination conducted by the West Bengal Public Service Commission to recruit eligible candidates for the post of Sub-Inspector of Schools under the School Education Department, Government of West Bengal.",
+        "a_hi": "यह पश्चिम बंगाल सरकार के स्कूल शिक्षा विभाग के तहत विद्यालय सब-इंस्पेक्टर के पद पर योग्य उम्मीदवारों की भर्ती के लिए पश्चिम बंगाल लोक सेवा आयोग द्वारा आयोजित एक प्रतियोगी परीक्षा है।",
+        "q_en": "What is the WBPSC Sub-Inspector of Schools Examination?",
+        "q_hi": "पश्चिम बंगाल लोक सेवा आयोग विद्यालय सब-इंस्पेक्टर परीक्षा क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Pay Scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level – 14 (₹39,900 – ₹1,02,800) as per WBS (ROPA) Rules, 2019",
+        "value_hi": "लेवल – 14 (₹39,900 – ₹1,02,800)"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "There are a total of 296 vacancies available.",
+        "a_hi": "कुल 296 वैकेंसी उपलब्ध हैं।",
+        "q_en": "What is the total number of vacancies for WBPSC Sub-Inspector of Schools 2026?",
+        "q_hi": "डब्ल्यूबीपीएससी विद्यालय सब-इंस्पेक्टर 2026 के लिए कुल कितनी वैकेंसी हैं?"
+      },
+      {
+        "a_en": "Application fees are exempted for candidates of all categories.",
+        "a_hi": "सभी श्रेणियों के उम्मीदवारों के लिए आवेदन शुल्क माफ किया गया है।",
+        "q_en": "What is the application fee for WBPSC Sub-Inspector of Schools recruitment?",
+        "q_hi": "डब्ल्यूबीपीएससी विद्यालय सब-इंस्पेक्टर भर्ती के लिए आवेदन शुल्क क्या है?"
+      },
+      {
+        "a_en": "Online applications start on 08 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन 08 जनवरी 2027 से शुरू होते हैं।",
+        "q_en": "When do online applications start for this recruitment?",
+        "q_hi": "इस भर्ती के लिए ऑनलाइन आवेदन कब शुरू होते हैं?"
+      },
+      {
+        "a_en": "Candidates must not be more than 41 years of age as on 01.01.2026.",
+        "a_hi": "उम्मीदवारों की आयु 01.01.2026 के अनुसार 41 वर्ष से अधिक नहीं होनी चाहिए।",
+        "q_en": "What is the age limit to apply?",
+        "q_hi": "आवेदन करने के लिए आयु सीमा क्या है?"
+      }
+    ],
+    "fees": [
+      {
+        "amount": "₹0",
+        "cat_en": "All Categories",
+        "cat_hi": "सभी श्रेणियां"
+      }
+    ],
+    "h1_en": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
+    "h1_hi": "पश्चिम बंगाल लोक सेवा आयोग विद्यालय सब-इंस्पेक्टर भर्ती 2026 – 296 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official WBPSC website at https://psc.wb.gov.in",
+      "Navigate to the online application section for Advertisement No. 09/2026",
+      "Register and fill out the application form with correct details",
+      "Upload necessary documents and submit the application"
+    ],
+    "how_hi": [
+      "आधिकारिक वेबसाइट https://psc.wb.gov.in पर जाएं",
+      "विज्ञापन संख्या 09/2026 के लिए ऑनलाइन आवेदन अनुभाग पर जाएं",
+      "रजिस्टर करें और सही विवरण के साथ आवेदन पत्र भरें",
+      "आवश्यक दस्तावेज अपलोड करें और आवेदन जमा करें"
+    ],
+    "intro_en": "The Public Service Commission, West Bengal (WBPSC) has released Advertisement No. 09/2026 for the recruitment of Sub-Inspector of Schools under the School Education Department, Govt. of West Bengal. There are a total of 296 vacancies available. Online applications will commence on 08 January 2027. Candidates possessing the required educational qualifications and within the prescribed age limit should review the details and apply through the official website.",
+    "intro_hi": "लोक सेवा आयोग, पश्चिम बंगाल ने पश्चिम बंगाल सरकार के स्कूल शिक्षा विभाग के तहत विद्यालय सब-इंस्पेक्टर के पदों पर भर्ती के लिए विज्ञापन संख्या 09/2026 जारी किया है। कुल 296 वैकेंसी उपलब्ध हैं। ऑनलाइन आवेदन 08 जनवरी 2027 से शुरू होंगे। आवश्यक शैक्षणिक योग्यता रखने वाले और निर्धारित आयु सीमा के भीतर आने वाले उम्मीदवार आधिकारिक वेबसाइट के माध्यम से आवेदन कर सकते हैं।",
+    "last_date": null,
+    "mistakes_en": [
+      "Failing to obtain category certificates before the closing date of application submission."
+    ],
+    "mistakes_hi": [
+      "आवेदन जमा करने की अंतिम तिथि से पहले श्रेणी प्रमाण पत्र प्राप्त करने में विफल होना।"
+    ],
+    "not_en": [
+      "Candidates without the required educational qualifications or those exceeding the age limit."
+    ],
+    "not_hi": [
+      "आवश्यक शैक्षणिक योग्यता के बिना या आयु सीमा पार कर चुके उम्मीदवार।"
+    ],
+    "notice_date": null,
+    "official_site": "https://psc.wb.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Sub-Inspector of Schools",
+        "value_hi": "विद्यालय सब-इंस्पेक्टर"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल वैकेंसी",
+        "value_en": "296",
+        "value_hi": "296"
+      },
+      {
+        "label_en": "Apply online starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "08 Jan 2027",
+        "value_hi": "08 जनवरी 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Second Class Honours/Master's Degree + Bachelor Degree in Teaching or Education",
+        "value_hi": "द्वितीय श्रेणी ऑनर्स या मास्टर डिग्री + शिक्षण या शिक्षा में स्नातक डिग्री"
+      },
+      {
+        "label_en": "Age limit",
+        "label_hi": "आयु सीमा",
+        "value_en": "Not more than 41 years as on 01.01.2026",
+        "value_hi": "01.01.2026 को 41 वर्ष से अधिक नहीं"
+      },
+      {
+        "label_en": "Application fee",
+        "label_hi": "आवेदन शुल्क",
+        "value_en": "Nil (Exempted for all categories)",
+        "value_hi": "शून्य (सभी श्रेणियों के लिए निःशुल्क)"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "09/2026",
+        "value_hi": "09/2026"
+      }
+    ],
+    "salary": [
+      {
+        "label_en": "Pay scale",
+        "label_hi": "वेतनमान",
+        "value_en": "Level – 14 (₹39,900 – ₹1,02,800)",
+        "value_hi": "लेवल – 14 (₹39,900 – ₹1,02,800)"
+      }
+    ],
+    "selection_en": [
+      "Written Examination (Part-I and Part-II)",
+      "Personality Test"
+    ],
+    "selection_hi": [
+      "लिखित परीक्षा (भाग-I और भाग-II)",
+      "व्यक्तित्व परीक्षण"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2026",
+      "headline_hi": "भर्ती 2026",
+      "kind": "job",
+      "line_en": "Sub-Inspector of Schools",
+      "line_hi": "विद्यालय सब-इंस्पेक्टर",
+      "posts": "296"
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "West Bengal Public Service Commission invites online applications for the recruitment of Sub-Inspector of Schools under the School Education Department. Eligible candidates can apply online through the official website. Application fees are exempted for all categories.",
+    "summary_hi": "पश्चिम बंगाल लोक सेवा आयोग ने स्कूल शिक्षा विभाग के तहत विद्यालय सब-इंस्पेक्टर के पदों पर भर्ती के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं। सभी श्रेणियों के लिए आवेदन शुल्क माफ किया गया है.",
+    "vacancies": [
+      {
+        "detail_en": "UR 63, SC 78 (SC breakdown: 18 + 60), ST 22, OBC-A/B 29, EWS 11, PwBD 3",
+        "detail_hi": "अनारक्षित 63, एससी 78, एसटी 22, ओबीसी 29, ईडब्ल्यूएस 11, दिव्यांग 3",
+        "post_en": "Sub-Inspector of Schools",
+        "post_hi": "विद्यालय सब-इंस्पेक्टर",
+        "total": "296"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Graduates with B.Ed. and a second class Honours or Master's degree aged up to 41 years."
+    ],
+    "who_hi": [
+      "41 वर्ष तक की आयु के बी.एड. और द्वितीय श्रेणी ऑनर्स या मास्टर डिग्री धारक स्नातक।"
+    ]
+  },
   "pdf": {
     "bytes": 515487,
     "pages": 9,
     "sha256": "dcc780fda09970900c8d2c6ee9f7c9a9bc71ba3d1436b929349192244bff7371",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T14:40:50Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "wbpsc-sub-inspector-of-schools-recruitment-2026-apply-online-for-0156",
   "source_id": "wbpsc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 LIST OF CANDIDATES RECOMMENDED FOR APPOINTMENT TO THE POST OF TECH",
   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement"
 }
