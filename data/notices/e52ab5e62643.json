@@ -1,0 +1,36 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "211-A-11/2025/Interview-Med.-Part(1)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "211-A-11/2025/Interview-Med.-Part(1)"
+    },
+    "post_names": {
+      "evidence": "Senior Residents (on contract basis)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Senior Residents"
+      ]
+    }
+  },
+  "first_seen": "2026-12-31T10:35:28+00:00",
+  "id": "e52ab5e62643",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 262650,
+    "pages": 1,
+    "sha256": "400ae8f09ae9d278380187e20ca879a574e7843a33f6cfbb83637ce11adad70a",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 ESIC Medical College and Hospital Noida Cancellation of Senior Resident Walk-in Interview on 05.01.2027 ( Advertisement vide Console Sl. No. 12861/2026 & 12872/2026 Dated 17/18.12.2026)- PDF size:(256.49 KB) . 2026-12-31 Last Date (2027-01-05) 12910/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/Cancellation_of_Senior_Resident_Walk_in_Interview_on_05_01_2027_Advertisement_vide_Console_Sl_No_12861_2026_amp_12872_2026_Dated_17_18_12_2026_1798712523.pdf"
+}
