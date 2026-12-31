@@ -1,0 +1,76 @@
+{
+  "board_url": "https://www.esic.gov.in/recruitments",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "623/admin/interview/SR/kota I/4803521/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "623/admin/interview/SR/kota I/4803521/2026"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-12",
+        "max": 45,
+        "min": null
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "nsion etc., if any shall be published only on our website: \"https://www.esic.nic.in/recruitments\" column. Please visit our website regula.r ly GENERAL INSTRUCTION TO CANDIDATES",
+      "source": "rule",
+      "value": "https://www.esic.nic.in/recruitments\""
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://www.esic.gov.in"
+    },
+    "exam_date": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-12"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Specialists (Full time)",
+        "Senior Resident"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "PG Degree or diploma / DNB in concerned specialty / PG Degree or equivalent with 03-year Post PG experience or PG Diploma with 05-year post PG experience"
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 19
+    }
+  },
+  "first_seen": "2026-12-31T08:35:15+00:00",
+  "id": "d123590d2d95",
+  "kind": "notification",
+  "org": "ESIC",
+  "pdf": {
+    "bytes": 1298701,
+    "pages": 6,
+    "sha256": "0d4e8bb07e31bc2e987c19e1be81bc01c949a85bee07b8eadd5060cbe67a4455",
+    "text_kind": "text"
+  },
+  "source_id": "esic-recruitment",
+  "status": "pending_review",
+  "title": "1 E.S.I.C. Hospital, Kota WALK-IN INTERVIEW NOTIFICATION regarding Appointment Of Specialists & Senior Resident on Contract Basis- PDF size:(1.24 MB) . 2026-12-31 Interview (2027-01-12) 12905/2026",
+  "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_NOTIFICATION_regarding_Appointment_Of_Specialists_amp_Senior_Resident_on_Contract_Basis_1798706444.pdf"
+}

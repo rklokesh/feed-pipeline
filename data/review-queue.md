@@ -1,9 +1,8 @@
-# Review queue — 3 pending
+# Review queue — 2 pending
 
-_Updated 2026-12-31T08:05:14+00:00_
+_Updated 2026-12-31T08:35:15+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | MPPSC | notification | Recruitment Advertisement for Assistant Director Gramodhyog (Handloom) 2027 (Advt. No./20/ | 2027-05-08 (AI) | 5 (AI) | 21–40 (AI) | general 500 (AI) | [open](https://mppsc.mp.gov.in/uploads/files/Advt_Assistant_Director_Gramodhyog_(Handloom)_2027_Dated_30_12_2026.pdf) |
-| 2026-12-31 | DSSSB | result | Notice for release of marks and calling of e-dossiers for the post of Caretaker (Male) und | — | 84 | — | — | [open](https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/35-24.pdf) |
-| 2026-12-31 | MPPSC | notification | Recruitment Advertisement For Assistant Registrar 2027 (Advt. No./21/2026), Dated 30/12/20 | 2027-05-15 (AI) | 1 (AI) | 21–40 (AI) | female 250, general 500, obc 250, pwd 250, sc_st 250 (AI) | [open](https://mppsc.mp.gov.in/uploads/files/Advt_Assistant_Registrar_Examination_2027_Dated_30_12_2026.pdf) |
+| 2026-12-31 | RRC Western Railway | notification | to view/download Eligibility / Ineligibility List (Part.- 3) - Uploaded on 31-12-2026 | — | 1 | — | — | [open](https://www.rrc-wr.com/rrwc/Files/60d49941-a78c-4683-897a-477e27708a50.pdf) |
+| 2026-12-31 | ESIC | notification | 1 E.S.I.C. Hospital, Kota WALK-IN INTERVIEW NOTIFICATION regarding Appointment Of Speciali | — | 19 (AI) | None–45 (AI) | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_NOTIFICATION_regarding_Appointment_Of_Specialists_amp_Senior_Resident_on_Contract_Basis_1798706444.pdf) |
