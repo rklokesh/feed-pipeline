@@ -1,0 +1,94 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "32/2026"
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-25"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "fee": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Professor (Psychology)"
+      ]
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduation in Psychology with at least 55% marks and National Eligibility Test (NET)/SLET/SET or Ph.D."
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 1
+    }
+  },
+  "first_seen": "2026-12-31T15:05:24+00:00",
+  "id": "510951000ece",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1371344,
+    "pages": 29,
+    "sha256": "72840deca23bc4d58792252860eaf8716219e8049714179b20cd70b542dbb5ac",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Psychology) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./32/2026), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Psychology_Exam_2027_Dated_31_12_2026.pdf"
+}

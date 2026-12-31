@@ -1,0 +1,128 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "33/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "33/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": "01.01.2027",
+        "max": "40",
+        "min": "21"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "25.04.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-25"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.mponline.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "04.07.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-07-04"
+    },
+    "fee": {
+      "evidence": {
+        "female": "1500",
+        "general": "3000",
+        "obc": "3000",
+        "pwd": "1500",
+        "sc_st": "1500"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 1500,
+        "general": 3000,
+        "obc": 3000,
+        "pwd": 1500,
+        "sc_st": 1500
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Assistant Professor (Sanskrit)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Professor (Sanskrit)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "55% marks at Master's degree in Sanskrit along with NET/SLET/SET or Ph.D."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduate in Sanskrit with 55% marks and NET/SLET/SET or Ph.D."
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "UR SC ST OBC EWS Total\\n6 2 3 2 2 15"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 15
+    }
+  },
+  "first_seen": "2026-12-31T15:05:24+00:00",
+  "id": "0bc2cd8d1fc6",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1393510,
+    "pages": 29,
+    "sha256": "fc61d4c6e66444e4b346f9d98e8ab4e89f1e1f8df469febdbc097ee2d816e9c0",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Sanskrit) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./33/2026), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Sanskrit_Exam_2027_Dated_31_12_2026.pdf"
+}
