@@ -1,0 +1,94 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "23/2026",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "23/2026"
+    },
+    "age_limit": {
+      "evidence": "21",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "24.05.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-06-24"
+    },
+    "apply_start": {
+      "evidence": "1^^25.05.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-25"
+    },
+    "apply_url": {
+      "evidence": "www.mponline.gov.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "exam_date": {
+      "evidence": "04.07.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-07-04"
+    },
+    "fee": {
+      "evidence": "3000/-",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 3000,
+        "general": 3000,
+        "obc": 3000,
+        "pwd": 3000,
+        "sc_st": 3000
+      }
+    },
+    "post_names": {
+      "evidence": "i^wflcf^ rmr^r (BOTANY)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Professor (BOTANY)"
+      ]
+    },
+    "qualification": {
+      "evidence": "qranw qqwfcT qiRq (botany)^ tg bihcii^h f^qiq^ 25.04.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduation in BOTANY with at least 55% marks and NET/SLET/SET or Ph.D."
+    },
+    "total_vacancies": {
+      "evidence": "Total UR SC ST OBC EWS UR SC ST OBC EWS UR SC ST OBC EWS LD VH HH 0 0 3 0 0 3",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 3
+    }
+  },
+  "first_seen": "2026-12-31T14:06:27+00:00",
+  "id": "03d8342f7d4b",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1379841,
+    "pages": 29,
+    "sha256": "0bf7b36075dcf3eb19391fa09a68272e39ee13c30f02bb35a815b9f067471018",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Botany) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./23/2027), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Botany_Exam_2027_Dated_31_12_20261.pdf"
+}
