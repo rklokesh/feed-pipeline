@@ -1,0 +1,85 @@
+{
+  "board_url": "https://rect.crpf.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-30"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "to 30/01/2027 (2359 Hrs)"
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "al Staff-2027 will be active/available on CRPF website i.e. https://rect.crpf.gov.in after 31/12/2026(2400 Hrs) to 30/01/2027 (2359 Hrs). 3. Please use the followin",
+      "source": "rule",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2026-12-31"
+    },
+    "apply_start_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_start": "after 31/12/2026(2400 Hrs)"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://rect.crpf.gov.in"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "https://rect.crpf.gov.in"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Paramedical Staff"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "RECRUITMENT FOR THE POST OF PARAMEDICAL STAFF-2027"
+      }
+    }
+  },
+  "first_seen": "2026-12-31T11:05:30+00:00",
+  "id": "a05973aa3b75",
+  "kind": "notification",
+  "org": "CRPF",
+  "pdf": {
+    "bytes": 141500,
+    "pages": 1,
+    "sha256": "718fabb73852db9ab971a8e7fda6a70d6aadf19a1da2067633f5c51d40e60dca",
+    "text_kind": "text"
+  },
+  "source_id": "crpf-recruitment",
+  "status": "pending_review",
+  "title": "1 Link to apply/fill up online application form 31-Dec-2026 (138 KB)",
+  "url": "https://rect.crpf.gov.in/Upload/Recruitment/Notice_PARAMEDICAL_STAFF_2027-599.pdf"
+}
