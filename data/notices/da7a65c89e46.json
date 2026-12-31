@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://hssc.gov.in/advertisement",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-23",
+    "list": true,
+    "posts": "Trained Graduate Teacher (TGT)",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Haryana Staff Selection Commission has invited online applications for Trained Graduate Teacher (TGT) posts in Rest of Haryana and Mewat Cadre. Eligible candidates can apply online through the official website.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग ने शेष हरियाणा और मेवात संवर्ग में ट्रेंड ग्रेजुएट टीचर के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "title_en": "HSSC TGT Recruitment 2027 – Apply Online for Rest of Haryana & Mewat Cadre",
+    "title_hi": "एचएसएससी टीजीटी भर्ती 2027 – शेष हरियाणा और मेवात संवर्ग के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": null,
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {
+    "key": "hssc-tgt-2027",
+    "name_en": "HSSC TGT 2027",
+    "name_hi": "एचएससी टीजीटी 2027"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -62,16 +92,288 @@
   },
   "first_seen": "2026-12-31T20:35:41+00:00",
   "id": "da7a65c89e46",
+  "issue": 3422,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2027-01-01",
   "org": "HSSC",
+  "page": {
+    "after_en": [
+      "Written examination",
+      "Scrutiny of documents and final result preparation"
+    ],
+    "after_hi": [
+      "लिखित परीक्षा",
+      "दस्तावेजों की जांच और अंतिम परिणाम तैयार करना"
+    ],
+    "age": [],
+    "apply_start": "2027-01-11",
+    "apply_url": "https://adv032027.hryssc.com",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check eligibility and STET/HTET validity",
+      "Keep scanned documents ready",
+      "Apply before 23 January 2027"
+    ],
+    "checklist_hi": [
+      "पात्रता और एसटीईटी/एचटीईटी वैधता की जांच करें",
+      "स्कैन किए गए दस्तावेज तैयार रखें",
+      "23 जनवरी 2027 से पहले आवेदन करें"
+    ],
+    "conducted_by_en": "Haryana Staff Selection Commission (HSSC)",
+    "conducted_by_hi": "हरियाणा कर्मचारी चयन आयोग (एचएसएससी)",
+    "dates": [
+      {
+        "label_en": "Date of Publication",
+        "label_hi": "प्रकाशन की तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जनवरी 2027"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "value_en": "11 Jan 2027",
+        "value_hi": "11 जनवरी 2027"
+      },
+      {
+        "label_en": "Closing Date for Online Application",
+        "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
+        "value_en": "23 Jan 2027",
+        "value_hi": "23 जनवरी 2027"
+      },
+      {
+        "label_en": "Closing date for deposit of fee",
+        "label_hi": "शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "25 Jan 2027",
+        "value_hi": "25 जनवरी 2027"
+      },
+      {
+        "label_en": "Correction/Edit in Application form",
+        "label_hi": "आवेदन पत्र में सुधार",
+        "value_en": "26 Jan 2027 to 28 Jan 2027",
+        "value_hi": "26 जनवरी 2027 से 28 जनवरी 2027"
+      },
+      {
+        "label_en": "Downloading of Admit Cards",
+        "label_hi": "एडमिट कार्ड डाउनलोड करना",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Date of Examination",
+        "label_hi": "परीक्षा की तिथि",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      }
+    ],
+    "documents_en": [
+      "Educational qualification certificates",
+      "STET/HTET certificate",
+      "Category certificate (if applicable)",
+      "Scanned photograph and signature"
+    ],
+    "documents_hi": [
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "एसटीईटी/एचटीईटी प्रमाण पत्र",
+      "श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "स्कैन की गई फोटोग्राफ और हस्ताक्षर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Trained Graduate Teacher with Professional Training Diploma or Certificate/Diploma or Degree in teacher education recognized by NCTE or RCI (for Special Education), along with STET/HTET qualification.",
+        "value_hi": "एनसीटीई या आरसीआई (विशेष शिक्षा के लिए) द्वारा मान्यता प्राप्त शिक्षक शिक्षा में प्रोफेशनल ट्रेनिंग डिप्लोमा या सर्टिफिकेट/डिप्लोमा या डिग्री के साथ एसटीईटी/एचटीईटी योग्यता।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [
+      {
+        "marks": "100",
+        "part_en": "Total Multiple Choice Questions (MCQs)",
+        "part_hi": "कुल बहुविकल्पीय प्रश्न",
+        "questions": "100",
+        "time": "1 Hour 45 Minutes"
+      },
+      {
+        "marks": "Minus one mark for every un-attempted question (candidate must fill the fifth circle/bubble for un-attempted questions to avoid deduction). No negative marking for wrong options.",
+        "part_en": "Negative marking",
+        "part_hi": "नकारात्मक अंकन",
+        "questions": "",
+        "time": ""
+      }
+    ],
+    "explain": [
+      {
+        "a_en": "Haryana Staff Selection Commission conducts TGT recruitment to select eligible candidates for Trained Graduate Teacher posts in Rest of Haryana and Mewat Cadre under the Elementary Education Department, Haryana.",
+        "a_hi": "हरियाणा कर्मचारी चयन आयोग, हरियाणा के प्रारंभिक शिक्षा विभाग के तहत शेष हरियाणा और मेवात संवर्ग में ट्रेंड ग्रेजुएट टीचर के पदों के लिए योग्य उम्मीदवारों का चयन करने के लिए टीजीटी भर्ती आयोजित करता है।",
+        "q_en": "What is HSSC TGT Recruitment?",
+        "q_hi": "एचएसएससी टीजीटी भर्ती क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "The last date to submit online applications is 23 January 2027 (11:59 PM).",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 23 जनवरी 2027 (रात 11:59 बजे) है।",
+        "q_en": "What is the last date to apply for HSSC TGT Recruitment 2027?",
+        "q_hi": "एचएसएससी टीजीटी भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "The closing date for the deposit of fee is 25 January 2027 (11:59 PM).",
+        "a_hi": "शुल्क जमा करने की अंतिम तिथि 25 जनवरी 2027 (रात 11:59 बजे) है।",
+        "q_en": "What is the application fee closing date?",
+        "q_hi": "आवेदन शुल्क जमा करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Yes, corrections in the application form can be made from 26 January 2027 to 28 January 2027.",
+        "a_hi": "हां, आवेदन पत्र में 26 जनवरी 2027 से 28 जनवरी 2027 तक सुधार किया जा सकता है।",
+        "q_en": "Is there a correction window available?",
+        "q_hi": "क्या सुधार विंडो उपलब्ध है?"
+      },
+      {
+        "a_en": "Candidates can apply online through https://adv032027.hryssc.com.",
+        "a_hi": "उम्मीदवार https://adv032027.hryssc.com के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "HSSC TGT Recruitment 2027 – Apply Online for Rest of Haryana & Mewat Cadre",
+    "h1_hi": "एचएसएससी टीजीटी भर्ती 2027 – शेष हरियाणा और मेवात संवर्ग के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Go to the official application website: https://adv032027.hryssc.com",
+      "Register and fill out the online application form with required details.",
+      "Upload mandatory documents as per the instructions.",
+      "Pay the required application fee before the closing date.",
+      "Take a printout of the final submitted application form for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक आवेदन वेबसाइट पर जाएं: https://adv032027.hryssc.com",
+      "पंजीकरण करें और आवश्यक विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
+      "निर्देशों के अनुसार आवश्यक दस्तावेज अपलोड करें।",
+      "अंतिम तिथि से पहले आवश्यक आवेदन शुल्क का भुगतान करें।",
+      "भविष्य के संदर्भ के लिए अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें।"
+    ],
+    "intro_en": "Haryana Staff Selection Commission (HSSC) has released Advertisement Number 03/2027 for the recruitment of Trained Graduate Teacher (TGT) posts in the Rest of Haryana (ROH) Cadre and Mewat Cadre. Online applications open on 11 January 2027 and close on 23 January 2027 at 11:59 PM. Interested candidates who fulfill the eligibility criteria, including educational qualifications and STET/HTET, can apply online through the official portal. Candidates should carefully read the notification and ensure they possess valid certificates before applying.",
+    "intro_hi": "हरियाणा कर्मचारी चयन आयोग (एचएसएससी) ने शेष हरियाणा (आरओएच) संवर्ग और मेवात संवर्ग में ट्रेंड ग्रेजुएट टीचर (टीजीटी) के पदों की भर्ती के लिए विज्ञापन संख्या 03/2027 जारी किया है। ऑनलाइन आवेदन 11 जनवरी 2027 से शुरू होंगे और 23 जनवरी 2027 को रात 11:59 बजे समाप्त होंगे। शैक्षणिक योग्यता और एसटीईटी/एचटीईटी सहित पात्रता मानदंडों को पूरा करने वाले इच्छुक उम्मीदवार आधिकारिक पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "last_date": "2027-01-23",
+    "mistakes_en": [
+      "Failing to fill the fifth circle for un-attempted questions, which leads to negative marking.",
+      "Submitting category certificates issued outside the prescribed validity dates."
+    ],
+    "mistakes_hi": [
+      "अप्रयासित प्रश्नों के लिए पांचवें गोले को भरने में विफल रहना, जिससे नकारात्मक अंकन होता है।",
+      "निर्धारित वैधता तिथियों के बाहर जारी श्रेणी प्रमाण पत्र जमा करना।"
+    ],
+    "not_en": [
+      "Candidates without recognized professional training qualifications or STET/HTET."
+    ],
+    "not_hi": [
+      "मान्यता प्राप्त व्यावसायिक प्रशिक्षण योग्यताओं या एसटीईटी/एचटीईटी के बिना उम्मीदवार।"
+    ],
+    "notice_date": "2027-01-01",
+    "official_site": "https://www.hssc.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Trained Graduate Teacher (TGT)",
+        "value_hi": "ट्रेंड ग्रेजुएट टीचर (टीजीटी)"
+      },
+      {
+        "label_en": "Apply Online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "11 Jan 2027 to 23 Jan 2027",
+        "value_hi": "11 जनवरी 2027 से 23 जनवरी 2027"
+      },
+      {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "25 Jan 2027",
+        "value_hi": "25 जनवरी 2027"
+      },
+      {
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "Will be communicated separately",
+        "value_hi": "अलग से सूचित किया जाएगा"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Trained Graduate Teacher with Professional Training Diploma/Certificate/Degree recognized by NCTE/RCI and STET/HTET qualification",
+        "value_hi": "एनसीटीई/आरसीआई द्वारा मान्यता प्राप्त प्रोफेशनल ट्रेनिंग डिप्लोमा/सर्टिफिकेट/डिग्री और एसटीईटी/एचटीईटी योग्यता के साथ ट्रेंड ग्रेजुएट टीचर"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "Advt. No. 03/2027",
+        "value_hi": "विज्ञापन संख्या 03/2027"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Written Examination (OMR based)",
+      "Scrutiny of Documents"
+    ],
+    "selection_hi": [
+      "लेिखित परीक्षा (ओएमआर आधारित)",
+      "दस्तावेजों की जांच"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Trained Graduate Teacher (TGT)",
+      "line_hi": "ट्रेंड ग्रेजुएट टीचर (टीजीटी)",
+      "posts": null
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Haryana Staff Selection Commission (HSSC) has invited online applications for Trained Graduate Teacher (TGT) posts in Rest of Haryana and Mewat Cadre under Advt. No. 03/2027. Eligible candidates can apply online through the official website from 11 January 2027 to 23 January 2027.",
+    "summary_hi": "हरियाणा कर्मचारी चयन आयोग (एचएसएससी) ने विज्ञापन संख्या 03/2027 के तहत शेष हरियाणा और मेवात संवर्ग में ट्रेंड ग्रेजुएट टीचर (टीजीटी) के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 11 जनवरी 2027 से 23 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Refer to Appendix-A of the official notification for category-wise bifurcation.",
+        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना का परिशिष्ट-ए देखें।",
+        "post_en": "Trained Graduate Teacher (TGT) Rest of Haryana (ROH) Cadre Posts",
+        "post_hi": "ट्रेंड ग्रेजुएट टीचर (टीजीटी) शेष हरियाणा संवर्ग पद",
+        "total": ""
+      },
+      {
+        "detail_en": "Refer to Appendix-A of the official notification for category-wise bifurcation.",
+        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना का परिशिष्ट-ए देखें।",
+        "post_en": "Trained Graduate Teacher (TGT) Mewat Cadre Posts",
+        "post_hi": "ट्रेंड ग्रेजुएट टीचर (टीजीटी) मेवात संवर्ग पद",
+        "total": ""
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Candidates possessing TGT qualifications and STET/HTET who want a teaching job in Haryana."
+    ],
+    "who_hi": [
+      "टीजीटी योग्यता और एसटीईटी/एचटीईटी रखने वाले उम्मीदवार जो हरियाणा में शिक्षण नौकरी चाहते हैं।"
+    ]
+  },
   "pdf": {
     "bytes": 3218456,
     "pages": 110,
     "sha256": "10500f67264c6c0f0261d3a6ec82323b1ad16db27c2a115fc3a8d4b5a4de3518",
     "text_kind": "text"
   },
+  "published_at": "2026-12-31T20:41:46Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "hssc-tgt-recruitment-2027-apply-online-for-rest-of-haryana-mewat",
   "source_id": "hssc-adverts",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Advt. No. 03/2027 2027-01-01",
   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements"
 }
