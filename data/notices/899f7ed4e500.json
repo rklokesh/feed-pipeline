@@ -1,0 +1,37 @@
+{
+  "board_url": "https://nta.ac.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "apply_last": {
+      "evidence": "given below: Examination Duration of Answer Key Challenge Last date of Payment Joint CSIR-UGC NET 31.12.2026 to 03.01.2027 03.01.2027 December 2026 (up to 11:50 PM) (up to 11:50 PM) The payment of processing fe",
+      "source": "rule",
+      "value": "2026-12-31"
+    },
+    "apply_or_official_url": {
+      "evidence": "apers with recorded responses are available on the website: https://csirnet.nta.nic.in/ for candidates to challenge. The procedure for the challenge of Answer Key is e",
+      "source": "rule",
+      "value": "https://csirnet.nta.nic.in/"
+    },
+    "fee_last": {
+      "evidence": "given below: Examination Duration of Answer Key Challenge Last date of Payment Joint CSIR-UGC NET 31.12.2026 to 03.01.2027 03.01.2027 December 2026 (up to 11:50 PM) (up to 11:50 PM) The payment of processing fee may b",
+      "source": "rule",
+      "value": "2026-12-31"
+    }
+  },
+  "first_seen": "2026-12-31T14:23:20+00:00",
+  "id": "899f7ed4e500",
+  "kind": "answer_key",
+  "org": "NTA",
+  "pdf": {
+    "bytes": 1373847,
+    "pages": 3,
+    "sha256": "f0a4580ec814fd05b7eb950b89850a399ed286a862cdd1e18e5f9266884d3cf8",
+    "text_kind": "ocr"
+  },
+  "source_id": "nta-home",
+  "status": "pending_review",
+  "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026. Read More",
+  "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf"
+}
