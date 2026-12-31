@@ -1,0 +1,94 @@
+{
+  "board_url": "https://hssc.gov.in/advertisement",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "1 Advt. No 09/2027 HARYANA STAFF SELECTION COMMISSION BAYS NO. 67-70, SECTOR-2, PANCHKULA – 134151",
+      "source": "rule",
+      "value": "09/2027"
+    },
+    "age_limit": {
+      "evidence": ":-Rs. 35400 Level: -6 Cell-1 CHAPTER 4 4. Age: - Note (i):- 21-27 years for all CET Group C qualified candidates as on 01.01.2027. Note (ii):- For Ex-s",
+      "source": "rule",
+      "value": {
+        "max": 27,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": "pening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 25.01.2027 (11:59 PM) Correction/Edit in Application form 26.01.2027 to 28.01.2027 (11:59 PM) Fee detail No fee is re",
+      "source": "rule",
+      "value": "2027-01-25"
+    },
+    "apply_or_official_url": {
+      "evidence": "ndidates for Advt. No. 09/2027 through the URL address i.e. https://adv092027.hryssc.com from 11.01.2027 to 25.01.2027 till 11.59 P.M. Thereafter website link will be d",
+      "source": "rule",
+      "value": "https://adv092027.hryssc.com"
+    },
+    "apply_start": {
+      "evidence": "AT A GLANCE Item(s) Timeline Date of Publication 01.01.2027 Opening Date for submission of online application 11.01.2027 Closing Date for Submission of online Application 25.01.2027 (11:59 PM) Correction/Edit in Application for",
+      "source": "rule",
+      "value": "2027-01-11"
+    },
+    "apply_url": {
+      "evidence": "https://adv092027.hryssc.com",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://adv092027.hryssc.com"
+    },
+    "fee": {
+      "evidence": "No fee is required to be deposited by any candidate for applying against any post(s).",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 0,
+        "obc": 0,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "fee_last": {
+      "evidence": "Closing Date for Submission of online Application 25.01.2027 (11:59 PM)",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-25"
+    },
+    "post_names": {
+      "evidence": "Online applications are invited for direct recruitment for 374 posts of Sub-Inspector (Male) in Police department",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Sub-Inspector (Male)",
+        "Sub-Inspector (Male) (GRP Cadre)"
+      ]
+    },
+    "qualification": {
+      "evidence": "i) Graduation from any recognized University or its equivalent.\nii) Hindi/Sanksrit up to Matric standard or higher education.",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduation from any recognized University or its equivalent and Hindi/Sanskrit up to Matric standard or higher education."
+    },
+    "total_vacancies": {
+      "evidence": "Online applications are invited for direct recruitment for 374 posts of Sub-Inspector (Male) in Police department from the Common Eligibility Test (",
+      "source": "rule",
+      "value": 374
+    }
+  },
+  "first_seen": "2026-12-31T21:35:44+00:00",
+  "id": "e87ec298ce4e",
+  "kind": "notification",
+  "org": "HSSC",
+  "pdf": {
+    "bytes": 6083344,
+    "pages": 109,
+    "sha256": "ccb357f0d33cd8a019cef2f76dbc2188f26b6ebdf82eafc06f51c11309bd8eeb",
+    "text_kind": "text"
+  },
+  "source_id": "hssc-adverts",
+  "status": "pending_review",
+  "title": "Advt. No. 09/2027 2027-01-01",
+  "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements"
+}
