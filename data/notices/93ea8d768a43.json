@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-20",
+    "last_date": null,
+    "list": false,
+    "posts": "Scribe Details for PwD Candidates",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "scribe guidelines",
+    "summary_en": "National Testing Agency has opened the online window for PwD or PwBD candidates to submit scribe details for Joint Entrance Examination Main 2027 Session 1.",
+    "summary_hi": "राष्ट्रीय परीक्षण एजेंसी ने संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 के लिए दिव्यांग उम्मीदवारों को लेखक का विवरण जमा करने हेतु ऑनलाइन विंडो खोल दी है।",
+    "title_en": "JEE Main 2027 Session 1 Scribe Details",
+    "title_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 लेखक विवरण",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "text"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Seeking Scribe details for availing the facility of Scribe by PwD/PwBD candidates in Joint Entrance Examination (Main) - 2027 (Session 1) examination -reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261231162503.pdf"
 }

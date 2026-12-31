@@ -1,5 +1,20 @@
 {
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "press release about annual exam statistics and institutional reforms, not a job or admission notice",
+    "summary_en": "The National Testing Agency released its annual review for 2026 detailing examination statistics, reforms, and operational scale.",
+    "summary_hi": "राष्ट्रीय परीक्षण एजेंसी ने परीक्षा के आंकड़ों, सुधारों और परिचालन पैमाने का विवरण देते हुए वर्ष 2026 की वार्षिक समीक्षा जारी की है।",
+    "title_en": "NTA 2026 Examination Statistics and Reforms",
+    "title_hi": "एनटीए 2026 परीक्षा आंकड़े और सुधार",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "text"
   },
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "NTA Concludes 2026 Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20261231174801.pdf"
 }
