@@ -1,0 +1,94 @@
+{
+  "board_url": "https://psc.wb.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "ion, West Bengal 161A, S. P. Mukherjee Road, Kolkata-700026 Advertisement No. 09/2026 Online applications are hereby invited from Indian Citizens and such other nati",
+      "source": "rule",
+      "value": "09/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "age_limit": "Not more than 41 (forty one) years on 01.01.2026."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2026-01-01",
+        "max": 41,
+        "min": null
+      }
+    },
+    "apply_or_official_url": {
+      "evidence": "VAILABLE, FROM TIME TO TIME, IN THE COMMISSION’S WEBSITE AT https://psc.wb.gov.in 12. Date of Examination will be notified later in the Commission’s website at h",
+      "source": "rule",
+      "value": "https://psc.wb.gov.in"
+    },
+    "apply_start": {
+      "evidence": "e only in the Commission’s website at https://psc.wb.gov.in Commencement of online submission of applications : The 8th January, 2027 . Closing date for submission of online applications : The 28th January, 2027 (upto 3 p.m.). Edit W",
+      "source": "rule",
+      "value": "2027-01-08"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "https://psc.wb.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "https://psc.wb.gov.in"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "Application fees are exempted for the candidates of all categories, in\naccordance with Finance Department Notification No. 4310-F(P2)/FA/O/2S-\n1/96/26(NB) Dated 26/11/2026."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 0,
+        "general": 0,
+        "obc": 0,
+        "pwd": 0,
+        "sc_st": 0
+      }
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "NAME OF THE SUB-INSPECTOR OF SCHOOLS\nPOST:"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "SUB-INSPECTOR OF SCHOOLS"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "(A) Essential:-\n(i) A second class Hounours or a second class Master’s Degree of a recognized\nUniversity or its equivalent;\n(ii) A Bachelor Degree in Teaching or Education from a recognized University or its\nequivalent;\n(iii) Good knowledge in Bengali / Nepali-Spoken and Written;\n(iv) Ability to undertake extensive tour on official duty."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "A second class Honours or a second class Master’s Degree of a recognized University or its equivalent; A Bachelor Degree in Teaching or Education from a recognized University or its equivalent; Good knowledge in Bengali / Nepali-Spoken and Written; Ability to undertake extensive tour on official duty."
+    },
+    "total_vacancies": {
+      "evidence": "– 14 (Rs. 39,900/- - Rs.1,02,800/-) AS PER WBS (ROPA) RULES,2019 VACANCIES: 296 (TWO HUNDRED NINETY SIX) OBC* (NON PwBD** EWS SC ST CREAMY RESERVATION LAY",
+      "source": "rule",
+      "value": 2019
+    }
+  },
+  "first_seen": "2026-12-31T14:35:23+00:00",
+  "id": "0156af999b41",
+  "kind": "notification",
+  "org": "WBPSC",
+  "pdf": {
+    "bytes": 515487,
+    "pages": 9,
+    "sha256": "dcc780fda09970900c8d2c6ee9f7c9a9bc71ba3d1436b929349192244bff7371",
+    "text_kind": "text"
+  },
+  "source_id": "wbpsc-home",
+  "status": "pending_review",
+  "title": "INDICATIVE ADVERTISEMENT FOR WEST BENGAL CIVIL SERVICE (EXECUTIVE) ETC. EXAMINATION, 2025, ADVT. NO. 03/2025 INDICATIVE ADVERTISEMENT FOR ENGLISH STENOGRAPHERS BASIC GRADE (SCHEDULE A&B) RECRUITMENT EXAMINATION, 2025 ADVT NO. 04/2025 LIST OF CANDIDATES RECOMMENDED FOR APPOINTMENT TO THE POST OF TECH",
+  "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement"
+}

@@ -1,0 +1,122 @@
+{
+  "board_url": "https://mppsc.mp.gov.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "24/2026"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "24/2026"
+    },
+    "age_limit": {
+      "evidence": {
+        "age_limit": "21"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 40,
+        "min": 21
+      }
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "25.04.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-04-25"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.mponline.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.mponline.gov.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "04.07.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-07-04"
+    },
+    "fee": {
+      "evidence": {
+        "fee": "500"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "female": 250,
+        "general": 500,
+        "obc": 250,
+        "pwd": 250,
+        "sc_st": 250
+      }
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "24.05.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-05-24"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "Assistant Professor (COMMERCE)"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Assistant Professor (COMMERCE)"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "55%"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Post Graduation in relevant subject with 55% marks and NET/SLET/SET"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "70"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 70
+    }
+  },
+  "first_seen": "2026-12-31T14:35:23+00:00",
+  "id": "1bc24bb3ac5c",
+  "kind": "notification",
+  "org": "MPPSC",
+  "pdf": {
+    "bytes": 1376813,
+    "pages": 29,
+    "sha256": "f647e9638d2b9b4f10a8d31bdc586e1161e8eb3fbb01f4962a875afa801eb479",
+    "text_kind": "text"
+  },
+  "source_id": "mppsc-home",
+  "status": "pending_review",
+  "title": "Recruitment Advertisement For Assistant Professor (Commerce) Exam 2027 (Higher Education Department - Government of Madhya Pradesh) (Advt. No./24/2026), Dated 31/12/2026",
+  "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_Assistant_Professor_Commerce_Exam_2027_Dated_31_12_20261.pdf"
+}
