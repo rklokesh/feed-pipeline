@@ -1,5 +1,30 @@
 {
+  "auto_published": true,
   "board_url": "https://www.ibps.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-01-14",
+    "list": true,
+    "posts": "Professor, Deputy Manager - AI Application Developer",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Institute of Banking Personnel Selection (IBPS) invites online applications for Professor and Deputy Manager posts. Apply online by 14 January 2027.",
+    "summary_hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS) ने प्रोफेसर और डिप्टी मैनेजर के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। 14 जनवरी 2027 तक ऑनलाइन आवेदन करें।",
+    "title_en": "IBPS Professor and Deputy Manager Recruitment 2027 – Apply Online",
+    "title_hi": "आईबीपीएस प्रोफेसर और डिप्टी मैनेजर भर्ती 2027 – ऑनलाइन आवेदन करें",
+    "type": "Job",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": 55,
+    "age_min": 23,
+    "age_on": "2027-01-01",
+    "domicile": null,
+    "qual": "graduate",
+    "relax": {}
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -66,16 +91,322 @@
   },
   "first_seen": "2027-01-01T00:36:01+00:00",
   "id": "37163f30094e",
+  "issue": 3429,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2027-01-01",
   "org": "IBPS",
+  "page": {
+    "after_en": [
+      "Shortlisted candidates will be called for online examinations, skill tests, presentations, group exercises, and personal interviews.",
+      "Selected candidates must submit a medical fitness certificate, relieving certificates from previous employers, and undergo police verification at the time of joining."
+    ],
+    "after_hi": [
+      "शॉर्टलिस्ट किए गए उम्मीदवारों को ऑनलाइन परीक्षा, कौशल परीक्षण, प्रस्तुति, समूह अभ्यास और व्यक्तिगत साक्षात्कार के लिए बुलाया जाएगा.",
+      "चयनित उम्मीदवारों को शामिल होने के समय चिकित्सा फिटनेस प्रमाण पत्र, पिछले नियोक्ताओं से कार्यमुक्त प्रमाण पत्र जमा करना होगा और पुलिस सत्यापन से गुजरना होगा।"
+    ],
+    "age": [
+      {
+        "label_en": "Professor Age Limit",
+        "label_hi": "प्रोफेसर आयु सीमा",
+        "value_en": "Minimum 47 years, Maximum 55 years (born between 02.01.1972 and 01.01.2000 as on 01.01.2027)",
+        "value_hi": "न्यूनतम 47 वर्ष, अधिकतम 55 वर्ष (01.01.2027 के अनुसार 02.01.1972 और 01.01.2000 के बीच जन्मे)"
+      },
+      {
+        "label_en": "Deputy Manager Age Limit",
+        "label_hi": "डिप्टी मैनेजर आयु सीमा",
+        "value_en": "Minimum 23 years, Maximum 30 years (born between 02.01.1997 and 01.01.2004 as on 01.01.2027)",
+        "value_hi": "न्यूनतम 23 वर्ष, अधिकतम 30 वर्ष (01.01.2027 के अनुसार 02.01.1997 और 01.01.2004 के बीच जन्मे)"
+      }
+    ],
+    "apply_start": "2027-01-01",
+    "apply_url": "https://www.ibps.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check age eligibility as of 01 January 2027",
+      "Verify educational qualifications and percentage calculation norms",
+      "Keep scanned copies of required documents ready before filling out the online application",
+      "Submit the online application on or before 14 January 2027"
+    ],
+    "checklist_hi": [
+      "01 जनवरी 2027 के अनुसार आयु पात्रता की जांच करें",
+      "शैक्षणिक योग्यता और प्रतिशत गणना मानदंडों को सत्यापित करें",
+      "ऑनलाइन आवेदन भरने से पहले आवश्यक दस्तावेजों की स्कैन की गई प्रतियां तैयार रखें",
+      "14 जनवरी 2027 को या उससे पहले ऑनलाइन आवेदन जमा करें"
+    ],
+    "conducted_by_en": "Institute of Banking Personnel Selection (IBPS)",
+    "conducted_by_hi": "बैंकिंग कार्मिक चयन संस्थान (आईबीपीएस)",
+    "dates": [
+      {
+        "label_en": "Opening Date for Online Registration",
+        "label_hi": "ऑनलाइन पंजीकरण की प्रारंभिक तिथि",
+        "value_en": "01 Jan 2027",
+        "value_hi": "01 जन 2027"
+      },
+      {
+        "label_en": "Last Date of Online Submission",
+        "label_hi": "ऑनलाइन जमा करने की अंतिम तिथि",
+        "value_en": "14 Jan 2027",
+        "value_hi": "14 जन 2027"
+      },
+      {
+        "label_en": "Selection Process (Tentative)",
+        "label_hi": "चयन प्रक्रिया (अस्थायी)",
+        "value_en": "January - February 2027",
+        "value_hi": "जनवरी - फरवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Matriculation / Secondary Examination Certificate for Date of Birth verification",
+      "Self-attested photocopies and original educational qualification certificates and mark-sheets",
+      "Post-qualification work experience certificates",
+      "Relevant certificates in support of category, identity, and eligibility"
+    ],
+    "documents_hi": [
+      "जन्म तिथि सत्यापन के लिए मैट्रिकुलेशन / माध्यमिक परीक्षा प्रमाण पत्र",
+      "शैक्षणिक योग्यता प्रमाण पत्र और अंक-पत्रों की स्व-सत्यापित प्रतियां और मूल",
+      "योग्यता के बाद के कार्य अनुभव प्रमाण पत्र",
+      "श्रेणी, पहचान और पात्रता के समर्थन में प्रासंगिक प्रमाण पत्र"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Professor Qualification",
+        "label_hi": "प्रोफेसर योग्यता",
+        "value_en": "Ph.D. or equivalent degree in Industrial Psychology / Organisational Psychology / Educational Measurement / Psychological Measurement / Psychometrics with at least 55% marks, plus minimum 12 years post qualification experience.",
+        "value_hi": "औद्योगिक मनोविज्ञान / संगठनात्मक मनोविज्ञान / शैक्षिक माप / मनोवैज्ञानिक माप / साइकोमेट्रिक्स में कम से कम 55% अंकों के साथ पीएचडी या समकक्ष डिग्री, साथ ही न्यूनतम 12 वर्ष का कार्य अनुभव।"
+      },
+      {
+        "label_en": "Deputy Manager Qualification",
+        "label_hi": "डिप्टी मैनेजर योग्यता",
+        "value_en": "B.E./B.Tech (Computer Science / Artificial Intelligence / Data Science / Machine Learning) / MCA / M.Sc. (Computer Science) or equivalent, plus minimum 3 years of post-qualification hands-on professional experience in developing AI/ML solutions.",
+        "value_hi": "बी.ई./बी.टेक (कंप्यूटर साइंस / आर्टिफिशियल इंटेलिजेंस / डेटा साइंस / मशीन लर्निंग) / एमसीए / एम.एससी. (कंप्यूटर साइंस) या समकक्ष, साथ ही एआई/एमएल समाधान विकसित करने में न्यूनतम 3 वर्ष का अनुभव।"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a direct recruitment drive conducted by the Institute of Banking Personnel Selection (IBPS) to fill regular vacancies for Professor and Deputy Manager - AI Application Developer positions based in Mumbai.",
+        "a_hi": "यह मुंबई स्थित प्रोफेसर और डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर के पदों के लिए नियमित रिक्तियों को भरने के लिए बैंकिंग कार्मिक चयन संस्थान (IBPS) द्वारा आयोजित एक सीधी भर्ती अभियान है।",
+        "q_en": "What is the IBPS Professor and Deputy Manager Recruitment?",
+        "q_hi": "आईबीपीएस प्रोफेसर और डिप्टी मैनेजर भर्ती क्या है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Job Posting Location",
+        "label_hi": "नौकरी पोस्टिंग का स्थान",
+        "value_en": "Mumbai",
+        "value_hi": "मुंबई"
+      },
+      {
+        "label_en": "Waitlist Validity",
+        "label_hi": "प्रतीक्षा सूची वैधता",
+        "value_en": "Six months",
+        "value_hi": "छह महीने"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "The last date to submit online applications is 14 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 14 जनवरी 2027 है।",
+        "q_en": "What is the last date to apply for IBPS Professor and Deputy Manager Recruitment 2027?",
+        "q_hi": "IBPS प्रोफेसर और डिप्टी मैनेजर भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "Online registration started on 01 January 2027.",
+        "a_hi": "ऑनलाइन पंजीकरण 01 जनवरी 2027 से शुरू हुआ।",
+        "q_en": "What is the application start date?",
+        "q_hi": "आवेदन शुरू होने की तिथि क्या है?"
+      },
+      {
+        "a_en": "The posts available are Professor and Deputy Manager - AI Application Developer.",
+        "a_hi": "उपलब्ध पद प्रोफेसर और डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर हैं।",
+        "q_en": "What are the posts available in this recruitment?",
+        "q_hi": "इस भर्ती में कौन से पद उपलब्ध हैं?"
+      },
+      {
+        "a_en": "These positions are based permanently in Mumbai.",
+        "a_hi": "ये पद स्थायी रूप से मुंबई में स्थित हैं।",
+        "q_en": "Where is the job location for these positions?",
+        "q_hi": "इन पदों के लिए नौकरी का स्थान कहां है?"
+      },
+      {
+        "a_en": "The minimum age is 47 years and the maximum age is 55 years as on 01 January 2027.",
+        "a_hi": "01 जनवरी 2027 के अनुसार न्यूनतम आयु 47 वर्ष और अधिकतम आयु 55 वर्ष है।",
+        "q_en": "What is the age limit for the Professor post?",
+        "q_hi": "प्रोफेसर पद के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The minimum age is 23 years and the maximum age is 30 years as on 01 January 2027.",
+        "a_hi": "01 जनवरी 2027 के अनुसार न्यूनतम आयु 23 वर्ष और अधिकतम आयु 30 वर्ष है।",
+        "q_en": "What is the age limit for the Deputy Manager post?",
+        "q_hi": "डिप्टी मैनेजर पद के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "No, degrees obtained through correspondence, distance education, or open university systems are not acceptable.",
+        "a_hi": "नहीं, पत्राचार, दूरस्थ शिक्षा या खुली विश्वविद्यालय प्रणाली के माध्यम से प्राप्त डिग्रियां स्वीकार्य नहीं हैं।",
+        "q_en": "Are degrees obtained through distance education accepted?",
+        "q_hi": "क्या दूरस्थ शिक्षा के माध्यम سے प्राप्त डिग्रियां स्वीकार की जाती हैं?"
+      },
+      {
+        "a_en": "The selection process includes an online examination, skill test, presentation, group exercises, and personal interview.",
+        "a_hi": "चयन प्रक्रिया में ऑनलाइन परीक्षा, कौशल परीक्षण, प्रस्तुति, समूह अभ्यास और व्यक्तिगत साक्षात्कार शामिल हैं।",
+        "q_en": "What is the selection process?",
+        "q_hi": "चयन प्रक्रिया क्या है?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "IBPS Professor and Deputy Manager Recruitment 2027 – Apply Online",
+    "h1_hi": "आईबीपीएस प्रोफेसर और डिप्टी मैनेजर भर्ती 2027 – ऑनलाइन आवेदन करें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official website of IBPS at www.ibps.in",
+      "Ensure you fulfill all the eligibility criteria for the desired post",
+      "Register online for the selection process by filling out the application form",
+      "Upload relevant self-attested photocopies of educational certificates, work experience, date of birth, and other required documents",
+      "Submit the application online on or before 14 January 2027"
+    ],
+    "how_hi": [
+      "आईबीपीएस की आधिकारिक वेबसाइट www.ibps.in पर जाएं",
+      "सुनिश्चित करें कि आप वांछित पद के लिए सभी पात्रता मानदंडों को पूरा करते हैं",
+      "आवेदन पत्र भरकर चयन प्रक्रिया के लिए ऑनलाइन पंजीकरण करें",
+      "शैक्षणिक प्रमाण पत्र, कार्य अनुभव, जन्म तिथि और अन्य आवश्यक दस्तावेजों की प्रासंगिक स्व-सत्यापित प्रतियां अपलोड करें",
+      "14 जनवरी 2027 को या उससे पहले ऑनलाइन आवेदन जमा करें"
+    ],
+    "intro_en": "Institute of Banking Personnel Selection (IBPS) has released an advertisement for direct recruitment to the posts of Professor and Deputy Manager - AI Application Developer on a regular basis. The online application process starts on 01 January 2027 and will close on 14 January 2027. Candidates must ensure they meet the minimum eligibility criteria regarding age, educational qualifications, and work experience before applying. These positions are based permanently in Mumbai, and selection will involve stages such as an online examination, skill test, presentation, group exercises, and personal interview.",
+    "intro_hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS) ने नियमित आधार पर प्रोफेसर और डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर के पदों पर सीधी भर्ती के लिए विज्ञापन जारी किया है। ऑनलाइन आवेदन प्रक्रिया 01 जनवरी 2027 से शुरू होगी और 14 जनवरी 2027 को समाप्त होगी। उम्मीदवारों को आवेदन करने से पहले आयु, शैक्षणिक योग्यता और कार्य अनुभव के संबंध में न्यूनतम पात्रता मापदंडों को पूरा करना सुनिश्चित करना चाहिए। ये पद स्थायी रूप से मुंबई में स्थित हैं, और चयन में ऑनलाइन परीक्षा, कौशल परीक्षण, प्रस्तुति, समूह अभ्यास और व्यक्तिगत साक्षात्कार जैसे चरण शामिल होंगे।",
+    "last_date": "2027-01-14",
+    "mistakes_en": [
+      "Failing to upload valid documents in support of educational qualifications and experience",
+      "Submitting multiple applications for the same post (only the latest valid application will be considered)",
+      "Entering incorrect percentage calculations (fractions of percentage are ignored, e.g., 59.99% is treated as less than 60%)"
+    ],
+    "mistakes_hi": [
+      "शैक्षणिक योग्यताओं और अनुभव के समर्थन में वैध दस्तावेज अपलोड करने में विफल रहना",
+      "एक ही पद के लिए कई आवेदन जमा करना (केवल नवीनतम वैध आवेदन पर विचार किया जाएगा)",
+      "गलत प्रतिशत गणना दर्ज करना (प्रतिशत के अंश को नजर अंदाज किया जाता है, जैसे 59.99% को 60% से कम माना जाता है)"
+    ],
+    "not_en": [
+      "Candidates without the mandatory educational qualifications and post-qualification work experience",
+      "Candidates whose results were declared after the last date of online submission",
+      "Candidates with degrees obtained through correspondence, distance education, or open university systems"
+    ],
+    "not_hi": [
+      "अनिवार्य शैक्षणिक योग्यता और योग्यता के बाद के कार्य अनुभव के बिना उम्मीदवार",
+      "वे उम्मीदवार जिनके परिणाम ऑनलाइन जमा करने की अंतिम तिथि के बाद घोषित किए गए थे",
+      "पत्राचार, दूरस्थ शिक्षा या खुली विश्वविद्यालय प्रणाली के माध्यम से प्राप्त डिग्री वाले उम्मीदवार"
+    ],
+    "notice_date": "2027-01-01",
+    "official_site": "https://www.ibps.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Professor, Deputy Manager - AI Application Developer",
+        "value_hi": "प्रोफेसर, डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर"
+      },
+      {
+        "label_en": "Employment Type",
+        "label_hi": "रोजगार प्रकार",
+        "value_en": "Regular Basis",
+        "value_hi": "नियमित आधार"
+      },
+      {
+        "label_en": "Apply Online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "01 Jan 2027 to 14 Jan 2027",
+        "value_hi": "01 जन 2027 से 14 जन 2027"
+      },
+      {
+        "label_en": "Exam Date",
+        "label_hi": "परीक्षा तिथि",
+        "value_en": "January - February 2027",
+        "value_hi": "जनवरी - फरवरी 2027"
+      },
+      {
+        "label_en": "Job Location",
+        "label_hi": "नौकरी का स्थान",
+        "value_en": "Mumbai",
+        "value_hi": "मुंबई"
+      },
+      {
+        "label_en": "Advertisement Number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "IBPS/2026-27/07",
+        "value_hi": "IBPS/2026-27/07"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Online Examination",
+      "Skill Test (for Deputy Manager)",
+      "Presentation (for Professor)",
+      "Group Exercises",
+      "Personal Interview"
+    ],
+    "selection_hi": [
+      "ऑनलाइन परीक्षा",
+      "कौशल परीक्षण (डिप्टी मैनेजर के लिए)",
+      "प्रस्तुति (प्रोफेसर के लिए)",
+      "समूह अभ्यास",
+      "व्यक्तिगत साक्षात्कार"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Professor & Deputy Manager",
+      "line_hi": "प्रोफेसर और डिप्टी मैनेजर",
+      "posts": null
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Institute of Banking Personnel Selection (IBPS) invites online applications for Professor and Deputy Manager - AI Application Developer posts on a regular basis. Eligible candidates can apply online through the official website by 14 January 2027. The positions are based permanently in Mumbai.",
+    "summary_hi": "बैंकिंग कार्मिक चयन संस्थान (IBPS) ने नियमित आधार पर प्रोफेसर और डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर के पदों के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 14 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं। ये पद स्थायी रूप से मुंबई में स्थित हैं।",
+    "vacancies": [
+      {
+        "detail_en": "On Regular Basis",
+        "detail_hi": "नियमित आधार पर",
+        "post_en": "Professor",
+        "post_hi": "प्रोफेसर",
+        "total": "Not specified"
+      },
+      {
+        "detail_en": "On Regular Basis, Place of posting: Mumbai",
+        "detail_hi": "नियमित आधार पर, पोस्टिंग का स्थान: मुंबई",
+        "post_en": "Deputy Manager - AI Application Developer",
+        "post_hi": "डिप्टी मैनेजर - AI एप्लीकेशन डेवलपर",
+        "total": "Not specified"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Eligible candidates holding the required educational qualifications and experience for Professor or Deputy Manager posts",
+      "Candidates willing to relocate permanently to Mumbai"
+    ],
+    "who_hi": [
+      "प्रोफेसर या डिप्टी मैनेजर पदों के लिए आवश्यक शैक्षणिक योग्यता और अनुभव रखने वाले योग्य उम्मीदवार",
+      "मुंबई में स्थायी रूप से स्थानांतरित होने के इच्छुक उम्मीदवार"
+    ]
+  },
   "pdf": {
     "bytes": 837339,
     "pages": 22,
     "sha256": "854813d48a0d26f5ede17d0c510c51ecccf42a9dff25d87f78e6c81b57b7fc60",
     "text_kind": "text"
   },
+  "published_at": "2027-01-01T00:43:47Z",
+  "qual": [
+    "graduate",
+    "postgraduate"
+  ],
+  "slug": "ibps-professor-and-deputy-manager-recruitment-2027-apply-online",
   "source_id": "ibps-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Advertisement Posted on 01 Jan, 2027",
   "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf"
 }
