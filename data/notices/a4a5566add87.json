@@ -1,0 +1,71 @@
+{
+  "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "01-परीक्षा/2027"
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-05"
+    },
+    "apply_or_official_url": {
+      "evidence": "्ियात्मक कर्िनाई उत्पन्न र्ो रर्ी र्,ै तो आयोग की वबे साइर् https://upsssc.gov.in के माध्यम से अथवा र्कसी भी कायि र्दवस म ेंकायािलय अवर्ि म ेंआयोग कायािलय म ेंसं",
+      "source": "rule",
+      "value": "https://upsssc.gov.in"
+    },
+    "apply_start": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-15"
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "upsssc.gov.in"
+    },
+    "fee_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-05"
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "सहायक उप नियंत्रक (साधारण वेतनमान)"
+      ]
+    },
+    "total_vacancies": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 105
+    }
+  },
+  "first_seen": "2027-01-01T11:56:25+00:00",
+  "id": "a4a5566add87",
+  "kind": "notification",
+  "org": "UPSSSC",
+  "pdf": {
+    "bytes": 3102038,
+    "pages": 33,
+    "sha256": "ad0ed6212132bd8084126865dce58713743bef2625d538534e34a0491caaa2f9",
+    "text_kind": "text"
+  },
+  "source_id": "upsssc-home",
+  "status": "pending_review",
+  "title": "विज्ञापन संख्या-01-परीक्षा/2027, सहायक उपनियंत्रक मुख्य परीक्षा (प्रा0अ0प0-2025-...",
+  "url": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA="
+}
