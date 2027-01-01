@@ -47,12 +47,12 @@
   "org": "DSSSB",
   "page": {
     "after_en": [
-      "Verification of uploaded e-dossier documents by the board",
-      "Final selection and nomination of candidates"
+      "Scrutiny of uploaded e-dossier documents by DSSSB",
+      "Final selection and declaration of result"
     ],
     "after_hi": [
-      "बोर्ड द्वारा अपलोड किए गए ई-डोजियर दस्तावेजों का सत्यापन",
-      "अंतिम चयन और उम्मीदवारों का नामांकन"
+      "DSSSB द्वारा अपलोड किए गए ई-डोजियर दस्तावेजों की संवीक्षा",
+      "अंतिम चयन और परिणाम की घोषणा"
     ],
     "age": [],
     "apply_start": null,
@@ -60,29 +60,21 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your exam marks in the OARS module",
-      "Verify if you meet the category cut-off marks for e-dossier calling",
-      "Keep all scanned educational and category documents ready",
+      "Check your marks in the OARS module",
+      "Keep digital copies of all educational, category, and experience certificates ready",
       "Upload documents before 21 Jan 2027"
     ],
     "checklist_hi": [
-      "OARS मॉड्यूल में अपने परीक्षा अंक जांचें",
-      "सत्यापित करें कि क्या आप ई-डोजियर आमंत्रण के लिए श्रेणी कट-ऑफ अंक पूरे करते हैं",
-      "सभी स्कैन किए गए शैक्षणिक और श्रेणी दस्तावेज तैयार रखें",
+      "OARS मॉड्यूल में अपने अंक जांचें",
+      "सभी शैक्षणिक, श्रेणी और अनुभव प्रमाण पत्रों की डिजिटल प्रतियां तैयार रखें",
       "21 जनवरी 2027 से पहले दस्तावेज अपलोड करें"
     ],
     "conducted_by_en": "Delhi Subordinate Services Selection Board (DSSSB)",
     "conducted_by_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)",
     "dates": [
       {
-        "label_en": "Application closing date",
-        "label_hi": "आवेदन की अंतिम तिथि",
-        "value_en": "28 Mar 2026",
-        "value_hi": "28 मार्च 2026"
-      },
-      {
-        "label_en": "Online exam date",
-        "label_hi": "ऑनलाइन परीक्षा तिथि",
+        "label_en": "Exam date",
+        "label_hi": "परीक्षा तिथि",
         "value_en": "01 Sep 2026",
         "value_hi": "01 सितंबर 2026"
       },
@@ -93,24 +85,30 @@
         "value_hi": "07 जनवरी 2027"
       },
       {
-        "label_en": "E-dossier link active till",
-        "label_hi": "ई-डोजियर लिंक सक्रिय रहने की अंतिम तिथि",
+        "label_en": "E-dossier link active up to",
+        "label_hi": "ई-डोजियर लिंक की अंतिम तिथि",
         "value_en": "21 Jan 2027",
         "value_hi": "21 जनवरी 2027"
+      },
+      {
+        "label_en": "Closing date of application",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "28 Mar 2026",
+        "value_hi": "28 मार्च 2026"
       }
     ],
     "documents_en": [
-      "Educational certificates",
-      "Professional / Experience certificates",
-      "Degree and mark sheets",
-      "Caste certificate",
+      "Educational Certificates",
+      "Professional/Experience Certificates",
+      "Degree and Mark Sheets",
+      "Caste Certificate",
       "Proof of Govt. Servant / Ex-Servicemen",
-      "Admit cards"
+      "Admit Cards"
     ],
     "documents_hi": [
       "शैक्षणिक प्रमाण पत्र",
       "व्यावसायिक / अनुभव प्रमाण पत्र",
-      "डिग्री और अंक तालिका",
+      "डिग्री और अंक तालिकाएं",
       "जाति प्रमाण पत्र",
       "सरकारी कर्मचारी / भूतपूर्व सैनिक का प्रमाण",
       "प्रवेश पत्र"
@@ -118,52 +116,46 @@
     "eligibility": [
       {
         "label_en": "Essential qualifications",
-        "label_hi": "आवश्यक योग्यता",
-        "value_en": "As per Recruitment Rules (RRs) for the post as on closing date of application i.e. 28.03.2026.",
-        "value_hi": "आवेदन की अंतिम तिथि यानी 28.03.2026 के अनुसार पद के भर्ती नियमों के तहत।"
+        "label_hi": "आवश्यक योग्यताएं",
+        "value_en": "As per Recruitment Rules (RRs) for the post as on closing date of application i.e. 28.03.2026",
+        "value_hi": "आवेदन की अंतिम तिथि यानी 28.03.2026 के अनुसार पद के भर्ती नियमों के तहत"
       }
     ],
     "exam_date": "2026-09-01",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "An e-dossier is an online link provided by DSSSB for provisionally shortlisted candidates to upload their educational, category, and other supporting documents for verification before final selection.",
-        "a_hi": "ई-डोजियर DSSSB द्वारा अनंतिम रूप से शॉर्टलिस्ट किए गए उम्मीदवारों के लिए अंतिम चयन से पहले सत्यापन के लिए अपने शैक्षणिक, श्रेणी और अन्य सहायक दस्तावेजों को अपलोड करने हेतु प्रदान किया गया एक ऑनलाइन लिंक है।",
-        "q_en": "What is the DSSSB E-Dossier for Post Code 11/26?",
-        "q_hi": "पोस्ट कोड 11/26 के लिए DSSSB ई-डोजियर क्या है?"
+        "a_en": "It is a stage where candidates provisionally shortlisted based on their written exam marks must upload all their original eligibility documents online through the OARS module for verification by the Board.",
+        "a_hi": "यह एक ऐसा चरण है जहाँ लिखित परीक्षा के अंकों के आधार पर अनंतिम रूप से शॉर्टलिस्ट किए गए उम्मीदवारों को बोर्ड द्वारा सत्यापन के लिए OARS मॉड्यूल के माध्यम से अपने सभी मूल पात्रता दस्तावेज ऑनलाइन अपलोड करने होते हैं।",
+        "q_en": "What is the DSSSB Meter & Relay Tester Grade-II e-dossier process?",
+        "q_hi": "DSSSB मीटर एंड रिले Tester ग्रेड-II ई-डोजियर प्रक्रिया क्या है?"
       }
     ],
     "extra": [],
     "faq": [
       {
-        "a_en": "You can check your marks by logging into your account in the OARS module on the official website www.dsssbonline.nic.in.",
-        "a_hi": "आप आधिकारिक वेबसाइट www.dsssbonline.nic.in पर OARS मॉड्यूल में अपने खाते में लॉगिन करके अपने अंक देख सकते हैं।",
-        "q_en": "How can I check my marks for DSSSB Meter & Relay Tester Grade-II?",
-        "q_hi": "मैं DSSSB मीटर एंड रिले Tester ग्रेड-II के लिए अपने अंक कैसे देख सकता हूँ?"
+        "a_en": "The online examination was conducted on September 1, 2026.",
+        "a_hi": "ऑनलाइन परीक्षा 1 सितंबर 2026 को आयोजित की गई थी।",
+        "q_en": "When was the DSSSB Meter & Relay Tester Grade-II online exam conducted?",
+        "q_hi": "DSSSB मीटर एंड रिले Tester ग्रेड-II की ऑनलाइन परीक्षा कब आयोजित की गई थी?"
       },
       {
-        "a_en": "The e-dossier link is active from 07/01/2027 to 21/01/2027.",
-        "a_hi": "ई-डोजियर लिंक 07/01/2027 से 21/01/2027 तक सक्रिय है।",
+        "a_en": "You can view your marks by logging into your account in the OARS module on the official website www.dsssbonline.nic.in.",
+        "a_hi": "आप आधिकारिक वेबसाइट www.dsssbonline.nic.in पर OARS मॉड्यूल में अपने खाते में लॉग इन करके अपने अंक देख सकते हैं।",
+        "q_en": "How can I check my marks for DSSSB Post Code 11/26?",
+        "q_hi": "मैं DSSSB पोस्ट कोड 11/26 के लिए अपने अंक कैसे देख सकता हूँ?"
+      },
+      {
+        "a_en": "The e-dossier link is active from January 7, 2027, to January 21, 2027.",
+        "a_hi": "ई-डोजियर लिंक 7 जनवरी 2027 से 21 जनवरी 2027 तक सक्रिय है।",
         "q_en": "What are the dates for uploading the e-dossier?",
         "q_hi": "ई-डोजियर अपलोड करने की तिथियां क्या हैं?"
       },
       {
-        "a_en": "The online Tier-I examination was conducted on 01.09.2026.",
-        "a_hi": "ऑनलाइन टीयर-I परीक्षा 01.09.2026 को आयोजित की गई थी।",
-        "q_en": "What was the date of the online exam for Post Code 11/26?",
-        "q_hi": "पोस्ट कोड 11/26 के लिए ऑनलाइन परीक्षा की तिथि क्या थी?"
-      },
-      {
-        "a_en": "The minimum marks for calling e-dossiers for the UR category is 140.87 out of 200 marks.",
-        "a_hi": "UR श्रेणी के लिए ई-डोजियर बुलाने के लिए न्यूनतम अंक 200 में से 140.87 हैं।",
-        "q_en": "What is the cut-off mark for the UR category to call e-dossiers?",
-        "q_hi": "ई-डोजियर बुलाने के लिए UR श्रेणी का कट-ऑफ अंक क्या है?"
-      },
-      {
-        "a_en": "If any candidate fails to upload the e-dossier between 07/01/2027 and 21/01/2027, their candidature will be rejected and no further opportunity will be given.",
-        "a_hi": "यदि कोई उम्मीदवार 07/01/2027 से 21/01/2027 के बीच ई-डोजियर अपलोड करने में विफल रहता है, तो उसकी उम्मीदवारी रद्द कर दी जाएगी और कोई दूसरा अवसर नहीं दिया जाएगा।",
-        "q_en": "What happens if I fail to upload the e-dossier within the stipulated time?",
-        "q_hi": "यदि मैं निर्धारित समय के भीतर ई-डोजियर अपलोड करने में विफल रहता हूँ तो क्या होगा?"
+        "a_en": "There are a total of 34 vacancies advertised under Post Code 11/26.",
+        "a_hi": "पोस्ट कोड 11/26 के तहत कुल 34 रिक्तियां विज्ञापित की गई हैं।",
+        "q_en": "What is the total number of vacancies for Meter & Relay Tester Grade-II?",
+        "q_hi": "मीटर एंड रिले Tester ग्रेड-II के लिए कुल रिक्तियां कितनी हैं?"
       }
     ],
     "fees": [],
@@ -171,38 +163,42 @@
     "h1_hi": "DSSSB मीटर एंड रिले Tester ग्रेड II रिज़ल्ट 2027 – मार्क्स और ई-डोजियर",
     "hindi_notice_url": null,
     "how_en": [
-      "Log in to your account in the OARS module on www.dsssbonline.nic.in.",
-      "Check your obtained marks in the exam.",
-      "If shortlisted, navigate to the e-dossier link in your individual account.",
-      "Upload all requisite educational, professional, experience certificates, degree, marks sheets, caste certificate, and other applicable documents between 07/01/2027 and 21/01/2027."
+      "Log in to your individual account in the OARS module on the official website www.dsssbonline.nic.in.",
+      "Check your obtained marks.",
+      "If shortlisted, go to the e-dossier link in your account.",
+      "Upload all required educational, professional, experience certificates, mark sheets, caste certificate, and other applicable documents within the stipulated time."
     ],
     "how_hi": [
-      "www.dsssbonline.nic.in पर OARS मॉड्यूल में अपने खाते में लॉगिन करें।",
-      "परीक्षा में प्राप्त अपने अंक देखें।",
-      "यदि शॉर्टलिस्ट किया गया है, तो अपने व्यक्तिगत खाते में ई-डोजियर लिंक पर जाएं।",
-      "07/01/2027 से 21/01/2027 के बीच सभी आवश्यक शैक्षणिक, व्यावसायिक, अनुभव प्रमाण पत्र, डिग्री, अंक तालिका, जाति प्रमाण पत्र और अन्य लागू दस्तावेज अपलोड करें।"
+      "आधिकारिक वेबसाइट www.dsssbonline.nic.in पर OARS मॉड्यूल में अपने व्यक्तिगत खाते में लॉग इन करें।",
+      "अपने प्राप्त अंक देखें।",
+      "यदि शॉर्टलिस्ट किए गए हैं, तो अपने खाते में ई-डोजियर लिंक पर जाएं।",
+      "निर्धारित समय के भीतर सभी आवश्यक शैक्षणिक, व्यावसायिक, अनुभव प्रमाण पत्र, अंक तालिकाओं, जाति प्रमाण पत्र और अन्य लागू दस्तावेजों को अपलोड करें।"
     ],
-    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released the marks and shortlisting details for the recruitment of Meter & Relay Tester Grade-II in New Delhi Municipal Council (NDMC) under Post Code 11/26. The online Tier-I examination was conducted on 01.09.2026. Provisionally shortlisted candidates must upload their requisite documents in the e-dossier module between 07.01.2027 and 21.01.2027.",
-    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने नई दिल्ली नगर परिषद (NDMC) के अंतर्गत पोस्ट कोड 11/26 के तहत मीटर एंड रिले Tester ग्रेड-II की भर्ती के लिए अंक और शॉर्टलिस्टिंग विवरण जारी कर दिया है। ऑनलाइन टीयर-I परीक्षा 01.09.2026 को आयोजित की गई थी। अनंतिम रूप से शॉर्टलिस्ट किए गए उम्मीदवारों को 07.01.2027 से 21.01.2027 के बीच ई-डोजियर मॉड्यूल में अपने आवश्यक दस्तावेज अपलोड करने होंगे।",
+    "intro_en": "Delhi Subordinate Services Selection Board (DSSSB) has released the written examination marks and the list of provisionally shortlisted candidates for the post of Meter & Relay Tester Grade-II in New Delhi Municipal Council (NDMC) under Post Code 11/26. The Tier-I online examination was conducted on September 1, 2026. A total of 2,565 candidates appeared for the exam. Shortlisted candidates are now required to upload their e-dossiers along with requisite documents through the OARS module between January 7, 2027, and January 21, 2027.",
+    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने नई दिल्ली नगर पालिका परिषद (NDMC) में पोस्ट कोड 11/26 के तहत मीटर एंड रिले Tester ग्रेड-II पद के लिए लिखित परीक्षा के अंक और अनंतिम रूप से शॉर्टलिस्ट किए गए उम्मीदवारों की सूची जारी कर दी है। टीयर-I ऑनलाइन परीक्षा 1 सितंबर 2026 को आयोजित की गई थी। परीक्षा में कुल 2,565 उम्मीदवार शामिल हुए थे। शॉर्टलिस्ट किए गए उम्मीदवारों को अब 7 जनवरी 2027 से 21 जनवरी 2027 के बीच OARS मॉड्यूल के माध्यम से अपने आवश्यक दस्तावेजों के साथ ई-डोजियर अपलोड करना होगा।",
     "last_date": null,
     "mistakes_en": [
-      "Do not miss the e-dossier upload window ending on 21.01.2027.",
-      "Ensure all required certificates meet the eligibility criteria as of the closing date 28.03.2026."
+      "Failing to upload documents within the active window (07.01.2027 to 21.01.2027).",
+      "Not ensuring fulfillment of all eligibility criteria as on the closing date of application (28.03.2026)."
     ],
     "mistakes_hi": [
-      "21.01.2027 को समाप्त होने वाली ई-डोजियर अपलोड विंडो को न चूकें।",
-      "सुनिश्चित करें कि सभी आवश्यक प्रमाण पत्र 28.03.2026 की अंतिम तिथि के अनुसार पात्रता मानदंडों को पूरा करते हैं।"
+      "सक्रिय विंडो (07.01.2027 से 21.01.2027) के भीतर दस्तावेज अपलोड करने में विफल रहना।",
+      "आवेदन की अंतिम तिथि (28.03.2026) के अनुसार सभी पात्रता मानदंडों को पूरा न करना।"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who fail to upload the e-dossier within the stipulated timeline will have their candidature rejected."
+    ],
+    "not_hi": [
+      "जो उम्मीदवार निर्धारित समय सीमा के भीतर ई-डोजियर अपलोड करने में विफल रहते हैं, उनकी उम्मीदवारी रद्द कर दी जाएगी।"
+    ],
     "notice_date": "2027-01-01",
     "official_site": "https://dsssb.delhi.gov.in/",
     "physical": [],
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Posts",
-        "label_hi": "पद",
+        "label_en": "Post name",
+        "label_hi": "पद का नाम",
         "value_en": "Meter & Relay Tester Grade-II",
         "value_hi": "मीटर एंड रिले Tester ग्रेड-II"
       },
@@ -220,63 +216,55 @@
       },
       {
         "label_en": "Exam date",
-        "label_hi": "परीक्षा तिथि",
+        "label_hi": "परीक्षा की तिथि",
         "value_en": "01 Sep 2026",
         "value_hi": "01 सितंबर 2026"
       },
       {
         "label_en": "E-dossier upload dates",
-        "label_hi": "ई-डोजियर अपलोड तिथियां",
+        "label_hi": "ई-डोजियर अपलोड करने की तिथियां",
         "value_en": "07 Jan 2027 to 21 Jan 2027",
         "value_hi": "07 जनवरी 2027 से 21 जनवरी 2027"
-      },
-      {
-        "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
-        "value_en": "02/2026",
-        "value_hi": "02/2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written examination (Tier-I online mode)",
-      "Shortlisting for e-dossier based on marks",
-      "Document verification through e-dossier upload",
-      "Final selection based on merit"
+      "Tier-I Online Written Examination",
+      "E-dossier scrutiny of documents",
+      "Final merit list based on combined marks of Section-A and Section-B"
     ],
     "selection_hi": [
-      "लिखित परीक्षा (टीयर-I ऑनलाइन मोड)",
-      "अंकों के आधार पर ई-डोजियर के लिए शॉर्टलिस्टिंग",
-      "ई-डोजियर अपलोड के माध्यम से दस्तावेज सत्यापन",
-      "मेरिट के आधार पर अंतिम चयन"
+      "टीयर-I ऑनलाइन लिखित परीक्षा",
+      "दस्तावेजों की ई-डोजियर संवीक्षा",
+      "खंड-अ और खंड-ब के संयुक्त अंकों के आधार पर अंतिम मेरिट सूची"
     ],
     "share_card": {
       "headline_en": "E-Dossier Notice 2027",
       "headline_hi": "ई-डोजियर नोटिस 2027",
-      "kind": "result",
-      "line_en": "Meter & Relay Tester Grade-II",
+      "kind": "job",
+      "line_en": "Meter & Relay Tester Gr-II",
       "line_hi": "मीटर एंड रिले Tester ग्रेड-II",
       "posts": 34
     },
-    "status_en": "Marks released and e-dossier calling notice out, submission open till 21 Jan 2027",
-    "status_hi": "अंक जारी और ई-डोजियर आमंत्रण नोटिस जारी, सबमिशन 21 जनवरी 2027 तक खुला है",
-    "summary_en": "DSSSB has released the exam marks and called shortlisted candidates to upload e-dossiers for the post of Meter and Relay Tester Grade-II under Post Code 11/26. Candidates who appeared in the Tier-I exam held on 01.09.2026 can check their marks and upload e-dossiers from 07.01.2027 to 21.01.2027.",
-    "summary_hi": "DSSSB ने पोस्ट कोड 11/26 के तहत मीटर एंड रिले Tester ग्रेड II के पद के लिए परीक्षा अंक जारी कर दिए हैं और शॉर्टलिस्ट किए गए उम्मीदवारों को ई-डोजियर अपलोड करने के लिए बुलाया है। 01.09.2026 को आयोजित टीयर-I परीक्षा में शामिल होने वाले उम्मीदवार अपने अंक देख सकते हैं और 07.01.2027 से 21.01.2027 तक ई-डोजियर अपलोड कर सकते हैं।",
+    "status_en": "Marks released and e-dossier submission open from 07 Jan 2027 to 21 Jan 2027",
+    "status_hi": "अंक जारी और ई-डोजियर जमा करने की प्रक्रिया 07 जनवरी 2027 से 21 जनवरी 2027 तक खुली है",
+    "summary_en": "DSSSB has released the exam marks for Meter and Relay Tester Grade-II under Post Code 11/26 and called shortlisted candidates to upload e-dossiers from January 7, 2027 to January 21, 2027.",
+    "summary_hi": "DSSSB ने पोस्ट कोड 11/26 के तहत मीटर एंड रिले Tester ग्रेड II के परीक्षा अंक जारी कर दिए हैं और शॉर्टलिस्ट किए गए उम्मीदवारों को 7 जनवरी 2027 से 21 जनवरी 2027 के बीच ई-डोजियर अपलोड करने के लिए बुलाया है।",
     "vacancies": [
       {
-        "detail_en": "UR 16, OBC 09, SC 04, ST 02, EWS 03 (Including ESM 03, MSP 01)",
-        "detail_hi": "UR 16, OBC 09, SC 04, ST 02, EWS 03 (ESM 03 और MSP 01 सहित)",
-        "post_en": "Meter & Relay Tester Grade-II (NDMC)",
-        "post_hi": "मीटर एंड रिले Tester ग्रेड-II (NDMC)",
+        "detail_en": "UR 16, OBC 09, SC 04, ST 02, EWS 03 (Including ESM 03 and MSP 01)",
+        "detail_hi": "सामान्य 16, अन्य पिछड़ा वर्ग 09, अनुसूचित जाति 04, अनुसूचित जनजाति 02, ईडब्ल्यूएस 03 (भूतपूर्व सैनिक 03 और एमएसपी 01 सहित)",
+        "post_en": "Meter & Relay Tester Grade-II",
+        "post_hi": "मीटर एंड रिले Tester ग्रेड-II",
         "total": "34"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the DSSSB Meter & Relay Tester Grade-II exam held on 01.09.2026 under Post Code 11/26."
+      "Candidates who appeared in the online examination for Meter & Relay Tester Grade-II under Post Code 11/26 held on 01.09.2026."
     ],
     "who_hi": [
-      "वे उम्मीदवार जो पोस्ट कोड 11/26 के तहत 01.09.2026 को आयोजित DSSSB मीटर एंड रिले Tester ग्रेड-II परीक्षा में शामिल हुए थे।"
+      "वे उम्मीदवार जो 01.09.2026 को आयोजित पोस्ट कोड 11/26 के तहत मीटर एंड रिले Tester ग्रेड-II के लिए ऑनलाइन परीक्षा में शामिल हुए थे।"
     ]
   },
   "pdf": {
@@ -286,11 +274,6 @@
     "text_kind": "text"
   },
   "published_at": "2027-01-01T10:01:47Z",
-  "qual": [
-    "diploma",
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "dsssb-meter-and-relay-tester-grade-ii-result-2027-marks-e-dossie",
   "source_id": "dsssb-home",
   "status": "approved",
@@ -298,9 +281,10 @@
   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/11-26.pdf",
   "verify": {
     "at": "2027-01-01",
+    "held": false,
     "missing": [
       "E-dossier link active from: 2027-01-07",
-      "E-dossier link active till: 2027-01-21"
+      "E-dossier link active up to: 2027-01-21"
     ],
     "tries": 1
   }

@@ -1,5 +1,20 @@
 {
   "board_url": "https://dsssb.delhi.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "TGT",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Internal legal speaking order regarding an individual candidate's representation and court case",
+    "summary_en": "This is an individual speaking order issued by DSSSB in compliance with a court order regarding a candidate's representation for a TGT examination.",
+    "summary_hi": "This is an individual speaking order issued by DSSSB in compliance with a court order regarding a candidate's representation for a TGT examination.",
+    "title_en": "DSSSB Speaking Order on CAT Order for TGT Exam",
+    "title_hi": "DSSSB Speaking Order on CAT Order for TGT Exam",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -21,7 +36,7 @@
     "text_kind": "text"
   },
   "source_id": "dsssb-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Speaking Order in r/o Hon'ble CAT order dated 02.11.2026 in O. A. No. 4349/2026 titled \"Anshu Kumari Vs. Govt of NCT of Delhi & Anr\". Date: 01-01-2027 | 1.02 MB",
   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/speakin_order_3.pdf"
 }
