@@ -1,0 +1,81 @@
+{
+  "board_url": "https://www.ibps.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "Advertisement Number: IBPS/2026-27/07 Institute of Banking Personnel Selection (IBPS) Invites online applications for",
+      "source": "rule",
+      "value": "IBPS/2026-27/07"
+    },
+    "age_limit": {
+      "evidence": "Minimum: 47 years Maximum: 55 years ... Minimum: 23 years Maximum: 30 years ... Age as on 01.01.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 55,
+        "min": 23
+      }
+    },
+    "apply_last": {
+      "evidence": "plications with 01.01.2027 Fee through website www.ibps.in. Last date of On-line Submission of Applications with Fee 14.01.2027 through website www.ibps.in. Selection process (Online Examination, Presentation, Ski",
+      "source": "rule",
+      "value": "2027-01-14"
+    },
+    "apply_start": {
+      "evidence": "Opening Date for on-line Registration of Applications with Fee through website www.ibps.in. \n 01.01.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-01"
+    },
+    "apply_url": {
+      "evidence": "www.ibps.in",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.ibps.in"
+    },
+    "exam_date": {
+      "evidence": "Selection process (Online Examination, Presentation, Skill Test, Group Exercises, and Personal Interview) \n January - February 2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "January - February 2027"
+    },
+    "fee_last": {
+      "evidence": "Last date of On-line Submission of Applications with Fee through website www.ibps.in. \n 14.01.2027",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-14"
+    },
+    "post_names": {
+      "evidence": "Professor \n Deputy Manager - AI Application Developer",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Professor",
+        "Deputy Manager - AI Application Developer"
+      ]
+    },
+    "qualification": {
+      "evidence": "Essential : A Ph.D. or equivalent degree ... B.E./B.Tech (Computer Science / Artificial Intelligence/Data Science/ Machine Learning) /MCA/M.Sc. (Computer Science) or equivalent degree",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Ph.D./Master's/Bachelor's Degree in relevant discipline"
+    }
+  },
+  "first_seen": "2027-01-01T00:36:01+00:00",
+  "id": "37163f30094e",
+  "kind": "notification",
+  "org": "IBPS",
+  "pdf": {
+    "bytes": 837339,
+    "pages": 22,
+    "sha256": "854813d48a0d26f5ede17d0c510c51ecccf42a9dff25d87f78e6c81b57b7fc60",
+    "text_kind": "text"
+  },
+  "source_id": "ibps-home",
+  "status": "pending_review",
+  "title": "Advertisement Posted on 01 Jan, 2027",
+  "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf"
+}

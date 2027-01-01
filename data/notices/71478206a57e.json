@@ -1,0 +1,89 @@
+{
+  "board_url": "https://www.ibps.in/",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "Advertisement Number: IBPS/2026-27/08 Institute of Banking Personnel Selection (IBPS) invites online applications for",
+      "source": "rule",
+      "value": "IBPS/2026-27/08"
+    },
+    "age_limit": {
+      "evidence": {
+        "as_on": "01.01.2027",
+        "max": "Maximum:\n61 years",
+        "min": "Minimum:\n45 years"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": "2027-01-01",
+        "max": 61,
+        "min": 45
+      }
+    },
+    "apply_last": {
+      "evidence": "plications 01.01.2027 with Fee through website www.ibps.in. Last date of On-line Submission of Applications with Fee 14.01.2027 through website www.ibps.in. Selection process (Personal Interview) January/February",
+      "source": "rule",
+      "value": "2027-01-14"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "01.01.2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-01"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "www.ibps.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "www.ibps.in"
+    },
+    "exam_date": {
+      "evidence": {
+        "exam_date": "January/February 2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "January/February 2027"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "01. Executive Secretary to Director\n02. Chief Hindi Officer"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Executive Secretary to Director",
+        "Chief Hindi Officer"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "Graduate / Post Graduate in any discipline with minimum of three (3) years of computer experience as additional qualification."
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "Graduate / Post Graduate in any discipline / Master’s degree in Hindi, English or other subjects with specific requirements."
+    }
+  },
+  "first_seen": "2027-01-01T00:36:01+00:00",
+  "id": "71478206a57e",
+  "kind": "notification",
+  "org": "IBPS",
+  "pdf": {
+    "bytes": 1139966,
+    "pages": 15,
+    "sha256": "2ae7630a524ae755404486edfc57391d65537c4e11ed5d9fe7582683bba0f6ab",
+    "text_kind": "text"
+  },
+  "source_id": "ibps-home",
+  "status": "pending_review",
+  "title": "Advertisement Posted on 01 Jan, 2027",
+  "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf"
+}
