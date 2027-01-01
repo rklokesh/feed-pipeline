@@ -17,14 +17,6 @@
     "vacancies": null
   },
   "editor_notes": [],
-  "elig": {
-    "age_max": null,
-    "age_min": null,
-    "age_on": null,
-    "domicile": null,
-    "qual": "graduate",
-    "relax": {}
-  },
   "exam": {},
   "extraction": {
     "ai": null
@@ -39,14 +31,12 @@
   "org": "UKPSC",
   "page": {
     "after_en": [
-      "Preliminary Examination",
-      "Main Examination",
-      "Document Verification"
+      "Candidates qualifying the preliminary exam will be called for the main exam.",
+      "Final selection is subject to document verification and meeting all eligibility criteria."
     ],
     "after_hi": [
-      "प्रारंभिक परीक्षा",
-      "मुख्य परीक्षा",
-      "दस्तावेज़ सत्यापन"
+      "प्रारंभिक परीक्षा उत्तीर्ण करने वाले उम्मीदवारों को मुख्य परीक्षा के लिए बुलाया जाएगा।",
+      "अंतिम चयन अभिलेख सत्यापन और सभी पात्रता मानदंडों को पूरा करने के अधीन है।"
     ],
     "age": [],
     "apply_start": "2026-12-31",
@@ -54,14 +44,14 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria before applying",
-      "Keep scanned documents ready",
-      "Verify all entries before final submission"
+      "Check eligibility criteria",
+      "Keep scanned photo and signature ready",
+      "Keep valid payment method ready"
     ],
     "checklist_hi": [
-      "आवेदन करने से पहले पात्रता मानदंड की जांच करें",
-      "स्कैन किए गए दस्तावेज तैयार रखें",
-      "अंतिम सबमिशन से पहले सभी प्रविष्टियों को सत्यापित करें"
+      "पात्रता मापदंड जांचें",
+      "स्कैन की गई फोटो और हस्ताक्षर तैयार रखें",
+      "वैध भुगतान का तरीका तैयार रखें"
     ],
     "conducted_by_en": "Uttarakhand Public Service Commission (UKPSC)",
     "conducted_by_hi": "उत्तराखंड लोक सेवा आयोग (UKPSC)",
@@ -74,7 +64,7 @@
       },
       {
         "label_en": "Online application starts",
-        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
         "value_en": "31 Dec 2026",
         "value_hi": "31 दिसंबर 2026"
       },
@@ -85,60 +75,47 @@
         "value_hi": "20 जनवरी 2027"
       },
       {
-        "label_en": "Fee payment last date",
+        "label_en": "Last date for fee payment",
         "label_hi": "शुल्क भुगतान की अंतिम तिथि",
         "value_en": "20 Jan 2027",
         "value_hi": "20 जनवरी 2027"
       },
       {
-        "label_en": "Correction window",
-        "label_hi": "सुधार विंडो",
-        "value_en": "25 Jan 2027 to 03 Feb 2027",
-        "value_hi": "25 जनवरी 2027 से 03 फरवरी 2027"
+        "label_en": "Application correction window",
+        "label_hi": "आवेदन संशोधन विंडो",
+        "value_en": "25 Jan to 03 Feb 2027",
+        "value_hi": "25 जनवरी से 03 फरवरी 2027"
       }
     ],
     "documents_en": [
-      "Educational qualification marksheets and certificates",
-      "Category or reservation certificates if applicable",
-      "Scanned photograph and signature"
+      "Self-attested printout of the online application form",
+      "Educational mark sheets and certificates",
+      "Reservation and category certificates if applicable"
     ],
     "documents_hi": [
-      "शैक्षणिक योग्यता की अंकतालिकाएं और प्रमाण पत्र",
-      "श्रेणी या आरक्षण प्रमाण पत्र यदि लागू हो",
-      "स्कैन की गई फोटो और हस्ताक्षर"
+      "ऑनलाइन आवेदन पत्र का स्व-हस्ताक्षरित प्रिंटआउट",
+      "शैक्षणिक अंक पत्र और प्रमाण पत्र",
+      "आरक्षण और श्रेणी प्रमाण पत्र यदि लागू हो"
     ],
     "eligibility": [
       {
-        "label_en": "Education",
-        "label_hi": "शिक्षा",
-        "value_en": "Bachelor's degree from a recognized university established by law in India or equivalent qualification recognized by the Government.",
-        "value_hi": "भारत में विधि द्वारा स्थापित किसी विश्वविद्यालय से स्नातक उपाधि या सरकार द्वारा मान्यता प्राप्त समकक्ष।"
+        "label_en": "Educational Qualification",
+        "label_hi": "शैक्षिक अर्हता",
+        "value_en": "Must possess mandatory educational qualifications by the last date of online application (20 Jan 2027).",
+        "value_hi": "ऑनलाइन आवेदन की अंतिम तिथि (20 जनवरी 2027) तक अनिवार्य शैक्षिक अर्हताएं धारित होनी चाहिए।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a recruitment examination conducted by the Uttarakhand Public Service Commission to select eligible candidates for Review Officer posts in the State Election Commission.",
-        "a_hi": "यह राज्य निर्वाचन आयोग में समीक्षा अधिकारी के पदों के लिए योग्य उम्मीदवारों का चयन करने हेतु उत्तराखंड लोक सेवा आयोग द्वारा आयोजित एक भर्ती परीक्षा है।",
-        "q_en": "What is the UKPSC State Election Commission Review Officer Examination?",
-        "q_hi": "UKPSC राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा क्या है?"
+        "a_en": "It is a recruitment examination conducted by the Uttarakhand Public Service Commission to select candidates for Review Officer posts in the State Election Commission.",
+        "a_hi": "यह राज्य निर्वाचन आयोग में समीक्षा अधिकारी के पदों पर उम्मीदवारों का चयन करने के लिए उत्तराखंड लोक सेवा आयोग द्वारा आयोजित एक भर्ती परीक्षा है।",
+        "q_en": "What is the UKPSC Review Officer Examination?",
+        "q_hi": "UKPSC समीक्षा अधिकारी परीक्षा क्या है?"
       }
     ],
-    "extra": [
-      {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Level 7 (₹44,900–1,42,400), Grade Pay ₹4,600",
-        "value_hi": "लेवल 7 (₹44,900–1,42,400), ग्रेड पे ₹4,600"
-      },
-      {
-        "label_en": "Post Nature",
-        "label_hi": "पद का स्वरूप",
-        "value_en": "Group B, Non-Gazetted, Permanent, Contributory Pensionable",
-        "value_hi": "समूह 'ख', अराजपत्रित, स्थायी, अंशदायी पेंशनयुक्त"
-      }
-    ],
+    "extra": [],
     "faq": [
       {
         "a_en": "The last date to apply online is 20 January 2027.",
@@ -150,19 +127,25 @@
         "a_en": "A total of 2 vacancies have been announced.",
         "a_hi": "कुल 2 रिक्तियों की घोषणा की गई है।",
         "q_en": "How many vacancies are announced in this notification?",
-        "q_hi": "इस अधिसूचना में कुल कितनी रिक्तियों की घोषणा की गई है?"
+        "q_hi": "इस विज्ञापन में कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
-        "a_en": "Candidates must hold a Bachelor's degree from a recognized university or equivalent.",
-        "a_hi": "उम्मीदवार के पास किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक की डिग्री या समकक्ष होना चाहिए।",
-        "q_en": "What is the educational qualification required?",
-        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+        "a_en": "The selection process includes a Preliminary Examination and a Main Examination.",
+        "a_hi": "चयन प्रक्रिया में प्रारंभिक परीक्षा और मुख्य परीक्षा शामिल है।",
+        "q_en": "What is the selection process for UKPSC Review Officer?",
+        "q_hi": "UKPSC समीक्षा अधिकारी के लिए चयन प्रक्रिया क्या है?"
       },
       {
-        "a_en": "The application correction window will open from 25 January to 03 February 2027.",
-        "a_hi": "आवेदन सुधार विंडो 25 जनवरी से 03 फरवरी 2027 तक खुलेगी।",
-        "q_en": "What is the correction window date?",
-        "q_hi": "संशोधन विंडो की तिथि क्या है?"
+        "a_en": "Yes, the correction window will open from 25 January to 03 February 2027.",
+        "a_hi": "हाँ, संशोधन विंडो 25 जनवरी से 03 फरवरी 2027 तक खुलेगी।",
+        "q_en": "Can I edit my online application form?",
+        "q_hi": "क्या मैं अपना ऑनलाइन आवेदन पत्र संपादित कर सकता हूँ?"
+      },
+      {
+        "a_en": "The official website is psc.uk.gov.in.",
+        "a_hi": "आधिकारिक वेबसाइट psc.uk.gov.in है।",
+        "q_en": "What is the official website to apply?",
+        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट क्या है?"
       }
     ],
     "fees": [],
@@ -170,35 +153,39 @@
     "h1_hi": "UKPSC राज्य निर्वाचन आयोग समीक्षा अधिकारी भर्ती 2027",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website psc.uk.gov.in.",
-      "Go to the candidate corner and recruitment section.",
-      "Fill out the online application form with correct details.",
-      "Pay the required application fee through Net Banking, Debit Card, Credit Card, or UPI.",
-      "Take a printout of the final submitted application form for future reference."
+      "Visit the official UKPSC website at psc.uk.gov.in.",
+      "Go to the recruitment section and click on the Review Officer Examination link.",
+      "Fill out the online application form carefully with correct details.",
+      "Pay the required application fee via Net Banking, Debit Card, Credit Card, or UPI.",
+      "Submit the form and take a printout for future reference."
     ],
     "how_hi": [
       "आधिकारिक वेबसाइट psc.uk.gov.in पर जाएं।",
-      "कैंडिडेट कार्नर और भर्ती अनुभाग पर जाएं।",
-      "सही विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
+      "भर्ती अनुभाग में जाएं और समीक्षा अधिकारी परीक्षा लिंक पर क्लिक करें।",
+      "सही विवरण के साथ ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें।",
       "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से आवश्यक आवेदन शुल्क का भुगतान करें।",
-      "भविष्य के संदर्भ के लिए अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें।"
+      "फॉर्म जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें।"
     ],
-    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has issued a notification for the State Election Commission Review Officer Examination 2026. A total of 2 vacancies are available for the Review Officer post. Interested and eligible candidates can submit their online applications through the official website by 20 January 2027. Read the official notification carefully for details on educational qualification, age limit, and selection stages.",
-    "intro_hi": "उत्तराखंड लोक सेवा आयोग (UKPSC) ने राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा 2026 के लिए विज्ञापन जारी किया है। समीक्षा अधिकारी के पद के लिए कुल 2 रिक्तियां उपलब्ध हैं। इच्छुक और योग्य उम्मीदवार 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से अपने ऑनलाइन आवेदन जमा कर सकते हैं। शैक्षणिक योग्यता, आयु सीमा और चयन चरणों के विवरण के लिए आधिकारिक अधिसूचना को ध्यान से पढ़ें।",
+    "intro_en": "The Uttarakhand Public Service Commission (UKPSC) has issued a notification for the State Election Commission Review Officer Examination 2026. A total of 2 polynomials or vacancies have been announced. Interested and eligible candidates can submit their online applications through the official website from 31 December 2026 until 20 January 2027. Applicants must carefully review all instructions before applying online.",
+    "intro_hi": "उत्तराखंड लोक सेवा आयोग (UKPSC) ने राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा 2026 के लिए विज्ञापन जारी किया है। कुल 2 रिक्तियों की घोषणा की गई है। इच्छुक और योग्य उम्मीदवार 31 दिसंबर 2026 से 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से अपने ऑनलाइन आवेदन जमा कर सकते हैं।",
     "last_date": "2027-01-20",
     "mistakes_en": [
       "Do not wait for the last date to apply.",
-      "Ensure the marksheet issuing date is correctly entered in the result declaration date column."
+      "Ensure the marksheet issuing date is correctly entered in the Result Declaration Date column.",
+      "Do not submit false certificates."
     ],
     "mistakes_hi": [
       "आवेदन करने के लिए अंतिम तिथि का इंतजार न करें।",
-      "सुनिश्चित करें कि परिणाम घोषणा तिथि कॉलम में मार्कशीट जारी होने की तिथि सही ढंग से दर्ज की गई है।"
+      "सुनिश्चित करें कि परिणाम घोषणा तिथि कॉलम में अंक-पत्र निर्गत होने की तिथि सही दर्ज की गई हो।",
+      "फर्जी प्रमाण पत्र प्रस्तुत न करें।"
     ],
     "not_en": [
-      "Candidates who do not possess the required educational qualifications by the last date"
+      "Candidates who do not possess the required educational qualifications by the last date.",
+      "Candidates who fail to submit the application fee on time."
     ],
     "not_hi": [
-      "वे उम्मीदवार जिनके पास अंतिम तिथि तक आवश्यक शैक्षणिक योग्यता नहीं है"
+      "वे उम्मीदवार जो अंतिम तिथि तक आवश्यक शैक्षिक योग्यता नहीं रखते हैं।",
+      "वे उम्मीदवार जो समय पर आवेदन शुल्क जमा करने में विफल रहते हैं।"
     ],
     "notice_date": "2026-12-31",
     "official_site": "https://psc.uk.gov.in",
@@ -206,57 +193,58 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Posts",
+        "label_en": "Post",
         "label_hi": "पद",
-        "value_en": "Review Officer (RO)",
-        "value_hi": "समीक्षा अधिकारी (RO)"
+        "value_en": "Review Officer",
+        "value_hi": "समीक्षा अधिकारी"
       },
       {
-        "label_en": "Total vacancies",
-        "label_hi": "कुल पद",
+        "label_en": "Total Vacancies",
+        "label_hi": "कुल रिक्तियां",
         "value_en": "2",
         "value_hi": "2"
       },
       {
-        "label_en": "Apply online",
+        "label_en": "Apply Online",
         "label_hi": "ऑनलाइन आवेदन",
         "value_en": "31 Dec 2026 to 20 Jan 2027",
-        "value_hi": "31 दिसंबर 2026 से 20 जनवरी 2027"
+        "value_hi": "31 दिसं 2026 से 20 जन 2027"
       },
       {
-        "label_en": "Last date for fee",
+        "label_en": "Last Date for Fee",
         "label_hi": "शुल्क भुगतान की अंतिम तिथि",
         "value_en": "20 Jan 2027",
-        "value_hi": "20 जनवरी 2027"
+        "value_hi": "20 जन 2027"
       },
       {
-        "label_en": "Selection process",
+        "label_en": "Correction Window",
+        "label_hi": "संशोधन विंडो",
+        "value_en": "25 Jan to 03 Feb 2027",
+        "value_hi": "25 जन से 03 फर 2027"
+      },
+      {
+        "label_en": "Selection Process",
         "label_hi": "चयन प्रक्रिया",
-        "value_en": "Preliminary Exam and Main Exam",
-        "value_hi": "प्रारंभिक परीक्षा और मुख्य परीक्षा"
+        "value_en": "Preliminary Exam, Main Exam",
+        "value_hi": "प्रारंभिक परीक्षा, मुख्य परीक्षा"
       },
       {
-        "label_en": "Advertisement number",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "A-2/E-3/DR/S.E.C(RO)/2026",
         "value_en_hi": "A-2/E-3/DR/S.E.C(RO)/2026"
       }
     ],
-    "salary": [
-      {
-        "label_en": "Pay level",
-        "label_hi": "वेतन स्तर",
-        "value_en": "Level 7 (₹44,900–1,42,400)",
-        "value_hi": "लेवल 7 (₹44,900–1,42,400)"
-      }
-    ],
+    "salary": [],
     "selection_en": [
       "Preliminary Examination (Objective Type)",
-      "Main Examination (Objective and Conventional Type)"
+      "Main Examination (Objective and Conventional Type)",
+      "Document Verification"
     ],
     "selection_hi": [
-      "प्रारंभिक परीक्षा (वस्तुनिष्ठ प्रकृति)",
-      "मुख्य परीक्षा (वस्तुनिष्ठ प्रकृति और पारंपरिक प्रकृति)"
+      "प्रारंभिक परीक्षा (वस्तुनिष्ठ प्रकार)",
+      "मुख्य परीक्षा (वस्तुनिष्ठ एवं परंपरागत प्रकार)",
+      "अभिलेख सत्यापन"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
@@ -264,7 +252,7 @@
       "kind": "job",
       "line_en": "Review Officer",
       "line_hi": "समीक्षा अधिकारी",
-      "posts": "2"
+      "posts": 2
     },
     "status_en": "",
     "status_hi": "",
@@ -272,19 +260,19 @@
     "summary_hi": "उत्तराखंड लोक सेवा आयोग ने राज्य निर्वाचन आयोग समीक्षा अधिकारी परीक्षा 2026 के लिए विज्ञापन जारी किया है। योग्य उम्मीदवार 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Unreserved 1, Scheduled Caste 1",
-        "detail_hi": "अनारक्षित 1, अनुसूचित जाति 1",
-        "post_en": "Review Officer (State Election Commission)",
-        "post_hi": "समीक्षा अधिकारी (राज्य निर्वाचन आयोग)",
+        "detail_en": "Refer to official notification for category-wise distribution.",
+        "detail_hi": "श्रेणी-वार विवरण के लिए आधिकारिक अधिसूचना देखें।",
+        "post_en": "Review Officer",
+        "post_hi": "समीक्षा अधिकारी",
         "total": "2"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Graduates who want a government job in Uttarakhand under the State Election Commission"
+      "Eligible candidates meeting the educational qualifications and age criteria who want a job under the Uttarakhand government."
     ],
     "who_hi": [
-      "स्नातक जो राज्य निर्वाचन आयोग के तहत उत्तराखंड में सरकारी नौकरी चाहते हैं"
+      "उत्तराखंड सरकार के अंतर्गत नौकरी चाहने वाले शैक्षणिक योग्यता और आयु मापदंडों को पूरा करने वाले योग्य उम्मीदवार।"
     ]
   },
   "pdf": {
@@ -294,10 +282,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T11:41:23Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "ukpsc-state-election-commission-review-officer-recruitment-2027",
   "source_id": "ukpsc-home",
   "status": "approved",

@@ -11,20 +11,12 @@
     "skip_reason": "",
     "summary_en": "MPPSC has announced the Assistant Professor Biotechnology Exam 2027 for 275 vacancies. Eligible candidates can apply online through the MPOnline portal.",
     "summary_hi": "مبپسک نے 275 रिक्तियों के लिए सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 की घोषणा की है। योग्य उम्मीदवार पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
-    "title_en": "MPPSC Assistant Professor Recruitment 2027 – Apply for 275 Posts",
-    "title_hi": "एमपीपीएससी सहायक प्राध्यापक भर्ती 2027 – 275 पदों के लिए ऑनलाइन आवेदन",
+    "title_en": "MPPSC Assistant Professor Biotechnology Recruitment 2027 – Apply Online for 275 Posts",
+    "title_hi": "एमपीपीएससी सहायक प्राध्यापक बायोटेक्नोलॉजी भर्ती 2027 – 275 पदों के लिए ऑनलाइन आवेदन",
     "type": "Job",
     "vacancies": 275
   },
   "editor_notes": [],
-  "elig": {
-    "age_max": 40,
-    "age_min": 21,
-    "age_on": "2027-01-01",
-    "domicile": null,
-    "qual": "postgraduate",
-    "relax": {}
-  },
   "exam": {
     "key": "mppsc-assistant-professor-2025",
     "name_en": "MPPSC Assistant Professor 2025",
@@ -122,10 +114,14 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Written exam followed by interview and document verification"
+      "Written Examination",
+      "Document verification and interview for qualified candidates",
+      "Final merit list and appointment"
     ],
     "after_hi": [
-      "लिखित परीक्षा के बाद साक्षात्कार और दस्तावेज सत्यापन"
+      "लिखित परीक्षा",
+      "योग्य उम्मीदवारों के लिए दस्तावेज सत्यापन और साक्षात्कार",
+      "अंतिम मेरिट सूची और नियुक्ति"
     ],
     "age": [
       {
@@ -141,8 +137,8 @@
         "value_hi": "40 वर्ष"
       },
       {
-        "label_en": "Age calculated as on",
-        "label_hi": "आयु की गणना इस तिथि से",
+        "label_en": "Age calculation as on",
+        "label_hi": "आयु की गणना",
         "value_en": "01 Jan 2027",
         "value_hi": "01 जनवरी 2027"
       }
@@ -152,14 +148,16 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify educational eligibility",
-      "Keep scanned documents ready",
-      "Pay fee and keep payment receipt"
+      "Check eligibility and age limit",
+      "Keep 10th marksheet and degree certificates ready",
+      "Apply online before the last date",
+      "Take a printout of the submitted application form"
     ],
     "checklist_hi": [
-      "शैक्षणिक पात्रता सत्यापित करें",
-      "स्कैन किए गए दस्तावेज तैयार रखें",
-      "शुल्क का भुगतान करें और रसीद रखें"
+      "पात्रता और आयु सीमा की जांच करें",
+      "10वीं की अंकसूची और डिग्री प्रमाण पत्र तैयार रखें",
+      "अंतिम तिथि से पहले ऑनलाइन आवेदन करें",
+      "जमा किए गए आवेदन पत्र का प्रिंटआउट लें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी)",
@@ -172,138 +170,181 @@
       },
       {
         "label_en": "Online application starts",
-        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ",
         "value_en": "25 Apr 2027",
         "value_hi": "25 अप्रैल 2027"
       },
       {
         "label_en": "Last date to apply",
-        "label_hi": "आवेदन करने की अंतिम तिथि",
+        "label_hi": "आवेदन की अंतिम तिथि",
         "value_en": "24 May 2027",
         "value_hi": "24 मई 2027"
       },
       {
-        "label_en": "Correction window starts",
-        "label_hi": "सुधार विंडो शुरू",
-        "value_en": "28 Apr 2027",
-        "value_hi": "28 अप्रैल 2027"
+        "label_en": "Late fee window (₹3000)",
+        "label_hi": "विलम्ब शुल्क अवधि (₹3000)",
+        "value_en": "25 May 2027 – 31 May 2027",
+        "value_hi": "25 मई 2027 – 31 मई 2027"
       },
       {
-        "label_en": "Correction window ends",
-        "label_hi": "सुधार विंडो समाप्त",
-        "value_en": "27 May 2027",
-        "value_hi": "27 मई 2027"
+        "label_en": "Late fee window (₹25000)",
+        "label_hi": "विलम्ब शुल्क अवधि (₹25000)",
+        "value_en": "01 Jun 2027 – 11 Jun 2027",
+        "value_hi": "01 जून 2027 – 11 जून 2027"
+      },
+      {
+        "label_en": "Correction window",
+        "label_hi": "त्रुटि सुधार अवधि",
+        "value_en": "28 Apr 2027 – 27 May 2027",
+        "value_hi": "28 अप्रैल 2027 – 27 मई 2027"
+      },
+      {
+        "label_en": "Admit card availability",
+        "label_hi": "प्रवेश पत्र उपलब्धता",
+        "value_en": "25 Jun 2027",
+        "value_hi": "25 जून 2027"
       },
       {
         "label_en": "Exam date",
-        "label_hi": "परीक्षा की तिथि",
+        "label_hi": "परीक्षा तिथि",
         "value_en": "04 Jul 2027",
         "value_hi": "04 जुलाई 2027"
       }
     ],
     "documents_en": [
-      "Educational certificates",
-      "Birth proof",
-      "Caste certificate (if applicable)",
-      "Photograph and signature"
+      "10th Marksheet (for date of birth)",
+      "Postgraduate Degree certificate and marksheets",
+      "NET / SET / Ph.D. certificate",
+      "Caste / Category certificate (if applicable)",
+      "Live Employment Registration certificate (for MP residents, required at the time of interview)"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
-      "आयु प्रमाण",
-      "जाति प्रमाण पत्र (यदि लागू हो)",
-      "तस्वीर और हस्ताक्षर"
+      "10वीं की अंकसूची (जन्म तिथि हेतु)",
+      "स्नातकोत्तर डिग्री प्रमाण पत्र और अंकसूची",
+      "नेट / सेट / पीएच.डी. प्रमाण पत्र",
+      "जाति / श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (म.प्र. के मूल निवासियों के लिए, साक्षात्कार के समय आवश्यक)"
     ],
     "eligibility": [
       {
         "label_en": "Education",
         "label_hi": "शिक्षा",
-        "value_en": "Post Graduate Degree in Biotechnology along with NET/SET/SLET or Ph.D. as per norms.",
-        "value_hi": "बायोटेक्नोलॉजी में स्नातकोत्तर डिग्री तथा नियमानुसार नेट/सेट/स्लेट या पीएचडी।"
+        "value_en": "Post Graduate degree in Biotechnology with at least 55% marks (or equivalent grade) from an Indian university or accredited foreign university.",
+        "value_hi": "भारतीय विश्वविद्यालय या मान्यता प्राप्त विदेशी विश्वविद्यालय से बायोटेक्नोलॉजी में कम से कम 55 प्रतिशत अंकों के साथ स्नातकोत्तर उपाधि।"
+      },
+      {
+        "label_en": "Eligibility Test / Ph.D.",
+        "label_hi": "पात्रता परीक्षा / पीएच.डी.",
+        "value_en": "Passed NET conducted by UGC/CSIR or SET/SLET of Madhya Pradesh, or Ph.D. awarded as per UGC regulations.",
+        "value_hi": "यूजीसी/सीएसआईआर द्वारा आयोजित नेट या मध्य प्रदेश की स्लेट/सेट परीक्षा उत्तीर्ण, अथवा यूजीसी विनियमों के अनुसार पीएच.डी. उपाधि।"
       }
     ],
     "exam_date": "2027-07-04",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "MPPSC conducts this examination to recruit eligible candidates for Assistant Professor positions in various subjects across government colleges in Madhya Pradesh.",
-        "a_hi": "एमपीपीएससी मध्य प्रदेश के सरकारी कॉलेजों में विभिन्न विषयों में सहायक प्राध्यापक के पदों के लिए योग्य उम्मीदवारों की भर्ती हेतु यह परीक्षा आयोजित करता है।",
+        "a_en": "It is a state-level competitive examination conducted by the Madhya Pradesh Public Service Commission to select eligible candidates for Assistant Professor posts in government colleges.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा सरकारी महाविद्यालयों में सहायक प्राध्यापक के पदों पर योग्य उम्मीदवारों के चयन के लिए आयोजित की जाने वाली राज्य स्तरीय प्रतियोगी परीक्षा है।",
         "q_en": "What is MPPSC Assistant Professor Recruitment?",
         "q_hi": "एमपीपीएससी सहायक प्राध्यापक भर्ती क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Pay Level 10 (₹57,700)",
-        "value_hi": "वेतन स्तर 10 (₹57,700)"
+        "label_en": "Exam centers",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Jabalpur and Gwalior",
+        "value_hi": "जबलपुर और ग्वालियर"
       }
     ],
     "faq": [
       {
         "a_en": "The last date to apply online is 24 May 2027.",
         "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 24 मई 2027 है।",
-        "q_en": "What is the last date to apply for MPPSC Assistant Professor Biotechnology 2027?",
-        "q_hi": "एमपीपीएससी सहायक प्राध्यापक बायोटेक्नोलॉजी 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+        "q_en": "What is the last date to apply for MPPSC Assistant Professor Biotechnology Exam 2027?",
+        "q_hi": "एमपीपीएससी सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 275 vacancies are announced for Assistant Professor Biotechnology.",
-        "a_hi": "सहायक प्राध्यापक बायोटेक्नोलॉजी के लिए कुल 275 रिक्तियों की घोषणा की गई है।",
-        "q_en": "How many vacancies are announced?",
-        "q_hi": "कुल कितनी रिक्तियों की घोषणा की गई है?"
+        "a_en": "A total of 275 vacancies are announced for Assistant Professor (Biotechnology).",
+        "a_hi": "सहायक प्राध्यापक (बायोटेक्नोलॉजी) के लिए कुल 275 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced in this notification?"
       },
       {
-        "a_en": "The written exam is scheduled for 04 July 2027.",
-        "a_hi": "लिखित परीक्षा 04 जुलाई 2027 को निर्धारित है।",
-        "q_en": "What is the exam date?",
-        "q_hi": "परीक्षा की तिथि क्या है?"
+        "a_en": "The application fee for General category candidates (from MP and other states) is ₹500.",
+        "a_hi": "सामान्य वर्ग के उम्मीदवारों (म.प्र. और अन्य राज्यों से) के लिए आवेदन शुल्क ₹500 है।",
+        "q_en": "What is the application fee for General category candidates?"
+      },
+      {
+        "a_en": "The OMR-based written exam will be held on 04 July 2027.",
+        "a_hi": "ओएमआर आधारित लिखित परीक्षा 04 जुलाई 2027 को आयोजित की जाएगी।",
+        "q_en": "What is the exam date for MPPSC Assistant Professor Biotechnology 2027?"
+      },
+      {
+        "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
+        "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 को 21 से 40 वर्ष के बीच होनी चाहिए।",
+        "q_en": "What is the age limit for this recruitment?"
+      },
+      {
+        "a_en": "Candidates need a Post Graduate degree in Biotechnology with 55% marks along with NET/SET/Ph.D.",
+        "a_hi": "उम्मीदवारों के पास नेट/सेट/पीएच.डी. के साथ 55% अंकों के साथ बायोटेक्नोलॉजी में स्नातकोत्तर डिग्री होनी चाहिए।",
+        "q_en": "What are the educational qualifications required?"
+      },
+      {
+        "a_en": "The examination centers will be located at Jabalpur and Gwalior.",
+        "a_hi": "परीक्षा केंद्र जबलपुर और ग्वालियर में स्थित होंगे।",
+        "q_en": "Where will the exam be conducted?"
+      },
+      {
+        "a_en": "Admit cards will be available for download from 25 June 2027.",
+        "a_hi": "प्रवेश पत्र 25 जून 2027 से डाउनलोड के लिए उपलब्ध होंगे।",
+        "q_en": "When will the admit cards be available?"
       }
     ],
     "fees": [
       {
         "amount": "₹500",
-        "cat_en": "General / Other States",
-        "cat_hi": "सामान्य / अन्य राज्य"
+        "cat_en": "General (MP and Other States)",
+        "cat_hi": "सामान्य (म.प्र. एवं अन्य राज्य)"
       },
       {
         "amount": "₹250",
-        "cat_en": "MP SC / ST / OBC / PwD / Female",
-        "cat_hi": "म.प्र. अ.जा. / अ.जा. / अ.पि.व. / दिव्यांग / महिला"
+        "cat_en": "SC / ST / OBC / PwD / Female (MP Residents)",
+        "cat_hi": "अजा / अजजा / अन्य पिछड़ा वर्ग / दिव्यांग / महिला (म.प्र. के मूल निवासी)"
       }
     ],
-    "h1_en": "MPPSC Assistant Professor Recruitment 2027 – Apply for 275 Posts",
-    "h1_hi": "एमपीपीएससी सहायक प्राध्यापक भर्ती 2027 – 275 पदों के लिए ऑनलाइन आवेदन",
+    "h1_en": "MPPSC Assistant Professor Biotechnology Recruitment 2027 – Apply Online for 275 Posts",
+    "h1_hi": "एमपीपीएससी सहायक प्राध्यापक बायोटेक्नोलॉजी भर्ती 2027 – 275 पदों के लिए ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official website www.mponline.gov.in or www.mppsc.mp.gov.in",
-      "Click on apply online for Assistant Professor Biotechnology Exam 2027",
-      "Fill out the application form with required details",
-      "Upload necessary documents and pay the application fee",
-      "Submit the application and take a printout for future reference"
+      "Visit the official MPOnline portal (www.mponline.gov.in) or MPPSC website (www.mppsc.mp.gov.in).",
+      "Fill out the online application form with correct details as per your 10th marksheet.",
+      "Upload necessary documents and pay the required application fee.",
+      "Verify that 'Payment Done' is reflected in the application form before final submission."
     ],
     "how_hi": [
-      "आधिकारिक वेबसाइट www.mponline.gov.in या www.mppsc.mp.gov.in पर जाएं",
-      "सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 के लिए ऑनलाइन आवेदन लिंक पर क्लिक करें",
-      "आवश्यक विवरण के साथ आवेदन पत्र भरें",
-      "आवश्यक दस्तावेज अपलोड करें और आवेदन शुल्क का भुगतान करें",
-      "आवेदन जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें"
+      "आधिकारिक एमपीऑनलाइन पोर्टल (www.mponline.gov.in) या एमपीपीएससी वेबसाइट (www.mppsc.mp.gov.in) पर जाएं।",
+      "अपनी 10वीं की अंकसूची के अनुसार सही विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
+      "आवश्यक दस्तावेज अपलोड करें और निर्धारित आवेदन शुल्क का भुगतान करें।",
+      "अंतिम रूप से जमा करने से पहले आवेदन पत्र में 'Payment Done' प्रदर्शित होने की जांच करें।"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has issued the recruitment advertisement for Assistant Professor (Biotechnology) Exam 2027 under the Higher Education Department, Government of Madhya Pradesh. A total of 275 vacancies are available for the post. Online applications will be accepted from 25 April 2027 to 24 May 2027 through the official portal. Candidates having a post-graduate degree in Biotechnology and meeting the age criteria can apply.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक (बायोटेक्नोलॉजी) परीक्षा 2027 के लिए भर्ती विज्ञापन जारी किया है। इस पद के लिए कुल 275 रिक्तियां उपलब्ध हैं। आधिकारिक पोर्टल के माध्यम से 25 अप्रैल 2027 से 24 मई 2027 तक ऑनलाइन आवेदन स्वीकार किए जाएंगे। बायोटेक्नोलॉजी में स्नातकोत्तर डिग्री धारक और आयु मापदंड पूरा करने वाले उम्मीदवार आवेदन कर सकते हैं।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the recruitment advertisement for Assistant Professor (Biotechnology) Exam 2027 under the Higher Education Department, Government of Madhya Pradesh. A total of 275 vacancies are to be filled through this examination. Online applications will be accepted from 25 April 2027 to 24 May 2027 on the official portals. Candidates should check all eligibility criteria, educational qualifications, and age limits before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने उच्च शिक्षा विभाग, मध्य प्रदेश शासन के अंतर्गत सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 के लिए विज्ञापन जारी किया है। इस परीक्षा के माध्यम से कुल 275 रिक्तियों को भरा जाना है। ऑनलाइन आवेदन 25 अप्रैल 2027 से 24 मई 2027 तक आधिकारिक पोर्टल पर स्वीकार किए जाएंगे। उम्मीदवारों को आवेदन करने से पहले सभी पात्रता मानदंडों, शैक्षणिक योग्यताओं और आयु सीमा की जांच करनी चाहिए।",
     "last_date": "2027-05-24",
     "mistakes_en": [
-      "Entering incorrect details in the application form",
-      "Failing to pay the fee before the last date"
+      "Entering details that do not match the 10th marksheet.",
+      "Failing to check 'Payment Done' status after fee submission.",
+      "Missing the last date to apply, leading to heavy late fees."
     ],
     "mistakes_hi": [
-      "आवेदन पत्र में गलत विवरण दर्ज करना",
-      "अंतिम तिथि से पहले शुल्क का भुगतान करने में विफल रहना"
+      "10वीं की अंकसूची से मेल न खाने वाले विवरण दर्ज करना।",
+      "शुल्क जमा करने के बाद 'Payment Done' स्थिति की जांच न करना।",
+      "आवेदन करने की अंतिम तिथि चूक जाना, जिससे भारी विलम्ब शुल्क देना पड़े।"
     ],
     "not_en": [
-      "Candidates without the required educational qualification or exceeding the maximum age limit"
+      "Candidates without the required educational qualifications and eligibility tests as of the last date."
     ],
     "not_hi": [
-      "आवश्यक शैक्षणिक योग्यता के बिना या अधिकतम आयु सीमा पार कर चुके उम्मीदवार"
+      "अंतिम तिथि तक आवश्यक शैक्षणिक योग्यता और पात्रता परीक्षा के बिना उम्मीदवार।"
     ],
     "notice_date": "2026-12-31",
     "official_site": "https://mppsc.mp.gov.in",
@@ -325,66 +366,59 @@
       {
         "label_en": "Apply online",
         "label_hi": "ऑनलाइन आवेदन",
-        "value_en": "25 Apr 2027 to 24 May 2027",
-        "value_hi": "25 अप्रैल 2027 से 24 मई 2027"
+        "value_en": "25 Apr 2027 – 24 May 2027",
+        "value_hi": "25 अप्रैल 2027 – 24 मई 2027"
       },
       {
         "label_en": "Exam date",
-        "label_hi": "परीक्षा की तिथि",
+        "label_hi": "परीक्षा तिथि",
         "value_en": "04 Jul 2027",
         "value_hi": "04 जुलाई 2027"
       },
       {
         "label_en": "Educational qualification",
         "label_hi": "शैक्षणिक योग्यता",
-        "value_en": "Post Graduate Degree in Biotechnology",
-        "value_hi": "बायोटेक्नोलॉजी में स्नातकोत्तर डिग्री"
+        "value_en": "Post Graduate Degree in Biotechnology with NET/SET/Ph.D.",
+        "value_hi": "बायोटेक्नोलॉजी में स्नातकोत्तर उपाधि और नेट/सेट/पीएच.डी."
       },
       {
         "label_en": "Age limit",
         "label_hi": "आयु सीमा",
-        "value_en": "21 to 40 years (as on 01 Jan 2027)",
-        "value_hi": "21 से 40 वर्ष (01 जनवरी 2027 के अनुसार)"
+        "value_en": "21–40 years as on 01 Jan 2027",
+        "value_hi": "01 जनवरी 2027 को 21–40 वर्ष"
       },
       {
         "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
+        "label_hi": "विज्ञापन क्रमांक",
         "value_en": "22/2027",
         "value_hi": "22/2027"
       }
     ],
-    "salary": [
-      {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "Pay Level 10 (₹57,700)",
-        "value_hi": "वेतन स्तर 10 (₹57,700)"
-      }
-    ],
+    "salary": [],
     "selection_en": [
-      "Written Examination",
+      "Written examination (OMR-based objective type)",
       "Interview"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
+      "लिखित परीक्षा (ओएमआर आधारित वस्तुनिष्ठ)",
       "साक्षात्कार"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
       "headline_hi": "भर्ती 2027",
       "kind": "job",
-      "line_en": "Assistant Professor",
-      "line_hi": "सहायक प्राध्यापक",
-      "posts": "275"
+      "line_en": "Assistant Professor Biotech",
+      "line_hi": "सहायक प्राध्यापक बायोटेक",
+      "posts": 275
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the Assistant Professor Biotechnology Exam 2027 notification for 275 vacancies. Eligible candidates can apply online through the MPOnline portal.",
-    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग (एमपीपीएससी) ने 275 रिक्तियों के लिए सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 की अधिसूचना जारी कर दी है। योग्य उम्मीदवार पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "MPPSC has announced the Assistant Professor Biotechnology Exam 2027 for 275 vacancies in the Higher Education Department. Eligible candidates can apply online through the MPOnline or MPPSC portal from 25 April 2027 to 24 May 2027.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने उच्च शिक्षा विभाग के अंतर्गत सहायक प्राध्यापक बायोटेक्नोलॉजी परीक्षा 2027 के लिए 275 रिक्तियों की घोषणा की है। योग्य उम्मीदवार 25 अप्रैल 2027 से 24 मई 2027 तक पोर्टल के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "UR 109, SC 44, ST 55, OBC 39, EWS 28",
-        "detail_hi": "अनारक्षित 109, अ.जा. 44, अ.ज.जा. 55, अ.पि.व. 39, ईडब्ल्यूएस 28",
+        "detail_en": "Higher Education Department",
+        "detail_hi": "उच्च शिक्षा विभाग",
         "post_en": "Assistant Professor (Biotechnology)",
         "post_hi": "सहायक प्राध्यापक (बायोटेक्नोलॉजी)",
         "total": "275"
@@ -392,10 +426,10 @@
     ],
     "video_url": null,
     "who_en": [
-      "Postgraduates in Biotechnology aged 21-40 looking for a government professor job in Madhya Pradesh"
+      "Postgraduates in Biotechnology aged 21-40 with NET/SET/Ph.D. wanting a government teaching job in Madhya Pradesh."
     ],
     "who_hi": [
-      "मध्य प्रदेश में सरकारी प्रोफेसर की नौकरी चाहने वाले 21-40 वर्ष की आयु के बायोटेक्नोलॉजी में स्नातकोत्तर"
+      "बायोटेक्नोलॉजी में स्नातकोत्तर और नेट/सेट/पीएच.डी. धारक 21-40 वर्ष की आयु के उम्मीदवार जो मध्य प्रदेश में सरकारी शिक्षण नौकरी चाहते हैं।"
     ]
   },
   "pdf": {
@@ -405,10 +439,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T13:13:15Z",
-  "qual": [
-    "postgraduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-professor-recruitment-2027-apply-for-275-posts",
   "source_id": "mppsc-home",
   "status": "approved",

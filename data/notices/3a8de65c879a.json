@@ -17,14 +17,6 @@
     "vacancies": 5
   },
   "editor_notes": [],
-  "elig": {
-    "age_max": 40,
-    "age_min": 21,
-    "age_on": "2027-01-01",
-    "domicile": null,
-    "qual": "graduate",
-    "relax": {}
-  },
   "exam": {
     "key": "mppsc-assistant-director-gramodhyog-handloom-2027",
     "name_en": "MPPSC Assistant Director Gramodhyog Handloom 2027",
@@ -121,10 +113,14 @@
   "org": "MPPSC",
   "page": {
     "after_en": [
-      "Written examination followed by interview and document verification."
+      "Written examination",
+      "Interview",
+      "Document verification and final selection by the department"
     ],
     "after_hi": [
-      "लिखित परीक्षा के बाद साक्षात्कार और दस्तावेज सत्यापन।"
+      "लिखित परीक्षा",
+      "साक्षात्कार",
+      "विभाग द्वारा दस्तावेज सत्यापन और अंतिम चयन"
     ],
     "age": [
       {
@@ -143,7 +139,7 @@
         "label_en": "As on date",
         "label_hi": "आयु गणना तिथि",
         "value_en": "01 Jan 2027",
-        "value_hi": "01 जनवरी 2027"
+        "value_hi": "01 जन 2027"
       }
     ],
     "apply_start": "2027-04-09",
@@ -151,14 +147,14 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria before applying",
-      "Keep scanned copies of documents ready",
-      "Note down application number after submission"
+      "Verify your eligibility and age limit as on 01 Jan 2027",
+      "Keep scanned photograph, signature, and required certificates ready",
+      "Complete the online application and fee payment before 08 May 2027"
     ],
     "checklist_hi": [
-      "आवेदन करने से पहले पात्रता मानदंडों की जांच करें",
-      "दस्तावेजों की स्कैन की गई प्रतियां तैयार रखें",
-      "सबमिशन के बाद आवेदन संख्या नोट कर लें"
+      "01 जनवरी 2027 के अनुसार अपनी पात्रता और आयु सीमा की जांच करें",
+      "स्कैन की गई फोटो, हस्ताक्षर और आवश्यक प्रमाण पत्र तैयार रखें",
+      "08 मई 2027 से पहले ऑनलाइन आवेदन और शुल्क भुगतान पूरा करें"
     ],
     "conducted_by_en": "Madhya Pradesh Public Service Commission (MPPSC)",
     "conducted_by_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे)",
@@ -167,7 +163,7 @@
         "label_en": "Notification date",
         "label_hi": "अधिसूचना तिथि",
         "value_en": "30 Dec 2026",
-        "value_hi": "30 दिसंबर 2026"
+        "value_hi": "30 दिस 2026"
       },
       {
         "label_en": "Online application starts",
@@ -176,113 +172,155 @@
         "value_hi": "09 अप्रैल 2027"
       },
       {
-        "label_en": "Last date to apply",
-        "label_hi": "आवेदन की अंतिम तिथि",
+        "label_en": "Online application last date",
+        "label_hi": "ऑनलाइन आवेदन अंतिम तिथि",
         "value_en": "08 May 2027",
         "value_hi": "08 मई 2027"
       },
       {
-        "label_en": "Correction window starts",
-        "label_hi": "सुधार विंडो प्रारंभ",
+        "label_en": "Late fee application window",
+        "label_hi": "विलम्ब शुल्क आवेदन अवधि",
+        "value_en": "09 May 2027 to 15 May 2027",
+        "value_hi": "09 मई 2027 से 15 मई 2027"
+      },
+      {
+        "label_en": "Correction window start",
+        "label_hi": "त्रुटि सुधार प्रारंभ",
         "value_en": "12 Apr 2027",
         "value_hi": "12 अप्रैल 2027"
       },
       {
-        "label_en": "Correction window ends",
-        "label_hi": "सुधार विंडो समाप्त",
+        "label_en": "Correction window end",
+        "label_hi": "त्रुटि सुधार अंतिम तिथि",
         "value_en": "10 May 2027",
         "value_hi": "10 मई 2027"
+      },
+      {
+        "label_en": "Correction window for late fee forms",
+        "label_hi": "विलम्ब शुल्क फॉर्म हेतु त्रुटि सुधार",
+        "value_en": "17 May 2027",
+        "value_hi": "17 मई 2027"
       }
     ],
     "documents_en": [
-      "Educational certificates",
-      "Identity proof",
-      "Photograph and signature"
+      "10th standard marksheet for date of birth verification",
+      "Educational qualification certificates",
+      "Caste certificate (if applicable)",
+      "Domicile certificate",
+      "Live employment registration certificate (for MP residents, required before interview)",
+      "NOC from department/institution for employed candidates"
     ],
     "documents_hi": [
-      "शैक्षणिक प्रमाण पत्र",
-      "पहचान प्रमाण",
-      "तस्वीर और हस्ताक्षर"
+      "जन्म तिथि सत्यापन के लिए 10वीं कक्षा की अंकसूची",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "जाति प्रमाण पत्र (यदि लागू हो)",
+      "मूल निवासी प्रमाण पत्र",
+      "जीवित रोजगार पंजीयन प्रमाण पत्र (मप्र के मूल निवासी अभ्यर्थियों हेतु, साक्षात्कार के पूर्व आवश्यक)",
+      "सेवारत अभ्यर्थियों हेतु विभाग/संस्थान से अनापत्ति प्रमाण पत्र"
     ],
     "eligibility": [
       {
         "label_en": "Education",
-        "label_hi": "शैक्षणिक योग्यता",
-        "value_en": "Degree in Handloom and Textile Technology or equivalent",
-        "value_hi": "हथकरघा और वस्त्र प्रौद्योगिकी में डिग्री या समकक्ष"
+        "label_hi": "शिक्षा",
+        "value_en": "Degree in Arts, Science or Commerce from a recognized university.",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से कला, विज्ञान या वाणिज्य में स्नातक उपाधि।"
       }
     ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is a direct recruitment process conducted by the Madhya Pradesh Public Service Commission for the post of Assistant Director Gramodyog (Handloom) in the state.",
-        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा राज्य में सहायक निदेशक ग्रामोद्योग (हथकरघा) के पद के लिए आयोजित की जाने वाली एक सीधी भर्ती प्रक्रिया है।",
+        "a_en": "It is a direct recruitment process conducted by the Madhya Pradesh Public Service Commission for selecting eligible candidates to the post of Assistant Director Gramodyog (Handloom) under the Cottage and Village Industries Department.",
+        "a_hi": "यह मध्य प्रदेश लोक सेवा आयोग द्वारा कुटीर एवं ग्रामोद्योग विभाग के अंतर्गत सहायक संचालक ग्रामोद्योग (हाथकरघा) के पद पर योग्य उम्मीदवारों के चयन के लिए आयोजित की जाने वाली एक सीधी भर्ती प्रक्रिया है।",
         "q_en": "What is MPPSC Assistant Director Gramodhyog Recruitment?",
         "q_hi": "मप्रलोसे सहायक निदेशक ग्रामोद्योग भर्ती क्या है?"
       }
     ],
     "extra": [
       {
-        "label_en": "Pay Scale",
-        "label_hi": "वेतनमान",
-        "value_en": "₹15600-39100 + 5400 GP",
-        "value_hi": "₹15600-39100 + 5400 ग्रेड पे"
+        "label_en": "Exam centers",
+        "label_hi": "परीक्षा केंद्र",
+        "value_en": "Indore, Bhopal, Jabalpur, Gwalior",
+        "value_hi": "इंदौर, भोपाल, जबलपुर, ग्वालियर"
       }
     ],
     "faq": [
       {
-        "a_en": "The last date to apply online is 08 May 2027.",
-        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 08 मई 2027 है।",
-        "q_en": "What is the last date to apply for MPPSC Assistant Director Gramodhyog 2027?",
-        "q_hi": "मप्रलोसे सहायक निदेशक ग्रामोद्योग 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+        "a_en": "The last date to apply online is 08 May 2027. Forms can also be submitted with a late fee from 09 May 2027 to 15 May 2027.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 08 मई 2027 है। 09 मई 2027 से 15 मई 2027 तक विलम्ब शुल्क के साथ भी फॉर्म जमा किए जा सकते हैं।",
+        "q_en": "What is the last date to apply for MPPSC Assistant Director Gramodhyog Recruitment 2027?",
+        "q_hi": "मप्रलोसे सहायक निदेशक ग्रामोद्योग भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 5 vacancies are announced.",
-        "a_hi": "कुल 5 रिक्तियों की घोषणा की गई है।",
-        "q_en": "How many vacancies are announced in this recruitment?",
-        "q_hi": "इस भर्ती में कुल कितने पदों की घोषणा की गई है?"
+        "a_en": "A total of 5 vacancies have been announced for the Assistant Director Gramodyog (Handloom) post.",
+        "a_hi": "सहायक संचालक ग्रामोद्योग (हाथकरघा) पद के लिए कुल 5 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced in this notification?",
+        "q_hi": "इस अधिसूचना में कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
         "a_en": "Candidates must be between 21 and 40 years of age as on 01 January 2027.",
         "a_hi": "उम्मीदवारों की आयु 01 जनवरी 2027 के अनुसार 21 से 40 वर्ष के बीच होनी चाहिए।",
-        "q_en": "What is the age limit for MPPSC Assistant Director Gramodhyog 2027?",
-        "q_hi": "मप्रलोसे सहायक निदेशक ग्रामोद्योग 2027 के लिए आयु सीमा क्या है?"
+        "q_en": "What is the age limit for this recruitment?",
+        "q_hi": "इस भर्ती के लिए आयु सीमा क्या है?"
+      },
+      {
+        "a_en": "The application fee for General category candidates is ₹500.",
+        "a_hi": "सामान्य वर्ग के उम्मीदवारों के लिए आवेदन शुल्क ₹500 है।",
+        "q_en": "What is the application fee for General category candidates?",
+        "q_hi": "सामान्य वर्ग के उम्मीदवारों के लिए आवेदन शुल्क कितना है?"
+      },
+      {
+        "a_en": "Candidates must hold a degree in Arts, Science, or Commerce from a recognized university.",
+        "a_hi": "उम्मीदवार के पास किसी मान्यता प्राप्त विश्वविद्यालय से कला, विज्ञान या वाणिज्य में स्नातक की उपाधि होनी चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "You can apply online through the official website www.mppsc.mp.gov.in.",
+        "a_hi": "आप आधिकारिक वेबसाइट www.mppsc.mp.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "Where can I apply online?",
+        "q_hi": "मैं ऑनलाइन आवेदन कहाँ कर सकता हूँ?"
       }
     ],
     "fees": [
       {
         "amount": "₹500",
-        "cat_en": "All other candidates / Out of MP residents",
-        "cat_hi": "अन्य सभी उम्मीदवार / मध्य प्रदेश से बाहर के निवासी"
+        "cat_en": "General",
+        "cat_hi": "सामान्य"
       }
     ],
     "h1_en": "MPPSC Assistant Director Gramodhyog Recruitment 2027 – Apply Online",
     "h1_hi": "मप्रलोसे सहायक निदेशक ग्रामोद्योग भर्ती 2027 – ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website at www.mppsc.mp.gov.in",
-      "Click on apply online and fill out the application form carefully",
-      "Upload necessary documents and pay the application fee",
-      "Submit the final application and take a printout"
+      "Visit the official website www.mppsc.mp.gov.in",
+      "Fill out the online application form with correct details from 09.04.2027 to 08.05.2027",
+      "Pay the required examination fee via online mode or through MP Online authorized kiosk"
     ],
     "how_hi": [
       "आधिकारिक वेबसाइट www.mppsc.mp.gov.in पर जाएं",
-      "ऑनलाइन आवेदन पर क्लिक करें और आवेदन पत्र सावधानीपूर्वक भरें",
-      "आवश्यक दस्तावेज अपलोड करें और आवेदन शुल्क का भुगतान करें",
-      "अंतिम आवेदन जमा करें और प्रिंटआउट लें"
+      "09.04.2027 से 08.05.2027 तक सही विवरण के साथ ऑनलाइन आवेदन पत्र भरें",
+      "ऑनलाइन माध्यम से या एमपी ऑनलाइन अधिकृत कियोस्क के माध्यम से आवश्यक परीक्षा शुल्क का भुगतान करें"
     ],
-    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released the recruitment advertisement for Assistant Director Gramodyog (Handloom) 2027 under Advt. No. 20/2026. A total of 5 vacancies are announced. Eligible candidates can submit their online applications from 09 April 2027 to 08 May 2027. Read the official notice for qualification, age limit, selection process, and other details.",
-    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने विज्ञापन संख्या 20/2026 के तहत सहायक निदेशक ग्रामोद्योग (हथकरघा) 2027 के लिए भर्ती विज्ञापन जारी किया है। कुल 5 रिक्तियों की घोषणा की गई है। योग्य उम्मीदवार 09 अप्रैल 2027 से 08 मई 2027 तक अपने ऑनलाइन आवेदन जमा कर सकते हैं। योग्यता, आयु सीमा, चयन प्रक्रिया और अन्य विवरणों के लिए आधिकारिक सूचना पढ़ें।",
+    "intro_en": "Madhya Pradesh Public Service Commission (MPPSC) has released a recruitment advertisement for Assistant Director Gramodyog (Handloom) under the Cottage and Village Industries Department. A total of 5 vacancies are available. Online applications can be submitted from 09.04.2027 to 08.05.2027 on the official website. Candidates should check all details, eligibility criteria, and instructions carefully before applying.",
+    "intro_hi": "मध्य प्रदेश लोक सेवा आयोग (मप्रलोसे) ने कुटीर एवं ग्रामोद्योग विभाग के अंतर्गत सहायक संचालक ग्रामोद्योग (हाथकरघा) के पदों के लिए भर्ती विज्ञापन जारी किया है। कुल 5 रिक्तियां उपलब्ध हैं। ऑनलाइन आवेदन आधिकारिक वेबसाइट पर 09.04.2027 से 08.05.2027 तक प्रस्तुत किए जा सकते हैं। उम्मीदवारों को आवेदन करने से पहले सभी विवरण, पात्रता मानदंड और निर्देशों की सावधानीपूर्वक जांच करनी चाहिए।",
     "last_date": "2027-05-08",
     "mistakes_en": [
-      "Ensure all details match official documents before final submission."
+      "Entering incorrect name, father's name or date of birth differing from the 10th marksheet",
+      "Failing to check 'Payment Done' status after fee transaction",
+      "Applying after the last date without realizing late fee conditions"
     ],
     "mistakes_hi": [
-      "अंतिम सबमिशन से पहले सुनिश्चित करें कि सभी विवरण आधिकारिक दस्तावेजों से मेल खाते हैं।"
+      "10वीं की अंकसूची से भिन्न गलत नाम, पिता का नाम या जन्म तिथि दर्ज करना",
+      "शुल्क लेनदेन के बाद 'Payment Done' स्थिति की जांच करने में विफल रहना",
+      "विलम्ब शुल्क की शर्तों को समझे बिना अंतिम तिथि के बाद आवेदन करना"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who do not possess the required educational qualifications by the last date of application."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जिनके पास आवेदन की अंतिम तिथि तक आवश्यक शैक्षणिक योग्यता नहीं है।"
+    ],
     "notice_date": "2026-12-30",
     "official_site": "https://mppsc.mp.gov.in/",
     "physical": [],
@@ -292,11 +330,11 @@
         "label_en": "Posts",
         "label_hi": "पद",
         "value_en": "Assistant Director Gramodyog (Handloom)",
-        "value_hi": "सहायक निदेशक ग्रामोद्योग (हथकरघा)"
+        "value_hi": "सहायक संचालक ग्रामोद्योग (हाथकरघा)"
       },
       {
         "label_en": "Total vacancies",
-        "label_hi": "कुल पद",
+        "label_hi": "कुल रिक्तियां",
         "value_en": "5",
         "value_hi": "5"
       },
@@ -307,32 +345,31 @@
         "value_hi": "09 अप्रैल 2027 से 08 मई 2027"
       },
       {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Degree in Arts/Science/Commerce from a recognized university",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से कला/विज्ञान या वाणिज्य में स्नातक उपाधि"
+      },
+      {
         "label_en": "Age limit",
         "label_hi": "आयु सीमा",
-        "value_en": "21 to 40 years (as on 01 Jan 2027)",
-        "value_hi": "21 से 40 वर्ष (01 जनवरी 2027 के अनुसार)"
+        "value_en": "21 to 40 years as on 01 Jan 2027",
+        "value_hi": "01 जन 2027 के अनुसार 21 से 40 वर्ष"
       },
       {
         "label_en": "Advertisement number",
-        "label_hi": "विज्ञापन संख्या",
+        "label_hi": "विज्ञापन क्रमांक",
         "value_en": "20/2026",
         "value_hi": "20/2026"
       }
     ],
-    "salary": [
-      {
-        "label_en": "Pay scale",
-        "label_hi": "वेतनमान",
-        "value_en": "₹15600-39100 + 5400 GP",
-        "value_hi": "₹15600-39100 + 5400 ग्रेड पे"
-      }
-    ],
+    "salary": [],
     "selection_en": [
-      "Written Examination",
+      "OMR based objective type written exam at designated centers",
       "Interview"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
+      "निर्धारित केंद्रों पर ओएमआर आधारित वस्तुनिष्ठ परीक्षा",
       "साक्षात्कार"
     ],
     "share_card": {
@@ -340,7 +377,7 @@
       "headline_hi": "भर्ती 2027",
       "kind": "job",
       "line_en": "Assistant Director Gramodhyog",
-      "line_hi": "सहायक निदेशक ग्रामोद्योग",
+      "line_hi": "सहायक संचालक ग्रामोद्योग",
       "posts": 5
     },
     "status_en": "",
@@ -349,19 +386,19 @@
     "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने सहायक निदेशक ग्रामोद्योग (हथकरघा) 2027 के लिए भर्ती की घोषणा की है। योग्य उम्मीदवार 09.04.2027 से 08.05.2027 तक ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "UR 3, SC 1, EWS 1",
-        "detail_hi": "अनारक्षित 3, अजा 1, ईडब्ल्यूएस 1",
+        "detail_en": "",
+        "detail_hi": "",
         "post_en": "Assistant Director Gramodyog (Handloom)",
-        "post_hi": "सहायक निदेशक ग्रामोद्योग (हथकरघा)",
+        "post_hi": "सहायक संचालक ग्रामोद्योग (हाथकरघा)",
         "total": "5"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates holding a degree in Handloom and Textile Technology aged between 21 and 40 years."
+      "Graduates in Arts, Science or Commerce aged between 21 and 40 years."
     ],
     "who_hi": [
-      "हथकरघा और वस्त्र प्रौद्योगिकी में डिग्री धारक 21 से 40 वर्ष की आयु के उम्मीदवार।"
+      "21 से 40 वर्ष की आयु के कला, विज्ञान या वाणिज्य में स्नातक।"
     ]
   },
   "pdf": {
@@ -371,10 +408,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T08:14:26Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "mppsc-assistant-director-gramodhyog-recruitment-2027-apply-onlin",
   "source_id": "mppsc-home",
   "status": "approved",
