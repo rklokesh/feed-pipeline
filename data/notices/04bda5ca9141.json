@@ -1,0 +1,125 @@
+{
+  "board_url": "https://www.mha.gov.in/en/notifications/vacancies",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "A- 42012/17/2026-Ad.ll"
+    },
+    "advt_no_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "advt_no": "No. A- 42012/17/2026-Ad.ll"
+      }
+    },
+    "age_limit": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "as_on": null,
+        "max": 56,
+        "min": null
+      }
+    },
+    "age_limit_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "max": "not be exceeding fifty-six years"
+      }
+    },
+    "apply_last": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-24"
+    },
+    "apply_last_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_last": "latest by 24.02.2027"
+      }
+    },
+    "apply_url": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "mha.nic.in/notifications/vacancies"
+    },
+    "apply_url_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "apply_url": "mha.nic.in/notifications/vacancies"
+      }
+    },
+    "post_names": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "Staff Car Driver (Grade-I)"
+      ]
+    },
+    "post_names_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "post_names": "Staff Car Driver (Grade-I)"
+      }
+    },
+    "qualification": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "10th class pass from a recognised Board with valid driving license for motor cars, knowledge of motor mechanism, and experience of driving a motor car for at least three years."
+    },
+    "qualification_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "qualification": "(i) 10th class pass from a recognised Board (ii) possession of a valid driving license for motor cars; (iii) knowledge of motor mechanism (the candidate shall be able to remove minor-defects in vehicle); and (iv) experience of driving a motor car for at least three years."
+      }
+    },
+    "total_vacancies": {
+      "evidence": "ya ***** Kartavya Bhavan-lll, New Delhi Date: 2fe December, 2026 VACANCY CIRCULAR Sub:- Filling up of the 12 vacant posts of Staff Car Driver (Grade-I)",
+      "source": "rule",
+      "value": 2026
+    },
+    "total_vacancies_evidence": {
+      "evidence": "",
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": {
+        "total_vacancies": "12 vacant posts of Staff Car Driver (Grade-I)"
+      }
+    }
+  },
+  "first_seen": "2027-01-01T23:27:02+00:00",
+  "id": "04bda5ca9141",
+  "kind": "notification",
+  "org": "MHA",
+  "pdf": {
+    "bytes": 1189982,
+    "pages": 7,
+    "sha256": "c85f06d8bc110bb7698300adf82fbd2a8a402a0f3795ea454ab6a7b3a9fec84e",
+    "text_kind": "text"
+  },
+  "source_id": "mha-vacancies",
+  "status": "pending_review",
+  "title": "Filling up of the 12 vacant posts of Staff Car Driver (Grade-I) in Ministry of Home Affairs (Proper), New Delhi on deputation basis.",
+  "url": "https://www.mha.gov.in/files/vacancies_documents/VacancyCircularSCDGrade1_29122026.pdf"
+}
