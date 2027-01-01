@@ -1,5 +1,20 @@
 {
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": null,
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "Tender cancellation notice, not a job or recruitment update.",
+    "summary_en": "MPPSC has issued a notice regarding the cancellation of a tender.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने एक निविदा निरस्त करने के संबंध में सूचना जारी की है।",
+    "title_en": "MPPSC Tender Cancellation Notice",
+    "title_hi": "मध्य प्रदेश लोक सेवा आयोग निविदा निरस्ती सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "आयोग द्वारा आमंत्रित निविदा क्रमांक 2611/01/2017/लेखा, दिनांक 15/05/2026 निरस्‍ती संबंधी, दिनांक 29/12/2026",
   "url": "https://mppsc.mp.gov.in/uploads/files/Tender_Notice_13570_01_2017_Lekha_Dated_29_12_2026.pdf"
 }
