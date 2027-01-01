@@ -35,14 +35,14 @@
   "org": "UKPSC",
   "page": {
     "after_en": [
-      "Candidates qualifying the preliminary exam will be called for the main exam.",
-      "Candidates successful in the main exam will appear for the practical computer and typing test.",
-      "Final selection is followed by document verification and appointment."
+      "Candidates who qualify the preliminary exam will be called for the main exam",
+      "Qualifying candidates from the main exam will appear for the computer practical and typing test",
+      "Final selection is followed by document verification"
     ],
     "after_hi": [
-      "प्रारम्भिक परीक्षा में सफल होने वाले उम्मीदवारों को मुख्य परीक्षा के लिए बुलाया जाएगा।",
-      "मुख्य परीक्षा में सफल उम्मीदवार प्रयोगात्मक कंप्यूटर और टंकण परीक्षा के लिए उपस्थित होंगे।",
-      "अंतिम चयन के बाद अभिलेख सत्यापन और नियुक्ति की जाएगी।"
+      "प्रारंभिक परीक्षा में सफल होने वाले उम्मीदवारों को मुख्य परीक्षा के लिए बुलाया जाएगा",
+      "मुख्य परीक्षा के योग्य उम्मीदवार कंप्यूटर प्रायोगिक और टंकण परीक्षा में शामिल होंगे",
+      "अंतिम चयन के बाद दस्तावेजों का सत्यापन किया जाएगा"
     ],
     "age": [],
     "apply_start": "2026-12-31",
@@ -50,12 +50,16 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Verify all entries in the online application form before final submission.",
-      "Keep a printed copy of the application form safe for future correspondence."
+      "Check eligibility criteria before applying",
+      "Keep scanned documents ready",
+      "Verify all filled details before final submission",
+      "Save application printout"
     ],
     "checklist_hi": [
-      "अंतिम सबमिशन से पहले ऑनलाइन आवेदन पत्र में सभी प्रविष्टियों को सत्यापित करें।",
-      "भविष्य के पत्राचार के लिए आवेदन पत्र की एक मुद्रित प्रति सुरक्षित रखें।"
+      "आवेदन करने से पहले पात्रता मापदंडों की जांच करें",
+      "स्कैन किए गए दस्तावेज तैयार रखें",
+      "अंतिम जमा करने से पहले सभी भरे गए विवरणों को सत्यापित करें",
+      "आवेदन का प्रिंटआउट सुरक्षित रखें"
     ],
     "conducted_by_en": "Uttarakhand Public Service Commission (UKPSC)",
     "conducted_by_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी)",
@@ -64,84 +68,75 @@
         "label_en": "Notification date",
         "label_hi": "विज्ञापन प्रकाशन की तिथि",
         "value_en": "31 Dec 2026",
-        "value_hi": "31 दिसंबर, 2026"
+        "value_hi": "31 दिसंबर 2026"
       },
       {
         "label_en": "Online application starts",
         "label_hi": "ऑनलाइन आवेदन प्रारंभ",
         "value_en": "31 Dec 2026",
-        "value_hi": "31 दिसंबर, 2026"
+        "value_hi": "31 दिसंबर 2026"
       },
       {
         "label_en": "Last date to apply",
         "label_hi": "ऑनलाइन आवेदन की अंतिम तिथि",
         "value_en": "20 Jan 2027",
-        "value_hi": "20 जनवरी, 2027"
+        "value_hi": "20 जनवरी 2027"
       },
       {
         "label_en": "Fee payment last date",
         "label_hi": "शुल्क भुगतान की अंतिम तिथि",
         "value_en": "20 Jan 2027",
-        "value_hi": "20 जनवरी, 2027"
+        "value_hi": "20 जनवरी 2027"
       },
       {
         "label_en": "Correction window",
-        "label_hi": "संशोधन की तिथि",
+        "label_hi": "संशोधन विंडो",
         "value_en": "25 Jan to 03 Feb 2027",
         "value_hi": "25 जनवरी से 03 फरवरी 2027"
       }
     ],
     "documents_en": [
-      "Self-attested printout of online application form",
-      "Mandatory educational qualification certificates and marksheets",
-      "Reservation and category certificates",
-      "Departmental No Objection Certificate (if applicable)",
-      "Checklist documents as per Appendix-06 during document verification"
+      "Scanned photograph and signature",
+      "Educational marksheets and certificates",
+      "Category or reservation certificates (if applicable)",
+      "Photo ID proof"
     ],
     "documents_hi": [
-      "ऑनलाइन आवेदन पत्र की स्वहस्ताक्षरित प्रिंटआउट प्रति",
-      "अनिवार्य शैक्षिक अर्हता प्रमाण पत्र और अंक-पत्र",
-      "आरक्षण और श्रेणी प्रमाण पत्र",
-      "विभागीय अनापत्ति प्रमाण पत्र (यदि लागू हो)",
-      "अभिलेख सत्यापन के दौरान परिशिष्ट-06 के अनुसार चेकलिस्ट दस्तावेज"
+      "स्कैन की गई फोटो और हस्ताक्षर",
+      "शैक्षणिक अंक-पत्र और प्रमाण पत्र",
+      "श्रेणी या आरक्षण प्रमाण पत्र (यदि लागू हो)",
+      "फोटो पहचान प्रमाण"
     ],
-    "eligibility": [
-      {
-        "label_en": "Educational qualification",
-        "label_hi": "शैक्षिक अर्हता",
-        "value_en": "Must possess mandatory educational qualifications by the last date of application (20 Jan 2027).",
-        "value_hi": "आवेदन की अंतिम तिथि (20 जनवरी 2027) तक अनिवार्य शैक्षिक अर्हता धारित करना आवश्यक है।"
-      }
-    ],
+    "eligibility": [],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "The Review Officer and Assistant Review Officer Examination is conducted by the Uttarakhand Public Service Commission to recruit eligible candidates for Group C positions in various government departments of Uttarakhand.",
-        "a_hi": "समीक्षा अधिकारी और सहायक समीक्षा अधिकारी परीक्षा उत्तराखंड के विभिन्न सरकारी विभागों में समूह 'ग' के पदों पर योग्य उम्मीदवारों की भर्ती के लिए उत्तराखंड लोक सेवा आयोग द्वारा आयोजित की जाती है।",
-        "q_en": "What is the UKPSC RO ARO Examination?",
+        "a_en": "The Review Officer (RO) and Assistant Review Officer (ARO) Examination is conducted by the Uttarakhand Public Service Commission to recruit eligible candidates for Group C posts in the Uttarakhand Secretariat, Public Service Commission, and Board of Revenue Office.",
+        "a_hi": "समीक्षा अधिकारी (आरओ) और सहायक समीक्षा अधिकारी (एआरओ) परीक्षा उत्तराखंड लोक सेवा आयोग द्वारा उत्तराखंड सचिवालय, लोक सेवा आयोग और राजस्व परिषद कार्यालय में समूह 'ग' के पदों पर योग्य उम्मीदवारों की भर्ती के लिए आयोजित की जाती है।",
+        "q_en": "What is UKPSC RO ARO Examination?",
         "q_hi": "यूकेपीएससी आरओ एआरओ परीक्षा क्या है?"
       }
     ],
     "extra": [],
     "faq": [
       {
-        "a_en": "The last date to apply online is 20 January 2027 up to 11:59:59 PM.",
-        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 20 जनवरी 2027 रात्रि 11:59:59 बजे तक है।",
+        "a_en": "The last date to submit the online application is 20 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने की अंतिम तिथि 20 जनवरी 2027 है।",
         "q_en": "What is the last date to apply for UKPSC RO ARO Recruitment 2026?",
         "q_hi": "यूकेपीएससी आरओ एआरओ भर्ती 2026 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
       {
-        "a_en": "A total of 74 vacancies are advertised for Review Officer and Assistant Review Officer posts.",
-        "a_hi": "समीक्षा अधिकारी और सहायक समीक्षा अधिकारी के पदों के लिए कुल 74 रिक्तियां विज्ञापित की गई हैं।",
-        "q_en": "How many vacancies are announced in this notification?",
-        "q_hi": "इस विज्ञापन में कुल कितनी रिक्तियां घोषित की गई हैं?"
+        "a_en": "A total of 74 vacancies have been announced for Review Officer and Assistant Review Officer posts.",
+        "a_hi": "समीक्षा अधिकारी और सहायक समीक्षा अधिकारी के पदों के लिए कुल 74 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many total vacancies are announced?",
+        "q_hi": "कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
-        "a_en": "Yes, the correction window will open from 25 January to 03 February 2027 to modify entries.",
-        "a_hi": "हाँ, प्रविष्टियों में संशोधन के लिए संशोधन विंडो 25 जनवरी से 03 फरवरी 2027 तक खुलेगी।",
-        "q_en": "Can I edit my online application form after submission?",
-        "q_hi": "क्या मैं जमा करने के बाद अपने ऑनलाइन आवेदन पत्र में संशोधन कर सकता हूँ?"
+        "a_en": "Candidates can apply online through the official website psc.uk.gov.in.",
+        "a_hi": "उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply online?",
+        "q_hi": "ऑनलाइन आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी है?"
       }
     ],
     "fees": [],
@@ -149,37 +144,37 @@
     "h1_hi": "यूकेपीएससी आरओ एआरओ भर्ती 2026 – 74 पदों के लिए ऑनलाइन आवेदन",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official website at psc.uk.gov.in",
-      "Go to the recruitment section and click on the RO/ARO 2026 application link",
-      "Register and fill out the online application form carefully",
-      "Pay the application fee through Net Banking, Debit Card, Credit Card, or UPI",
-      "Submit the form and take a printout for future reference"
+      "Visit the official website psc.uk.gov.in",
+      "Click on the recruitment notification link for RO/ARO Examination 2026",
+      "Register and fill out the online application form with correct details",
+      "Pay the required application fee via Net Banking, Debit Card, Credit Card, or UPI",
+      "Take a printout of the final submitted application form for future reference"
     ],
     "how_hi": [
       "आधिकारिक वेबसाइट psc.uk.gov.in पर जाएं",
-      "भर्ती अनुभाग पर जाएं और आरओ/एआरओ 2026 आवेदन लिंक पर क्लिक करें",
-      "पंजीकरण करें और ऑनलाइन आवेदन पत्र सावधानीपूर्वक भरें",
-      "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से आवेदन शुल्क का भुगतान करें",
-      "फॉर्म जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट लें"
+      "आरओ/एआरओ परीक्षा 2026 के भर्ती विज्ञापन लिंक पर क्लिक करें",
+      "पंजीकरण करें और सही विवरण के साथ ऑनलाइन आवेदन पत्र भरें",
+      "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से आवश्यक आवेदन शुल्क का भुगतान करें",
+      "भविष्य के संदर्भ के लिए अंतिम रूप से जमा किए गए आवेदन पत्र का प्रिंटआउट लें"
     ],
-    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has published the official notification for the Review Officer / Assistant Review Officer Examination 2026. A total of 74 vacancies are available under Group C across Uttarakhand Secretariat, Uttarakhand Public Service Commission, and Board of Revenue offices. Online applications are open from 31 December 2026 until 20 January 2027. Interested and eligible candidates must submit their forms online through the official website psc.uk.gov.in within the stipulated timeline.",
-    "intro_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी) ने समीक्षा अधिकारी / सहायक समीक्षा अधिकारी परीक्षा 2026 के लिए आधिकारिक विज्ञापन प्रकाशित कर दिया है। उत्तराखंड सचिवालय, उत्तराखंड लोक सेवा आयोग और राजस्व परिषद कार्यालयों के अंतर्गत समूह 'ग' के तहत कुल 74 रिक्तियां उपलब्ध हैं। ऑनलाइन आवेदन 31 दिसंबर 2026 से 20 जनवरी 2027 तक खुले हैं। इच्छुक और योग्य उम्मीदवार निर्धारित समय सीमा के भीतर आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has issued the official notification for Review Officer (RO) and Assistant Review Officer (ARO) Examination 2026. A total of 74 vacancies are available under Uttarakhand Secretariat, Uttarakhand Public Service Commission, and Board of Revenue Office. Eligible and interested candidates can submit their online applications through the official website psc.uk.gov.in. The online application window is open from 31 December 2026 to 20 January 2027. Applicants are advised to read all instructions carefully before applying.",
+    "intro_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी) ने समीक्षा अधिकारी (आरओ) और सहायक समीक्षा अधिकारी (एआरओ) परीक्षा 2026 के लिए आधिकारिक विज्ञापन जारी कर दिया है। उत्तराखंड सचिवालय, उत्तराखंड लोक सेवा आयोग और राजस्व परिषद कार्यालय के अंतर्गत कुल 74 रिक्तियां उपलब्ध हैं। योग्य और इच्छुक उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं। ऑनलाइन आवेदन की प्रक्रिया 31 दिसंबर 2026 से 20 जनवरी 2027 तक खुली है।",
     "last_date": "2027-01-20",
     "mistakes_en": [
-      "Do not wait for the last date to apply online.",
-      "Ensure correct entry of marksheets issuing date or result declaration date in the qualification details.",
-      "Avoid submitting multiple applications as all extra applications will be cancelled."
+      "Do not wait for the last date to apply",
+      "Ensure all entries in the online application form are correct as correction is allowed only once"
     ],
     "mistakes_hi": [
-      "ऑनलाइन आवेदन करने के लिए अंतिम तिथि की प्रतीक्षा न करें।",
-      "योग्यता विवरण में अंक-पत्र निर्गत होने की तिथि या परीक्षा परिणाम घोषित होने की तिथि का सही अंकन सुनिश्चित करें।",
-      "एक से अधिक आवेदन पत्र भरने से बचें क्योंकि सभी अतिरिक्त आवेदन निरस्त कर दिए जाएंगे।"
+      "आवेदन करने के लिए अंतिम तिथि का इंतजार न करें",
+      "सुनिश्चित करें कि ऑनलाइन आवेदन पत्र में सभी प्रविष्टियां सही हैं क्योंकि संशोधन केवल एक बार की अनुमति है"
     ],
     "not_en": [
-      "Candidates who fail to submit required educational certificates or apply after the last date."
+      "Candidates who fail to submit the application by the last date",
+      "Candidates with incomplete application forms or incorrect details"
     ],
     "not_hi": [
-      "जो उम्मीदवार आवश्यक शैक्षिक प्रमाण पत्र प्रस्तुत करने में विफल रहते हैं या अंतिम तिथि के बाद आवेदन करते हैं।"
+      "वे उम्मीदवार जो अंतिम तिथि तक आवेदन जमा करने में विफल रहते हैं",
+      "अपूर्ण आवेदन पत्र या गलत विवरण वाले उम्मीदवार"
     ],
     "notice_date": "2026-12-31",
     "official_site": "https://psc.uk.gov.in",
@@ -211,10 +206,10 @@
         "value_hi": "20 जन 2027"
       },
       {
-        "label_en": "Correction window",
-        "label_hi": "संशोधन विंडो",
-        "value_en": "25 Jan to 03 Feb 2027",
-        "value_hi": "25 जन से 03 फर 2027"
+        "label_en": "Selection process",
+        "label_hi": "चयन प्रक्रिया",
+        "value_en": "Preliminary Exam, Main Exam, Computer Practical & Typing Test",
+        "value_hi": "प्रारंभिक परीक्षा, मुख्य परीक्षा, कंप्यूटर प्रायोगिक और टंकण परीक्षा"
       },
       {
         "label_en": "Advertisement number",
@@ -225,42 +220,42 @@
     ],
     "salary": [],
     "selection_en": [
-      "Preliminary Examination (Objective type)",
+      "Preliminary Examination (Objective Type)",
       "Main Examination",
       "Practical Examination (Basic Computer Knowledge and Typing Test)"
     ],
     "selection_hi": [
-      "प्रारम्भिक परीक्षा (वस्तुनिष्ठ प्रकार)",
+      "प्रारंभिक परीक्षा (वस्तुनिष्ठ प्रकार)",
       "मुख्य परीक्षा",
-      "प्रयोगात्मक परीक्षा (कम्प्यूटर के आधारभूत ज्ञान की परीक्षा एवं टंकण परीक्षा)"
+      "प्रायोगिक परीक्षा (कम्प्यूटर के आधारभूत ज्ञान की परीक्षा एवं टंकण परीक्षा)"
     ],
     "share_card": {
       "headline_en": "Recruitment 2026",
       "headline_hi": "भर्ती 2026",
       "kind": "job",
-      "line_en": "RO and ARO Exam",
-      "line_hi": "आरओ और एआरओ परीक्षा",
+      "line_en": "RO and ARO",
+      "line_hi": "आरओ और एआरओ",
       "posts": "74"
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Uttarakhand Public Service Commission has released the notification for Review Officer and Assistant Review Officer Examination 2026 for 74 vacancies. Eligible candidates can apply online through the official website by 20 January 2027.",
-    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने समीक्षा अधिकारी और सहायक समीक्षा अधिकारी परीक्षा 2026 के लिए 74 रिक्तियों हेतु विज्ञापन जारी किया है। योग्य उम्मीदवार 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Uttarakhand Public Service Commission has released the notification for Review Officer and Assistant Review Officer Examination 2026. Eligible candidates can apply online through the official website by 20 January 2027.",
+    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने समीक्षा अधिकारी और सहायक समीक्षा अधिकारी परीक्षा 2026 का विज्ञापन जारी कर दिया है। योग्य उम्मीदवार 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Total 74 vacancies across Uttarakhand Secretariat, UKPSC, and Revenue Council offices.",
-        "detail_hi": "उत्तराखंड सचिवालय, यूकेपीएससी और राजस्व परिषद कार्यालयों में कुल 74 रिक्तियां।",
-        "post_en": "Review Officer / Assistant Review Officer",
-        "post_hi": "समीक्षा अधिकारी / सहायक समीक्षा अधिकारी",
+        "detail_en": "Total 74 vacancies across various departments under Group C.",
+        "detail_hi": "समूह 'ग' के अंतर्गत विभिन्न विभागों में कुल 74 रिक्तियां।",
+        "post_en": "Review Officer and Assistant Review Officer",
+        "post_hi": "समीक्षा अधिकारी और सहायक समीक्षा अधिकारी",
         "total": "74"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible candidates meeting the educational and other criteria for UKPSC RO ARO Examination 2026."
+      "Eligible candidates looking for a Group C government job in Uttarakhand"
     ],
     "who_hi": [
-      "यूकेपीएससी आरओ एआरओ परीक्षा 2026 के लिए शैक्षिक और अन्य मानदंडों को पूरा करने वाले योग्य उम्मीदवार।"
+      "उत्तराखंड में समूह 'ग' की सरकारी नौकरी की तलाश कर रहे योग्य उम्मीदवार"
     ]
   },
   "pdf": {
@@ -270,7 +265,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T09:14:16Z",
-  "rewrite": true,
   "slug": "ukpsc-ro-aro-recruitment-2026-apply-online-for-74-posts",
   "source_id": "ukpsc-home",
   "status": "approved",

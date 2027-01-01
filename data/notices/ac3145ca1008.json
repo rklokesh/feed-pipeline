@@ -17,14 +17,6 @@
     "vacancies": 2
   },
   "editor_notes": [],
-  "elig": {
-    "age_max": null,
-    "age_min": null,
-    "age_on": null,
-    "domicile": null,
-    "qual": null,
-    "relax": {}
-  },
   "exam": {},
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
@@ -84,12 +76,14 @@
   "org": "UKPSC",
   "page": {
     "after_en": [
-      "Candidates will undergo the selection process as per the notification scheme.",
-      "Selected candidates will be recommended for appointment to the posts."
+      "Admit card release",
+      "Examination",
+      "Result declaration and further selection stages"
     ],
     "after_hi": [
-      "उम्मीदवारों को विज्ञापन की योजना के अनुसार चयन प्रक्रिया से गुजरना होगा।",
-      "चयनित उम्मीदवारों को पदों पर नियुक्ति के लिए संस्तुति की जाएगी।"
+      "एडमिट कार्ड जारी होना",
+      "परीक्षा",
+      "परिणाम घोषणा और आगे के चयन चरण"
     ],
     "age": [],
     "apply_start": "2026-12-31",
@@ -97,29 +91,29 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check eligibility criteria from the detailed notification.",
-      "Keep scanned documents ready if required.",
-      "Complete fee payment before the deadline.",
-      "Note down application details and print the final submitted form."
+      "Check eligibility criteria",
+      "Keep documents ready",
+      "Apply before the last date",
+      "Keep fee payment receipt safe"
     ],
     "checklist_hi": [
-      "विस्तृत विज्ञापन से पात्रता मापदंडों की जांच करें।",
-      "यदि आवश्यक हो तो स्कैन किए गए दस्तावेज तैयार रखें।",
-      "अंतिम तिथि से पहले शुल्क भुगतान पूरा करें।",
-      "आवेदन विवरण नोट कर लें और अंतिम रूप से जमा किए गए फॉर्म का प्रिंट लें।"
+      "पात्रता मापदंडों की जाँच करें",
+      "दस्तावेज़ तैयार रखें",
+      "अंतिम तिथि से पहले आवेदन करें",
+      "शुल्क भुगतान रसीद सुरक्षित रखें"
     ],
     "conducted_by_en": "Uttarakhand Public Service Commission (UKPSC)",
-    "conducted_by_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी)",
+    "conducted_by_hi": "उत्तराखंड लोक सेवा आयोग",
     "dates": [
       {
-        "label_en": "Notification date",
+        "label_en": "Notification publication date",
         "label_hi": "विज्ञापन प्रकाशन की तिथि",
         "value_en": "31 Dec 2026",
         "value_hi": "31 दिसंबर 2026"
       },
       {
         "label_en": "Online application starts",
-        "label_hi": "ऑनलाइन आवेदन शुरू",
+        "label_hi": "ऑनलाइन आवेदन शुरू होने की तिथि",
         "value_en": "31 Dec 2026",
         "value_hi": "31 दिसंबर 2026"
       },
@@ -130,36 +124,60 @@
         "value_hi": "20 जनवरी 2027"
       },
       {
-        "label_en": "Fee payment last date",
-        "label_hi": "शुल्क भुगतान की अंतिम तिथि",
+        "label_en": "Examination fee last date",
+        "label_hi": "परीक्षा शुल्क जमा करने की अंतिम तिथि",
         "value_en": "20 Jan 2027",
         "value_hi": "20 जनवरी 2027"
       },
       {
         "label_en": "Application correction window",
-        "label_hi": "आवेदन संशोधन विंडो",
-        "value_en": "25 Jan to 03 Feb 2027",
-        "value_hi": "25 जनवरी से 03 फरवरी 2027"
+        "label_hi": "आवेदन पत्र में संशोधन की तिथि",
+        "value_en": "25 Jan 2027 to 03 Feb 2027",
+        "value_hi": "25 जनवरी 2027 से 03 फरवरी 2027"
       }
     ],
-    "documents_en": [],
-    "documents_hi": [],
-    "eligibility": [],
+    "documents_en": [
+      "Educational qualification certificates",
+      "Identity proof",
+      "Passport size photograph",
+      "Signature"
+    ],
+    "documents_hi": [
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "पहचान प्रमाण",
+      "पासपोर्ट साइज फोटोग्राफ",
+      "हस्ताक्षर"
+    ],
+    "eligibility": [
+      {
+        "label_en": "General instructions",
+        "label_hi": "सामान्य निर्देश",
+        "value_en": "Candidates must read the detailed advertisement for conditions, rules, and qualifications before applying.",
+        "value_hi": "अभ्यर्थी आवेदन करने से पहले विज्ञापन की शर्तों, नियमों और अर्हताओं का भली-भांति अवलोकन करें।"
+      }
+    ],
     "exam_date": null,
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "The UKPSC Review Officer Examination is a recruitment process conducted by the Uttarakhand Public Service Commission to select candidates for Review Officer posts under the State Election Commission.",
-        "a_hi": "यूकेपीएससी समीक्षा अधिकारी परीक्षा, राज्य निर्वाचन आयोग के अंतर्गत समीक्षा अधिकारी के पदों पर उम्मीदवारों का चयन करने के लिए उत्तराखंड लोक सेवा आयोग द्वारा आयोजित की जाने वाली एक भर्ती प्रक्रिया है।",
+        "a_en": "It is a recruitment examination conducted by the Uttarakhand Public Service Commission to select candidates for the post of Review Officer in the State Election Commission.",
+        "a_hi": "यह राज्य निर्वाचन आयोग में समीक्षा अधिकारी के पद पर उम्मीदवारों का चयन करने के लिए उत्तराखंड लोक सेवा आयोग द्वारा आयोजित एक भर्ती परीक्षा है।",
         "q_en": "What is the UKPSC Review Officer Examination?",
-        "q_hi": "यूकेपीएससी समीक्षा अधिकारी परीक्षा क्या है?"
+        "q_hi": "उत्तराखंड लोक सेवा आयोग समीक्षा अधिकारी परीक्षा क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Technical Support Email",
+        "label_hi": "तकनीकी सहायता ईमेल",
+        "value_en": "ukpschelpline@gmail.com",
+        "value_hi": "ukpschelpline@gmail.com"
+      }
+    ],
     "faq": [
       {
-        "a_en": "The last date to apply online is 20 January 2027 up to 11:59:59 PM.",
-        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 20 जनवरी 2027 को रात्रि 11:59:59 बजे तक है।",
+        "a_en": "The last date to apply online is 20 January 2027.",
+        "a_hi": "ऑनलाइन आवेदन करने की अंतिम तिथि 20 जनवरी 2027 है।",
         "q_en": "What is the last date to apply for UKPSC Review Officer Recruitment 2027?",
         "q_hi": "यूकेपीएससी समीक्षा अधिकारी भर्ती 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
       },
@@ -167,19 +185,19 @@
         "a_en": "A total of 2 vacancies have been announced for the Review Officer post.",
         "a_hi": "समीक्षा अधिकारी पद के लिए कुल 2 रिक्तियों की घोषणा की गई है।",
         "q_en": "How many vacancies are announced in this notification?",
-        "q_hi": "इस विज्ञापन में कुल कितनी रिक्तियों की घोषणा की गई है?"
+        "q_hi": "इस अधिसूचना में कुल कितनी रिक्तियों की घोषणा की गई है?"
       },
       {
-        "a_en": "The correction window for the online application form is open from 25 January to 03 February 2027.",
-        "a_hi": "ऑनलाइन आवेदन पत्र के लिए संशोधन विंडो 25 जनवरी से 03 फरवरी 2027 तक खुली रहेगी।",
-        "q_en": "When is the correction window open?",
-        "q_hi": "संशोधन विंडो कब खुली रहेगी?"
+        "a_en": "Candidates can apply through the official website psc.uk.gov.in.",
+        "a_hi": "उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से आवेदन कर सकते हैं।",
+        "q_en": "What is the official website to apply for UKPSC Review Officer?",
+        "q_hi": "यूकेपीएससी समीक्षा अधिकारी के लिए आवेदन करने की आधिकारिक वेबसाइट क्या है?"
       },
       {
-        "a_en": "Candidates can apply through the official UKPSC website psc.uk.gov.in.",
-        "a_hi": "उम्मीदवार आधिकारिक यूकेपीएससी वेबसाइट psc.uk.gov.in के माध्यम से आवेदन कर सकते हैं।",
-        "q_en": "What is the official website to apply?",
-        "q_hi": "आवेदन करने के लिए आधिकारिक वेबसाइट कौन सी है?"
+        "a_en": "The application correction window will be open from 25 January 2027 to 03 February 2027.",
+        "a_hi": "आवेदन संशोधन विंडो 25 जनवरी 2027 से 03 फरवरी 2027 तक खुली रहेगी।",
+        "q_en": "When can I make corrections to my online application?",
+        "q_hi": "मैं अपने ऑनलाइन आवेदन में कब संशोधन कर सकता हूँ?"
       }
     ],
     "fees": [],
@@ -187,32 +205,38 @@
     "h1_hi": "उत्तराखंड लोक सेवा आयोग समीक्षा अधिकारी भर्ती 2027 – 2 पदों के लिए ऑनलाइन आवेदन करें",
     "hindi_notice_url": null,
     "how_en": [
-      "Visit the official UKPSC website at psc.uk.gov.in.",
-      "Read the detailed notification and instructions carefully before applying.",
-      "Fill out the Online Application Form with required details.",
-      "Pay the examination fee through Net Banking, Debit Card, Credit Card, or UPI.",
-      "Submit the form and take a printout for future reference."
+      "Visit the official website psc.uk.gov.in",
+      "Read the detailed advertisement and instructions carefully",
+      "Fill out the online application form with required details",
+      "Pay the examination fee through Net Banking, Debit Card, Credit Card, or UPI",
+      "Submit the application form and take a printout for future reference"
     ],
     "how_hi": [
-      "यूकेपीएससी की आधिकारिक वेबसाइट psc.uk.gov.in पर जाएं।",
-      "आवेदन करने से पहले विस्तृत विज्ञापन और निर्देशों को ध्यान से पढ़ें।",
-      "आवश्यक विवरण के साथ ऑनलाइन आवेदन पत्र भरें।",
-      "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से परीक्षा शुल्क का भुगतान करें।",
-      "फॉर्म जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें।"
+      "आधिकारिक वेबसाइट psc.uk.gov.in पर जाएं",
+      "विस्तृत विज्ञापन और निर्देशों को ध्यान से पढ़ें",
+      "आवश्यक विवरण के साथ ऑनलाइन आवेदन पत्र भरें",
+      "नेट बैंकिंग, डेबिट कार्ड, क्रेडिट कार्ड या यूपीआई के माध्यम से परीक्षा शुल्क का भुगतान करें",
+      "आवेदन पत्र जमा करें और भविष्य के संदर्भ के लिए प्रिंटआउट सुरक्षित रखें"
     ],
-    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has released the notification for the Review Officer Examination 2026 under the State Election Commission. There are a total of 2 vacancies available for direct recruitment. Online applications are open from 31 December 2026 and will continue until 20 January 2027. Candidates should read the detailed notification carefully before applying online.",
-    "intro_hi": "उत्तराखंड लोक सेवा आयोग (यूकेपीएससी) ने राज्य निर्वाचन आयोग के अंतर्गत समीक्षा अधिकारी परीक्षा 2026 के लिए विज्ञापन जारी कर दिया है। सीधी भर्ती के माध्यम से कुल 2 रिक्तियों पर चयन किया जाना है। ऑनलाइन आवेदन 31 दिसंबर 2026 से शुरू हो चुके हैं और 20 जनवरी 2027 तक चलेंगे। उम्मीदवारों को सलाह दी जाती है कि वे ऑनलाइन आवेदन करने से पहले विस्तृत विज्ञापन को ध्यान से पढ़ लें।",
+    "intro_en": "Uttarakhand Public Service Commission (UKPSC) has released the official notification for the Review Officer Examination 2026 under the State Election Commission. A total of 2 vacancies are available for direct recruitment. Eligible and interested candidates can submit their online applications through the official website psc.uk.gov.in. The online application process starts on 31 December 2026 and will close on 20 January 2027.",
+    "intro_hi": "उत्तराखंड लोक सेवा आयोग (UKPSC) ने राज्य निर्वाचन आयोग के अंतर्गत समीक्षा अधिकारी परीक्षा-2026 के लिए आधिकारिक अधिसूचना जारी कर दी है। सीधी भर्ती के माध्यम से कुल 2 रिक्तियों के लिए चयन किया जाना है। योग्य और इच्छुक उम्मीदवार आधिकारिक वेबसाइट psc.uk.gov.in के माध्यम से अपने ऑनलाइन आवेदन जमा कर सकते हैं। ऑनलाइन आवेदन प्रक्रिया 31 दिसंबर 2026 से शुरू होगी और 20 जनवरी 2027 तक चलेगी।",
     "last_date": "2027-01-20",
     "mistakes_en": [
-      "Do not wait until the last date to submit the online application form.",
-      "Ensure all details are filled correctly before final submission, though a correction window is provided later."
+      "Failing to read the detailed advertisement conditions before applying",
+      "Submitting the application after the last date",
+      "Incorrect details filled in the application form"
     ],
     "mistakes_hi": [
-      "ऑनलाइन आवेदन पत्र जमा करने के लिए अंतिम तिथि का इंतजार न करें।",
-      "अंतिम सबमिशन से पहले सभी विवरणों को सही ढंग से जांच लें, हालांकि बाद में संशोधन विंडो भी प्रदान की जाएगी।"
+      "आवेदन करने से पहले विस्तृत विज्ञापन की शर्तों को न पढ़ना",
+      "अंतिम तिथि के बाद आवेदन जमा करना",
+      "आवेदन पत्र में गलत विवरण भरना"
     ],
-    "not_en": [],
-    "not_hi": [],
+    "not_en": [
+      "Candidates who do not meet the eligibility criteria specified in the detailed advertisement"
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जो विस्तृत विज्ञापन में निर्दिष्ट पात्रता मापदंडों को पूरा नहीं करते हैं"
+    ],
     "notice_date": "2026-12-31",
     "official_site": "https://psc.uk.gov.in",
     "physical": [],
@@ -225,31 +249,25 @@
         "value_hi": "समीक्षा अधिकारी"
       },
       {
-        "label_en": "Total vacancies",
+        "label_en": "Total Vacancies",
         "label_hi": "कुल रिक्तियां",
         "value_en": "2",
         "value_hi": "2"
       },
       {
-        "label_en": "Apply online",
+        "label_en": "Apply Online",
         "label_hi": "ऑनलाइन आवेदन",
         "value_en": "31 Dec 2026 to 20 Jan 2027",
         "value_hi": "31 दिसंबर 2026 से 20 जनवरी 2027"
       },
       {
-        "label_en": "Last date for fee",
+        "label_en": "Last Date for Fee",
         "label_hi": "शुल्क भुगतान की अंतिम तिथि",
         "value_en": "20 Jan 2027",
         "value_hi": "20 जनवरी 2027"
       },
       {
-        "label_en": "Correction window",
-        "label_hi": "संशोधन विंडो",
-        "value_en": "25 Jan to 03 Feb 2027",
-        "value_hi": "25 जनवरी से 03 फरवरी 2027"
-      },
-      {
-        "label_en": "Advertisement number",
+        "label_en": "Advertisement Number",
         "label_hi": "विज्ञापन संख्या",
         "value_en": "99/01/E-03/RO(SEC)/DR/2025-26",
         "value_hi": "99/01/E-03/RO(SEC)/DR/2025-26"
@@ -257,10 +275,10 @@
     ],
     "salary": [],
     "selection_en": [
-      "Direct Recruitment Examination"
+      "Written Examination / Direct Recruitment as per rules"
     ],
     "selection_hi": [
-      "सीधी भर्ती परीक्षा"
+      "नियमों के अनुसार लिखित परीक्षा / सीधी भर्ती"
     ],
     "share_card": {
       "headline_en": "Recruitment 2027",
@@ -272,23 +290,23 @@
     },
     "status_en": "",
     "status_hi": "",
-    "summary_en": "Uttarakhand Public Service Commission has invited online applications for the Review Officer Examination 2026 under the State Election Commission for 2 vacancies. Eligible candidates can apply online through the official website by 20 January 2027.",
-    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने राज्य निर्वाचन आयोग के अंतर्गत समीक्षा अधिकारी परीक्षा 2026 के लिए 2 रिक्तियों हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 20 जनवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "summary_en": "Uttarakhand Public Service Commission has invited online applications for Review Officer Examination 2026 for 2 vacancies. Eligible candidates can apply online by 20 January 2027.",
+    "summary_hi": "उत्तराखंड लोक सेवा आयोग ने 2 रिक्तियों के लिए समीक्षा अधिकारी परीक्षा 2026 हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य उम्मीदवार 20 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
     "vacancies": [
       {
         "detail_en": "State Election Commission",
         "detail_hi": "राज्य निर्वाचन आयोग",
-        "post_en": "Review Officer (समीक्षा अधिकारी)",
+        "post_en": "Review Officer",
         "post_hi": "समीक्षा अधिकारी",
         "total": "2"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Eligible candidates looking for a government job in Uttarakhand under UKPSC."
+      "Eligible candidates seeking a government job in Uttarakhand under UKPSC"
     ],
     "who_hi": [
-      "उत्तराखंड में यूकेपीएससी के तहत सरकारी नौकरी की तलाश कर रहे योग्य उम्मीदवार।"
+      "उत्तराखंड में यूकेपीएससी के तहत सरकारी नौकरी चाहने वाले योग्य उम्मीदवार"
     ]
   },
   "pdf": {
@@ -298,10 +316,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2026-12-31T11:41:30Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "ukpsc-review-officer-recruitment-2027-apply-online-for-2-posts",
   "source_id": "ukpsc-home",
   "status": "approved",
