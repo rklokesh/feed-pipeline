@@ -1,0 +1,37 @@
+{
+  "board_url": "https://dsssb.delhi.gov.in/",
+  "extraction": {
+    "ai": null
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": ". 399 Relav T und.er Post code 1V26. 1,. The DSSSB vide its advertisement no. 02/2026 had advertised Total 34 vacancies (UR- 16, OBC-09, SC-04, ST-02, EWS-03 lncluding ESM -03 and lncluding MSP-01) f",
+      "source": "rule",
+      "value": "02/2026 had advertised Total 34 vacancies"
+    },
+    "apply_last": {
+      "evidence": "ential qualifications as per RRs for the Post as on date of Closing date of application, i'e' 28/03/2026. g. The above shortlisted candidates are also being separately informed through SMS and e-mail on their registered mobile",
+      "source": "rule",
+      "value": "2026-03-28"
+    },
+    "total_vacancies": {
+      "evidence": "SSB vide its advertisement no. 02/2026 had advertised Total 34 vacancies (UR- 16, OBC-09, SC-04, ST-02, EWS-03 lncluding ESM -03 and lncluding MSP-01) f",
+      "source": "rule",
+      "value": 34
+    }
+  },
+  "first_seen": "2027-01-01T09:56:18+00:00",
+  "id": "6a50913b1972",
+  "kind": "result",
+  "org": "DSSSB",
+  "pdf": {
+    "bytes": 643918,
+    "pages": 3,
+    "sha256": "9b2ad46ad003136e7130033c047d6e83a0f48472774f7bfc03d800f5b4f05a7b",
+    "text_kind": "text"
+  },
+  "source_id": "dsssb-home",
+  "status": "pending_review",
+  "title": "Notice for release of marks and calling of e-dossiers for the post of Meter & Relay Tester Grade-II in New Delhi Municipal Council (NDMC) under Post code 11/26. Date: 01-01-2027 | 628.83 KB",
+  "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/11-26.pdf"
+}
