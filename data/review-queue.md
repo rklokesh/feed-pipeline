@@ -1,7 +1,7 @@
 # Review queue — 1 pending
 
-_Updated 2027-01-01T05:26:04+00:00_
+_Updated 2027-01-01T05:56:03+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-01 | ESIC | notification | 1 ESIC Model and Super Speciality Hospital, Asramam, Kollam, Kerala WALK-IN INTERVIEW FOR  | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_RECRUITMENT_OF_TEACHING_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACT_BASIS_1798781320.pdf) |
+| 2027-01-01 | ESIC | other | 1 Regional Office Mumbai Walk in interviews for appointment Of Contractual Part Time Speci | — | — | — | — | [open](https://esic.gov.in/attachments/recruitmentfile/Walk_in_interviews_for_appointment_Of_Contractual_Part_Time_Specialist_Medical_Officer_PG_Medical_Officer_11_Months_for_MH_Hospital_Thane_1798781736.pdf) |
