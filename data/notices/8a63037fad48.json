@@ -3,7 +3,7 @@
   "board_url": "https://dsssb.delhi.gov.in/",
   "card": {
     "confidence": "high",
-    "exam_date": null,
+    "exam_date": "2025-11-06",
     "last_date": null,
     "list": true,
     "posts": "Programmer",
@@ -35,10 +35,10 @@
   "org": "DSSSB",
   "page": {
     "after_en": [
-      "Further verification of documents and appointment formalities by the user department for selected candidates."
+      "Provisional nominees will undergo thorough verification of eligibility, original documents, identity, and caste certificates by the User Department (Delhi State Civil Supplies Corporation Limited / Services Department) prior to the issuance of offer of appointment."
     ],
     "after_hi": [
-      "चयनित उम्मीदवारों के लिए उपयोगकर्ता विभाग द्वारा दस्तावेजों का सत्यापन और नियुक्ति औपचारिकताएं।"
+      "नियुक्ति पत्र जारी करने से पहले उपयोगकर्ता विभाग (दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड / सेवा विभाग) द्वारा अनंतिम रूप से चयनित उम्मीदवारों की पात्रता, मूल दस्तावेजों, पहचान और जाति प्रमाण पत्र का गहन सत्यापन किया जाएगा।"
     ],
     "age": [],
     "apply_start": null,
@@ -46,63 +46,113 @@
     "changes": [],
     "changes_from_notes": "",
     "checklist_en": [
-      "Check your roll number in the official result PDF",
-      "Note down the cut-off marks for your category"
+      "Check your roll number in the main list or waiting panel",
+      "Verify your category cut-off marks",
+      "Keep original educational and category documents ready for departmental verification"
     ],
     "checklist_hi": [
-      "आधिकारिक परिणाम पीडीएफ में अपना रोल नंबर जांचें",
-      "अपनी श्रेणी के लिए कट-ऑफ अंक नोट करें"
+      "मुख्य सूची या प्रतीक्षा पैनल में अपना रोल नंबर जांचें",
+      "अपनी श्रेणी के कट-ऑफ अंकों की जांच करें",
+      "विभागीय सत्यापन के लिए मूल शैक्षणिक और श्रेणी दस्तावेज तैयार रखें"
     ],
     "conducted_by_en": "Delhi Subordinate Services Selection Board (DSSSB)",
     "conducted_by_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)",
     "dates": [
       {
-        "label_en": "Result Notice Date",
-        "label_hi": "रिज़ल्ट नोटिस दिनांक",
+        "label_en": "Advertisement date",
+        "label_hi": "विज्ञापन तिथि",
+        "value_en": "05 Mar 2024",
+        "value_hi": "05 मार्च 2024"
+      },
+      {
+        "label_en": "Closing date to apply",
+        "label_hi": "आवेदन की अंतिम तिथि",
+        "value_en": "17 Apr 2024",
+        "value_hi": "17 अप्रैल 2024"
+      },
+      {
+        "label_en": "Tier-I exam date",
+        "label_hi": "टियर-I परीक्षा तिथि",
+        "value_en": "06 Nov 2025",
+        "value_hi": "06 नवंबर 2025"
+      },
+      {
+        "label_en": "Skill test date",
+        "label_hi": "कौशल परीक्षा तिथि",
+        "value_en": "25 Jul 2026",
+        "value_hi": "25 जुलाई 2026"
+      },
+      {
+        "label_en": "E-dossier upload dates",
+        "label_hi": "ई-ड Dossier अपलोड तिथियां",
+        "value_en": "04 Nov 2026 to 18 Nov 2026",
+        "value_hi": "04 नवंबर 2026 से 18 नवंबर 2026"
+      },
+      {
+        "label_en": "Result declaration date",
+        "label_hi": "परिणाम घोषणा तिथि",
         "value_en": "01 Jan 2027",
-        "value_hi": "01 जन 2027"
+        "value_hi": "01 जनवरी 2027"
       }
     ],
     "documents_en": [
-      "Copy of Result Notice",
-      "Educational Certificates",
-      "Identity Proof"
+      "Educational qualification certificates",
+      "Age proof certificate",
+      "Caste / Category certificate (if applicable)",
+      "EWS certificate (if applicable)",
+      "Identity proof"
     ],
     "documents_hi": [
-      "परिणाम नोटिस की प्रति",
-      "शैक्षणिक प्रमाण पत्र",
+      "शैक्षणिक योग्यता प्रमाण पत्र",
+      "आयु प्रमाण पत्र",
+      "जाति / श्रेणी प्रमाण पत्र (यदि लागू हो)",
+      "ईडब्ल्यूएस प्रमाण पत्र (यदि लागू हो)",
       "पहचान प्रमाण"
     ],
-    "eligibility": [],
-    "exam_date": null,
+    "eligibility": [
+      {
+        "label_en": "Skill / Typing Test",
+        "label_hi": "कौशल / टंकण परीक्षा",
+        "value_en": "Typing speed of 27 wpm in 10 minutes (15 minutes for PwBD category candidates)",
+        "value_hi": "10 मिनट में 27 शब्द प्रति मिनट की टाइपिंग गति (दिव्यांग श्रेणी के उम्मीदवारों के लिए 15 मिनट)"
+      }
+    ],
+    "exam_date": "2025-11-06",
     "exam_pattern": [],
     "explain": [
       {
-        "a_en": "It is the official announcement of marks and shortlisted candidates by the Delhi Subordinate Services Selection Board for the Programmer position in Delhi State Civil Supplies Corporation Limited.",
-        "a_hi": "यह दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड में प्रोग्रामर पद के लिए दिल्ली अधीनस्थ सेवा चयन बोर्ड द्वारा अंकों और शॉर्टलिस्ट किए गए उम्मीदवारों की आधिकारिक घोषणा है।",
+        "a_en": "This is the final selection and provisional nomination notice released by DSSSB for the Programmer post in Delhi State Civil Supplies Corporation Limited based on written examination and skill test performance.",
+        "a_hi": "यह लिखित परीक्षा और कौशल परीक्षा के प्रदर्शन के आधार पर दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड में प्रोग्रामर पद के लिए DSSSB द्वारा जारी अंतिम चयन और अनंतिम नामांकन सूचना है।",
         "q_en": "What is DSSSB Programmer Post Code 63/24 Result?",
         "q_hi": "DSSSB प्रोग्रामर पोस्ट कोड 63/24 रिज़ल्ट क्या है?"
       }
     ],
-    "extra": [],
+    "extra": [
+      {
+        "label_en": "Waiting panel validity",
+        "label_hi": "प्रतीक्षा पैनल वैधता",
+        "value_en": "1 year from the date of declaration of main result",
+        "value_hi": "मुख्य परिणाम घोषित होने की तिथि से 1 वर्ष"
+      }
+    ],
     "faq": [
       {
-        "a_en": "The result was released on 01 January 2027.",
-        "a_hi": "परिणाम 01 जनवरी 2027 को जारी किया गया था।",
-        "q_en": "When was the DSSSB Programmer Post Code 63/24 Result released?",
-        "q_hi": "DSSSB प्रोग्रामर पोस्ट कोड 63/24 का रिज़ल्ट कब जारी किया गया था?"
+        "a_en": "The result was declared on 01 January 2027.",
+        "a_hi": "परिणाम 01 जनवरी 2027 को घोषित किया गया था।",
+        "q_en": "When was the DSSSB Programmer Post Code 63/24 result declared?",
+        "q_hi": "DSSSB प्रोग्रामर पोस्ट कोड 63/24 का परिणाम कब घोषित किया गया था?"
       },
       {
-        "a_en": "The vacancies are in Delhi State Civil Supplies Corporation Limited (DSCSC).",
-        "a_hi": "रिक्तियां दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड (DSCSC) में हैं।",
-        "q_en": "Which department has vacancies for DSSSB Programmer Post Code 63/24?",
-        "q_hi": "DSSSB प्रोग्रामर पोस्ट कोड 63/24 के लिए किस विभाग में रिक्तियां हैं?"
+        "a_en": "A total of 5 vacancies were advertised under this post code.",
+        "a_hi": "इस पोस्ट कोड के तहत कुल 5 रिक्तियां विज्ञापित की गई थीं।",
+        "q_en": "How many vacancies were advertised for DSSSB Programmer Post Code 63/24?",
+        "q_hi": "DSSSB प्रोग्रामर पोस्ट कोड 63/24 के लिए कुल कितनी रिक्तियां विज्ञापित की गई थीं?"
       },
       {
-        "a_en": "You can check the result by downloading Result Notice No. 1687 from the official DSSSB website.",
-        "a_hi": "आप आधिकारिक DSSSB वेबसाइट से परिणाम नोटिस संख्या 1687 डाउनलोड करके परिणाम देख सकते हैं।",
-        "q_en": "How can I check my DSSSB Programmer result?",
-        "q_hi": "मैं अपना DSSSB प्रोग्रामर रिज़ल्ट कैसे देख सकता हूँ?"
+        "a_en": "The waiting panel is valid for a period of one year from the date of declaration of the main result.",
+        "a_hi": "प्रतीक्षा पैनल मुख्य परिणाम घोषित होने की तिथि से एक वर्ष की अवधि के लिए वैध है।",
+        "q_en": "What is the validity period of the waiting panel?",
+        "q_hi": "प्रतीक्षा पैनल की वैधता अवधि क्या है?"
       }
     ],
     "fees": [],
@@ -110,19 +160,19 @@
     "h1_hi": "DSSSB प्रोग्रामर रिज़ल्ट 2027 – पोस्ट कोड 63/24 मेरिट लिस्ट",
     "hindi_notice_url": null,
     "how_en": [
-      "Go to the official website of DSSSB.",
-      "Click on the 'Result' or 'Latest Notifications' section.",
-      "Open Result Notice No. 1687 for Programmer (Post Code 63/24).",
-      "Download the PDF and check your roll number and marks."
+      "Visit the official DSSSB website.",
+      "Navigate to the 'Result' section or circulars/orders.",
+      "Click on the result notice link for Programmer Post Code 63/24.",
+      "Download the PDF and check your roll number and cut-off marks."
     ],
     "how_hi": [
-      "DSSSB की आधिकारिक वेबसाइट पर जाएं।",
-      "‘रिज़ल्ट’ या ‘नवीनतम सूचनाएं’ सेक्शन पर क्लिक करें।",
-      "प्रोग्रामर (पोस्ट कोड 63/24) के लिए परिणाम नोटिस संख्या 1687 खोलें।",
-      "PDF डाउनलोड करें और अपना रोल नंबर और अंक जांचें।"
+      "आधिकारिक DSSSB वेबसाइट पर जाएं।",
+      "रिज़ल्ट सेक्शन या सर्कुलर/ऑर्डर पर जाएं।",
+      "प्रोग्रामर पोस्ट कोड 63/24 के लिए रिज़ल्ट नोटिस लिंक पर क्लिक करें।",
+      "PDF डाउनलोड करें और अपना रोल नंबर तथा कट-ऑफ अंक जांचें।"
     ],
-    "intro_en": "The Delhi Subordinate Services Selection Board (DSSSB) has released Result Notice No. 1687 for the Programmer post under Post Code 63/24 in Delhi State Civil Supplies Corporation Limited. Candidates who appeared in the selection process can check the official notice for shortlisted candidate details and category-wise cut-off marks. This page provides a summary of the result declaration and related details for quick access.",
-    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड में प्रोग्रामर पद (पोस्ट कोड 63/24) के लिए परिणाम नोटिस संख्या 1687 जारी कर दिया है। चयन प्रक्रिया में शामिल होने वाले उम्मीदवार शॉर्टलिस्ट किए गए उम्मीदवारों के विवरण और श्रेणी-वार कट-ऑफ अंकों के लिए आधिकारिक नोटिस देख सकते हैं।",
+    "intro_en": "Delhi Subordinate Services Selection Board (DSSSB) has announced the final result for recruitment to the post of Programmer under Post Code 63/24 in Delhi State Civil Supplies Corporation Limited (DSCSC). The advertisement was issued vide Advertisement No. 05/24 with a closing date of 17 April 2024. Following the Tier-I written exam held on 06 November 2025 and the subsequent skill test conducted on 25 July 2026, candidates have been provisionally nominated. The result notice also includes a waiting panel valid for one year.",
+    "intro_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB) ने दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड (DSCSC) में पोस्ट कोड 63/24 के अंतर्गत प्रोग्रामर पद की भर्ती के लिए अंतिम परिणाम घोषित कर दिया है। यह विज्ञापन विज्ञापन संख्या 05/24 के तहत जारी किया गया था जिसकी अंतिम तिथि 17 अप्रैल 2024 थी। 06 नवंबर 2025 को आयोजित टियर-I लिखित परीक्षा और 25 जुलाई 2026 को आयोजित कौशल परीक्षा के बाद उम्मीदवारों को अनंतिम रूप से नामित किया गया है। परिणाम नोटिस में एक वर्ष के लिए वैध प्रतीक्षा पैनल भी शामिल है।",
     "last_date": null,
     "mistakes_en": [],
     "mistakes_hi": [],
@@ -134,16 +184,10 @@
     "provider": "gemini/gemini-flash-lite-latest",
     "rows": [
       {
-        "label_en": "Post Name",
+        "label_en": "Post name",
         "label_hi": "पद का नाम",
-        "value_en": "Programmer",
-        "value_hi": "प्रोग्रामर"
-      },
-      {
-        "label_en": "Post Code",
-        "label_hi": "पोस्ट कोड",
-        "value_en": "63/24",
-        "value_hi": "63/24"
+        "value_en": "Programmer (Post Code 63/24)",
+        "value_hi": "प्रोग्रामर (पोस्ट कोड 63/24)"
       },
       {
         "label_en": "Department",
@@ -152,48 +196,64 @@
         "value_hi": "दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड (DSCSC)"
       },
       {
-        "label_en": "Notice Number",
-        "label_hi": "नोटिस संख्या",
-        "value_en": "1687",
-        "value_hi": "1687"
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "05",
+        "value_hi": "05"
+      },
+      {
+        "label_en": "Tier-I exam date",
+        "label_hi": "टियर-I परीक्षा तिथि",
+        "value_en": "06 Nov 2025",
+        "value_hi": "06 नवम् 2025"
+      },
+      {
+        "label_en": "Skill test date",
+        "label_hi": "कौशल परीक्षा तिथि",
+        "value_en": "25 Jul 2026",
+        "value_hi": "25 जुलै 2026"
       }
     ],
     "salary": [],
     "selection_en": [
-      "Written Examination",
-      "Result / Merit List"
+      "Tier-I (General) Written Examination",
+      "Skill Test / Typewriting Test",
+      "Document Upload in E-Dossier Module",
+      "Provisional Nomination and Document Verification by User Department"
     ],
     "selection_hi": [
-      "लिखित परीक्षा",
-      "परिणाम / मेरिट लिस्ट"
+      "टियर-I (सामान्य) लिखित परीक्षा",
+      "कौशल परीक्षा / टंकण परीक्षा",
+      "ई-डॉसियर मॉड्यूल में दस्तावेज़ अपलोड",
+      "उपयोगकर्ता विभाग द्वारा अनंतिम नामांकन और दस्तावेज़ सत्यापन"
     ],
     "share_card": {
-      "headline_en": "Result Declared",
-      "headline_hi": "रिज़ल्ट घोषित",
+      "headline_en": "Result Declared 2027",
+      "headline_hi": "परिणाम घोषित 2027",
       "kind": "result",
       "line_en": "Programmer Post Code 63/24",
       "line_hi": "प्रोग्रामर पोस्ट कोड 63/24",
-      "posts": null
+      "posts": "5"
     },
-    "status_en": "Result declared",
-    "status_hi": "रिज़ल्ट घोषित",
-    "summary_en": "Delhi Subordinate Services Selection Board has declared the result for the Programmer (Post Code 63/24) post in Delhi State Civil Supplies Corporation Limited. Candidates who appeared for the exam can now check their results and cut-off marks. Read further to know more about the shortlisted candidates and marks.",
-    "summary_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड ने दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड में प्रोग्रामर (पोस्ट कोड 63/24) पद के लिए परिणाम घोषित कर दिया है। परीक्षा में शामिल होने वाले उम्मीदवार अब अपना परिणाम और कट-ऑफ अंक देख सकते हैं।",
+    "status_en": "Final result declared",
+    "status_hi": "अंतिम परिणाम घोषित",
+    "summary_en": "Delhi Subordinate Services Selection Board has released the final result and waiting panel for the Programmer (Post Code 63/24) post in Delhi State Civil Supplies Corporation Limited. Candidates can check their provisional nomination status and cut-off marks on the official website.",
+    "summary_hi": "दिल्ली अधीनस्थ सेवा चयन बोर्ड ने दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड में प्रोग्रामर (पोस्ट कोड 63/24) पद के लिए अंतिम परिणाम और प्रतीक्षा पैनल जारी कर दिया है। उम्मीदवार आधिकारिक वेबसाइट पर अपनी अनंतिम उम्मीदवारी की स्थिति और कट-ऑफ अंक देख सकते हैं।",
     "vacancies": [
       {
-        "detail_en": "Delhi State Civil Supplies Corporation Limited",
-        "detail_hi": "दिल्ली स्टेट सिविल सप्लाईज कॉरपोरेशन लिमिटेड",
+        "detail_en": "UR 4, OBC 1 (including PwBD Cat(b)-1)",
+        "detail_hi": "अनारक्षित 4, अन्य पिछड़ा वर्ग 1",
         "post_en": "Programmer (Post Code 63/24)",
         "post_hi": "प्रोग्रामर (पोस्ट कोड 63/24)",
-        "total": ""
+        "total": "5"
       }
     ],
     "video_url": null,
     "who_en": [
-      "Candidates who appeared for the DSSSB Programmer (Post Code 63/24) exam."
+      "Candidates who appeared for the DSSSB Programmer (Post Code 63/24) recruitment exam"
     ],
     "who_hi": [
-      "वे उम्मीदवार जिन्होंने DSSSB प्रोग्रामर (पोस्ट कोड 63/24) की परीक्षा दी थी।"
+      "वे उम्मीदवार जिन्होंने DSSSB प्रोग्रामर (पोस्ट कोड 63/24) भर्ती परीक्षा दी थी"
     ]
   },
   "pdf": {
@@ -203,10 +263,6 @@
     "text_kind": "ocr-legacy-font"
   },
   "published_at": "2027-01-01T13:33:15Z",
-  "qual": [
-    "graduate"
-  ],
-  "rewrite": true,
   "slug": "dsssb-programmer-result-2027-post-code-63-24-merit-list",
   "source_id": "dsssb-home",
   "status": "approved",
