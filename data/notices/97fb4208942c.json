@@ -1,0 +1,93 @@
+{
+  "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "extraction": {
+    "ai": "gemini/gemini-flash-lite-latest"
+  },
+  "fields": {
+    "advt_no": {
+      "evidence": {
+        "advt_no": "पवज्ञािन सख्ं या-02-िरीक्षा/2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "02-परीक्षा/2027"
+    },
+    "apply_last": {
+      "evidence": {
+        "apply_last": "िंजीकरण/शुल्क जमा करने/ऑनलाइन आवेदन ित्र सबपमट करने की अंपतम पतपथ- 08-02-2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-08"
+    },
+    "apply_or_official_url": {
+      "evidence": "cant Authentication /Login ThroughOTR)- • आयोग की वबे साइर् https://upsssc.gov.in के र्ोमपजे पर \" Live Advertisement\" सेगमर्ें के अतं गति अभ्यथी को संबंर्ित र्वज",
+      "source": "rule",
+      "value": "https://upsssc.gov.in"
+    },
+    "apply_start": {
+      "evidence": {
+        "apply_start": "िंजीकरण/ऑनलाइन आवेदन/शुल्क जमा करने की प्रारपमभक पतपथ- 18-01-2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-01-18"
+    },
+    "apply_url": {
+      "evidence": {
+        "apply_url": "upsssc.gov.in"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "upsssc.gov.in"
+    },
+    "fee_last": {
+      "evidence": {
+        "fee_last": "िंजीकरण/शुल्क जमा करने/ऑनलाइन आवेदन ित्र सबपमट करने की अंपतम पतपथ- 08-02-2027"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "2027-02-08"
+    },
+    "post_names": {
+      "evidence": {
+        "post_names": "सपममपलत अवर अधीनस्थ सेवा (स्नातक स्तरीय) मुख्य िरीक्षा (प्रा0अ0ि0-2025-26)/02"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": [
+        "सम्पमपलत अवर अधीनस्थ सेवा (स्नातक स्तरीय) मुख्य परीक्षा"
+      ]
+    },
+    "qualification": {
+      "evidence": {
+        "qualification": "सम्पमपलत अवर अधीनस्थ सेवा (स्नातक स्तरीय) मुख्य िरीक्षा"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": "स्नातक स्तरीय (Graduate level) and Preliminary Eligibility Test (PET)-2025 or PET-2026 score"
+    },
+    "total_vacancies": {
+      "evidence": {
+        "total_vacancies": "कुल ररक्त 667 िदों िदों िर चयन हेतु"
+      },
+      "provider": "gemini/gemini-flash-lite-latest",
+      "source": "ai",
+      "value": 667
+    }
+  },
+  "first_seen": "2027-01-02T11:19:02+00:00",
+  "id": "97fb4208942c",
+  "kind": "notification",
+  "org": "UPSSSC",
+  "pdf": {
+    "bytes": 2891311,
+    "pages": 35,
+    "sha256": "66aa907688d36048b4d9e0c0136fc7f2c522405bafc5b8d30dcdcd523916d8e9",
+    "text_kind": "text"
+  },
+  "source_id": "upsssc-home",
+  "status": "pending_review",
+  "title": "",
+  "url": "https://upsssc.gov.in/ViewPdf.aspx?v/tGqb73DSH3/t+bGs858YtrWDn9ydTgzA9gYhiTApk="
+}
