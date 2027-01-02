@@ -1,5 +1,20 @@
 {
   "board_url": "https://mppsc.mp.gov.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": null,
+    "list": false,
+    "posts": "State Eligibility Test",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "caveat notice related to court or legal proceedings for exam result",
+    "summary_en": "MPPSC has issued a caveat notice regarding the additional result of the State Eligibility Test 2025.",
+    "summary_hi": "मध्य प्रदेश लोक सेवा आयोग ने राज्य पात्रता परीक्षा 2025 के अतिरिक्त परिणाम के संबंध में केविएट नोटिस जारी किया है।",
+    "title_en": "MPPSC State Eligibility Test 2025 Caveat Notice",
+    "title_hi": "मध्य प्रदेश लोक सेवा आयोग राज्य पात्रता परीक्षा 2025 केविएट सूचना",
+    "type": "Update",
+    "vacancies": null
+  },
   "extraction": {
     "ai": null
   },
@@ -15,7 +30,7 @@
     "text_kind": "text"
   },
   "source_id": "mppsc-home",
-  "status": "pending_review",
+  "status": "skipped",
   "title": "Caveat Vigyapti on Additional Result State Eligibility Test SET 2025, Dated 02/01/2027",
   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Additional_Result_State_Eligibility_Test_SET_2025_Dated_02_01_2027.pdf"
 }
