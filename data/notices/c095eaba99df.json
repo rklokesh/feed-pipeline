@@ -1,5 +1,27 @@
 {
+  "auto_published": true,
   "board_url": "https://nta.ac.in/",
+  "card": {
+    "confidence": "high",
+    "exam_date": "2027-01-20",
+    "last_date": null,
+    "list": true,
+    "posts": "JEE Main 2027 Session 1",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "Candidates not allotted their first or second preferred exam city can select another available city through the portal until 4 January 2027.",
+    "summary_hi": "जिन उम्मीदवारों को उनके पहले या दूसरे पसंदीदा परीक्षा शहर आवंटित नहीं किए गए हैं, वे 4 जनवरी 2027 तक पोर्टल के माध्यम से दूसरा उपलब्ध शहर चुन सकते हैं।",
+    "title_en": "JEE Main 2027 Session 1 Exam City Change Notice – Select Alternative City",
+    "title_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 परीक्षा शहर परिवर्तन नोटिस – दूसरा शहर चुनें",
+    "type": "Admission",
+    "vacancies": null
+  },
+  "editor_notes": [],
+  "exam": {
+    "key": "nta-jee-main-2027",
+    "name_en": "NTA JEE Main 2027",
+    "name_hi": "एनटीए जेईई मेन 2027"
+  },
   "extraction": {
     "ai": null
   },
@@ -12,16 +34,240 @@
   },
   "first_seen": "2027-01-02T13:33:11+00:00",
   "id": "c095eaba99df",
+  "issue": 3467,
+  "issue_tidy": true,
   "kind": "other",
+  "notice_date": "2027-01-02",
   "org": "NTA",
+  "page": {
+    "after_en": [
+      "Admit cards for JEE Main 2027 Session 1 will be issued separately on the official website.",
+      "Candidates must appear for the Computer-Based Test on their scheduled exam date and shift."
+    ],
+    "after_hi": [
+      "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 के लिए एडमिट कार्ड आधिकारिक वेबसाइट पर अलग से जारी किए जाएंगे।",
+      "उम्मीदवारों को अपनी निर्धारित परीक्षा तिथि और पाली में कंप्यूटर आधारित परीक्षा के लिए उपस्थित होना होगा।"
+    ],
+    "age": [],
+    "apply_start": null,
+    "apply_url": "https://jeemain.nta.nic.in/",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Check your allotted city status from the advance city intimation slip.",
+      "Log in to the portal if you are eligible for a change.",
+      "Select a new city on a first-come, first-served basis before 4 January 2027."
+    ],
+    "checklist_hi": [
+      "एडवांस सिटी इंटीमेशन स्लिप से अपने आवंटित शहर की स्थिति जांचें।",
+      "यदि आप शहर बदलने के पात्र हैं तो पोर्टल पर लॉगिन करें।",
+      "4 जनवरी 2027 से पहले पहले आओ, पहले पाओ के आधार पर एक नया शहर चुनें।"
+    ],
+    "conducted_by_en": "National Testing Agency (NTA)",
+    "conducted_by_hi": "राष्ट्रीय परीक्षा एजेंसी (एनटीए)",
+    "dates": [
+      {
+        "label_en": "Advance City Intimation Slip Issued",
+        "label_hi": "एडवांस सिटी इंटीमेशन स्लिप जारी",
+        "value_en": "30 December 2026",
+        "value_hi": "30 दिसंबर 2026"
+      },
+      {
+        "label_en": "City Change Window Closes",
+        "label_hi": "शहर बदलने की विंडो बंद",
+        "value_en": "04 January 2027 (11:50 PM)",
+        "value_hi": "04 जनवरी 2027 (रात 11:50 बजे)"
+      },
+      {
+        "label_en": "Exam Dates",
+        "label_hi": "परीक्षा तिथियां",
+        "value_en": "20, 21, 22, 23, 24 and 28 January 2027",
+        "value_hi": "20, 21, 22, 23, 24 और 28 जनवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "Application Number",
+      "Password"
+    ],
+    "documents_hi": [
+      "आवेदन संख्या",
+      "पासवर्ड"
+    ],
+    "eligibility": [],
+    "exam_date": "2027-01-20",
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "Some candidates were allotted their 3rd, 4th, or outside preference because seats in their preferred choices were full. Since seats are still available in some cities, NTA is allowing these 43,187 candidates to choose a more convenient available city.",
+        "a_hi": "कुछ उम्मीदवारों को उनका तीसरा, चौथा या बाहरी विकल्प आवंटित किया गया था क्योंकि उनकी पसंदीदा जगहों पर सीटें भर चुकी थीं। चूंकि कुछ शहरों में अभी भी सीटें उपलब्ध हैं, एनटीए इन 43,187 उम्मीदवारों को अधिक सुविधाजनक उपलब्ध शहर चुनने की अनुमति दे रहा है।",
+        "q_en": "Why are some candidates given the option to change their exam city?",
+        "q_hi": "कुछ उम्मीदवारों को परीक्षा शहर बदलने का विकल्प क्यों दिया जा रहा है?"
+      }
+    ],
+    "extra": [
+      {
+        "label_en": "Total Unique Candidates Allotted Cities",
+        "label_hi": "कुल अद्वितीय उम्मीदवार जिन्हें शहर आवंटित किए गए",
+        "value_en": "14,15,879",
+        "value_hi": "14,15,879"
+      },
+      {
+        "label_en": "Candidates eligible for city change",
+        "label_hi": "शहर बदलने के लिए पात्र उम्मीदवार",
+        "value_en": "43,187",
+        "value_hi": "43,187"
+      }
+    ],
+    "faq": [
+      {
+        "a_en": "Only candidates who were allotted their 3rd, 4th, or a city outside their four preferred choices can select another city.",
+        "a_hi": "केवल वे उम्मीदवार जिन्हें उनका तीसरा, चौथा या चार प्राथमिकताओं के बाहर का शहर आवंटित किया गया था, वे दूसरा शहर चुन सकते हैं।",
+        "q_en": "Who is eligible to change their examination city?",
+        "q_hi": "अपना परीक्षा शहर बदलने के लिए कौन पात्र है?"
+      },
+      {
+        "a_en": "No, candidates who were allotted their 1st or 2nd preferred city cannot change their exam city.",
+        "a_hi": "नहीं, जिन उम्मीदवारों को उनका पहला या दूसरा पसंदीदा शहर आवंटित किया गया था, वे अपना परीक्षा शहर नहीं बदल सकते हैं।",
+        "q_en": "Can candidates who got their 1st or 2nd preference change their city?",
+        "q_hi": "क्या जिन उम्मीदवारों को अपना पहला या दूसरा विकल्प मिला है, वे शहर बदल सकते हैं?"
+      },
+      {
+        "a_en": "The last date to select another examination city is 4 January 2027 up to 11:50 PM.",
+        "a_hi": "दूसरा परीक्षा शहर चुनने की अंतिम तिथि 4 जनवरी 2027 रात 11:50 बजे तक है।",
+        "q_en": "What is the last date to select a new examination city?",
+        "q_hi": "नया परीक्षा शहर चुनने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "New exam cities are allotted on a first-come, first-served basis from the cities where seats are currently available.",
+        "a_hi": "नए परीक्षा शहर उन शहरों में से पहले आओ, पहले पाओ के आधार पर आवंटित किए जाते हैं जहां सीटें वर्तमान में उपलब्ध हैं।",
+        "q_en": "How are new exam cities allotted?",
+        "q_hi": "नए परीक्षा शहर कैसे आवंटित किए जाते हैं?"
+      },
+      {
+        "a_en": "If you do not choose another city by the deadline, you will retain the examination city shown in your Advance City Intimation Slip dated 30 December 2026.",
+        "a_hi": "यदि आप समय सीमा तक दूसरा शहर नहीं चुनते हैं, तो आपके पास 30 दिसंबर 2026 की एडवांस सिटी इंटीमेशन स्लिप में दिखाया गया परीक्षा शहर ही रहेगा।",
+        "q_en": "What happens if I do not choose another city?",
+        "q_hi": "यदि मैं दूसरा शहर नहीं चुनता हूँ तो क्या होगा?"
+      },
+      {
+        "a_en": "Eligible candidates can log in at the official portal jeemain.nta.nic.in using their Application Number and Password.",
+        "a_hi": "पात्र उम्मीदवार अपने आवेदन संख्या और पासवर्ड का उपयोग करके आधिकारिक पोर्टल jeemain.nta.nic.in पर लॉगिन कर सकते हैं।",
+        "q_en": "Where can I log in to change my exam city?",
+        "q_hi": "मैं अपना परीक्षा शहर बदलने के लिए कहाँ लॉगिन कर सकता हूँ?"
+      },
+      {
+        "a_en": "The exam will be conducted on 20, 21, 22, 23, 24 and 28 January 2027.",
+        "a_hi": "परीक्षा 20, 21, 22, 23, 24 और 28 जनवरी 2027 को आयोजित की जाएगी।",
+        "q_en": "When will the JEE Main 2027 Session 1 exam be conducted?",
+        "q_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 की परीक्षा कब आयोजित की जाएगी?"
+      },
+      {
+        "a_en": "The admit card will be issued separately on the official website in due course.",
+        "a_hi": "एडमिट कार्ड आधिकारिक वेबसाइट पर उचित समय पर अलग से जारी किया जाएगा।",
+        "q_en": "When will the admit card be released?",
+        "q_hi": "एडमिट कार्ड कब जारी किया जाएगा?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "JEE Main 2027 Session 1 Exam City Change Notice – Select Alternative City",
+    "h1_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 परीक्षा शहर परिवर्तन नोटिस – दूसरा शहर चुनें",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official candidate portal at jeemain.nta.nic.in.",
+      "Log in using your Application Number and Password.",
+      "If eligible, select a new examination city from the list of available cities where seats are currently vacant.",
+      "Submit your choice before 4 January 2027 (11:50 PM). Remember that once submitted, the choice is final."
+    ],
+    "how_hi": [
+      "आधिकारिक उम्मीदवार पोर्टल jeemain.nta.nic.in पर जाएं।",
+      "अपने आवेदन संख्या और पासवर्ड का उपयोग करके लॉगिन करें।",
+      "यदि आप पात्र हैं, तो उपलब्ध शहरों की सूची में से एक नया परीक्षा शहर चुनें।",
+      "4 जनवरी 2027 (रात 11:50 बजे) से पहले अपना विकल्प सबमिट करें। ध्यान रखें कि एक बार सबमिट करने के बाद विकल्प बदला नहीं जा सकता।"
+    ],
+    "intro_en": "The National Testing Agency (NTA) is conducting the Joint Entrance Examination (Main) - 2027 Session 1 in CBT mode on 20, 21, 22, 23, 24, and 28 January 2027. Following the advance city intimation slip issued on 30 December 2026, NTA has noticed that some candidates could not be accommodated in their first or second preferred cities due to seat availability limits. To assist these candidates, NTA is providing an opportunity to choose another available examination city. This facility is exclusively for candidates who were allotted their third or fourth choice, or a city outside their four preferences. The last date to submit a new city choice is 4 January 2027.",
+    "intro_hi": "राष्ट्रीय परीक्षा एजेंसी (एनटीए) 20, 21, 22, 23, 24 और 28 जनवरी 2027 को सीबीटी मोड में संयुक्त प्रवेश परीक्षा (मुख्य) - 2027 सत्र 1 आयोजित कर रही है। 30 दिसंबर 2026 को जारी एडवांस सिटी इंटीमेशन स्लिप के बाद, एनटीए ने पाया है कि सीटों की उपलब्धता सीमित होने के कारण कुछ उम्मीदवारों को उनके पहले या दूसरा पसंदीदा शहर आवंटित नहीं किया जा सके। ऐसे उम्मीदवारों की सुविधा के लिए, एनटीए एक अन्य उपलब्ध परीक्षा शहर चुनने का अवसर दे रहा है। यह सुविधा विशेष रूप से उन उम्मीदवारों के लिए है जिन्हें उनका तीसरा या चौथा विकल्प, या चार प्राथमिकताओं के बाहर का शहर आवंटित किया गया था। नया शहर चुनने की अंतिम तिथि 4 जनवरी 2027 है।",
+    "last_date": null,
+    "mistakes_en": [
+      "Do not miss the deadline of 4 January 2027 (11:50 PM).",
+      "Do not assume your choice can be changed later; once submitted, the choice is final."
+    ],
+    "mistakes_hi": [
+      "4 जनवरी 2027 (रात 11:50 बजे) की समय सीमा न चूकें।",
+      "यह न समझें कि आपका विकल्प बाद में बदला जा सकता है; एक बार सबमिट होने के बाद विकल्प अंतिम होता है।"
+    ],
+    "not_en": [
+      "Candidates who were already allotted their 1st or 2nd preferred city cannot use this option."
+    ],
+    "not_hi": [
+      "वे उम्मीदवार जिन्हें पहले ही उनका पहला या दूसरा पसंदीदा शहर आवंटित किया गया है, इस विकल्प का उपयोग नहीं कर सकते हैं।"
+    ],
+    "notice_date": "2027-01-02",
+    "official_site": "https://jeemain.nta.nic.in/",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Exam Name",
+        "label_hi": "परीक्षा का नाम",
+        "value_en": "Joint Entrance Examination (Main) - 2027 (Session 1)",
+        "value_hi": "संयुक्त प्रवेश परीक्षा (मुख्य) - 2027 (सत्र 1)"
+      },
+      {
+        "label_en": "Exam Dates",
+        "label_hi": "परीक्षा तिथियां",
+        "value_en": "20, 21, 22, 23, 24 and 28 January 2027",
+        "value_hi": "20, 21, 22, 23, 24 और 28 जनवरी 2027"
+      },
+      {
+        "label_en": "City Change Last Date",
+        "label_hi": "शहर बदलने की अंतिम तिथि",
+        "value_en": "04 January 2027 (11:50 PM)",
+        "value_hi": "04 जनवरी 2027 (रात 11:50 बजे)"
+      },
+      {
+        "label_en": "Eligible Candidates",
+        "label_hi": "पात्र उम्मीदवार",
+        "value_en": "Allotted 3rd, 4th, or outside preferences",
+        "value_hi": "जिन्हें तीसरा, चौथा या अन्य शहर आवंटित हुआ है"
+      }
+    ],
+    "salary": [],
+    "selection_en": [],
+    "selection_hi": [],
+    "share_card": {
+      "headline_en": "Exam City Change Notice",
+      "headline_hi": "परीक्षा शहर परिवर्तन सूचना",
+      "kind": "corr",
+      "line_en": "JEE Main 2027 Session 1",
+      "line_hi": "संयुक्त प्रवेश परीक्षा मुख्य 2027",
+      "posts": null
+    },
+    "status_en": "Exam city change window open till 4 January 2027",
+    "status_hi": "परीक्षा शहर बदलने की विंडो 4 जनवरी 2027 तक खुली है",
+    "summary_en": "National Testing Agency (NTA) has opened a window for JEE Main 2027 Session 1 candidates who were not allotted their 1st or 2nd preferred exam city to select a new available city. Eligible candidates can log in to the portal to change their city until 4 January 2027 (11:50 PM).",
+    "summary_hi": "राष्ट्रीय परीक्षा एजेंसी ने संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 के उन उम्मीदवारों के लिए एक विंडो खोली है जिन्हें उनका पहला या दूसरा पसंदीदा परीक्षा शहर आवंटित नहीं किया गया था। पात्र उम्मीदवार 4 जनवरी 2027 (रात 11:50 बजे) तक नया उपलब्ध शहर चुनने के लिए पोर्टल पर लॉगिन कर सकते हैं।",
+    "vacancies": [],
+    "video_url": null,
+    "who_en": [
+      "JEE Main 2027 Session 1 candidates who were allotted their 3rd, 4th, or outside preferred cities"
+    ],
+    "who_hi": [
+      "संयुक्त प्रवेश परीक्षा मुख्य 2027 सत्र 1 के वे उम्मीदवार जिन्हें तीसरा, चौथा या अन्य बाहरी शहर आवंटित किया गया था"
+    ]
+  },
   "pdf": {
     "bytes": 848614,
     "pages": 2,
     "sha256": "29d7ee6841b815a7fba1adfeb77f65edad521582095ccf2585cd4fa4264b8c9f",
     "text_kind": "ocr"
   },
+  "published_at": "2027-01-02T13:36:22Z",
+  "qual": [
+    "12th"
+  ],
+  "slug": "jee-main-2027-session-1-exam-city-change-notice-select-alternati",
   "source_id": "nta-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "Opportunity for candidates not allotted their first or second preferred Examination City to select another Examination City – Joint Entrance Examination (Main) – 2027 (Session 1) – reg. Read More",
   "url": "https://nta.ac.in/Download/Notice/Notice_20270102133534.pdf"
 }
