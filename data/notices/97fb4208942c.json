@@ -1,5 +1,35 @@
 {
+  "auto_published": true,
   "board_url": "https://upsssc.gov.in/AllNotifications.aspx",
+  "card": {
+    "confidence": "high",
+    "exam_date": null,
+    "last_date": "2027-02-08",
+    "list": true,
+    "posts": "Combined Lower Subordinate Services",
+    "provider": "gemini/gemini-flash-lite-latest",
+    "skip_reason": "",
+    "summary_en": "UPSSSC has invited online applications for the Combined Lower Subordinate Services Main Examination 2027 for 667 vacancies. Eligible candidates who qualified in PET-2025 or PET-2026 can apply online by 8 February 2027.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग ने 667 रिक्त पदों के लिए सम्मिलित अवर अधीनस्थ सेवा मुख्य परीक्षा 2027 के तहत ऑनलाइन आवेदन आमंत्रित किए हैं। पीईटी-2025 या पीईटी-2026 उत्तीर्ण योग्य उम्मीदवार 8 फरवरी 2027 तक आवेदन कर सकते हैं।",
+    "title_en": "UPSSSC Combined Lower Subordinate Services Recruitment 2027 – Apply Online for 667 Posts",
+    "title_hi": "यूपीएसएसएससी सम्मिलित अवर अधीनस्थ सेवा भर्ती 2027 – 667 पदों के लिए ऑनलाइन आवेदन",
+    "type": "Job",
+    "vacancies": 667
+  },
+  "editor_notes": [],
+  "elig": {
+    "age_max": null,
+    "age_min": null,
+    "age_on": null,
+    "domicile": "Uttar Pradesh",
+    "qual": "graduate",
+    "relax": {}
+  },
+  "exam": {
+    "key": "upsssc-combined-lower-subordinate-2027",
+    "name_en": "UPSSSC Combined Lower Subordinate Services 2027",
+    "name_hi": "यूपीएसएसएससी सम्मिलित अवर अधीनस्थ सेवाएँ 2027"
+  },
   "extraction": {
     "ai": "gemini/gemini-flash-lite-latest"
   },
@@ -78,16 +108,296 @@
   },
   "first_seen": "2027-01-02T11:19:02+00:00",
   "id": "97fb4208942c",
+  "issue": 3464,
+  "issue_tidy": true,
   "kind": "notification",
+  "notice_date": "2027-01-02",
   "org": "UPSSSC",
+  "page": {
+    "after_en": [
+      "Candidates shortlisted from the main examination will be called for document verification and subsequent appointment stages."
+    ],
+    "after_hi": [
+      "मुख्य परीक्षा से शॉर्टलिस्ट किए गए उम्मीदवारों को दस्तावेज़ सत्यापन और उसके बाद की नियुक्ति चरणों के लिए बुलाया जाएगा।"
+    ],
+    "age": [],
+    "apply_start": "2027-01-18",
+    "apply_url": "https://upsssc.gov.in",
+    "changes": [],
+    "changes_from_notes": "",
+    "checklist_en": [
+      "Ensure you have a valid OTR number",
+      "Verify your PET-2025 or PET-2026 score eligibility",
+      "Keep your graduation and category documents ready",
+      "Submit the form and fee well before 8 February 2027"
+    ],
+    "checklist_hi": [
+      "सुनिश्चित करें कि आपके पास एक वैध ओटीआर नंबर है",
+      "अपने पीईटी-2025 या पीईटी-2026 स्कोर की पात्रता सत्यापित करें",
+      "अपने स्नातक और श्रेणी के दस्तावेज़ तैयार रखें",
+      "8 फरवरी 2027 से पहले फॉर्म और शुल्क जमा करें"
+    ],
+    "conducted_by_en": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+    "conducted_by_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (यूपीएसएसएससी)",
+    "dates": [
+      {
+        "label_en": "Notification date",
+        "label_hi": "विज्ञापन प्रकाशन की तिथि",
+        "value_en": "02 Jan 2027",
+        "value_hi": "02 जनवरी 2027"
+      },
+      {
+        "label_en": "Online application starts",
+        "label_hi": "ऑनलाइन आवेदन प्रारंभ होने की तिथि",
+        "value_en": "18 Jan 2027",
+        "value_hi": "18 जनवरी 2027"
+      },
+      {
+        "label_en": "Last date to apply and pay fee",
+        "label_hi": "आवेदन और शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "08 Feb 2027",
+        "value_hi": "08 फरवरी 2027"
+      },
+      {
+        "label_en": "Fee adjustment and application correction last date",
+        "label_hi": "शुल्क समायोजन एवं आवेदन में संशोधन की अंतिम तिथि",
+        "value_en": "15 Feb 2027",
+        "value_hi": "15 फरवरी 2027"
+      }
+    ],
+    "documents_en": [
+      "High School or equivalent pass certificate for date of birth",
+      "Graduation mark sheets and degree certificates",
+      "Valid PET-2025 or PET-2026 score card",
+      "Category certificate (if claiming reservation)",
+      "Oasis / domicile certificate for UP residents",
+      "Disability certificate (if applicable)"
+    ],
+    "documents_hi": [
+      "जन्म तिथि के लिए हाई स्कूल या समकक्ष उत्तीर्ण प्रमाण पत्र",
+      "स्नातक अंक पत्र और डिग्री प्रमाण पत्र",
+      "वैध पीईटी-2025 या पीईटी-2026 स्कोर कार्ड",
+      "श्रेणी प्रमाण पत्र (यदि आरक्षण का दावा कर रहे हैं)",
+      "उप्र के निवासियों के लिए निवास प्रमाण पत्र",
+      "दिव्यांगता प्रमाण पत्र (यदि लागू हो)"
+    ],
+    "eligibility": [
+      {
+        "label_en": "Education",
+        "label_hi": "शिक्षा",
+        "value_en": "Graduate Level degree from a recognized university",
+        "value_hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक स्तरीय डिग्री"
+      },
+      {
+        "label_en": "PET Score",
+        "label_hi": "पीईटी स्कोर",
+        "value_en": "Valid score card of Preliminary Eligibility Test (PET) - 2025 or PET - 2026",
+        "value_hi": "प्रारंभिक अर्हता परीक्षा (पीईटी) - 2025 या पीईटी - 2026 का वैध स्कोर कार्ड"
+      },
+      {
+        "label_en": "Registration",
+        "label_hi": "पंजीकरण",
+        "value_en": "Mandatory One Time Registration (OTR) number",
+        "value_hi": "अनिवार्य वन टाइम रजिस्ट्रेशन (ओटीआर) संख्या"
+      }
+    ],
+    "exam_date": null,
+    "exam_pattern": [],
+    "explain": [
+      {
+        "a_en": "It is a competitive examination conducted by the Uttar Pradesh Subordinate Services Selection Commission to recruit eligible candidates for various graduate-level subordinate posts across state government departments.",
+        "a_hi": "यह उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग द्वारा राज्य सरकार के विभागों में विभिन्न स्नातक स्तरीय अधीनस्थ पदों के लिए योग्य उम्मीदवारों की भर्ती के लिए आयोजित की जाने वाली एक प्रतियोगी परीक्षा है।",
+        "q_en": "What is UPSSSC Combined Lower Subordinate Services Exam?",
+        "q_hi": "यूपीएसएसएससी सम्मिलित अवर अधीनस्थ सेवा परीक्षा क्या है?"
+      }
+    ],
+    "extra": [],
+    "faq": [
+      {
+        "a_en": "The last date to submit online applications and pay the fee is 8 February 2027.",
+        "a_hi": "ऑनलाइन आवेदन जमा करने और शुल्क का भुगतान करने की अंतिम तिथि 8 फरवरी 2027 है।",
+        "q_en": "What is the last date to apply for UPSSSC Lower Subordinate Services Exam 2027?",
+        "q_hi": "यूपीएसएसएससी अवर अधीनस्थ सेवा परीक्षा 2027 के लिए आवेदन करने की अंतिम तिथि क्या है?"
+      },
+      {
+        "a_en": "A total of 667 vacancies have been announced under advertisement number 02-Exam/2027.",
+        "a_hi": "विज्ञापन संख्या 02-परीक्षा/2027 के अंतर्गत कुल 667 रिक्तियों की घोषणा की गई है।",
+        "q_en": "How many vacancies are announced in this notification?",
+        "q_hi": "इस विज्ञापन में कुल कितने पदों की घोषणा की गई है?"
+      },
+      {
+        "a_en": "Only scores from Preliminary Eligibility Test (PET) - 2025 and PET - 2026 are valid/effective for this recruitment.",
+        "a_hi": "इस भर्ती के लिए केवल प्रारंभिक अर्हता परीक्षा (पीईटी) - 2025 और पीईटी - 2026 के स्कोर वैध/प्रभावी हैं।",
+        "q_en": "Which PET scores are valid for this recruitment?",
+        "q_hi": "इस भर्ती के लिए कौन से पीईटी स्कोर वैध हैं?"
+      },
+      {
+        "a_en": "Candidates must possess a graduate-level degree from a recognized university along with a valid PET-2025 or PET-2026 score.",
+        "a_hi": "उम्मीदवारों के पास मान्यता प्राप्त विश्वविद्यालय से स्नातक स्तर की डिग्री और वैध पीईटी-2025 या पीईटी-2026 स्कोर होना चाहिए।",
+        "q_en": "What is the educational qualification required?",
+        "q_hi": "आवश्यक शैक्षणिक योग्यता क्या है?"
+      },
+      {
+        "a_en": "Yes, online application can only be done through the OTR system, making an OTR number mandatory.",
+        "a_hi": "हां, ऑनलाइन आवेदन केवल ओटीआर प्रणाली के माध्यम से किया जा सकता है, जिससे ओटीआर नंबर अनिवार्य हो जाता है।",
+        "q_en": "Is One Time Registration (OTR) mandatory?",
+        "q_hi": "क्या वन टाइम रजिस्ट्रेशन (ओटीआर) अनिवार्य है?"
+      },
+      {
+        "a_en": "The last date for fee adjustment and application form correction is 15 February 2027.",
+        "a_hi": "शुल्क समायोजन और आवेदन पत्र संशोधन की अंतिम तिथि 15 फरवरी 2027 है।",
+        "q_en": "What is the date for application correction?",
+        "q_hi": "आवेदन संशोधन की तिथि क्या है?"
+      },
+      {
+        "a_en": "You can apply online through the official UPSSSC website at upsssc.gov.in.",
+        "a_hi": "आप आधिकारिक यूपीएसएसएससी वेबसाइट upsssc.gov.in के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+        "q_en": "Where can I apply for this examination?",
+        "q_hi": "मैं इस परीक्षा के लिए कहां आवेदन कर सकता हूं?"
+      }
+    ],
+    "fees": [],
+    "h1_en": "UPSSSC Combined Lower Subordinate Services Recruitment 2027 – Apply Online for 667 Posts",
+    "h1_hi": "यूपीएसएसएससी सम्मिलित अवर अधीनस्थ सेवा भर्ती 2027 – 667 पदों के लिए ऑनलाइन आवेदन",
+    "hindi_notice_url": null,
+    "how_en": [
+      "Visit the official UPSSSC website at upsssc.gov.in.",
+      "Complete applicant authentication and login using your One Time Registration (OTR) number.",
+      "Fill in the required details in the application form.",
+      "Upload scanned photograph and signature as per instructions.",
+      "Pay the application fee and submit the final application form.",
+      "Take a printout of the application form for future reference."
+    ],
+    "how_hi": [
+      "आधिकारिक यूपीएसएसएससी वेबसाइट upsssc.gov.in पर जाएं।",
+      "अपने वन टाइम रजिस्ट्रेशन (ओटीआर) नंबर का उपयोग करके आवेदक प्रमाणीकरण और लॉगिन पूरा करें।",
+      "आवेदन पत्र में आवश्यक विवरण भरें।",
+      "निर्देशों के अनुसार स्कैन किया गया फोटोग्राफ और हस्ताक्षर अपलोड करें।",
+      "आवेदन शुल्क का भुगतान करें और अंतिम आवेदन पत्र जमा करें।",
+      "भविष्य के संदर्भ के लिए आवेदन पत्र का प्रिंटआउट लें।"
+    ],
+    "intro_en": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC) has released the notification for the Combined Lower Subordinate Services (Graduate Level) Main Examination 2027 under Advertisement Number 02-Exam/2027. A total of 667 vacancies are to be filled through this recruitment process. Online registration and application submission will commence on 18 January 2027 and will close on 8 February 2027. Candidates who have a valid score in the Preliminary Eligibility Test (PET) 2025 or PET 2026 are eligible to apply.",
+    "intro_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (यूपीएसएसएससी) ने विज्ञापन संख्या 02-परीक्षा/2027 के अंतर्गत सम्मिलित अवर अधीनस्थ सेवा (स्नातक स्तरीय) मुख्य परीक्षा 2027 का नोटिफिकेशन जारी कर दिया है। इस भर्ती प्रक्रिया के माध्यम से कुल 667 रिक्त पदों को भरा जाना है। ऑनलाइन पंजीकरण और आवेदन जमा करने की प्रक्रिया 18 जनवरी 2027 से शुरू होगी और 8 फरवरी 2027 को समाप्त होगी। प्रारंभिक अर्हता परीक्षा (पीईटी) 2025 या पीईटी 2026 में वैध स्कोर रखने वाले उम्मीदवार आवेदन करने के पात्र हैं।",
+    "last_date": "2027-02-08",
+    "mistakes_en": [
+      "Failing to link or complete One Time Registration (OTR) before applying",
+      "Not confirming fee adjustment with the bank before the last date",
+      "Submitting applications without a valid PET-2025 or PET-2026 score"
+    ],
+    "mistakes_hi": [
+      "आवेदन करने से पहले वन टाइम रजिस्ट्रेशन (ओटीआर) पूरा न करना",
+      "अंतिम तिथि से पहले बैंक के साथ शुल्क समायोजन की पुष्टि न करना",
+      "वैध पीईटी-2025 या पीईटी-2026 स्कोर के बिना आवेदन जमा करना"
+    ],
+    "not_en": [
+      "Candidates who do not possess a valid score in PET-2025 or PET-2026",
+      "Candidates without a valid OTR number"
+    ],
+    "not_hi": [
+      "जिन उम्मीदवारों के पास पीईटी-2025 या पीईटी-2026 में वैध स्कोर नहीं है",
+      "वैध ओटीआर नंबर के बिना उम्मीदवार"
+    ],
+    "notice_date": "2027-01-02",
+    "official_site": "https://upsssc.gov.in",
+    "physical": [],
+    "provider": "gemini/gemini-flash-lite-latest",
+    "rows": [
+      {
+        "label_en": "Posts",
+        "label_hi": "पद",
+        "value_en": "Combined Lower Subordinate Services (Graduate Level) Main Examination",
+        "value_hi": "सम्मिलित अवर अधीनस्थ सेवा (स्नातक स्तरीय) मुख्य परीक्षा"
+      },
+      {
+        "label_en": "Total vacancies",
+        "label_hi": "कुल रिक्तियां",
+        "value_en": "667",
+        "value_hi": "667"
+      },
+      {
+        "label_en": "Apply online",
+        "label_hi": "ऑनलाइन आवेदन",
+        "value_en": "18 Jan 2027 to 08 Feb 2027",
+        "value_hi": "18 जनवरी 2027 से 08 फरवरी 2027"
+      },
+      {
+        "label_en": "Last date for fee",
+        "label_hi": "शुल्क जमा करने की अंतिम तिथि",
+        "value_en": "08 Feb 2027",
+        "value_hi": "08 फरवरी 2027"
+      },
+      {
+        "label_en": "Correction window",
+        "label_hi": "संशोधन की अंतिम तिथि",
+        "value_en": "15 Feb 2027",
+        "value_hi": "15 फरवरी 2027"
+      },
+      {
+        "label_en": "Educational qualification",
+        "label_hi": "शैक्षणिक योग्यता",
+        "value_en": "Graduate Level and valid PET-2025 or PET-2026 score",
+        "value_hi": "स्नातक स्तरीय और वैध पीईटी-2025 या पीईटी-2026 स्कोर"
+      },
+      {
+        "label_en": "Advertisement number",
+        "label_hi": "विज्ञापन संख्या",
+        "value_en": "02-Exam/2027",
+        "value_hi": "02-परीक्षा/2027"
+      }
+    ],
+    "salary": [],
+    "selection_en": [
+      "Preliminary Eligibility Test (PET) shortlisting",
+      "Main Examination (Written Exam)",
+      "Document Verification and Medical Examination"
+    ],
+    "selection_hi": [
+      "प्रारंभिक अर्हता परीक्षा (पीईटी) शॉर्टलिस्टिंग",
+      "मुख्य परीक्षा (लिखित परीक्षा)",
+      "दस्तावेज़ सत्यापन और चिकित्सा परीक्षण"
+    ],
+    "share_card": {
+      "headline_en": "Recruitment 2027",
+      "headline_hi": "भर्ती 2027",
+      "kind": "job",
+      "line_en": "Lower Subordinate Services",
+      "line_hi": "अवर अधीनस्थ सेवा",
+      "posts": 667
+    },
+    "status_en": "",
+    "status_hi": "",
+    "summary_en": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC) has invited online applications for the Combined Lower Subordinate Services Main Examination 2027. Eligible candidates who qualified in PET-2025 or PET-2026 can apply online through the official website by 8 February 2027.",
+    "summary_hi": "उत्तर प्रदेश अधीनस्थ सेवा चयन आयोग (यूपीएसएसएससी) ने सम्मिलित अवर अधीनस्थ सेवा मुख्य परीक्षा 2027 के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। पीईटी-2025 या पीईटी-2026 उत्तीर्ण योग्य उम्मीदवार 8 फरवरी 2027 तक आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं।",
+    "vacancies": [
+      {
+        "detail_en": "Vacancies across various departments under UPSSSC control",
+        "detail_hi": "यूपीएसएसएससी नियंत्रण के अधीन विभिन्न विभागों के अंतर्गत रिक्तियां",
+        "post_en": "Combined Lower Subordinate Services (Graduate Level)",
+        "post_hi": "सम्मिलित अवर अधीनस्थ सेवा (स्नातक स्तरीय)",
+        "total": "667"
+      }
+    ],
+    "video_url": null,
+    "who_en": [
+      "Graduates with a valid PET-2025 or PET-2026 score looking for a state government job in Uttar Pradesh"
+    ],
+    "who_hi": [
+      "उत्तर प्रदेश में सरकारी नौकरी चाहने वाले वैध पीईटी-2025 या पीईटी-2026 स्कोर वाले स्नातक"
+    ]
+  },
   "pdf": {
     "bytes": 2891311,
     "pages": 35,
     "sha256": "66aa907688d36048b4d9e0c0136fc7f2c522405bafc5b8d30dcdcd523916d8e9",
     "text_kind": "text"
   },
+  "published_at": "2027-01-02T11:22:41Z",
+  "qual": [
+    "graduate"
+  ],
+  "slug": "upsssc-combined-lower-subordinate-services-recruitment-2027-appl",
   "source_id": "upsssc-home",
-  "status": "pending_review",
+  "status": "approved",
   "title": "",
   "url": "https://upsssc.gov.in/ViewPdf.aspx?v/tGqb73DSH3/t+bGs858YtrWDn9ydTgzA9gYhiTApk="
 }
