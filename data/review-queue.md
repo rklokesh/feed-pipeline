@@ -1,7 +1,8 @@
-# Review queue — 1 pending
+# Review queue — 2 pending
 
-_Updated 2027-01-02T15:19:16+00:00_
+_Updated 2027-01-02T15:49:17+00:00_
 
 | Seen | Org | Type | Title | Last date | Vacancies | Age | Fee (₹) | PDF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2027-01-02 | KVS | update | केवीएस प्रवेश दिशानिर्देश 2027-28 का शुद्धिपत्र – पैरा 3(ए) में संशोधन, भाग-ए के नोट (ii)  | — | — | — | — | [open](https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2027/01/2027010285.pdf) |
+| 2027-01-02 | MPPSC | result | Caveat Vigyapti on Additional Result State Eligibility Test SET 2025, Dated 02/01/2027 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Additional_Result_State_Eligibility_Test_SET_2025_Dated_02_01_2027.pdf) |
+| 2027-01-02 | MPPSC | result | State Eligibility Test (SET) 2025 - Additional Result (31 Subjects), Dated 02/01/2027 | — | — | — | — | [open](https://mppsc.mp.gov.in/uploads/files/Additional_Result_State_Eligibility_Test_SET_2025_Dated_02_01_2027.pdf) |
